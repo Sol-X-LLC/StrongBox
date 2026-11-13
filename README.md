@@ -23,6 +23,9 @@ Figure 1 - [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc1121841
 1) Hang Strong Box inside a 12 x 12 x 12 foot vacuum chamber pod to test [CO2 based four nozzle cold gas thruster](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=2111&context=smallsat) 
 2) Test fire Class O solid rocket engine with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) which is part of https://www.tripoli.org <br> <br>
 
+https://mediashare.benac.dev/small-sat-tug#page=2
+
+
 <br> <br>
 # MORE INFO:
 ## Rockets:
