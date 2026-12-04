@@ -5,6 +5,7 @@ Only human life has ventured to explore the Moon. Let’s bring new beauty and l
 ![Screenshot from 2024-03-24 06-37-03](https://github.com/OpenSourceIronman/StrongBox/assets/28512994/77e31ba7-474c-4e9c-bf7f-d38226069d7a)
 
 Figure 1 - [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc11218410109af04/w/7b08a85a08780e93463eb959/e/872990c4698391915117e37a?renderMode=0&uiState=66000f30184b572b8a06ffd5) of the internal Strong Box frame, 6 in x 6 in and 0.25 inch thick 304L HSS <br> <br>
+> Note: Rebuild using https://solidcraft.io for licensing reasons and to be more open source. See https://github.com/Sol-X-LLC/StrongBox/blob/main/StrongBoxDesign.sc
 
 
 ## The Air Plant One mission using the Strong Box product by 'Out of the Box Astronautics LLC' has three main objectives:
