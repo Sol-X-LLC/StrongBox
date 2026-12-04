@@ -12,21 +12,23 @@ Figure 1 - [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc1121841
 2) Lay the foundation for a lunar base by scaling our Strong Box from a compact 2 x 2 x 2 feet (60.9 x 60.9 x 60.9 cm)  to an expansive 12 x 12 x 12 feet (365 x 365 x 365 cm) with workng HVAC / enviromental control. Utilize the formidable capabilities of the SpaceX Starship to accomplish this monumental task, signaling a new era of lunar colonization.
 3) Demonstrate the feasibility of a semi-hard lunar landing at approximately 100.0 mph (160.9 km/h = 44.69 m/s), using a single solid rocket engine, CO2 based cold gas thrusters, and camera based computer vision. This innovative approach promises to revolutionize lunar exploration, offering a cost-effective, efficient, and thrilling new pathway to uncover the secrets of the Moon. <br> <br>
 
-## 2024 Test Plan:
+## 2026 Tasks Completed 
+1) Used [OpenRocket](https://github.com/openrocket/openrocket) to determine biggest solid rocket motor useable for this mission (Two Class O)
+2) Simulate landing using a https://jsmith0475.github.io/Starwright and https://clps-514710.web.app/
+3) Put Air Plants in vacuum chamber for two weeks to make sure they stayed green
+<br> <br>
+
+## 2027 Test Plan:
 1) Lift Strong Box to ~333 feet (on Earth) using a 15K USD crane or rented large drone to simulate a 100 mph terminal velocity impact on the Moon (See math [HERE](https://github.com/OpenSourceIronman/StrongBox/blob/main/KinematicEquations.py))
 2) 12 x 12 x 12 foot vacuum chamber pod (from Moe Build LLC) with JSC-1A lunar regolith, vanta black painted sky, and [11.69 kW Halogen spotlight](https://www.desisti.it/wp-content/uploads/2017/10/ds_SuperLeo_10_12kw.pdf) (sun sim) to test computer vision code on a [MIL-SPEC NVIDIA AGX](https://systelusa.com/products/kite-strike-ii/)
-3) Test fire suicide burn with small [Sugar &  Potassium  Nitrite (KNO3)](https://www.youtube.com/watch?v=12fR9neVnS8) solid rocket engine with impluse of 159 N*s 
-4) use [OpenRocket](https://github.com/openrocket/openrocket) to determine biggest solid rocket motor useable for this mission. 
-4) Simulate landing using a custom plug in for [Kerbal Space Program]()   <br> <br>
-
-## 2025 Test Plan:
-1) Hang Strong Box inside a 12 x 12 x 12 foot vacuum chamber pod to test [CO2 based four nozzle cold gas thruster](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=2111&context=smallsat) 
-2) Test fire Class O solid rocket engine with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) which is part of https://www.tripoli.org <br> <br>
-
-https://mediashare.benac.dev/small-sat-tug#page=2
-
-
+3) Test fire Class O solid rocket engine with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) which is part of https://www.tripoli.org <br> <br>
+4) Test Globalstar Omnidirectional radio and Tether Unlimited S Band radio at 400 miles range on weather balloon at 100K feet 
 <br> <br>
+
+## 2028 Test Plan:
+1) Hang Strong Box inside a 12 x 12 x 12 foot vacuum chamber pod to test [CO2 based four nozzle cold gas thruster](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=2111&context=smallsat) 
+<br> <br>
+
 # MORE INFO:
 ## Rockets:
 1) Earth to Moon Trans-Lunar Injection (TLI) launch provider via $5M Falcon 9 or $200K StarShip via [SpaceX](https://spacex.com) <br> <br>
@@ -49,6 +51,7 @@ South American Air Plants: <br>
 TODO <br>
 
 <br> <br>
+
 # Why open source?
 The adoption of open source hardware offers numerous benefits for society and companies alike, providing a model that encourages innovation, collaboration, and accessibility. Here’s why open source hardware is beneficial:
 
