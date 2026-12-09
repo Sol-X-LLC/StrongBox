@@ -1,3 +1,7 @@
+# Temp files created using git diff > diff.txt sent to Muse LLM to create commit.txt
+commit.txt
+diff.txt
+
 # SQLite and LibSQL database files
 *.db
 strongbox-gui-db.db-client_wal_index
@@ -11,7 +15,7 @@ strongbox-gui-db.db-wal
 # Hidden file for storing passwords and API tokens
 .env
 
-# MacOS directoty metadata
+# MacOS directory meta data
 .DS_Store
 
 # Python 'compile' files
