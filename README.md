@@ -8,10 +8,10 @@ Figure 1 - [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc1121841
 > Note: Rebuild using https://solidcraft.io for licensing reasons and to be more open source. See https://github.com/Sol-X-LLC/StrongBox/blob/main/StrongBoxDesign.sc
 
 
-## The Air Plant One mission using the Strong Box product by 'Out of the Box Astronautics LLC' has three main objectives:
+## The Air Plant One mission on the Strong Box platfoem by Sol-X LLC has three main objectives:
 1) Embark on a pioneering journey to bring the vibrancy of terrestrial plant life to the Moon’s stark, grey landscape. Our mission is to sustain life in an extraterrestrial environment for at least 13.65 Earth days, capturing and sharing stunning images of thriving greenery against the Moon’s mystical backdrop with the world. This endeavor is not just about proving survival, but also about inspiring awe and wonder.
-2) Lay the foundation for a lunar base by scaling our Strong Box from a compact 2 x 2 x 2 feet (60.9 x 60.9 x 60.9 cm)  to an expansive 12 x 12 x 12 feet (365 x 365 x 365 cm) with workng HVAC / enviromental control. Utilize the formidable capabilities of the SpaceX Starship to accomplish this monumental task, signaling a new era of lunar colonization.
-3) Demonstrate the feasibility of a semi-hard lunar landing at approximately 100.0 mph (160.9 km/h = 44.69 m/s), using a single solid rocket engine, CO2 based cold gas thrusters, and camera based computer vision. This innovative approach promises to revolutionize lunar exploration, offering a cost-effective, efficient, and thrilling new pathway to uncover the secrets of the Moon. <br> <br>
+2) Lay the foundation for a lunar base by scaling our Strong Box from a compact 34.05 cm x 34.05 cm x 34.05 cm (13.405 in x 13.405 in x 13.405 in) to an expansive 12 feet x 12 feet x 12 feet (365 cm x 365 cm x 365 cm) with working environmental control. Utilize the formidable capabilities of the SpaceX Starship to accomplish this monumental task, signaling a new era of lunar colonization.
+3) Demonstrate the feasibility of a semi-hard lunar landing at approximately 100.0 mph (160.9 km/h = 44.69 m/s), using two solid rocket motor, CO2 based cold gas thrusters, and camera based computer vision. This innovative approach promises to revolutionize lunar exploration, offering a cost-effective, efficient, and thrilling new pathway to uncover the secrets of the Moon. <br> <br>
 
 ## 2026 Tasks Completed 
 1) Used [OpenRocket](https://github.com/openrocket/openrocket) to determine biggest solid rocket motor useable for this mission (Two Class O)
@@ -21,9 +21,9 @@ Figure 1 - [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc1121841
 
 ## 2027 Test Plan:
 1) Lift Strong Box to ~333 feet (on Earth) using a 15K USD crane or rented large drone to simulate a 100 mph terminal velocity impact on the Moon (See math [HERE](https://github.com/OpenSourceIronman/StrongBox/blob/main/KinematicEquations.py))
-2) 12 x 12 x 12 foot vacuum chamber pod (from Moe Build LLC) with JSC-1A lunar regolith, vanta black painted sky, and [11.69 kW Halogen spotlight](https://www.desisti.it/wp-content/uploads/2017/10/ds_SuperLeo_10_12kw.pdf) (sun sim) to test computer vision code on a [MIL-SPEC NVIDIA AGX](https://systelusa.com/products/kite-strike-ii/)
-3) Test fire Class O solid rocket engine with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) which is part of https://www.tripoli.org <br> <br>
-4) Test Globalstar Omnidirectional radio and Tether Unlimited S Band radio at 400 miles range on weather balloon at 100K feet 
+2) 12 x 12 x 12 foot vacuum chamber pod with JSC-1A lunar regolith, vanta black painted sky, and [11.69 kW Halogen spotlight](https://www.desisti.it/wp-content/uploads/2017/10/ds_SuperLeo_10_12kw.pdf) (sun sim) to test computer vision code on a [MIL-SPEC NVIDIA AGX](https://systelusa.com/products/kite-strike-ii/)
+3) Test fire Class O solid rocket motor with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) which is part of https://www.tripoli.org
+4) Test [Globalstar](https://www.globalstar.com/en-us/products/iot#finished) omnidirectional radio and patch antenna S Band radio at 400 miles range on weather balloon at 100K feet 
 <br> <br>
 
 ## 2028 Test Plan:
