@@ -23,7 +23,7 @@ Figure 1 - [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc1121841
 1) Lift Strong Box to ~333 feet (on Earth) using a 15K USD crane or rented large drone to simulate a 100 mph terminal velocity impact on the Moon (See math [HERE](https://github.com/OpenSourceIronman/StrongBox/blob/main/KinematicEquations.py))
 2) 12 x 12 x 12 foot vacuum chamber pod with JSC-1A lunar regolith, vanta black painted sky, and [11.69 kW Halogen spotlight](https://www.desisti.it/wp-content/uploads/2017/10/ds_SuperLeo_10_12kw.pdf) (sun sim) to test computer vision code on a [MIL-SPEC NVIDIA AGX](https://systelusa.com/products/kite-strike-ii/)
 3) Test fire Class O solid rocket motor with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) which is part of https://www.tripoli.org
-4) Test [Globalstar](https://www.globalstar.com/en-us/products/iot#finished) omnidirectional radio and patch antenna S Band radio at 400 miles range on weather balloon at 100K feet 
+4) Test [Globalstar](https://www.globalstar.com/en-us/products/iot#finished) omnidirectional radio and patch antenna [S Band radio](https://blog.satsearch.co/2020-04-23-s-band-transmitters-on-the-global-marketplace-for-space) at 400 miles range on weather balloon at 100K feet 
 <br> <br>
 
 ## 2028 Test Plan:
