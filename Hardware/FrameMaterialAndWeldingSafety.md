@@ -6,19 +6,10 @@ selected; it depends on impact-survival analysis (see §5).
 
 ## 1. Material selection
 
-- Frame material is **304 / 304L stainless steel** (corrected 2026-12-19;
-  an earlier "403" mention was a slip — 403 is martensitic, crack-prone
-  when welded without preheat/PWHT, and is not a structural-tube grade).
-- Reason for 304: **cryogenic temperatures**. 304 is austenitic and
-  retains toughness to liquid-nitrogen temperature and below, with no
-  ductile-to-brittle transition like carbon steel. Relevant to lunar
-  night (~-173 °C) and any cryogenic exposure.
-- Prefer **304L** (low carbon) for welded construction to reduce
-  sensitization risk in the heat-affected zone.
-- Cryo note: 304 can form strain-induced martensite when cold-worked or
-  impacted at low temperature, slightly raising magnetic permeability
-  and locally affecting toughness. Usually not a design driver unless
-  magnetics are nearby; noted for the 100 mph impact case.
+- Frame material is **304L stainless steel** 
+- Reason for 304: **cryogenic temperatures**. 304 is austenitic and retains toughness to liquid-nitrogen temperature and below, with no ductile-to-brittle transition like carbon steel. Relevant to lunar night (~-173 °C) and any cryogenic exposure.
+- Prefer **304L** (low carbon) for welded construction to reduce sensitization risk in the heat-affected zone.
+- Cryo note: 304 can form strain-induced martensite when cold-worked or impacted at low temperature, slightly raising magnetic permeability and locally affecting toughness. Usually not a design driver unless magnetics are nearby; noted for the 100 mph impact case.
 
 ## 2. Section size and sourcing
 
