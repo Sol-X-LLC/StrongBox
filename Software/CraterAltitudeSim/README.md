@@ -1,12 +1,27 @@
 # Crater CV — descent altitude
 
-Catalog: Robbins Lunar Crater Database (USGS Astropedia / NASA PDS4),
-~1.3M craters, complete only above ~1-2 km diameter, CSV + shapefiles,
-93 MB: https://astrogeology.usgs.gov/search/map/moon_crater_database_v1_robbins
-Direct download from this VM failed (empty reply) Dec 19, 2026, and a
-retry later the same day also failed — fetch elsewhere and drop the CSV
-here, then pass `--robbins-csv PATH` (sim) or use sites.py extract.
-No real Robbins data is bundled; nothing here fabricates it.
+## Data sources (real catalogs / imagery)
+
+Robbins Lunar Crater Database (USGS Astropedia / NASA PDS4), ~1.3M
+craters, complete only above ~1-2 km diameter, CSV + shapefiles, 93 MB:
+- Catalog page: https://astrogeology.usgs.gov/search/map/moon_crater_database_v1_robbins
+- Direct download: https://astropedia.astrogeology.usgs.gov/download/Moon/Research/Craters/lunar_crater_database_robbins_2018
+- PDS archive copy: https://pdsimage2.wr.usgs.gov/Individual_Investigations/moon_lro.kaguya_multi_craterdatabase_robbins_2018/
+
+LROC (Lunar Reconnaissance Orbiter Camera) NAC/WAC imagery, for building
+the site-specific small-crater catalog (target ~50 m floor; see results):
+- LROC PDS archive (complete): https://pds.lroc.im-ldi.com/data
+- LROC PDS archive search: https://data.im-ldi.com/mds.html
+- LROC QuickMap (browse/search NACs by area, links to PDS downloads):
+  https://quickmap.lroc.im-ldi.com (moved from quickmap.lroc.asu.edu)
+
+Direct Robbins download from this VM failed (empty reply) Dec 19, 2026,
+and a retry later the same day also failed — fetch elsewhere and drop
+the CSV here, then pass `--robbins-csv PATH` (sim) or use sites.py
+extract. Build the small-crater site catalog from LROC NAC frames of
+the landing ellipse and pass `--site-catalog-csv PATH`.
+No real Robbins/LROC data is bundled; nothing here fabricates it. The
+catalogs in `catalogs/` are SYNTHETIC and labeled as such.
 
 Implication: catalog-matched absolute altitude works in the high-altitude
 regime (km-scale craters in frame). Below that, frame contains sub-km
