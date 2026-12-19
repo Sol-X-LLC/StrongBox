@@ -1,0 +1,443 @@
+{
+  "parameters": {
+    "start_altitude_km": 100.0,
+    "delivered_speed_ms": 800.0,
+    "delivered_ref_alt_m": 5000.0,
+    "flight_path_angle_deg": 45.0,
+    "ignition_altitude_m": 0.0,
+    "target_impact_ms": 44.7,
+    "motor_impulse_ns": 24000.0,
+    "motor_count": 2,
+    "burn_time_s": 7.0,
+    "isp_s": 220.0,
+    "vehicle_mass_kg": 70.0,
+    "end_altitude_m": 250.0,
+    "frames": 110,
+    "width": 1280,
+    "height": 720,
+    "focal_px": 1000.0,
+    "tilt_deg": 0.0,
+    "site": "marius_hills",
+    "catalog_min_km": 2.0,
+    "site_catalog_min_m": 0.0,
+    "site_catalog_radius_km": 50.0,
+    "site_catalog_csv": null,
+    "robbins_csv": null,
+    "site_density_scale": null,
+    "catalog_dir": null,
+    "density_scale": 1.0,
+    "calibration_factor": 0.9,
+    "diameter_bias_px": 1.5,
+    "fix_weight": 0.35,
+    "min_diameter_px": 20.0,
+    "max_diameter_px": 650.0,
+    "noise_sigma": 6.0,
+    "seed": 7,
+    "attitude": true,
+    "co2_blocks": 4,
+    "co2_nozzles_per_block": 3,
+    "co2_thrusters_firing_per_axis": 2,
+    "co2_thrust_n": 1.9,
+    "co2_moment_arm_m": 0.29,
+    "co2_isp_s": 65.0,
+    "co2_bottle_kg": 1.134,
+    "co2_valve_latency_s": 0.05,
+    "co2_min_on_time_s": 0.02,
+    "vehicle_size_m": 0.5,
+    "inertia_kg_m2": 0.0,
+    "initial_attitude_error_deg": 20.0,
+    "initial_rate_deg_s": 1.0,
+    "attitude_slew_start_alt_m": 20000.0,
+    "misalignment_mm": 0.1,
+    "attitude_wn_rad_s": 2.5,
+    "attitude_zeta": 0.9,
+    "attitude_ki_factor": 0.5,
+    "attitude_deadband_deg": 0.1,
+    "outdir": "sim_output",
+    "site_info": {
+      "key": "marius_hills",
+      "name": "Marius Hills lava tubes",
+      "lat": 14.091,
+      "lon": 303.23,
+      "role": "planning baseline (final site decision open, depends on rocket launches)",
+      "note": "Marius Hills Hole skylight, ~58x49 m pit",
+      "terrain": "volcanic domes and rilles; real relief, flat-plane altitude assumption will incur error",
+      "density_scale": 0.7,
+      "terrain_relief_sigma_m": 120.0,
+      "seed_offset": 101
+    },
+    "site_catalog_provenance": null,
+    "site_catalog_path": null
+  },
+  "site": {
+    "key": "marius_hills",
+    "name": "Marius Hills lava tubes",
+    "lat": 14.091,
+    "lon": 303.23,
+    "role": "planning baseline (final site decision open, depends on rocket launches)",
+    "note": "Marius Hills Hole skylight, ~58x49 m pit",
+    "terrain": "volcanic domes and rilles; real relief, flat-plane altitude assumption will incur error",
+    "density_scale": 0.7,
+    "terrain_relief_sigma_m": 120.0,
+    "seed_offset": 101,
+    "site_catalog_min_m": 0.0,
+    "site_catalog_rows": 0,
+    "site_catalog_path": null,
+    "site_catalog_provenance": null
+  },
+  "attitude_co2": {
+    "config": {
+      "blocks": 4,
+      "nozzles_per_block": 3,
+      "thrusters_total": 12,
+      "firing_per_axis": 2,
+      "thrust_per_thruster_n": 1.9,
+      "moment_arm_m": 0.29,
+      "torque_max_nm": 1.1019999999999999,
+      "co2_isp_s": 65.0,
+      "bottle_kg": 1.134,
+      "interpretation": "Dec 13 design: 4 corner blocks x 3 nozzles = 12 thrusters"
+    },
+    "inertia_kg_m2": 2.917,
+    "inertia_assumption": "solid cube (1/6) m a^2, m=70.0 kg, a=0.5 m (illustrative)",
+    "target_thrust_axis_from_vertical_deg": 45.0,
+    "initial_err_deg": 20.0,
+    "initial_rate_deg_s": 1.0,
+    "slew_start_alt_m": 20000.0,
+    "slew_start_t_s": 168.8,
+    "slew_settle_duration_s": 5.89,
+    "time_slew_start_to_ignition_s": 30.2,
+    "slew_completed_before_ignition": true,
+    "attitude_at_ignition": {
+      "err_deg": 0.033,
+      "rate_deg_s": -0.164,
+      "co2_used_pre_ignition_kg": 0.0139,
+      "impact_speed_perfect_attitude_ms": 58.5,
+      "impact_speed_attitude_effect_ms": 0.1
+    },
+    "burn": {
+      "err_at_ignition_deg": 0.033,
+      "max_abs_err_deg": 1.483,
+      "err_at_burnout_deg": -0.004,
+      "rate_at_burnout_deg_s": -0.048,
+      "co2_used_burn_kg": 0.026,
+      "saturation_fraction": 0.0,
+      "misalignment_mm": 0.1,
+      "disturbance_torque_nm": 0.686,
+      "co2_torque_max_nm": 1.102
+    },
+    "co2_pre_ignition_kg": 0.0141,
+    "co2_burn_kg": 0.026,
+    "co2_total_kg": 0.0401,
+    "co2_bottle_kg": 1.134,
+    "co2_bottle_fraction_used": 0.0354,
+    "co2_within_bottle": true,
+    "saturation_fraction_pre_ignition": 0.026,
+    "max_holdable_misalignment_mm": 0.16,
+    "sweep": {
+      "misalignment_table": [
+        {
+          "misalignment_mm": 0.0,
+          "disturbance_torque_nm": 0.0,
+          "co2_can_hold": true,
+          "max_att_err_deg": 0.0,
+          "impact_speed_ms": 44.7,
+          "co2_burn_g": 0.0,
+          "saturation_fraction": 0.0
+        },
+        {
+          "misalignment_mm": 0.1,
+          "disturbance_torque_nm": 0.69,
+          "co2_can_hold": true,
+          "max_att_err_deg": 1.489,
+          "impact_speed_ms": 44.8,
+          "co2_burn_g": 26.1,
+          "saturation_fraction": 0.0
+        },
+        {
+          "misalignment_mm": 0.3,
+          "disturbance_torque_nm": 2.06,
+          "co2_can_hold": false,
+          "max_att_err_deg": 243.104,
+          "impact_speed_ms": 759.0,
+          "co2_burn_g": 28.5,
+          "saturation_fraction": 0.967
+        },
+        {
+          "misalignment_mm": 1.0,
+          "disturbance_torque_nm": 6.86,
+          "co2_can_hold": false,
+          "max_att_err_deg": 1253.916,
+          "impact_speed_ms": 751.4,
+          "co2_burn_g": 27.3,
+          "saturation_fraction": 0.979
+        },
+        {
+          "misalignment_mm": 3.0,
+          "disturbance_torque_nm": 20.57,
+          "co2_can_hold": false,
+          "max_att_err_deg": 4105.363,
+          "impact_speed_ms": 774.7,
+          "co2_burn_g": 27.2,
+          "saturation_fraction": 0.987
+        }
+      ],
+      "config_comparison": [
+        {
+          "interpretation": "Dec 13 design: 4 corner blocks x 3 nozzles = 12 thrusters",
+          "thrusters_total": 12,
+          "torque_max_nm": 1.1,
+          "max_holdable_misalignment_mm": 0.16,
+          "slew_settle_s": 5.88,
+          "slew_co2_g": 12.9
+        },
+        {
+          "interpretation": "literally 4 thrusters (1 firing/axis)",
+          "thrusters_total": 4,
+          "torque_max_nm": 0.55,
+          "max_holdable_misalignment_mm": 0.08,
+          "slew_settle_s": 6.44,
+          "slew_co2_g": 12.1
+        }
+      ],
+      "initial_error_slews": [
+        {
+          "initial_err_deg": 5.0,
+          "initial_rate_deg_s": 1.0,
+          "settle_time_s": 5.08,
+          "co2_used_kg": 0.0063,
+          "peak_rate_deg_s": 8.05
+        },
+        {
+          "initial_err_deg": 20.0,
+          "initial_rate_deg_s": 1.0,
+          "settle_time_s": 5.88,
+          "co2_used_kg": 0.0129,
+          "peak_rate_deg_s": 19.84
+        },
+        {
+          "initial_err_deg": 45.0,
+          "initial_rate_deg_s": 1.0,
+          "settle_time_s": 8.4,
+          "co2_used_kg": 0.0263,
+          "peak_rate_deg_s": 32.98
+        },
+        {
+          "initial_err_deg": 90.0,
+          "initial_rate_deg_s": 1.0,
+          "settle_time_s": 10.86,
+          "co2_used_kg": 0.0439,
+          "peak_rate_deg_s": 50.26
+        }
+      ],
+      "bandwidth_sensitivity": [
+        {
+          "wn_rad_s": 0.8,
+          "misalignment_mm": 0.1,
+          "max_att_err_deg": 14.385,
+          "impact_speed_ms": 141.5
+        },
+        {
+          "wn_rad_s": 1.5,
+          "misalignment_mm": 0.1,
+          "max_att_err_deg": 4.109,
+          "impact_speed_ms": 46.7
+        },
+        {
+          "wn_rad_s": 2.5,
+          "misalignment_mm": 0.1,
+          "max_att_err_deg": 1.489,
+          "impact_speed_ms": 44.8
+        },
+        {
+          "wn_rad_s": 4.0,
+          "misalignment_mm": 0.1,
+          "max_att_err_deg": 0.589,
+          "impact_speed_ms": 44.7
+        }
+      ],
+      "motor_thrust_n": 6857
+    },
+    "notes": "pitch-plane only; constant bottle thrust (no pressure/temperature decay); gravity-gradient torque ~1e-5 N.m neglected; camera rendering stays nadir even though thrust-axis attitude tilts a body-fixed camera (design trade)"
+  },
+  "orbit_context": {
+    "start_altitude_km": 100.0,
+    "v_circ_ms": 1633.5,
+    "period_min": 117.8,
+    "note": "SpaceX does deorbit; delivered profile is an illustrative input"
+  },
+  "ignition_altitude_target_m": 2635.0,
+  "ignition_altitude_source": "solved from motor model for target impact speed",
+  "solve_diagnostic": {
+    "min_impact_ms": 24.7,
+    "min_impact_at_alt_m": 2219.0,
+    "impact_at_30km_ms": 310.7
+  },
+  "nominal_burn": {
+    "impact_speed_ms": 44.676493429988746,
+    "impact_v_vert_ms": -41.65769193964915,
+    "impact_v_horiz_ms": -16.143908060352615,
+    "burnout": {
+      "alt_m": 529.0433069889779,
+      "speed_ms": 16.834282183423106,
+      "v_vert_ms": 4.7715080603514055
+    },
+    "burn_completed": true,
+    "time_ignition_to_impact_s": 35.67999999999998,
+    "downrange_m": 1603.2075316712921
+  },
+  "motor_sufficiency": {
+    "total_impulse_ns": 48000.0,
+    "propellant_kg": 22.25,
+    "propellant_per_motor_kg": 11.12,
+    "final_mass_kg": 47.75,
+    "dv_avail_ms": 825.19,
+    "thrust_n": 6857.14,
+    "initial_accel_ms2": 97.96,
+    "delivered_speed_at_ignition_ms": 804.77,
+    "dv_required_ms": 768.09,
+    "gravity_loss_ms": 8.02,
+    "dv_margin_ms": 57.1,
+    "sufficient": true,
+    "max_vehicle_mass_kg": 74.28
+  },
+  "ballistic_deorbit_scenario_1650ms": {
+    "dv_required_ms": 1608.4,
+    "dv_avail_ms": 825.2,
+    "sufficient": false,
+    "max_vehicle_mass_kg": 42.3
+  },
+  "impact_speed_vs_ignition_error_ms": {
+    "-1000 m": 405.1,
+    "-500 m": 18.2,
+    "-250 m": 34.1,
+    "-100 m": 40.8,
+    "+0 m": 44.7,
+    "+100 m": 48.3,
+    "+250 m": 53.2,
+    "+500 m": 60.5,
+    "+1000 m": 73.0
+  },
+  "handoff_sweep": [
+    {
+      "handoff_speed_ms": 1600,
+      "fpa_deg": 10,
+      "dv_required_ms": 1593,
+      "impulse_needed_kns_at_vehicle_mass": 111,
+      "thrust_axis_from_vertical_deg": 80,
+      "verdict": "two class O INSUFFICIENT"
+    },
+    {
+      "handoff_speed_ms": 1200,
+      "fpa_deg": 30,
+      "dv_required_ms": 1178,
+      "impulse_needed_kns_at_vehicle_mass": 82,
+      "thrust_axis_from_vertical_deg": 60,
+      "verdict": "top-end class O pair only (marginal)"
+    },
+    {
+      "handoff_speed_ms": 800,
+      "fpa_deg": 45,
+      "dv_required_ms": 769,
+      "impulse_needed_kns_at_vehicle_mass": 54,
+      "thrust_axis_from_vertical_deg": 45,
+      "verdict": "feasible with mid/upper class O pair"
+    },
+    {
+      "handoff_speed_ms": 500,
+      "fpa_deg": 60,
+      "dv_required_ms": 462,
+      "impulse_needed_kns_at_vehicle_mass": 32,
+      "thrust_axis_from_vertical_deg": 30,
+      "verdict": "feasible with class O pair"
+    },
+    {
+      "handoff_speed_ms": 300,
+      "fpa_deg": 75,
+      "dv_required_ms": 257,
+      "impulse_needed_kns_at_vehicle_mass": 18,
+      "thrust_axis_from_vertical_deg": 15,
+      "verdict": "feasible with class O pair"
+    }
+  ],
+  "thrust_alignment_note": "solids must thrust opposite the velocity vector, not purely vertical: thrust axis is (90-FPA) deg from vertical (45 deg in default case); attitude alignment at ignition is critical and CO2 thrusters cannot counter solid-motor misalignment",
+  "regime_stats": {
+    ">50 km": {
+      "frames": 13,
+      "frames_with_catalog_estimate": 13,
+      "median_abs_err_pct": 4.57,
+      "max_abs_err_pct": 8.72
+    },
+    "20-50 km": {
+      "frames": 17,
+      "frames_with_catalog_estimate": 17,
+      "median_abs_err_pct": 3.3,
+      "max_abs_err_pct": 14.16
+    },
+    "5-20 km": {
+      "frames": 25,
+      "frames_with_catalog_estimate": 13,
+      "median_abs_err_pct": 11.9,
+      "max_abs_err_pct": 36.42
+    },
+    "1-5 km": {
+      "frames": 29,
+      "frames_with_catalog_estimate": 0,
+      "median_abs_err_pct": null,
+      "max_abs_err_pct": null
+    },
+    "<1 km": {
+      "frames": 26,
+      "frames_with_catalog_estimate": 0,
+      "median_abs_err_pct": null,
+      "max_abs_err_pct": null
+    }
+  },
+  "viability_altitude_m": 100000.0,
+  "lowest_altitude_with_catalog_match_m": 8385.7,
+  "ignition_event": {
+    "frame": 64,
+    "t_s": 198.9543291936734,
+    "target_alt_m": 2634.966091669872,
+    "true_alt_m": 3061.944461924293,
+    "err_m": 426.97837025442095,
+    "last_catalog_fix": {
+      "t_s": 189.5253327171668,
+      "true_alt_m": 8385.747890369817,
+      "est_alt_m": 8054.350495186728,
+      "n_matches": 1
+    },
+    "attitude_at_ignition": {
+      "err_deg": 0.033,
+      "rate_deg_s": -0.164,
+      "co2_used_pre_ignition_kg": 0.0139,
+      "impact_speed_perfect_attitude_ms": 58.5,
+      "impact_speed_attitude_effect_ms": 0.1
+    },
+    "impact_speed_ms": 58.59567170075807,
+    "impact_v_vert_ms": -55.456940926942245,
+    "impact_v_horiz_ms": -18.920371166778374,
+    "burnout": {
+      "alt_m": 946.5921990092426,
+      "speed_ms": 19.181561952976995,
+      "v_vert_ms": 3.1546590730594373
+    },
+    "burn_completed": true,
+    "time_ignition_to_impact_s": 43.200000000001154,
+    "downrange_m": 1363.7099946366122,
+    "attitude_burn": {
+      "err_at_ignition_deg": 0.033,
+      "max_abs_err_deg": 1.483,
+      "err_at_burnout_deg": -0.004,
+      "rate_at_burnout_deg_s": -0.048,
+      "co2_used_burn_kg": 0.026,
+      "saturation_fraction": 0.0,
+      "misalignment_mm": 0.1,
+      "disturbance_torque_nm": 0.686,
+      "co2_torque_max_nm": 1.102
+    }
+  },
+  "descent_time_s": 203.9,
+  "ground_track_km": 99.8,
+  "frames": 110
+}
