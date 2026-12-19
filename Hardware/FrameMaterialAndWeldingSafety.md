@@ -109,9 +109,14 @@ Cautions before selecting thickness:
   leak-tightness / limited-permanent-deformation criterion, not just
   no-rupture: weld quality, joint design, and any CO2 containment role
   of the HSS govern alongside section strength. Still to quantify:
-  allowable permanent bend (mm / degrees), allowable CO2 leak rate
-  (e.g. % inventory per day), and internal CO2 pressure/temperature
-  at impact.
+  allowable CO2 leak rate (e.g. % inventory per day).
+  Quantified by Blaze 2026-12-19: **CO2 pressure ~3-5 psi** (low;
+  pressure stress is negligible next to impact stress, and leak
+  driving pressure is small) and **"slight" = ~3-10 mm permanent
+  bend**, small enough that escaping CO2 could freeze and plug a
+  crack leak (dry-ice self-sealing; depends on local temperature —
+  CO2 sublimes at -78.5 °C at 1 atm, so lunar-night / shadowed
+  conditions favour plugging, warm sunlit conditions may not).
 - Regolith compliance provides stopping distance; the 333 ft drop
   case already scoped for sanity-checking the 0.25" 304L HSS section
   and load path should be reconciled with the 100 mph lunar case
@@ -123,7 +128,7 @@ Cautions before selecting thickness:
 
 ## 6. Open items
 
-- [ ] Quantify survival criterion: max permanent bend + max CO2 leak rate; internal pressure at impact
+- [ ] Quantify max CO2 leak rate (bend 3-10 mm and 3-5 psi now specified); test dry-ice crack-plugging assumption at temperature
 - [ ] Impact attitude cases (face / edge / corner) and soil model
 - [ ] Wall thickness selection (analysis-driven)
 - [ ] Member lengths/count and mass reconciliation
