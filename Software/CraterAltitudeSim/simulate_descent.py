@@ -3,72 +3,25 @@
 
 Mission model (Blaze, 2026-12-19):
   - Start: 100 km circular low lunar orbit (v_circ ~1634 m/s, ~118 min).
-  - SpaceX performs the deorbit burn and delivers the descent trajectory.
-    StrongBox does NOT deorbit itself. The delivered velocity-vs-altitude
-    profile is therefore an INPUT parameter set here, with illustrative
-    defaults (the real delivered state is not yet specified; Blaze:
-    "assume they provide a burn that's somewhere between impact and
-    straight vertical" -- hence the handoff sweep table in the output).
-  - StrongBox's job: ignite two class O solid motors at the correct
-    altitude so impact is ~100 mph (44.7 m/s). Class O total impulse is
-    20,480-40,960 N.s per motor.
-  - Altitude comes from crater apparent size: nadir camera renders a
-    synthetic crater field with pinhole scaling (d_px = f_px * D / h),
-    detector v1 (measure_craters.detect) measures craters, detections are
-    matched to "catalogued" craters (D >= 2 km default, mimicking Robbins
-    completeness ~1-2 km), altitude estimated via altitude.py median.
-    Between catalog fixes the estimate is dead-reckoned with the delivered
-    vertical-velocity profile; tau = d/d_dot is computed from crater
-    growth (no catalog needed).
-  - The required ignition altitude is SOLVED from the motor model
-    (fixed thrust direction opposite ignition velocity, mass loss via
-    Isp, gravity during burn, ballistic fall after burnout) so that
-    impact speed = target. Sanity anchor: burnout at ~0 vertical
-    velocity needs h = v^2/(2g) = 44.7^2/(2*1.62) ~= 617 m of fall.
-  - Key output: impact velocity vs ignition-altitude error, plus a motor
-    sufficiency check (required delta-v vs available, propellant mass,
-    max vehicle mass). If the motors cannot do it, it says so.
+  - SpaceX performs the deorbit burn and delivers the descent trajectory. StrongBox does NOT deorbit itself. The delivered velocity-vs-altitude profile is therefore an INPUT parameter set here, with illustrative defaults (the real delivered state is not yet specified; Blaze: "assume they provide a burn that's somewhere between impact and straight vertical" -- hence the handoff sweep table in the output).
+  - StrongBox's job: ignite two class O solid motors at the correct altitude so impact is ~100 mph (44.7 m/s). Class O total impulse is 20,480-40,960 N.s per motor.
+  - Altitude comes from crater apparent size: nadir camera renders a synthetic crater field with pinhole scaling (d_px = f_px * D / h), detector v1 (measure_craters.detect) measures craters, detections are matched to "catalogued" craters (D >= 2 km default, mimicking Robbins completeness ~1-2 km), altitude estimated via altitude.py median. Between catalog fixes the estimate is dead-reckoned with the delivered vertical-velocity profile; tau = d/d_dot is computed from crater growth (no catalog needed).
+  - The required ignition altitude is SOLVED from the motor model (fixed thrust direction opposite ignition velocity, mass loss via Isp, gravity during burn, ballistic fall after burnout) so that impact speed = target. Sanity anchor: burnout at ~0 vertical velocity needs h = v^2/(2g) = 44.7^2/(2*1.62) ~= 617 m of fall.
+  - Key output: impact velocity vs ignition-altitude error, plus a motor sufficiency check (required delta-v vs available, propellant mass, max vehicle mass). If the motors cannot do it, it says so.
 
-Defaults are ILLUSTRATIVE, not requirements: delivered speed 800 m/s at
-5 km, 45 deg flight-path angle, 70 kg vehicle, 24,000 N.s per motor,
-7 s burn, Isp 220 s. Try --delivered-speed-ms 1650 for the pure
-ballistic-deorbit case (no SpaceX braking) and watch the sufficiency
-check fail at this mass.
+Defaults are ILLUSTRATIVE, not requirements: delivered speed 800 m/s at 5 km, 45 deg flight-path angle, 70 kg vehicle, 24,000 N.s per motor, 7 s burn, Isp 220 s. Try --delivered-speed-ms 1650 for the pure ballistic-deorbit case (no SpaceX braking) and watch the sufficiency check fail at this mass.
 
-Attitude (added 2026-12-19, --no-attitude disables): pitch-plane
-rigid body, CO2 cold-gas PD control slewing the thrust axis opposite
-the velocity vector before ignition and holding it through the burn
-against thrust-line misalignment torque; CO2 consumption vs the 2.5 lb
-bottle. Dec 13 design = four corner blocks x three nozzles = 12
-thrusters (~1.9 N each, 1.1 N.m pitch/roll); Blaze said "four CO2
-thrusters" -- config is parameterized and both interpretations are
-reported. Attitude error rotates the thrust vector in the burn
-integration, so impact velocity includes the attitude effect.
+Attitude (added 2026-12-19, --no-attitude disables): pitch-plane rigid body, CO2 cold-gas PD control slewing the thrust axis opposite the velocity vector before ignition and holding it through the burn against thrust-line misalignment torque; CO2 consumption vs the 2.5 lb bottle. Dec 13 design = four corner blocks x three nozzles = 12 thrusters (~1.9 N each, 1.1 N.m pitch/roll); Blaze said "four CO2 thrusters" -- config is parameterized and both interpretations are reported. Attitude error rotates the thrust vector in the burn integration, so impact velocity includes the attitude effect.
 
-Landing sites (added 2026-12-19): --site {marius_hills,apollo11},
-default marius_hills (planning baseline; Apollo 11 alternate; final
-decision open). Site runs use a site-specific SMALL-crater catalog
-(default D >= 200 m, the sub-Robbins regime the ignition trigger
-needs; --site-catalog-min-m 0 or --no-site-catalog disables it for
-the Robbins-only baseline). Catalog provenance: real Robbins subset
-(--robbins-csv) and/or user LROC NAC small-crater CSV
-(--site-catalog-csv) if provided; otherwise a clearly labeled
-SYNTHETIC per-site catalog is generated (seeded; illustrative
-density/terrain-relief parameters per site in sites.py -- Marius
-Hills volcanic relief vs Apollo 11 flat mare). Synthetic catalogs
-are written to catalogs/<site>_site_catalog.csv with a SYNTHETIC
-header and per-row source tags; they are NOT real crater data.
+Landing sites (added 2026-12-19): --site {marius_hills,apollo11}, default marius_hills (planning baseline; Apollo 11 alternate; final decision open). Site runs use a site-specific SMALL-crater catalog (default D >= 200 m, the sub-Robbins regime the ignition trigger needs; --site-catalog-min-m 0 or --no-site-catalog disables it for the Robbins-only baseline). Catalog provenance: real Robbins subset (--robbins-csv) and/or user LROC NAC small-crater CSV (--site-catalog-csv) if provided; otherwise a clearly labeled SYNTHETIC per-site catalog is generated (seeded; illustrative density/terrain-relief parameters per site in sites.py -- Marius Hills volcanic relief vs Apollo 11 flat mare). Synthetic catalogs are written to catalogs/<site>_site_catalog.csv with a SYNTHETIC header and per-row source tags; they are NOT real crater data.
 
-Outputs (default ./sim_output_<site>/): descent.mp4, altitude.png,
-log.csv, summary.json.
+Outputs (default ./sim_output_<site>/): descent.mp4, altitude.png, log.csv, summary.json.
 
 Example:
   .venv/bin/python simulate_descent.py --site marius_hills
   .venv/bin/python simulate_descent.py --site apollo11
-  .venv/bin/python simulate_descent.py --no-site-catalog \
-      --outdir sim_output   # Robbins-only baseline
-  .venv/bin/python simulate_descent.py --delivered-speed-ms 1650 \
-      --flight-path-angle-deg 4 --vehicle-mass-kg 45
+  .venv/bin/python simulate_descent.py --no-site-catalog --outdir sim_output   # Robbins-only baseline
+  .venv/bin/python simulate_descent.py --delivered-speed-ms 1650 --flight-path-angle-deg 4 --vehicle-mass-kg 45
 """
 import argparse
 import csv
@@ -94,10 +47,7 @@ G0 = 9.80665
 
 # ------------------------------------------------------- delivered trajectory
 def delivered_velocity(alt_m, args):
-    """SpaceX-delivered state at altitude alt_m: (v_horiz, v_vert, speed).
-    Speed varies with altitude by energy (flat-Moon approx) from the
-    reference point; flight-path angle held constant. Illustrative
-    profile -- replace with the real delivered ephemeris when known."""
+    """SpaceX-delivered state at altitude alt_m: (v_horiz, v_vert, speed). Speed varies with altitude by energy (flat-Moon approx) from the reference point; flight-path angle held constant. Illustrative profile -- replace with the real delivered ephemeris when known."""
     v2 = args.delivered_speed_ms ** 2 + 2 * G_MOON * (
         args.delivered_ref_alt_m - alt_m)
     speed = math.sqrt(max(v2, 1.0))
@@ -106,9 +56,7 @@ def delivered_velocity(alt_m, args):
 
 
 def build_trajectory(args):
-    """Integrate the delivered profile from start altitude to end altitude.
-    Returns states with t, alt_m, v_horiz_ms, v_vert_ms, speed_ms,
-    ground_track_m."""
+    """Integrate the delivered profile from start altitude to end altitude. Returns states with t, alt_m, v_horiz_ms, v_vert_ms, speed_ms, ground_track_m."""
     states = []
     alt = args.start_altitude_km * 1000.0
     t = 0.0
@@ -160,15 +108,9 @@ def motor_numbers(args):
 
 def simulate_burn_impact(ign_alt_m, args, att_err0_rad=None,
                          att_rate0_rad_s=0.0):
-    """Ignite at ign_alt_m on the delivered profile; nominal thrust
-    direction opposite ignition velocity; gravity during burn; ballistic
-    fall after burnout. Returns impact speed etc.
+    """Ignite at ign_alt_m on the delivered profile; nominal thrust direction opposite ignition velocity; gravity during burn; ballistic fall after burnout. Returns impact speed etc.
 
-    If att_err0_rad is not None, pitch-plane attitude is integrated
-    through the burn: thrust direction rotates with attitude error,
-    solid-motor thrust-line misalignment applies a disturbance torque,
-    and the CO2 controller fights it within its torque limit. With
-    att_err0_rad=None the original perfect-attitude model is unchanged.
+    If att_err0_rad is not None, pitch-plane attitude is integrated through the burn: thrust direction rotates with attitude error, solid-motor thrust-line misalignment applies a disturbance torque, and the CO2 controller fights it within its torque limit. With att_err0_rad=None the original perfect-attitude model is unchanged.
     """
     vh, vv, speed = delivered_velocity(ign_alt_m, args)
     direction = np.array([-vh / speed, -vv / speed])
@@ -200,9 +142,7 @@ def simulate_burn_impact(ign_alt_m, args, att_err0_rad=None,
             acc = thrust / mass * direction + np.array([0.0, -G_MOON])
             mass -= mdot * dt
             if att is not None:
-                # Disturbance: thrust line offset from CG (worst-case
-                # sign). 6857 N x 0.3 mm = 2.1 N.m > 1.1 N.m CO2
-                # authority -- the Dec 13 design's ~0.3 mm limit.
+                # Disturbance: thrust line offset from CG (worst-case sign). 6857 N x 0.3 mm = 2.1 N.m > 1.1 N.m CO2 authority -- the Dec 13 design's ~0.3 mm limit.
                 tau_dist = thrust * args.misalignment_mm / 1000.0
                 tau_co2 = attitude_controller(att, dt)
                 alpha = (tau_co2 + tau_dist) / att["inertia"]
@@ -252,11 +192,7 @@ def simulate_burn_impact(ign_alt_m, args, att_err0_rad=None,
 
 
 def solve_ignition_altitude(args):
-    """Find ignition altitude giving target impact speed. Impact speed vs
-    ignition altitude is U-shaped: too low and the burn cannot complete
-    before ground impact; too high and gravity re-accelerates the vehicle
-    after burnout. Scan for the minimum, then bisect the upper branch.
-    Returns (alt or None, diagnostic dict)."""
+    """Find ignition altitude giving target impact speed. Impact speed vs ignition altitude is U-shaped: too low and the burn cannot complete before ground impact; too high and gravity re-accelerates the vehicle after burnout. Scan for the minimum, then bisect the upper branch. Returns (alt or None, diagnostic dict)."""
     grid = np.geomspace(150.0, 30_000.0, 60)
     impacts = [simulate_burn_impact(h, args)["impact_speed_ms"]
                for h in grid]
@@ -293,8 +229,7 @@ def sufficiency(args, ign_alt_m):
     gravity_loss = G_MOON * args.burn_time_s * math.sin(
         math.radians(args.flight_path_angle_deg))
     dv_required = speed - args.target_impact_ms + gravity_loss
-    # Max vehicle mass whose available dv still meets dv_required
-    # (propellant fixed by impulse/Isp).
+    # Max vehicle mass whose available dv still meets dv_required (propellant fixed by impulse/Isp).
     ratio = math.exp(dv_required / (args.isp_s * G0))
     prop = mn["propellant_kg"]
     max_mass = ratio * prop / (ratio - 1) if ratio > 1 else float("inf")
@@ -307,23 +242,10 @@ def sufficiency(args, ign_alt_m):
 
 
 # ------------------------------------------- CO2 attitude control
-# Pitch-plane rigid body. Control objective: thrust axis opposite the
-# velocity vector at ignition (90-FPA deg from vertical; 45 deg in the
-# default case), held through the burn. Dec 13 design on record: four
-# corner blocks x three nozzles (up/down/tangential) = 12 thrusters,
-# ~1.9 N each at 20 C, ~1.1 N.m pitch/roll, ~1.34 N.m yaw, one 2.5 lb
-# bottle, normally-closed valves. Blaze 2026-12-19 said "four CO2 cold
-# gas thrusters" -- blocks/nozzles/firing-count are parameters so both
-# interpretations can be run; default = Dec 13 four-block design.
-# Gravity-gradient torque at 100 km LLO for I~3 kg.m2 is ~1e-5 N.m:
-# negligible, not modeled. Bottle thrust assumed constant (unregulated
-# vapor feed will decay as bottle cools/depletes -- not modeled).
+# Pitch-plane rigid body. Control objective: thrust axis opposite the velocity vector at ignition (90-FPA deg from vertical; 45 deg in the default case), held through the burn. Dec 13 design on record: four corner blocks x three nozzles (up/down/tangential) = 12 thrusters, ~1.9 N each at 20 C, ~1.1 N.m pitch/roll, ~1.34 N.m yaw, one 2.5 lb bottle, normally-closed valves. Blaze 2026-12-19 said "four CO2 cold gas thrusters" -- blocks/nozzles/firing-count are parameters so both interpretations can be run; default = Dec 13 four-block design. Gravity-gradient torque at 100 km LLO for I~3 kg.m2 is ~1e-5 N.m: negligible, not modeled. Bottle thrust assumed constant (unregulated vapor feed will decay as bottle cools/depletes -- not modeled).
 
 def co2_config(args, literal_four=False):
-    """Torque authority from thruster geometry. Default arm 0.29 m with
-    2 thrusters firing per axis reproduces the design's 1.1 N.m
-    (2 x 1.9 N x 0.29 m). literal_four=True: only 4 thrusters total,
-    1 firing per axis -> half the torque, no redundancy."""
+    """Torque authority from thruster geometry. Default arm 0.29 m with 2 thrusters firing per axis reproduces the design's 1.1 N.m (2 x 1.9 N x 0.29 m). literal_four=True: only 4 thrusters total, 1 firing per axis -> half the torque, no redundancy."""
     firing = 1 if literal_four else args.co2_thrusters_firing_per_axis
     torque = firing * args.co2_thrust_n * args.co2_moment_arm_m
     return {"blocks": args.co2_blocks,
@@ -343,18 +265,14 @@ def co2_config(args, literal_four=False):
 
 
 def vehicle_inertia(args):
-    """Pitch inertia: explicit parameter, else solid-cube estimate
-    I = (1/6) m a^2 (70 kg, 0.5 m -> 2.9 kg.m2). Two class O motors
-    are long; real I may be several x this -- slew time scales as
-    sqrt(I), hold capability (torque balance) does not depend on I."""
+    """Pitch inertia: explicit parameter, else solid-cube estimate I = (1/6) m a^2 (70 kg, 0.5 m -> 2.9 kg.m2). Two class O motors are long; real I may be several x this -- slew time scales as sqrt(I), hold capability (torque balance) does not depend on I."""
     if args.inertia_kg_m2 > 0:
         return args.inertia_kg_m2
     return args.vehicle_mass_kg * args.vehicle_size_m ** 2 / 6.0
 
 
 def co2_mass_flow(cfg, torque_nm):
-    """kg/s for a commanded torque: firing thrusters throttle by duty
-    cycle (pulse-width), mdot = F/(Isp*g0) at full thrust."""
+    """kg/s for a commanded torque: firing thrusters throttle by duty cycle (pulse-width), mdot = F/(Isp*g0) at full thrust."""
     frac = min(1.0, abs(torque_nm) / cfg["torque_max_nm"]) \
         if cfg["torque_max_nm"] > 0 else 0.0
     full = cfg["firing_per_axis"] * cfg["thrust_per_thruster_n"] \
@@ -363,20 +281,12 @@ def co2_mass_flow(cfg, torque_nm):
 
 
 def attitude_controller(att, dt):
-    """PD controller, torque-clamped, with deadband, valve latency
-    (command delay line) and minimum on-time. att holds err (rad,
-    thrust-axis angle minus target), rate, cfg, inertia. The gains are
-    read from att['args']."""
+    """PD controller, torque-clamped, with deadband, valve latency (command delay line) and minimum on-time. att holds err (rad, thrust-axis angle minus target), rate, cfg, inertia. The gains are read from att['args']."""
     args = att["args"] if "args" in att else att_cfg_args[0]
-    # Shortest-path error for control (state itself stays unwrapped so
-    # tumble rotations remain visible in burn statistics).
+    # Shortest-path error for control (state itself stays unwrapped so tumble rotations remain visible in burn statistics).
     err = (att["err"] + math.pi) % (2 * math.pi) - math.pi
     rate = att["rate"]
-    # Integral term: a pure PD controller has steady-state error
-    # tau_dist/(I*wn^2) under constant misalignment torque -- 21 deg at
-    # 0.1 mm with default gains. Integral action is what actually
-    # holds attitude during the burn; anti-windup clamps its torque
-    # contribution to the authority limit.
+    # Integral term: a pure PD controller has steady-state error tau_dist/(I*wn^2) under constant misalignment torque -- 21 deg at 0.1 mm with default gains. Integral action is what actually holds attitude during the burn; anti-windup clamps its torque contribution to the authority limit.
     att["integral"] = att.get("integral", 0.0) + err * dt
     wn, zeta = args.attitude_wn_rad_s, args.attitude_zeta
     ki = args.attitude_ki_factor * wn ** 3
@@ -407,15 +317,12 @@ def attitude_controller(att, dt):
     return att["delay"].pop(0)
 
 
-# attitude_controller needs args; burn integration builds att without it
-# for brevity above, so run() stashes args here before any burn call.
+# attitude_controller needs args; burn integration builds att without it for brevity above, so run() stashes args here before any burn call.
 att_cfg_args = [None]
 
 
 def simulate_slew(args, err0_deg, rate0_deg_s, cfg=None, t_max=120.0):
-    """Standalone slew-to-target from initial error/rate. Returns settle
-    time (|err|<0.5 deg and |rate|<0.5 deg/s sustained 1 s), CO2 used,
-    peak rate. Used for the initial-error sweep and config comparison."""
+    """Standalone slew-to-target from initial error/rate. Returns settle time (|err|<0.5 deg and |rate|<0.5 deg/s sustained 1 s), CO2 used, peak rate. Used for the initial-error sweep and config comparison."""
     cfg = cfg or co2_config(args)
     att_cfg_args[0] = args
     dt = 0.02
@@ -453,12 +360,7 @@ def simulate_slew(args, err0_deg, rate0_deg_s, cfg=None, t_max=120.0):
 
 
 def simulate_attitude_descent(args, traj):
-    """Attitude from slew-start altitude to end of delivered profile.
-    Before slew start the vehicle drifts at initial rate (camera nadir
-    rendering in the main loop is unaffected -- see README caveat: a
-    45 deg thrust-axis attitude tilts a body-fixed camera, so slew
-    start timing vs imaging is a real design trade). Returns series of
-    dicts sampled every step plus summary."""
+    """Attitude from slew-start altitude to end of delivered profile. Before slew start the vehicle drifts at initial rate (camera nadir rendering in the main loop is unaffected -- see README caveat: a 45 deg thrust-axis attitude tilts a body-fixed camera, so slew start timing vs imaging is a real design trade). Returns series of dicts sampled every step plus summary."""
     cfg = co2_config(args)
     att_cfg_args[0] = args
     dt = 0.02
@@ -494,9 +396,7 @@ def simulate_attitude_descent(args, traj):
                 else:
                     quiet = 0.0
         else:
-            # Initial error/rate are defined AT slew start (dispersion
-            # delivered by SpaceX separation + coarse pointing), not
-            # integrated from t=0.
+            # Initial error/rate are defined AT slew start (dispersion delivered by SpaceX separation + coarse pointing), not integrated from t=0.
             tau = 0.0
         if t >= t_slew:
             att["err"] += att["rate"] * dt
@@ -557,9 +457,7 @@ def attitude_sweep(args, ign_alt_target):
             "slew_co2_g": round(slew["co2_used_kg"] * 1000, 1)})
     errors = [simulate_slew(args, e, args.initial_rate_deg_s)
               for e in (5.0, 20.0, 45.0, 90.0)]
-    # Controller bandwidth sensitivity at the default misalignment:
-    # torque authority alone does not hold attitude -- loop bandwidth
-    # (sensor rate, latency, valve response) decides the transient.
+    # Controller bandwidth sensitivity at the default misalignment: torque authority alone does not hold attitude -- loop bandwidth (sensor rate, latency, valve response) decides the transient.
     bandwidth = []
     saved_wn = args.attitude_wn_rad_s
     for wn in (0.8, 1.5, 2.5, 4.0):
@@ -582,19 +480,9 @@ def attitude_sweep(args, ign_alt_target):
 def generate_field(track_length_m, catalog_min_m, density_scale, rng,
                    site_catalog_min_m=0.0, site_rows=None,
                    site_density_scale=1.0):
-    """Synthetic craters along the ground track. Catalogued D >=
-    catalog_min_m with mild separation enforcement; uncatalogued small
-    craters near the final segment. Density is enriched vs the real Moon
-    (see README) and adjustable via density_scale.
+    """Synthetic craters along the ground track. Catalogued D >= catalog_min_m with mild separation enforcement; uncatalogued small craters near the final segment. Density is enriched vs the real Moon (see README) and adjustable via density_scale.
 
-    Site catalog: site_rows are unified catalog rows from
-    sites.build_site_catalog (east/north offsets from the landing
-    site, which sits at x=track_length_m, y=0). They are placed at
-    their catalogued positions with catalogued diameters/elevations
-    and flagged site_catalogued so the matcher can use them; the
-    rendered field and the onboard catalog therefore agree, exactly
-    as they would with a real LROC-derived catalog (matching still
-    uses projected truth positions -- optimistic, see README)."""
+    Site catalog: site_rows are unified catalog rows from sites.build_site_catalog (east/north offsets from the landing site, which sits at x=track_length_m, y=0). They are placed at their catalogued positions with catalogued diameters/elevations and flagged site_catalogued so the matcher can use them; the rendered field and the onboard catalog therefore agree, exactly as they would with a real LROC-derived catalog (matching still uses projected truth positions -- optimistic, see README)."""
     craters = []
     strip_len = track_length_m + 160_000.0
     strip_wid = 160_000.0
@@ -614,8 +502,7 @@ def generate_field(track_length_m, catalog_min_m, density_scale, rng,
         placed.append({"id": f"C{len(placed)}", "x": x, "y": y,
                        "diameter_m": float(d), "catalogued": True})
     craters.extend(placed)
-    # A few catalogued craters near the final approach (synthetic
-    # placement) so the low-altitude regime is exercised at all.
+    # A few catalogued craters near the final approach (synthetic placement) so the low-altitude regime is exercised at all.
     for k, (dx, dy, d) in enumerate([
             (-18_000, 3_000, 3_200), (-9_000, -2_500, 2_400),
             (-4_500, 1_800, 2_100), (-1_500, -900, 2_600),
@@ -636,9 +523,7 @@ def generate_field(track_length_m, catalog_min_m, density_scale, rng,
                 "catalogued": False, "site_catalogued": True,
                 "elevation_m": float(r.get("elevation_m", 0.0)),
                 "source": r.get("source", "site_catalog")})
-    # Uncatalogued small craters (below the site-catalog floor when a
-    # site catalog is in use, so catalog completeness is not silently
-    # violated; otherwise the original sub-Robbins clutter).
+    # Uncatalogued small craters (below the site-catalog floor when a site catalog is in use, so catalog completeness is not silently violated; otherwise the original sub-Robbins clutter).
     small_cap = (site_catalog_min_m * 0.95 if site_catalog_min_m > 0
                  else catalog_min_m * 0.95)
     n_small = int(2500 * density_scale * site_density_scale)
@@ -665,9 +550,7 @@ def render_frame(state, craters, args, rng):
            ).clip(0, 255).astype(np.uint8)
     visible = []
     for c in craters:
-        # Terrain relief: a crater on elevated ground is closer than
-        # the flat-plane altitude; the estimator does not know this,
-        # which is exactly the Marius Hills relief error term.
+        # Terrain relief: a crater on elevated ground is closer than the flat-plane altitude; the estimator does not know this, which is exactly the Marius Hills relief error term.
         eff_alt = max(alt - c.get("elevation_m", 0.0), 50.0)
         px = args.width / 2 + args.focal_px * (c["x"] - cx_ground) / eff_alt
         py = args.height / 2 + args.focal_px * c["y"] / eff_alt
@@ -686,8 +569,7 @@ def render_frame(state, craters, args, rng):
         if r >= 4:
             thick = max(1, int(d_px // 40))
             cv2.circle(img, centre, r, 85, -1)                    # bowl
-            # Rim drawn INSIDE the true diameter so the outer edge is the
-            # catalog rim (detector bias then comes from blur/CLAHE).
+            # Rim drawn INSIDE the true diameter so the outer edge is the catalog rim (detector bias then comes from blur/CLAHE).
             rr = max(1, r - thick // 2)
             cv2.ellipse(img, centre, (rr, rr), 0, 200, 340, 185, thick)
             cv2.ellipse(img, centre, (rr, rr), 0, 20, 160, 60, thick)
@@ -699,9 +581,7 @@ def render_frame(state, craters, args, rng):
 
 
 def match_detections(detections, projected, catalog_min_m):
-    """Nearest-centre match to projected catalogued craters. In flight
-    this is pattern matching against the pre-extracted local catalog;
-    projected truth stands in for predicted positions (optimistic)."""
+    """Nearest-centre match to projected catalogued craters. In flight this is pattern matching against the pre-extracted local catalog; projected truth stands in for predicted positions (optimistic)."""
     catalog = [p for p in projected
                if (p["catalogued"] and p["diameter_m"] >= catalog_min_m)
                or p.get("site_catalogued")]
@@ -712,9 +592,7 @@ def match_detections(detections, projected, catalog_min_m):
             if p["id"] in used:
                 continue
             dist = math.hypot(det["x"] - p["px"], det["y"] - p["py"])
-            # Diameter-consistency gate: a small uncatalogued crater near
-            # a catalog position must not match it (in flight this is the
-            # diameter-ratio pattern-match constraint).
+            # Diameter-consistency gate: a small uncatalogued crater near a catalog position must not match it (in flight this is the diameter-ratio pattern-match constraint).
             ratio = det["diameter_px"] / p["d_px_true"]
             if dist < max(12.0, 0.45 * p["d_px_true"]) \
                     and 0.55 < ratio < 1.7 \
@@ -729,10 +607,7 @@ def match_detections(detections, projected, catalog_min_m):
 
 
 def handoff_sweep(args):
-    """Delta-v / impulse needed across plausible SpaceX handoff states:
-    cancel velocity to 44.7 m/s straight down. Impulse via simple
-    mass*dv (conservative; rocket equation needs less propellant impulse
-    for the same dv because mass drops during burn)."""
+    """Delta-v / impulse needed across plausible SpaceX handoff states: cancel velocity to 44.7 m/s straight down. Impulse via simple mass*dv (conservative; rocket equation needs less propellant impulse for the same dv because mass drops during burn)."""
     cases = [(1600, 10), (1200, 30), (800, 45), (500, 60), (300, 75)]
     rows = []
     for speed, fpa_deg in cases:
@@ -761,12 +636,9 @@ def handoff_sweep(args):
 
 # ------------------------------------------------------------------- main
 def resolve_site(args):
-    """Resolve --site / site-catalog arguments into args.site_info,
-    args.site_rows, args.site_catalog_provenance and a default outdir.
+    """Resolve --site / site-catalog arguments into args.site_info, args.site_rows, args.site_catalog_provenance and a default outdir.
 
-    Site catalog defaults ON at D >= 200 m for site runs (the whole
-    point of a site catalog); --site-catalog-min-m 0 or
-    --no-site-catalog gives the Robbins-only baseline."""
+    Site catalog defaults ON at D >= 200 m for site runs (the whole point of a site catalog); --site-catalog-min-m 0 or --no-site-catalog gives the Robbins-only baseline."""
     info = dict(site_catalogs.SITES[args.site])
     args.site_info = {"key": args.site, **info}
     if args.site_catalog_min_m is None:
@@ -879,21 +751,15 @@ def run(args):
                                 "est_alt_m": est["altitude_m"],
                                 "n_matches": len(matches)}
 
-        # Dead-reckoned estimate: reset on catalog fix, else propagate
-        # with delivered vertical velocity at the estimated altitude.
+        # Dead-reckoned estimate: reset on catalog fix, else propagate with delivered vertical velocity at the estimated altitude.
         if est is not None:
             if est_alt_propagated is not None and prev_t is not None:
-                # Propagate to now, then blend the fix in (complementary
-                # filter) so one noisy single-crater fix cannot yank the
-                # estimate -- and the ignition trigger -- around.
+                # Propagate to now, then blend the fix in (complementary filter) so one noisy single-crater fix cannot yank the estimate -- and the ignition trigger -- around.
                 _, vv_est, _ = delivered_velocity(
                     max(est_alt_propagated, 50.0), args)
                 est_alt_propagated = max(10.0, est_alt_propagated
                                          + vv_est * (st["t"] - prev_t))
-                # Innovation gate: reject fixes wildly inconsistent
-                # with the propagated estimate (bad match protection),
-                # but recover if consecutive gated fixes agree with
-                # each other (propagated estimate was the wrong one).
+                # Innovation gate: reject fixes wildly inconsistent with the propagated estimate (bad match protection), but recover if consecutive gated fixes agree with each other (propagated estimate was the wrong one).
                 if abs(est["altitude_m"] / est_alt_propagated - 1) > 0.18:
                     if gated_fix_alt is not None and abs(
                             est["altitude_m"] / gated_fix_alt - 1) < 0.10:
@@ -937,8 +803,7 @@ def run(args):
             dt = st["t"] - t_prev
             if dt > 0:
                 for det in detections:
-                    # Predict expansion about image centre is unknown
-                    # without altitude; nearest-centre is the crude v1.
+                    # Predict expansion about image centre is unknown without altitude; nearest-centre is the crude v1.
                     cand = min(prev_detections, key=lambda p: math.hypot(
                         det["x"] - p[0], det["y"] - p[1]), default=None)
                     if cand and math.hypot(det["x"] - cand[0],
@@ -960,8 +825,7 @@ def run(args):
                         / st["alt_m"] * 100
                         if est_alt_propagated is not None else None)
 
-        # Ignition trigger on the propagated estimate, interpolated
-        # between frames for sub-frame timing.
+        # Ignition trigger on the propagated estimate, interpolated between frames for sub-frame timing.
         fired_now = False
         if ignition is None and est_alt_propagated is not None \
                 and est_alt_propagated <= ign_alt_target \
@@ -984,8 +848,7 @@ def run(args):
                     true_ign_alt, args,
                     att_err0_rad=math.radians(att_ign["err_deg"]),
                     att_rate0_rad_s=math.radians(att_ign["rate_deg_s"]))
-                # Perfect-attitude impact at same altitude, to isolate
-                # the attitude contribution to impact velocity.
+                # Perfect-attitude impact at same altitude, to isolate the attitude contribution to impact velocity.
                 burn_perfect = simulate_burn_impact(true_ign_alt, args)
             else:
                 burn = simulate_burn_impact(true_ign_alt, args)

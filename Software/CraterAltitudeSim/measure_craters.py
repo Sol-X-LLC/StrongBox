@@ -1,15 +1,11 @@
 #!/usr/bin/env python3
 """Measure crater diameters in an image with OpenCV (v1, classical CV).
 
-Pipeline: grayscale -> CLAHE -> blur -> Canny -> contours -> circularity /
-area filter -> ellipse fit -> diameter in px, converted with a caller-supplied
-ground scale. No scale, no metres: the caller owns calibration (altitude +
-FOV, known target, stereo, etc.).
+Pipeline: grayscale -> CLAHE -> blur -> Canny -> contours -> circularity / area filter -> ellipse fit -> diameter in px, converted with a caller-supplied ground scale. No scale, no metres: the caller owns calibration (altitude + FOV, known target, stereo, etc.).
 
 Usage:
   measure_craters.py IMAGE --meters-per-pixel 0.05 [--out annotated.png]
-                     [--min-diameter-px 20] [--max-diameter-px 800]
-Prints JSON list of {x, y, diameter_px, diameter_m, circularity}.
+                     [--min-diameter-px 20] [--max-diameter-px 800] Prints JSON list of {x, y, diameter_px, diameter_m, circularity}.
 """
 import argparse, json, math, sys
 import cv2
@@ -40,8 +36,7 @@ def detect(gray, min_d, max_d):
         d = 2 * r
         if not (min_d <= d <= max_d):
             continue
-        # Rim contours are arcs, not filled discs: require the contour to
-        # actually trace a good fraction of the enclosing circle.
+        # Rim contours are arcs, not filled discs: require the contour to actually trace a good fraction of the enclosing circle.
         if perim < 0.45 * math.pi * d:
             continue
         found.append({"x": float(x), "y": float(y), "diameter_px": float(d),

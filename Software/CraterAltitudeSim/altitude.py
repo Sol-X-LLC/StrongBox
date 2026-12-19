@@ -1,24 +1,15 @@
 #!/usr/bin/env python3
 """Altitude from crater apparent size (pinhole model).
 
-For a crater of known real diameter D (m) imaged at d pixels with focal
-length f in pixels, slant range to the crater plane is:
+For a crater of known real diameter D (m) imaged at d pixels with focal length f in pixels, slant range to the crater plane is:
 
     range = f * D / d
 
-Altitude above the plane = range * cos(off-nadir angle of the crater).
-With several catalogued craters, take the median and report spread as a
-sanity check. Without a known D, only *relative* altitude and time-to-
-contact (tau) are observable:
+Altitude above the plane = range * cos(off-nadir angle of the crater). With several catalogued craters, take the median and report spread as a sanity check. Without a known D, only *relative* altitude and time-to- contact (tau) are observable:
 
-    tau = d / d_dot        (seconds to impact at constant descent rate)
-    range(t2)/range(t1) = d(t1)/d(t2)
+    tau = d / d_dot        (seconds to impact at constant descent rate) range(t2)/range(t1) = d(t1)/d(t2)
 
-Calibration requirements (per FX2 + lens, locked focus/zoom/aperture):
-intrinsics from checkerboard/ChArUco at the exact streaming mode
-(3840x2160 MJPEG) -> f_px, principal point, distortion. Undistort before
-measuring d, or fit ellipses and correct. Extrinsics: camera boresight
-vs lander nadir, for the cos() term and multi-camera fusion.
+Calibration requirements (per FX2 + lens, locked focus/zoom/aperture): intrinsics from checkerboard/ChArUco at the exact streaming mode (3840x2160 MJPEG) -> f_px, principal point, distortion. Undistort before measuring d, or fit ellipses and correct. Extrinsics: camera boresight vs lander nadir, for the cos() term and multi-camera fusion.
 """
 import math
 import statistics
@@ -38,8 +29,7 @@ def altitude_estimates(focal_px, craters):
 
 
 def time_to_contact(diameter_px, diameter_px_per_s):
-    """Tau from crater growth rate; needs no catalog, no calibration
-    beyond a clock. Constant-velocity assumption."""
+    """Tau from crater growth rate; needs no catalog, no calibration beyond a clock. Constant-velocity assumption."""
     return diameter_px / diameter_px_per_s
 
 

@@ -1,27 +1,13 @@
 #!/usr/bin/env python3
 """Candidate landing sites + crater catalog extraction / generation.
 
-Longitudes are 0-360 deg East (Robbins catalog convention), so Marius
-Hills is 303.230 E, not -56.770.
+Longitudes are 0-360 deg East (Robbins catalog convention), so Marius Hills is 303.230 E, not -56.770.
 
 Two catalog layers are supported:
 
-1. Robbins Lunar Crater Database subset (real data, D >~ 1-2 km
-   completeness): ``extract()`` pulls craters within a radius of a site
-   from a Robbins CSV the user supplies. The Robbins download from this
-   VM failed (empty reply) on 2026-12-19 and a retry the same day also
-   failed, so no real Robbins CSV is bundled here. Drop the CSV in and
-   pass its path; nothing in this module fabricates Robbins rows.
+1. Robbins Lunar Crater Database subset (real data, D >~ 1-2 km completeness): ``extract()`` pulls craters within a radius of a site from a Robbins CSV the user supplies. The Robbins download from this VM failed (empty reply) on 2026-12-19 and a retry the same day also failed, so no real Robbins CSV is bundled here. Drop the CSV in and pass its path; nothing in this module fabricates Robbins rows.
 
-2. Site-specific SMALL-crater catalog (D down to ~200 m, the regime
-   Robbins misses and the ignition trigger needs): either a user CSV
-   built from LROC NAC imagery of the landing ellipse
-   (lat/lon/diameter columns), or -- until that exists -- a clearly
-   labeled SYNTHETIC catalog generated per site with a seeded RNG.
-   Synthetic rows carry ``source="synthetic_site"`` and written CSVs
-   carry a ``# SYNTHETIC`` header. Synthetic density/relief parameters
-   below are ILLUSTRATIVE assumptions for exercising the estimator,
-   not measured site properties.
+2. Site-specific SMALL-crater catalog (D down to ~200 m, the regime Robbins misses and the ignition trigger needs): either a user CSV built from LROC NAC imagery of the landing ellipse (lat/lon/diameter columns), or -- until that exists -- a clearly labeled SYNTHETIC catalog generated per site with a seeded RNG. Synthetic rows carry ``source="synthetic_site"`` and written CSVs carry a ``# SYNTHETIC`` header. Synthetic density/relief parameters below are ILLUSTRATIVE assumptions for exercising the estimator, not measured site properties.
 
 CLI (legacy form still works):
   sites.py CATALOG.csv SITE [radius_km]          # Robbins subset extract
@@ -43,9 +29,7 @@ SITES = {
         "note": "Marius Hills Hole skylight, ~58x49 m pit",
         "terrain": "volcanic domes and rilles; real relief, flat-plane "
                    "altitude assumption will incur error",
-        # Illustrative synthetic-catalog parameters (NOT measured):
-        # younger volcanic resurfacing -> fewer small impact craters
-        # than old mare; larger terrain relief.
+        # Illustrative synthetic-catalog parameters (NOT measured): younger volcanic resurfacing -> fewer small impact craters than old mare; larger terrain relief.
         "density_scale": 0.7,
         "terrain_relief_sigma_m": 120.0,
         "seed_offset": 101,
@@ -67,12 +51,7 @@ SITES = {
 }
 MOON_R_KM = 1737.4
 
-# Illustrative cumulative density of D >= 200 m craters used for the
-# synthetic site catalogs, before the per-site density_scale. The sim's
-# crater field is enriched vs the real Moon (see README); this number
-# keeps the synthetic catalog in the same enriched regime so the
-# estimator is exercised the same way. It is NOT a measured density
-# for either site.
+# Illustrative cumulative density of D >= 200 m craters used for the synthetic site catalogs, before the per-site density_scale. The sim's crater field is enriched vs the real Moon (see README); this number keeps the synthetic catalog in the same enriched regime so the estimator is exercised the same way. It is NOT a measured density for either site.
 SYNTHETIC_BASE_DENSITY_PER_KM2 = 0.20  # at D >= 200 m, density_scale=1
 SYNTHETIC_DIAMETER_EXPONENT = 1.8      # cumulative N(>D) ~ D^-1.8
 
@@ -80,9 +59,7 @@ SYNTHETIC_DIAMETER_EXPONENT = 1.8      # cumulative N(>D) ~ D^-1.8
 def _row_lat_lon_dia_m(row):
     """Parse one catalog row (Robbins or user small-crater CSV).
 
-    Accepts LATITUDE/LAT/lat, LONGITUDE/LON/lon, and diameter as
-    DIAMETER/DIAM/diameter_km (km) or diameter_m (m). Returns
-    (lat, lon_0_360, diameter_m) or None if unparseable."""
+    Accepts LATITUDE/LAT/lat, LONGITUDE/LON/lon, and diameter as DIAMETER/DIAM/diameter_km (km) or diameter_m (m). Returns (lat, lon_0_360, diameter_m) or None if unparseable."""
     def pick(*keys):
         for k in keys:
             v = row.get(k)
@@ -103,16 +80,14 @@ def _row_lat_lon_dia_m(row):
 
 
 def _read_csv_rows(csv_path):
-    """DictReader rows, skipping leading '#' comment lines (the
-    synthetic catalogs written here carry a comment header)."""
+    """DictReader rows, skipping leading '#' comment lines (the synthetic catalogs written here carry a comment header)."""
     with open(csv_path, newline="") as f:
         lines = [ln for ln in f if not ln.startswith("#")]
     return list(csv.DictReader(lines))
 
 
 def local_offsets_m(lat, lon, site):
-    """(east_m, north_m) of a point relative to the site centre,
-    flat-Moon approximation (fine within the 50 km catalog radius)."""
+    """(east_m, north_m) of a point relative to the site centre, flat-Moon approximation (fine within the 50 km catalog radius)."""
     s = SITES[site]
     north = math.radians(lat - s["lat"]) * MOON_R_KM * 1000.0
     dlon = (lon - s["lon"] + 540.0) % 360.0 - 180.0
@@ -124,7 +99,7 @@ def local_offsets_m(lat, lon, site):
 def extract(csv_path, site, radius_km=50.0, min_diameter_km=0.0):
     """Robbins subset within radius_km of a site.
 
-    Returns rows {lat, lon, diameter_km} (legacy shape)."""
+Returns rows {lat, lon, diameter_km} (legacy shape)."""
     rows = []
     for row in _read_csv_rows(csv_path):
         parsed = _row_lat_lon_dia_m(row)
@@ -141,9 +116,7 @@ def extract(csv_path, site, radius_km=50.0, min_diameter_km=0.0):
 
 def load_small_catalog(csv_path, site, radius_km=50.0,
                        min_diameter_m=0.0, source="user_small_catalog"):
-    """Load a user small-crater catalog CSV (e.g. from LROC NAC),
-    keeping rows within radius_km of the site. Returns unified rows
-    {lat, lon, diameter_m, east_m, north_m, elevation_m, source}."""
+    """Load a user small-crater catalog CSV (e.g. from LROC NAC), keeping rows within radius_km of the site. Returns unified rows {lat, lon, diameter_m, east_m, north_m, elevation_m, source}."""
     rows = []
     for row in _read_csv_rows(csv_path):
         parsed = _row_lat_lon_dia_m(row)
@@ -170,18 +143,12 @@ def synthetic_site_catalog(site, min_diameter_m=200.0,
                            seed=7, density_scale=None):
     """Generate a SYNTHETIC small-crater catalog for a site.
 
-    Seeded (seed + per-site offset) so Marius Hills and Apollo 11 get
-    different, reproducible fields. Diameters follow a cumulative
-    power law between min/max; positions uniform in the catalog disc;
-    elevation_m is Gaussian terrain relief with the site's illustrative
-    sigma. Every row is tagged source='synthetic_site'. This is NOT
-    real crater data for either site."""
+    Seeded (seed + per-site offset) so Marius Hills and Apollo 11 get different, reproducible fields. Diameters follow a cumulative power law between min/max; positions uniform in the catalog disc; elevation_m is Gaussian terrain relief with the site's illustrative sigma. Every row is tagged source='synthetic_site'. This is NOT real crater data for either site."""
     s = SITES[site]
     rng = random.Random(seed + s["seed_offset"])
     if density_scale is None:
         density_scale = s["density_scale"]
-    # Density is quoted at D >= 200 m; scale it to the requested
-    # minimum diameter via the same power law.
+    # Density is quoted at D >= 200 m; scale it to the requested minimum diameter via the same power law.
     density = (SYNTHETIC_BASE_DENSITY_PER_KM2 * density_scale
                * (200.0 / min_diameter_m) ** SYNTHETIC_DIAMETER_EXPONENT)
     n = int(round(density * math.pi * radius_km ** 2))
@@ -213,9 +180,7 @@ def synthetic_site_catalog(site, min_diameter_m=200.0,
 
 
 def merge_catalogs(*row_sets):
-    """Merge unified catalog rows, dropping near-duplicates (same
-    position within 25 m and diameter within 10%). Earlier sets win,
-    so pass real data before synthetic."""
+    """Merge unified catalog rows, dropping near-duplicates (same position within 25 m and diameter within 10%). Earlier sets win, so pass real data before synthetic."""
     merged = []
     for rows in row_sets:
         for row in rows:
@@ -234,11 +199,7 @@ def build_site_catalog(site, min_diameter_m=200.0, radius_km=50.0,
                        density_scale=None):
     """Assemble the site catalog the sim matches against.
 
-    Real data wins where provided: Robbins subset (D >= ~1-2 km layer)
-    and/or a user small-crater CSV. Whatever layer is missing is
-    filled with the labeled synthetic catalog so the sim always runs;
-    provenance is returned explicitly so synthetic rows can never be
-    mistaken for real ones. Returns (rows, provenance_dict)."""
+    Real data wins where provided: Robbins subset (D >= ~1-2 km layer) and/or a user small-crater CSV. Whatever layer is missing is filled with the labeled synthetic catalog so the sim always runs; provenance is returned explicitly so synthetic rows can never be mistaken for real ones. Returns (rows, provenance_dict)."""
     s = SITES[site]
     layers, provenance = [], {"site": site, "site_name": s["name"],
                               "lat": s["lat"], "lon": s["lon"],
@@ -276,8 +237,7 @@ def build_site_catalog(site, min_diameter_m=200.0, radius_km=50.0,
 
 
 def write_catalog_csv(path, rows, provenance):
-    """Write unified catalog rows to CSV with a provenance header.
-    Synthetic catalogs are labeled in the header AND per-row source."""
+    """Write unified catalog rows to CSV with a provenance header. Synthetic catalogs are labeled in the header AND per-row source."""
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w", newline="") as f:
         if provenance.get("synthetic"):
