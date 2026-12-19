@@ -1,0 +1,14 @@
+(kicad_sch (version 20230121) (generator eeschema)
+  (uuid "11111111-2222-3333-4444-555555555555")
+  (paper "A3")
+  (title_block
+    (title "HX3 12-Camera Hub - 4 sections, 2x AGX Orin")
+    (rev "0.1")
+    (comment 1 "4x CYUSB3314, 3 FX2 cameras used per section, 2 upstreams per Orin")
+    (comment 2 "See ../DESIGN.md and ../SCHEMATIC_PLAN.md")
+  )
+  (lib_symbols)
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)
