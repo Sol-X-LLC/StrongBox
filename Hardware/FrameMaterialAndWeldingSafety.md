@@ -134,3 +134,36 @@ Cautions before selecting thickness:
 - [ ] Member lengths/count and mass reconciliation
 - [ ] Certified material (MTR) requirement decision
 - [ ] Weld procedure + welder qualification for test article
+
+## 7. CO2 inventory estimate — 14-day mission (2026-12-19)
+
+Mission duration: 14 days (Blaze, 2026-12-19). Estimate is parametric
+because greenhouse free volume and canopy area are not yet fixed.
+
+Assumptions: CO2 at ~4 psi gauge (~1.27 atm abs), 20 °C,
+density ~2.18 g/L.
+
+- **Initial fill** (pure CO2 at pressure): ~22 g per 10 L of free
+  volume; 27 L (27U-class) ~59 g; 50 L ~109 g; 100 L ~218 g.
+  If CO2 is only an enrichment fraction of the atmosphere, fill mass
+  scales down by that fraction.
+- **Plant uptake** (photosynthesis, continuous light):
+  - 0.09 m² canopy at 20 µmol/m²/s: ~6.8 g/day, ~96 g / 14 days
+  - 0.5 m² canopy at 20 µmol/m²/s: ~38 g/day, ~532 g / 14 days
+  - 1.0 m² canopy at 30 µmol/m²/s (aggressive upper bound):
+    ~114 g/day, ~1.6 kg / 14 days
+- **Leakage dominates if unplugged.** Orifice estimate at 4 psi
+  differential: a 0.001 mm² hole leaks ~18 g/day; 0.01 mm²
+  ~180 g/day; 0.1 mm² ~1.8 kg/day. No practical inventory covers a
+  sustained unplugged crack leak — dry-ice self-sealing, isolation
+  valving, or accepting pressure decay must bound this term. Budget
+  leakage as a chosen allowance (e.g. 5-10% of inventory/day), not
+  as an open-ended makeup flow.
+
+**Maximum practical estimate:** fill (~0.1 kg) + aggressive plant
+uptake (~0.5-1.6 kg) + leak allowance at 10% inventory/day
+(~0.1-0.2 kg) + margin => **~1-2 kg CO2 for the greenhouse** covers
+14 days with generous margin; a single 2.5 lb (1.13 kg) bottle is
+adequate for canopy up to ~0.5 m², two bottles for the aggressive
+1 m² case. This is separate from the dedicated 2.5 lb thruster
+bottle, which is not manifolded with the greenhouse supply.
