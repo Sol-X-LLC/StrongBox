@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "hx3hub") (type "KiCad") (uri "${KIPRJMOD}/hx3hub.kicad_sym") (options "") (descr "HX3 hub project symbols"))
+)
