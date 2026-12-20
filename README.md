@@ -4,11 +4,16 @@ Only human life has ventured to explore the Moon. Let’s bring new beauty and l
 
 Hollow Structural (Stainless) Steel (HSsS) and filled with [Central American Air Plants](https://airplantshop.com/products/5-tillandsia-of-central-america/), [Antarctica McMurdo Dry Valley lichen](https://explorersweb.com/lichen-survives-space/#:~:text=Lichen%20from%20Antarctica%27s%20McMurdo%20Dry,conditions%2C”%20many%20still%20survived.), four [2.5 lbs carbon dioxide (CO2) bottles](https://www.thehomebrewstorefl.com/products/co2-gas-2-5lb), two [NVIDIA® Jetson AGX ORIN](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), six [2 km LIDAR](https://www.iadiy.com/2km-laser-rangefinder-module), and twelve [5 MP (2560 x 1920) Sony IMX568 cameras](https://www.e-consystems.com/nvidia-cameras/jetson-agx-orin-cameras/5mp-imx568-global-shutter-mipi-camera.asp) inside [Ultem 1010](https://www.3dxtech.com/product/thermax-pei-using-ultem-1010) 3D printed enclosures with [M12x0.5 Lens Holders](https://www.edmundoptics.com/p/M12-mu-Video-Lens-Holder-for-Camera-Boards/20897?gad_source=1&gclid=CjwKCAjwnv-vBhBdEiwABCYQA6OeLSs9n51DloSTny7YeWQfSaP5r_7EBKPH8qJWXD1H1KISg5-zVhoClVcQAvD_BwE), and a single [Class O or Class S](https://en.wikipedia.org/wiki/Model_rocket_motor_classification) solid rocket engine. <br> <br>
 
+
+<img width="961" height="824" alt="Screenshot 2026-12-20 at 1 57 23 PM" src="https://github.com/user-attachments/assets/63fe3514-c3bf-4b9e-85a3-02a19f2256d9" />
+
+Figure 0 - New [Solidcraft.io 3D Model of Strong Box](https://github.com/Sol-X-LLC/StrongBox/blob/main/StrongBoxDesign.sc)
+
 ![Screenshot from 2024-03-24 06-37-03](https://github.com/OpenSourceIronman/StrongBox/assets/28512994/77e31ba7-474c-4e9c-bf7f-d38226069d7a)
 
-Figure 1 - [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc11218410109af04/w/7b08a85a08780e93463eb959/e/872990c4698391915117e37a?renderMode=0&uiState=66000f30184b572b8a06ffd5) of the internal Strong Box frame, 6 in x 6 in and 0.25 inch thick 304L HSS <br> <br>
-> Note: Rebuild using https://solidcraft.io for licensing reasons and to be more open source. See https://github.com/Sol-X-LLC/StrongBox/blob/main/StrongBoxDesign.sc
+Figure 1 - Old DELETING JAN 1, 2027 [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc11218410109af04/w/7b08a85a08780e93463eb959/e/872990c4698391915117e37a?renderMode=0&uiState=66000f30184b572b8a06ffd5) of the internal Strong Box frame, 6 in x 6 in and 0.25 inch thick 304L HSS 
 
+<br> <br>
 
 ## The Air Plant One mission on the Strong Box platfoem by Sol-X LLC has three main objectives:
 1) Embark on a pioneering journey to bring the vibrancy of terrestrial plant life to the Moon’s stark, grey landscape. Our mission is to sustain life in an extraterrestrial environment for at least 13.65 Earth days, capturing and sharing stunning images of thriving greenery against the Moon’s mystical backdrop with the world. This endeavor is not just about proving survival, but also about inspiring awe and wonder.
