@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Generate hx3-12-camera-hub.kicad_sch (rev 0.3) programmatically.
+"""Generate the hx3-12-camera-hub schematic (rev 0.4, multi-sheet) programmatically.
+
+Rev 0.4 (2026-12-22): spread from one crowded A2 sheet to 6 pages for human
+readability - root sheet with title/notes and sheet boxes, one Power sheet,
+and one A2 sheet per HX3 section (A/B/C/D), with wider symbol spacing so
+reference/value text, symbol boxes and global-label flags do not overlap.
+Connectivity is unchanged: global labels carry nets across sheets.
 
 CYUSB3314 88-QFN pinout transcribed from Infineon HX3 datasheet
 001-73643 Rev *W, Table 4 (88-pin QFN). All 88 pins accounted for.
@@ -14,7 +20,17 @@ Connectivity is by global labels at pin stubs (draft capture, cleanup later).
 import uuid, collections, pathlib
 
 OUT = pathlib.Path(__file__).parent
-SHEET_UUID = "11111111-2222-3333-4444-555555555555"
+ROOT_UUID = "11111111-2222-3333-4444-555555555555"
+# filename -> (sheet uuid, page number, paper, title)
+SHEETS = {
+    "hx3-12-camera-hub.kicad_sch": (ROOT_UUID, "1", "A3", "HX3 12-Camera Hub - root"),
+    "hx3-power.kicad_sch":         ("22222222-3333-4444-5555-666666666666", "2", "A3", "Power - 12V in, 5V buck"),
+    "hx3-section-a.kicad_sch":     ("33333333-4444-5555-6666-777777777777", "3", "A2", "Section A - Orin 1 upstream 1"),
+    "hx3-section-b.kicad_sch":     ("44444444-5555-6666-7777-888888888888", "4", "A2", "Section B - Orin 1 upstream 2"),
+    "hx3-section-c.kicad_sch":     ("55555555-6666-7777-8888-999999999999", "5", "A2", "Section C - Orin 2 upstream 1"),
+    "hx3-section-d.kicad_sch":     ("66666666-7777-8888-9999-aaaaaaaaaaaa", "6", "A2", "Section D - Orin 2 upstream 2"),
+}
+CURRENT = "hx3-12-camera-hub.kicad_sch"
 def U(): return str(uuid.uuid4())
 def esc(s): return s.replace('\\','\\\\').replace('"','\\"')
 
@@ -146,7 +162,13 @@ def lib_symbol_sexpr(name):
     return "\n".join(out)
 
 # ---------------- placement engine ----------------
-items=[]; counters=collections.Counter(); placed=[]
+items_by_sheet={name: [] for name in SHEETS}
+counters=collections.Counter(); placed=[]
+def items():
+    return items_by_sheet[CURRENT]
+def sheet_path():
+    return "/" + ROOT_UUID if CURRENT == "hx3-12-camera-hub.kicad_sch" else f"/{ROOT_UUID}/{SHEETS[CURRENT][0]}"
+
 def nextref(sym):
     p=SYMS[sym]["ref"]; counters[p]+=1
     return f"{p}{counters[p]}" if p!="#FLG" else f"#FLG{counters[p]:02d}"
@@ -165,33 +187,34 @@ def place(sym, value, x, y, nets, footprint=None, ref=None):
     o.append(f'    (property "Datasheet" "{esc(s["ds"])}" (at {x:.2f} {y:.2f} 0) (effects (font (size 1.27 1.27)) (hide yes)))')
     for p in s["pins"]:
         o.append(f'    (pin "{p[0]}" (uuid "{U()}"))')
-    o.append(f'    (instances (project "hx3-12-camera-hub" (path "/{SHEET_UUID}" (reference "{ref}") (unit 1))))')
+    o.append(f'    (instances (project "hx3-12-camera-hub" (path "{sheet_path()}" (reference "{ref}") (unit 1))))')
     o.append('  )')
-    items.append("\n".join(o)); placed.append((ref,sym,value))
+    items().append("\n".join(o)); placed.append((ref,sym,value))
     for num,net in nets.items():
         px,py,side = pin_local(sym,num)
         sx, sy = x+px, y-py
         if net is None:
-            items.append(f'  (no_connect (at {sx:.2f} {sy:.2f}) (uuid "{U()}"))')
+            items().append(f'  (no_connect (at {sx:.2f} {sy:.2f}) (uuid "{U()}"))')
         else:
             ex = sx-3.81 if side=="L" else sx+3.81
-            items.append(f'  (wire (pts (xy {sx:.2f} {sy:.2f}) (xy {ex:.2f} {sy:.2f})) (stroke (width 0) (type default)) (uuid "{U()}"))')
+            items().append(f'  (wire (pts (xy {sx:.2f} {sy:.2f}) (xy {ex:.2f} {sy:.2f})) (stroke (width 0) (type default)) (uuid "{U()}"))')
             ang = 180 if side=="L" else 0; just = "right" if side=="L" else "left"
-            items.append(f'  (global_label "{esc(net)}" (shape bidirectional) (at {ex:.2f} {sy:.2f} {ang}) (fields_autoplaced yes) '
+            items().append(f'  (global_label "{esc(net)}" (shape bidirectional) (at {ex:.2f} {sy:.2f} {ang}) (fields_autoplaced yes) '
                          f'(effects (font (size 1.016 1.016)) (justify {just})) (uuid "{U()}") '
                          f'(property "Intersheetrefs" "${{INTERSHEET_REFS}}" (at {ex:.2f} {sy:.2f} 0) (effects (font (size 1.016 1.016)) (hide yes))))')
     return ref
 
 def text(t,x,y,size=2.0):
-    items.append(f'  (text "{esc(t)}" (exclude_from_sim no) (at {x:.2f} {y:.2f} 0) '
+    items().append(f'  (text "{esc(t)}" (exclude_from_sim no) (at {x:.2f} {y:.2f} 0) '
                  f'(effects (font (size {size} {size})) (justify left bottom)) (uuid "{U()}"))')
 
 # peripheral grid allocator per section
 class Grid:
-    def __init__(self,x0,y0,cols=5,dx=40.64,dy=7.62):
+    def __init__(self,x0,y0,cols=5,dx=76.2,dy=17.78,rows_per_col=20):
         self.x0,self.y0,self.cols,self.dx,self.dy=x0,y0,cols,dx,dy; self.i=0
+        self.rows_per_col=rows_per_col
     def next(self,rows=1):
-        col=self.i//20; row=self.i%20
+        col=self.i//self.rows_per_col; row=self.i%self.rows_per_col
         x=self.x0+col*self.dx; y=self.y0+row*self.dy
         self.i+=rows
         return x,y
@@ -202,41 +225,79 @@ def multi(sym,value,grid,nets,rows=2,fp=None,ref=None):
     x,y=grid.next(rows); y+= (rows-1)*3.81
     return place(sym,value,x,y,nets,footprint=fp,ref=ref)
 
-# ---------------- global power ----------------
-text("HX3 12-CAMERA HUB rev 0.3 - TBD parts/footprints selected 2026-12-19. Connectivity by global labels; layout cleanup pending.",15.24,12.7,2.54)
-text("4x CYUSB3314 sections A/B/C/D, 3 FX2 cameras used per section (DS4 spare), 2 upstream links per AGX Orin (A+B=Orin1, C+D=Orin2).",15.24,17.78,1.78)
-text("Config: MODE_SEL[1:0]=01 I2C-master EEPROM (24LC128 @0x51); PIN_STRAP not enabled, EEPROM (Blaster Plus) sets individual PWREN active-HIGH, OVRCURR active-LOW, CDP/charging OFF, distinct PID/string per section.",15.24,22.86,1.78)
-text("Rev 0.3 parts: PUSB3FR6 ESD (0.35pF, 10Gbps), TLV76733DRVR 3V3 + TLV76701DRVR adj 1V2 (FB 0.8V, 49.9k/100k), TPS56637RPAR buck 6A (73.2k/10k=4.99V, 3.3uH IHLP3232), Wuerth 692221030100 USB-B, PJ-102AH jack, SF-1206F500-2 5A fuse, SMBJ15A TVS.",15.24,27.94,1.78)
-text("OPEN: AC-cap value (100nF assumed), LED drive polarity, RREF to GND, ILIM value, shield/chassis grounding, per-pin decoupling, custom footprint hole/land patterns vs datasheet drawings. Verify vs AN91378 before fab.",15.24,33.02,1.78)
-g=Grid(35,42,cols=1,dx=45,dy=10.16); g.i=0
-# manual row for global power (y=42..)
+# ---------------- root sheet: title, notes, sheet boxes ----------------
+CURRENT = "hx3-12-camera-hub.kicad_sch"
+text("HX3 12-CAMERA HUB rev 0.4 - 6 pages: root, Power, Sections A/B/C/D.",15.24,17.78,2.54)
+text("TBD parts/footprints selected 2026-12-19. Connectivity by global labels across sheets.",15.24,25.40,1.78)
+text("4x CYUSB3314 sections A/B/C/D, 3 FX2 cameras used per section (DS4 spare),",15.24,33.02,1.78)
+text("2 upstream links per AGX Orin (A+B=Orin1, C+D=Orin2).",15.24,38.10,1.78)
+text("Config: MODE_SEL[1:0]=01 I2C-master EEPROM (24LC128 @0x51); PIN_STRAP not enabled,",15.24,45.72,1.78)
+text("EEPROM (Blaster Plus) sets individual PWREN active-HIGH, OVRCURR active-LOW,",15.24,50.80,1.78)
+text("CDP/charging OFF, distinct PID/string per section.",15.24,55.88,1.78)
+text("Rev 0.3 parts: PUSB3FR6 ESD (0.35pF, 10Gbps), TLV76733DRVR 3V3 +",15.24,63.50,1.78)
+text("TLV76701DRVR adj 1V2 (FB 0.8V, 49.9k/100k), TPS56637RPAR buck 6A",15.24,68.58,1.78)
+text("(73.2k/10k=4.99V, 3.3uH IHLP3232), Wuerth 692221030100 USB-B, PJ-102AH jack,",15.24,73.66,1.78)
+text("SF-1206F500-2 5A fuse, SMBJ15A TVS.",15.24,78.74,1.78)
+text("OPEN: AC-cap value (100nF assumed), LED drive polarity, RREF to GND, ILIM value,",15.24,86.36,1.78)
+text("shield/chassis grounding, per-pin decoupling, custom footprint hole/land",15.24,91.44,1.78)
+text("patterns vs datasheet drawings. Verify vs AN91378 before fab.",15.24,96.52,1.78)
+text("Page 2: Power. Pages 3-6: Sections A, B, C, D (one CYUSB3314 each).",15.24,104.14,1.78)
+
+def sheet_box(filename, x, y, w=127.0, h=43.18):
+    """A hierarchical sheet symbol on the root sheet pointing at a sub-sheet file."""
+    uuid, page, paper, title = SHEETS[filename]
+    name = title.split(" - ")[0]
+    items().append(
+        f'  (sheet (at {x:.2f} {y:.2f}) (size {w:.2f} {h:.2f}) (fields_autoplaced yes)\n'
+        f'    (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0.0000))\n'
+        f'    (uuid "{uuid}")\n'
+        f'    (property "Sheetname" "{esc(name)}" (at {x:.2f} {y-1.27:.2f} 0) (effects (font (size 2.54 2.54)) (justify left bottom)))\n'
+        f'    (property "Sheetfile" "{filename}" (at {x:.2f} {y+h+1.27:.2f} 0) (effects (font (size 1.27 1.27)) (justify left top)))\n'
+        f'    (instances (project "hx3-12-camera-hub" (path "/{ROOT_UUID}" (page "{page}"))))\n'
+        f'  )')
+
+sheet_box("hx3-power.kicad_sch",     15.24, 116.84)
+sheet_box("hx3-section-a.kicad_sch", 165.1, 116.84)
+sheet_box("hx3-section-b.kicad_sch", 15.24, 177.8)
+sheet_box("hx3-section-c.kicad_sch", 165.1, 177.8)
+sheet_box("hx3-section-d.kicad_sch", 90.17, 238.76)
+
+# ---------------- power sheet ----------------
+CURRENT = "hx3-power.kicad_sch"
+text("POWER - 12V barrel in, fuse + TVS, TPS56637 buck to +5V (6A).",15.24,17.78,2.54)
+text("+5V feeds the four section sheets; each section makes its own +3V3/+1V2.",15.24,25.4,1.78)
 counters["U"]=4; counters["J"]=20
-place("BARREL_JACK","PJ-102AH_12V_IN",35.56,40.64,{"1":"+12V","3":"GND","2":"GND"},ref="J21")
-place("FUSE","SF-1206F500-2_5A",81.28,40.64,{"1":"+12V","2":"+12V_F"})
-place("TVS","SMBJ15A",127,40.64,{"1":"+12V_F","2":"GND"})
-place("TPS56637","TPS56637RPAR_12V_TO_5V_6A",180.34,40.64,
+# spread on a roomy grid: 5 columns, 76.2mm apart, rows 38.1mm apart
+power_grid = [(45.72 + (i % 5) * 76.2, 50.8 + (i // 5) * 38.1) for i in range(20)]
+pi = iter(power_grid)
+x, y = next(pi); place("BARREL_JACK","PJ-102AH_12V_IN",x,y,{"1":"+12V","3":"GND","2":"GND"},ref="J21")
+x, y = next(pi); place("FUSE","SF-1206F500-2_5A",x,y,{"1":"+12V","2":"+12V_F"})
+x, y = next(pi); place("TVS","SMBJ15A",x,y,{"1":"+12V_F","2":"GND"})
+x, y = next(pi); place("TPS56637","TPS56637RPAR_12V_TO_5V_6A",x,y,
       {"1":"+12V_F","2":"BUCK_FB","3":"GND","4":"BUCK_PG","5":None,
        "10":None,"9":"GND","8":"+12V_F","7":"BUCK_BOOT","6":"BUCK_SW"},ref="U33")
-place("FERRITE","3.3uH_IHLP3232DZER3R3M11",233.68,40.64,{"1":"BUCK_SW","2":"+5V"},
+x, y = next(pi); place("FERRITE","3.3uH_IHLP3232DZER3R3M11",x,y,{"1":"BUCK_SW","2":"+5V"},
       footprint="Inductor_SMD:L_Vishay_IHLP-3232")
-place("C","100nF_BOOT",279.4,40.64,{"1":"BUCK_BOOT","2":"BUCK_SW"})
-place("R","73.2k_1%_FB_HI",325.12,40.64,{"1":"+5V","2":"BUCK_FB"})
-place("R","10k_1%_FB_LO",370.84,40.64,{"1":"BUCK_FB","2":"GND"})
-place("R","100k_PG_PU",416.56,40.64,{"1":"+5V","2":"BUCK_PG"})
-place("C","22uF_CIN",462.28,40.64,{"1":"+12V_F","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
-place("C","22uF_CIN",508.0,40.64,{"1":"+12V_F","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
-place("C","22uF_COUT",553.72,40.64,{"1":"+5V","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
-place("C","22uF_COUT",599.44,40.64,{"1":"+5V","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
-place("C","470uF_BULK",645.16,40.64,{"1":"+5V","2":"GND"},footprint="Capacitor_SMD:CP_Elec_8x10")
-place("C","100nF",690.88,40.64,{"1":"+5V","2":"GND"})
-for i,net in enumerate(["+12V","+12V_F","GND","+5V"]):
-    place("PWR_FLAG","PWR_FLAG",736.6+i*35.56,40.64,{"1":net})
+x, y = next(pi); place("C","100nF_BOOT",x,y,{"1":"BUCK_BOOT","2":"BUCK_SW"})
+x, y = next(pi); place("R","73.2k_1%_FB_HI",x,y,{"1":"+5V","2":"BUCK_FB"})
+x, y = next(pi); place("R","10k_1%_FB_LO",x,y,{"1":"BUCK_FB","2":"GND"})
+x, y = next(pi); place("R","100k_PG_PU",x,y,{"1":"+5V","2":"BUCK_PG"})
+x, y = next(pi); place("C","22uF_CIN",x,y,{"1":"+12V_F","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
+x, y = next(pi); place("C","22uF_CIN",x,y,{"1":"+12V_F","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
+x, y = next(pi); place("C","22uF_COUT",x,y,{"1":"+5V","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
+x, y = next(pi); place("C","22uF_COUT",x,y,{"1":"+5V","2":"GND"},footprint="Capacitor_SMD:C_1206_3216Metric")
+x, y = next(pi); place("C","470uF_BULK",x,y,{"1":"+5V","2":"GND"},footprint="Capacitor_SMD:CP_Elec_8x10")
+x, y = next(pi); place("C","100nF",x,y,{"1":"+5V","2":"GND"})
+for net in ["+12V","+12V_F","GND","+5V"]:
+    x, y = next(pi); place("PWR_FLAG","PWR_FLAG",x,y,{"1":net})
 
 # ---------------- sections ----------------
 NC_PINS = {2,3,5,6,25,30,31,43,64,85}  # AMBER/GREEN/SUSPEND/US_PWREN: not used, straps inactive (EEPROM config)
 for si,S in enumerate("ABCD"):
-    ox = 15.24 + (si%2)*292.1; oy = 63.5 + (si//2)*177.8
+    CURRENT = f"hx3-section-{S.lower()}.kicad_sch"
+    ox = 15.24; oy = 20.32
     text(f"SECTION {S}  (Orin {1 if si<2 else 2}, upstream {'1' if si%2==0 else '2'})",ox,oy,2.54)
+    text("CYUSB3314 left; upstream, DS1-DS4 ports, EEPROM/straps and section power right.",ox,oy+7.62,1.78)
     r3, r1, r5f = f"+3V3_{S}", f"+1V2_{S}", f"+5V_{S}_FILT"
     # HX3 nets
     nets={}
@@ -257,8 +318,8 @@ for si,S in enumerate("ABCD"):
     # TX nets get _H (hub side of AC cap)
     for n in (10,11,57,58,51,52,48,49,16,17):
         nets[str(n)] = nets[str(n)]+"_H"
-    place("CYUSB3314",f"CYUSB3314-88LTXI_SEC{S}",ox+43.18,oy+71.12,nets,ref=f"U{si+1}")
-    grid=Grid(ox+104.14,oy+12.7)
+    place("CYUSB3314",f"CYUSB3314-88LTXI_SEC{S}",ox+45.72,oy+88.9,nets,ref=f"U{si+1}")
+    grid=Grid(ox+124.46,oy+25.4,dx=76.2,dy=17.78,rows_per_col=20)
     # upstream connector + ESD + AC caps
     multi("USB_B_3.0",f"USB-B3_UP_{S}",grid,{"1":f"VBUS_US_{S}","2":f"{S}_US_DM","3":f"{S}_US_DP","4":"GND",
         "5":f"{S}_US_TXM_C","6":f"{S}_US_TXP_C","7":"GND","8":f"{S}_US_RXM","9":f"{S}_US_RXP","SH":"GND"},rows=2,ref=f"J{si+1}")
@@ -309,30 +370,34 @@ for si,S in enumerate("ABCD"):
     two_pin("R","100k_1%_1V2_FB_LO",grid,f"{S}_1V2_FB","GND")
     for val,net in [("10uF",r3),("100nF",r3),("100nF",r3),("10uF",r1),("100nF",r1),("100nF",r1),("100nF",r5f)]:
         two_pin("C",val,grid,net,"GND")
-    place("PWR_FLAG","PWR_FLAG",ox+43.18,oy+149.86,{"1":r5f})
+    place("PWR_FLAG","PWR_FLAG",ox+30.48,oy+177.8,{"1":r5f})
     
-    place("PWR_FLAG","PWR_FLAG",ox+78.74,oy+149.86,{"1":f"VBUS_US_{S}"})
+    place("PWR_FLAG","PWR_FLAG",ox+76.2,oy+177.8,{"1":f"VBUS_US_{S}"})
 
 lib = "\n".join(lib_symbol_sexpr(n) for n in SYMS)
-sch = f"""(kicad_sch (version 20230121) (generator eeschema)
-  (uuid "{SHEET_UUID}")
-  (paper "A2")
+for filename, (uuid, page, paper, title) in SHEETS.items():
+    is_root = filename == "hx3-12-camera-hub.kicad_sch"
+    path = "/" if is_root else f"/{ROOT_UUID}/{uuid}"
+    sch = f"""(kicad_sch (version 20230121) (generator eeschema)
+  (uuid "{uuid}")
+  (paper "{paper}")
   (title_block
-    (title "HX3 12-Camera Hub - 4 sections, 2x AGX Orin")
-    (rev "0.3")
-    (comment 1 "4x CYUSB3314 placed with per-section support; 3 FX2 cameras used per section (DS4 spare), 2 upstreams per Orin")
-    (comment 2 "See ../DESIGN.md and ../SCHEMATIC_PLAN.md; rev 0.3 TBD parts selected - verify vs AN91378 before fab")
+    (title "{title}")
+    (rev "0.4")
+    (comment 1 "4x CYUSB3314, 3 FX2 cameras used per section (DS4 spare), 2 upstreams per Orin")
+    (comment 2 "See ../DESIGN.md and ../SCHEMATIC_PLAN.md; rev 0.4 spread to 6 pages - verify vs AN91378 before fab")
   )
   (lib_symbols
 {lib}
   )
-""" + "\n".join(items) + f"""
+""" + "\n".join(items_by_sheet[filename]) + f"""
   (sheet_instances
-    (path "/" (page "1"))
+    (path "{path}" (page "{page}"))
   )
 )
 """
-(OUT/"hx3-12-camera-hub.kicad_sch").write_text(sch)
+    (OUT/filename).write_text(sch)
+    print(filename, "page", page, paper, "bytes", len(sch))
 # standalone symbol library + table
 symlib = "(kicad_symbol_lib (version 20230121) (generator generate_schematic)\n" + \
          "\n".join(lib_symbol_sexpr(n).replace("hx3hub:","",1) for n in SYMS) + "\n)\n"
@@ -426,6 +491,6 @@ make_footprints()
 
 cnt=collections.Counter(sym for _,sym,_ in placed)
 print("placed",len(placed)); print(dict(cnt))
-print("sch bytes",len(sch))
+
 for r,s,v in placed:
     if s in ("CYUSB3314","USB_B_3.0","24LC128","TPS56637"): print(r,s,v)
