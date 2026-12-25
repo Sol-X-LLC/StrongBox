@@ -3354,6 +3354,16 @@
       },
       "color": "Yellow",
       "width": 360
+    },
+    {
+      "id": "note_8",
+      "text": "Bandwidth: 3 cameras share one 5Gbps hub upstream; 48fps full-frame 8-bit x3 = 5.88Gbps exceeds it (max ~40.8fps/camera @100%, ~32.7 @80% usable, 8-bit). fps/bit-depth requirement UNKNOWN without PRD.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 660
+      },
+      "color": "Yellow",
+      "width": 360
     }
   ],
   "connectorParts": [
