@@ -11,7 +11,7 @@ if u<=1: z0=60/math.sqrt(eeff)*math.log(8/u+u/4)
 else: z0=120*math.pi/(math.sqrt(eeff)*(u+1.393+0.667*math.log(u+1.444)))
 zdiff=2*z0*(1-0.48*math.exp(-0.96*s/h))
 print(f"microstrip w={w} s={s} h={h} Dk={er}: eeff={eeff:.3f} Z0={z0:.1f} Zdiff~{zdiff:.1f} ohm (target 90+-10% USB3)")
-for w2,s2 in [(0.18,0.13),(0.20,0.12),(0.22,0.10),(0.25,0.10)]:
+for w2,s2 in [(0.18,0.13),(0.20,0.12),(0.22,0.10),(0.25,0.10),(0.28,0.27),(0.28,0.10)]  # last two: as-routed gap 0.27; 0.10 hypothetical only:
     u=w2/h; ee=(er+1)/2+(er-1)/2*(1+12/u)**-0.5
     z=120*math.pi/(math.sqrt(ee)*(u+1.393+0.667*math.log(u+1.444))) if u>1 else 60/math.sqrt(ee)*math.log(8/u+u/4)
     print(f"  w={w2} s={s2}: Zdiff~{2*z*(1-0.48*math.exp(-0.96*s2/h)):.1f}")
