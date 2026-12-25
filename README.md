@@ -22,17 +22,24 @@ Figure 1 - Old DELETING JAN 1, 2027 [OnShape 3D Model](https://cad.onshape.com/d
 2) Lay the foundation for a lunar base by scaling our Strong Box from a compact 34.05 cm x 34.05 cm x 34.05 cm (13.405 in x 13.405 in x 13.405 in) to an expansive 12 feet x 12 feet x 12 feet (365 cm x 365 cm x 365 cm) with working environmental control. Utilize the formidable capabilities of the SpaceX Starship to accomplish this monumental task, signaling a new era of lunar colonization.
 3) Demonstrate the feasibility of a semi-hard lunar landing at approximately 100.0 mph (160.9 km/h = 44.69 m/s), using two solid rocket motor, CO2 based cold gas thrusters, and camera based computer vision. This innovative approach promises to revolutionize lunar exploration, offering a cost-effective, efficient, and thrilling new pathway to uncover the secrets of the Moon. <br> <br>
 
+
+## Document Control:
+[999-00001](TODO): Strong Box Product Requirments Document (ELEC, MECH, SOFT, TODO)
+[999-00002](TODO): Strong Box Interface Control Document (ELEC, MECH, SOFT, TODO)
+
+<br><br>
+
 ## 2026 Tasks Completed 
-1) Used [OpenRocket](https://github.com/openrocket/openrocket) to determine biggest solid rocket motor useable for this mission (Two Class O)
-2) Simulate landing using a https://jsmith0475.github.io/Starwright and https://clps-514710.web.app/
-3) Put Air Plants in vacuum chamber for two weeks to make sure they stayed green
-<br> <br>
+1) Used [OpenRocket](https://github.com/openrocket/openrocket) to determine two Class O solid rocket motors required to slow Strong Box down from 100 km circular lunar orbit to ~100 mph semi-hard landing
+2) Simulated landing using a https://jsmith0475.github.io/Starwright and https://clps-514710.web.app/
+3) Put Air Plants in vacuum chamber for two weeks to make sure they stay green
+<br><br>
 
 ## 2027 Test Plan:
-1) Lift Strong Box to ~333 feet (on Earth) using a 15K USD crane or rented large drone to simulate a 100 mph terminal velocity impact on the Moon (See math [HERE](https://github.com/OpenSourceIronman/StrongBox/blob/main/KinematicEquations.py))
+1) Lift Strong Box to ~333 feet (on Earth) using large drone to simulate a 100 mph terminal velocity impact on the Moon (See math [HERE](https://github.com/OpenSourceIronman/StrongBox/blob/main/KinematicEquations.py))
 2) 12 x 12 x 12 foot vacuum chamber pod with JSC-1A lunar regolith, vanta black painted sky, and [11.69 kW Halogen spotlight](https://www.desisti.it/wp-content/uploads/2017/10/ds_SuperLeo_10_12kw.pdf) (sun sim) to test computer vision code on a [MIL-SPEC NVIDIA AGX](https://systelusa.com/products/kite-strike-ii/)
 3) Test fire Class O solid rocket motor with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) which is part of https://www.tripoli.org
-4) Test [Globalstar](https://www.globalstar.com/en-us/products/iot#finished) omnidirectional radio and patch antenna [S Band radio](https://blog.satsearch.co/2020-04-23-s-band-transmitters-on-the-global-marketplace-for-space) at 400 miles range on weather balloon at 100K feet 
+4) Test UHF omnidirectional and [S Band](https://blog.satsearch.co/2020-04-23-s-band-transmitters-on-the-global-marketplace-for-space) radios at 400 miles range on weather balloon at 100K feet 
 <br> <br>
 
 ## 2028 Test Plan:
