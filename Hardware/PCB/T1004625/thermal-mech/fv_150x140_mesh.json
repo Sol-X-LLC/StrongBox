@@ -1,0 +1,86 @@
+[
+ {
+  "source_mm": 3.0,
+  "kscale": 0.5,
+  "dx": 1.0,
+  "P": 1.58,
+  "hub_max_rise_K": 44.47
+ },
+ {
+  "source_mm": 3.0,
+  "kscale": 0.5,
+  "dx": 0.5,
+  "P": 1.58,
+  "hub_max_rise_K": 60.86
+ },
+ {
+  "source_mm": 3.0,
+  "kscale": 0.5,
+  "dx": 0.25,
+  "P": 1.58,
+  "hub_max_rise_K": 63.15
+ },
+ {
+  "source_mm": 3.0,
+  "kscale": 1.0,
+  "dx": 1.0,
+  "P": 1.58,
+  "hub_max_rise_K": 24.93
+ },
+ {
+  "source_mm": 3.0,
+  "kscale": 1.0,
+  "dx": 0.5,
+  "P": 1.58,
+  "hub_max_rise_K": 33.02
+ },
+ {
+  "source_mm": 3.0,
+  "kscale": 1.0,
+  "dx": 0.25,
+  "P": 1.58,
+  "hub_max_rise_K": 34.13
+ },
+ {
+  "source_mm": 6.0,
+  "kscale": 0.5,
+  "dx": 1.0,
+  "P": 1.58,
+  "hub_max_rise_K": 26.33
+ },
+ {
+  "source_mm": 6.0,
+  "kscale": 0.5,
+  "dx": 0.5,
+  "P": 1.58,
+  "hub_max_rise_K": 30.08
+ },
+ {
+  "source_mm": 6.0,
+  "kscale": 0.5,
+  "dx": 0.25,
+  "P": 1.58,
+  "hub_max_rise_K": 31.0
+ },
+ {
+  "source_mm": 6.0,
+  "kscale": 1.0,
+  "dx": 1.0,
+  "P": 1.58,
+  "hub_max_rise_K": 15.53
+ },
+ {
+  "source_mm": 6.0,
+  "kscale": 1.0,
+  "dx": 0.5,
+  "P": 1.58,
+  "hub_max_rise_K": 17.4
+ },
+ {
+  "source_mm": 6.0,
+  "kscale": 1.0,
+  "dx": 0.25,
+  "P": 1.58,
+  "hub_max_rise_K": 17.85
+ }
+]

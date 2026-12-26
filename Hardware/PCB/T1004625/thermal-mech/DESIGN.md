@@ -5,6 +5,8 @@ Tags: [S] sourced, [C] computed by a script here, [A] ASSUMED.
 
 ## 1. Verdict
 
+**For the routed 150x140 board, section 8 supersedes the sink limits below** (design case 3.5 C, not 15 C).
+
 - Operating works only inside a controlled sink band. **Worst design case: sink -20..+15 C with no heater, -38..+15 C with the heater on a 24 V feed** (hubs off at -40 C sink falls 0.6 W short at 24 V; 28 V covers it). [C]
 - External +125 C operating is not met. No heatsink can take a part below its sink or ambient.
 - Survival interpretation: survival -40..+125 C unpowered, operating inside the conditioned envelope. **The assembly does not survive that** (section 5).
@@ -113,3 +115,35 @@ Sink temperature, conductance and survival duration from the programme; real boa
 ## Reproduce
 
 In a sandbox with cadquery 2.8.0, numpy, scipy, pyamg, jsonschema (`versions.txt`), all files in one directory: `fv_pedestal.py` (needs `thermal_fv.py`, copied from repo `sims/thermal`), then `enclosure.py`, then `thermal_budget.py`; `generate_harness.py`; `validate_harness.py harness.json v1.json`.
+
+## 8. Refit to the routed 150x140 board (commit bc3d4b9)
+
+Supersedes the ASSUMED positions above for this board. Still a model; nothing measured. Positions, stackup and vias are read from the `.kicad_pcb` (`extract_150x140.py`, read only). CAD y = 140 - KiCad y. Load model and allocation: `fv_150x140.py`.
+
+**Enclosure** (`T1004625-hub-enclosure-150x140.step`): 208 x 150 x 31.1 mm; base 573 g, lid 91 g. Real H1-H4 bosses (H2 is at x=126), pedestals under U1/U2 and U5-U8, 8 wall apertures at J1-J8, lid windows over J9/J10/J11 (courtyard + 3 mm). No interference; STEP re-imports.
+
+**Board findings for the layout lane**
+- **J5/J6 pitch is 16 mm, the locking overmold is 19.4 mm: they collide by 3.4 mm.** Other right-edge pairs have 0.6 mm gap. The CAD apertures merge there. Move J5/J6 to at least 20.4 mm pitch.
+- Molex 105450-0101 has no screw holes, so the cable screws have nothing to engage. The enclosure does not provide a lock either. The locking requirement is not met.
+- **No hub pedestal keep-outs exist.** The only keep-outs are 8 on F.Cu from the receptacle footprints.
+- **Vias under hubs exist, but no dedicated thermal array:** 53/54 routed 0.4/0.2 mm vias within 3 mm of U1/U2. Fill/cap is not verified.
+- 43 0201 capacitors sit on B.Cu under each pedestal. The 1.6 mm insulating pad must conform over them (0.33 mm height ASSUMED). Regulator pedestals have no B-side parts. Add a pedestal keep-out: no B-side parts above 0.5 mm, no exposed test pads.
+
+**Heat** (includes bucks, eFuses, switches, muxes; VCONN put on board as margin): typical 1.99 W; hubs at the 1 W BGA limit 3.35 W; electrical bound 4.75 W (1.58 W/hub, above the BGA 1 W limit).
+
+| Case (strap 0.35 W/K, parasitic 0.091 W/K) | board max rise K, k x0.5 / x1 | plate max C | sink max C |
+|---|---|---|---|
+| Typical | 25.0 / 13.6 | 50.0 / 61.4 | **25 / 39** |
+| Hubs 1 W (design case, comparable to section 3) | 38.9 / 21.2 | 36.1 / 53.8 | **3.5 / 26** |
+| Bound 1.58 W/hub | 61.2 / 33.3 | 13.8 / 41.7 | **-29 / 7** |
+
+- The design-case hot limit drops from 15 C (section 3, idealised vias) to **3.5 C**. At the electrical bound with pessimistic k the board has no useful hot range. Hub power must be measured.
+- Without vias the bound case rise would be 124 K.
+- The rise is sensitive to the heat footprint: 3 x 3 mm (used) gives 61 K on a 40 mm crop, 6 x 6 mm (BGA body) gives 30 K (`fv_150x140_mesh.json`, k x0.5). Mesh 0.5 vs 0.25 mm differs by under 4 %; 1 mm under-reads by 30 %.
+- The buck, eFuse and mux parts are -40..+85 C. The hottest spot is at a hub, so the 85 C plate rule covers them. Unpowered storage rating not verified.
+
+**Cold side:** heater demand 13.2 W (hubs off). On 24 V the hubs-off floor is -37 C (2.8 K short of -40); on 28 V it is covered. Without heater the floor is about -20 C. Warm-up -40 to -20 C: 40 min at 24 V. Heater stuck on at 32 V with sink at 25 C: **95 C** plate, so the +30 C cutout stays mandatory. Unpowered at +125 C external needs sink <= 68 C to stay at or below 80 C.
+
+**Extra mounts for 40 g** (the impact screen did not analyse 150x140). These KiCad (x, y) points are at least 3.3 mm from every courtyard, THT pad, via and track: (146,4), (75,4), (4,65), (75,65), (83,136), (40,65), (110,65). Right-edge mid (146,65) is not clear. Suggested first set for a 3x3-like pattern: (146,4), (75,4), (4,65), (75,65), (83,136). Plane anti-pads are needed and were not checked. These bosses are not in the STEP; add them to `holes` in `enclosure_150x140.py` once the board has the holes.
+
+Note: the board uses Micro-Fit J9/J10/J11, not the Datamate/Mega-Fit set of `harness.json` in this folder; section 6 was not redone for it.

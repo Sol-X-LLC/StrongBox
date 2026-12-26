@@ -1,6 +1,7 @@
 # T1004625 electronics: 40 g static, modal and 100 mph impact screen
 
 Status: **preliminary simulation. Nothing is measured, tested or qualified.** Run 2026-12-26 in a Daytona sandbox (CalculiX 2.20, Python 3.12, CadQuery); sandbox deleted afterwards.
+**For the real routed board (150x140 mm, commit bc3d4b9) use section 9; sections 1 to 6 cover the earlier 60x45 / 120x90 assumptions.**
 Tags: **[S]** sourced, **[C]** computed here, **[A]** assumed.
 
 ## 0. What can be claimed
@@ -159,3 +160,60 @@ Explicit/nonlinear impact, contact, plasticity, solder-joint model, component le
 
 `params.py`, `fea.py`, `run_fea.py`, `run_bare.py`, `impact.py`, `cad.py`; `fea_results.json`, `bare_results.json`, `impact_results.json`, `cad_results.json`, `impact.log`; `masses.csv`, `connectors.csv`, `energy.csv`, `isolator.csv`, `srs.csv`; `T1004625_{60x45,120x90}_envelopes_ASSUMED.step`.
 Rerun (needs `calculix-ccx`, `libgl1`, numpy, scipy, cadquery), from this directory: `PYTHONPATH=. python run_fea.py && PYTHONPATH=. python run_bare.py && python impact.py && python cad.py`.
+
+## 9. Routed 150x140 mm board (commit bc3d4b9)
+
+Read only from the `.kicad_pcb` [S]: outline 150x140, 4 M3 holes at (4,4), (126,4), (4,136), (146,136); 441 other footprints (86 on the back). Same FEA method, laminate values and mount models as section 1. Masses by footprint family [A] (`run_150x140.py`); FEA mass 216 g with mated plugs, 105 g without.
+
+### 9.1 As drawn, 4 holes, 40 g [C]
+
+| | washer (clamped disc) | point |
+|---|---|---|
+| f1 | 104 Hz | 80 Hz |
+| max deflection | 1.28 mm | 2.12 mm |
+| under-BGA strain U1 / U2 | 218 / 258 ue | 365 / 343 ue |
+| max screw reaction | 27 N | 28 N |
+
+- **Fails the Steinberg screen:** allowable 0.575 mm (BGA, B = 140 mm). Over by 2.2x to 3.7x. Random sensitivity (section 3 assumptions) 1.55 / 2.26 mm also fails.
+- Peak footprint strain at 40 g is 800 to 880 ue at J5/J6, above the 500 ue screen [A].
+- Convergence: washer f1 101, 103, 105, 104, 104 Hz at h = 4, 3, 2, 1.5, 1.25 mm (converged within 1 %). Point drifts 84 to 79 Hz. Two elements through thickness: 105 Hz, 1.27 mm.
+- Sensitivity (washer): E 14 to 24 GPa gives 89 to 116 Hz, 1.78 to 1.04 mm. +10 g heatsink per hub: 100 Hz, 1.35 mm, BGA 407 ue. No plugs: 142 Hz, 0.71 mm, still over allowable.
+
+### 9.2 Clearance from real positions (`clearance_150x140.json`, `post_150x140.json`)
+
+- Existing holes are clear: nearest footprint courtyard is 8.4 mm or more from any hole centre (keep-out used 3.45 mm).
+- All connectors are at least 16 mm from a hole and none overhangs the outline.
+- No same-side courtyard bounding-box overlaps (the 124 raw overlaps are all front-to-back). This is not a DRC. The 60x45 placement clashes of section 6 do not apply to this board.
+
+### 9.3 Mount layouts
+
+New holes were placed only where the centre is at least 3.7 mm from every footprint courtyard (both sides), 3.45 mm from vias and outer tracks, and 1.9 mm from inner tracks. Copper zones and planes were **not** checked. Span B = median nearest-mount spacing (stricter than board B for many mounts).
+
+| mounts | f1 washer / point | defl washer / point | 40 g vs 0.575 (board B) | 40 g vs span B |
+|---|---|---|---|---|
+| 4 as drawn | 104 / 80 Hz | 1.28 / 2.12 mm | fail | fail |
+| 6 | 109 / 85 | 1.21 / 1.98 | fail | fail |
+| 9 | 252 / 188 | 0.223 / 0.385 | pass | washer pass, point fail (0.259) |
+| 10 | 279 / 214 | 0.197 / 0.326 | pass | washer pass, point fail |
+| **11 (recommended)** | **395 / 278** | **0.090 / 0.173** | pass | pass (0.206) |
+| 12 to 15 | 395 to 427 / 281 to 305 Hz | 0.088 to 0.090 / 0.149 to 0.169 mm | pass | 12 passes; 13 and up fail in part only because B shrinks |
+
+A regular 12-hole grid was no better than 9 (same 0.223 mm); the unsupported part is the right-hand connector edge.
+
+**Recommended 11 holes, mm (x, y):** existing (4,4), (126,4), (4,136), (146,136); add (75,4), (4,70), (75,70), (125,65), (83,136), (133,46), (131,104). Listed clearances are in `post_150x140.json`. The last three sit close to copper (vias 4.1 mm or more from centre), so re-run DRC with real keep-outs, open the planes around each hole, and match the enclosure bosses.
+
+At 11 mounts: GEVS-type 3-sigma deflection 0.21 / 0.34 mm, which passes board-B 0.575 mm and slightly or clearly exceeds span-B 0.206 mm. Under-BGA strain is about 75 ue or less (10 to 14 mount sets). The layout was found by a greedy search, not optimised.
+
+### 9.4 Impact and connectors
+
+| half-sine pulse (FEA f1, Q = 10, linear) | 4 holes: equivalent g / defl / BGA ue | 11 mounts |
+|---|---|---|
+| 100 mm stroke | 2248 g / 72 mm / 14 500 (far outside linear range) | 2087 g / 4.7 mm / 2820 (outside linear range) |
+| 300 mm stroke | 780 g / 25 mm / 5040 (outside linear range) | 559 g / 1.25 mm / 755 (marginal linearity) |
+
+The section 5 conclusion is unchanged: **no 100 mph survival claim**, with any mount layout.
+
+- **The connectors fitted do not lock:** J1 to J8 are Molex 105450-0101, with no screw lock (`design-decisions.md` [S]). The "locking connectors rated 40 g" requirement is not met by this board. Micro-Fit J9 to J11 latch, but no g rating was verified.
+- Inertial load at 40 g [A masses]: USB-C with plug and cable stub 11.5 g, 4.5 N; J10 mated 18 g, 7.1 N; 1 m loose cable about 24 N (section 4). Clamp every cable near its plug.
+
+Files: `parse_150x140.py` -> `board_150x140.json`; `run_150x140.py`, `greedy_150x140.py`, `post_150x140.py`; `fea_results_150x140.json`, `greedy_150x140.json`, `clearance_150x140.json`, `post_150x140.json`, `steinberg_150x140.csv`, `run_150x140.log`. No new STEP for this board.
