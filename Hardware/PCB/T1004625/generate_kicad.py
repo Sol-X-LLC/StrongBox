@@ -5,7 +5,7 @@ Run with KiCad 10's Python (pcbnew). Inputs: design.py (netlist),
 si-geometry.json (field-solver result) and routes.json (copper saved by
 route.py). Output is deterministic: UUIDs come from uuid5 / a seeded KIID.
 """
-import json, math, os, re, sys, uuid
+import json, math, os, re, shutil, sys, uuid
 import pcbnew
 import design as D
 
@@ -108,7 +108,7 @@ def write_schematic():
         cy = y + math.ceil((ytop + 5.08) / 2.54) * 2.54
         y += math.ceil(need / 2.54) * 2.54
         dnp = "yes" if p["dnp"] else "no"
-        s = [f'(symbol (lib_id "T1004625:{p["sym"]}") (at {x:.2f} {cy:.2f} 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp {dnp}) (uuid "{U("sym" + ref)}")',
+        s = [f'(symbol (lib_id "T1004625:{p["sym"]}") (at {x:.2f} {cy:.2f} 0) (unit 1) (exclude_from_sim no) (in_bom {"no" if ref.startswith("TP") else "yes"}) (on_board yes) (dnp {dnp}) (uuid "{U("sym" + ref)}")',
              f'  (property "Reference" {q(ref)} (at {x:.2f} {cy - ytop - 1.27:.2f} 0) {FONT})',
              f'  (property "Value" {q(p["value"])} (at {x:.2f} {cy - ybot + 1.27:.2f} 0) {FONT})',
              f'  (property "Footprint" {q(p["fp"])} (at {x:.2f} {cy:.2f} 0) {HIDE})',
@@ -138,7 +138,7 @@ def write_schematic():
     head = [f'(kicad_sch (version 20250114) (generator "t1004625_gen") (generator_version "10.0")',
             f'(uuid "{root}")',
             f'(paper "User" {pagew:.0f} 850)',
-            '(title_block (title "T1004625 Orin Camera Connection - dual CYUSB3314 USB 3 hub") (date "2026-12-25") (rev "B-PRELIM") '
+            '(title_block (title "T1004625 Orin Camera Connection - dual CYUSB3314-88LTXI USB 3 hub") (date "2026-12-25") (rev "B-PRELIM") '
             '(company "StrongBox / Lunar Lander GNC") (comment 1 "NOT fabrication-ready. See Notes.md."))',
             "(lib_symbols"] + libs + [")"]
     with open(f"{OUT}/{NAME}.kicad_sch", "w") as f:
@@ -148,31 +148,16 @@ def write_schematic():
 
 
 # ====================================================== footprints
-ROWS = "ABCDEFGHJK"
-
-
 def write_footprints():
-    os.makedirs(f"{OUT}/T1004625.pretty", exist_ok=True)
-    n = "Infineon_VFBGA-100_6x6mm_P0.5mm"
-    s = [f'(footprint "{n}" (version 20241229) (generator "t1004625_gen") (layer "F.Cu")',
-         '  (descr "PG-VFBGA-100-800, 10x10 0.5 mm, NSMD 0.25 mm pads (Infineon footprint drawing)") (attr smd)',
-         '  (property "Reference" "REF**" (at 0 -4.6 0) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.12))))',
-         f'  (property "Value" "{n}" (at 0 4.6 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))']
-    for a, b, layer, w in ((3.0, 3.0, "F.Fab", 0.1), (4.0, 4.0, "F.CrtYd", 0.05)):
-        s.append(f'  (fp_rect (start -{a} -{b}) (end {a} {b}) (stroke (width {w}) (type solid)) (fill no) (layer "{layer}"))')
-    s.append('  (fp_circle (center -3.4 -3.4) (end -3.25 -3.4) (stroke (width 0.15) (type solid)) (fill no) (layer "F.SilkS"))')
-    for r, row in enumerate(ROWS):
-        for c in range(10):
-            s.append(f'  (pad "{row}{c + 1}" smd circle (at {-2.25 + 0.5 * c:.2f} {-2.25 + 0.5 * r:.2f}) (size 0.25 0.25) '
-                     '(layers "F.Cu" "F.Mask" "F.Paste") (solder_mask_margin 0.025))')
-    s.append(")")
-    open(f"{OUT}/T1004625.pretty/{n}.kicad_mod", "w").write("\n".join(s) + "\n")
+    """The hub footprint (T1004625.pretty) is checked in; only the library table is written."""
+    if OUT != HERE:                  # scratch builds need the checked-in library beside the board
+        shutil.copytree(f"{HERE}/T1004625.pretty", f"{OUT}/T1004625.pretty", dirs_exist_ok=True)
     with open(f"{OUT}/fp-lib-table", "w") as f:
         f.write('(fp_lib_table (version 7)\n  (lib (name "T1004625") (type "KiCad") (uri "${KIPRJMOD}/T1004625.pretty") (options "") (descr "")))\n')
 
 
 # ====================================================== placement
-HUB_XY = {"U1": (70.05, 37.05), "U2": (70.05, 93.05)}   # puts every BGA ball on the 0.1 mm routing grid
+HUB_XY = {"U1": (70.0, 37.0), "U2": (70.0, 93.0)}   # puts every QFN pad centre on the 0.1 mm routing grid
 PORT_Y = {3: 16.25, 4: 36.85, 5: 57.45, 6: 82.55, 7: 103.15, 8: 123.75}   # >= 20.4 mm pitch: locking plug overmold is 19.4 mm
 FIXED = {}  # ref -> (x, y, rot)
 FIXED.update({k: (x, y, 0) for k, (x, y) in HUB_XY.items()})
@@ -187,11 +172,23 @@ FIXED.update({"J9": (40.0, 6.5, 0), "J10": (22.0, BH - 7.0, 0), "J11": (105.0, B
               "US1": (45.0, BH - 17.0, 90), "US2": (64.0, BH - 17.0, 90), "D9": (52.0, 6.0, 0),
               "U3": (34.0, 16.0, 0), "U4": (34.0, 114.0, 0),
               "U5": (46.0, 20.0, 0), "U7": (46.0, 56.0, 0), "U6": (46.0, 110.0, 0), "U8": (46.0, 76.0, 0),
-              "Y1": (70.0, 46.0, 0), "Y2": (70.0, 102.0, 0)})
+              "TP%d" % (len(D.TESTPOINTS) - 3): (20.0, 4.0, 0), "TP%d" % (len(D.TESTPOINTS) - 2): (100.0, 4.0, 0),
+              "TP%d" % (len(D.TESTPOINTS) - 1): (15.0, 134.0, 0), "TP%d" % len(D.TESTPOINTS): (138.0, 131.0, 0)})
+# crystal and load caps within 10 mm of hub pins 68 / 69
+for hi, (hx, hy) in enumerate(HUB_XY.values(), 1):
+    cin, cout = D.XTAL_CAPS[hi]
+    FIXED.update({f"Y{hi}": (hx + 4.0, hy - 8.0, 0), cin: (hx + 1.7, hy - 8.2, 90), cout: (hx + 6.3, hy - 8.0, 90)})
+# ESD arrays in a column just inboard of each receptacle, on the line of the pairs they protect
+for j in range(1, 9):
+    x, y, rot = FIXED[f"J{j}"]
+    if rot == 90:
+        FIXED.update({f"D{j}01": (BW - 10.3, y + 2.65, 180), f"D{j}03": (BW - 10.3, y, 180), f"D{j}02": (BW - 10.3, y - 2.65, 180)})
+    else:
+        FIXED.update({f"D{j}01": (10.3, y - 2.65, 0), f"D{j}03": (10.3, y, 0), f"D{j}02": (10.3, y + 2.65, 0)})
 # eleven M3 mounts, adapted from the 40 g screen's recommended pattern to this placement; no footprint
 # courtyard closer than HOLE_CLEAR to a hole edge, and a copper keep-out of WASHER_R on every layer
-HOLES = [(4.0, 4.0), (75.0, 4.0), (126.0, 4.0), (121.5, 46.8), (4.0, 70.0), (75.0, 70.0), (127.0, 70.0),
-         (121.5, 113.2), (4.0, BH - 4.0), (83.0, BH - 4.0), (BW - 4.0, BH - 4.0)]
+HOLES = [(4.0, 4.0), (75.0, 4.0), (132.0, 4.0), (132.0, 26.6), (132.0, 47.2), (4.0, 70.0), (75.0, 70.0), (132.0, 70.0),
+         (132.0, 92.8), (132.0, 113.4), (4.0, BH - 4.0), (83.0, BH - 4.0), (BW - 4.0, BH - 4.0)]
 HOLE_CLEAR = 5.0
 WASHER_R = 3.45                    # no signal copper inside this radius
 PEDESTAL = 18.0                    # square cold-plate pedestal under each hub, B side (thermal-mech/DESIGN.md)
@@ -228,7 +225,7 @@ def keepouts():
 
 def load_fp(libid):
     lib, name = libid.split(":")
-    path = f"{OUT}/T1004625.pretty" if lib == "T1004625" else STOCK + lib + ".pretty"
+    path = f"{HERE}/T1004625.pretty" if lib == "T1004625" else STOCK + lib + ".pretty"
     f = pcbnew.FootprintLoad(path, name)
     assert f, libid
     f.SetFPID(pcbnew.LIB_ID(lib, name))
@@ -340,7 +337,7 @@ def place_all(board):
         board.Add(f)
         placed[ref] = f
         last = {}
-        last[back] = bbox(f, 0.05 if ref in FIXED else 0.12 if ref in D.CAP_BALL else 0.2)
+        last[back] = bbox(f, 0.05 if ref in FIXED else 0.12 if ref in D.CAP_PIN else 0.2)
         boxes[back].append(last[back])
         for pad in f.Pads():
             net = D.PARTS[ref]["pins"].get(pad.GetNumber())
@@ -388,13 +385,13 @@ def place_all(board):
                     return
         raise RuntimeError(f"no room for {ref} near {ax},{ay}")
 
-    # 1. per-ball decoupling goes on the back, around the BGA via field. These 0201s (0.33 mm) are the only
+    # 1. per-pin decoupling goes on the back under the QFN pad ring. These 0201s (0.33 mm) are the only
     #    parts allowed inside the 18 x 18 mm cold-plate pedestal area (nothing above 0.5 mm; see verify_netlist.py)
     for x, y in HUB_XY.values():
-        boxes[True].append((x - 2.6, y - 2.6, x + 2.6, y + 2.6))
-    for ref in sorted(D.CAP_BALL, key=lambda r: int(r[1:])):
-        hub, ball = D.CAP_BALL[ref]
-        pos = placed[hub].FindPadByNumber(ball).GetPosition()
+        boxes[True].append((x - 2.7, y - 2.7, x + 2.7, y + 2.7))     # exposed-pad thermal vias
+    for ref in sorted(D.CAP_PIN, key=lambda r: int(r[1:])):
+        hub, pin = D.CAP_PIN[ref]
+        pos = placed[hub].FindPadByNumber(pin).GetPosition()
         search(ref, pcbnew.ToMM(pos.x), pcbnew.ToMM(pos.y), True, margin=0.1, avoid=Boxes())
     # 2. everything else: large parts first, then by anchor
     rest = [r for r in D.PARTS if r not in placed]

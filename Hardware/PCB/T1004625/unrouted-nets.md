@@ -1,45 +1,23 @@
 # T1004625 unrouted nets (KiCad 10.0.9 DRC on the committed board)
 
-DRC: 0 violations, **35 unconnected items** on 35 of 331 nets (bc3d4b9: 141 on 114). Every one is listed here. The board cannot work until they are routed.
+DRC: **0 violations, 15 unconnected items** on 15 nets. ERC: 0 violations. Schematic parity issues: 0. The board cannot work until these are routed.
 
-| Class | Nets | Items |
+Cause for every item below: the scripted router (route.py + tools/complete_nets.py) found no path that KiCad DRC accepts within its time bound; the two ends are given so they can be closed by hand.
+
+| Net | Items | Open between |
 |---|---|---|
-| Control, strap, CC, crystal, shield, sync | 4 | 4 |
-| Power and ground | 4 | 4 |
-| SuperSpeed | 20 | 20 |
-| USB 2.0 D+/D- | 7 | 7 |
-
-## Control, strap, CC, crystal, shield, sync
-
-`STRAP_A_D3` (1), `STRAP_A_F4` (1), `STRAP_B_E4` (1), `STRAP_B_F4` (1)
-
-## Power and ground
-
-`+3V3SS_A` (1), `+5V_A` (1), `GND` (1), `VBUS_DS_B` (1)
-
-## SuperSpeed
-
-`DS5_HTX_N` (1), `DS5_HTX_P` (1), `DS7_HTX_N` (1), `DS7_HTX_P` (1), `DS8_HTX_N` (1), `DS8_HTX_P` (1), `J1_RX2_N` (1), `J2_RX2_N` (1), `J3_RX2_N` (1), `J4_RX2_N` (1), `J4_RX2_P` (1), `J5_RX2_N` (1), `J6_RX2_N` (1), `J6_RX2_P` (1), `J7_RX2_N` (1), `J7_RX2_P` (1), `J8_RX2_N` (1), `J8_RX2_P` (1), `USB_HTX_N` (1), `USB_HTX_P` (1)
-
-## USB 2.0 D+/D-
-
-`DS4_DM` (1), `DS4_DP` (1), `DS5_DP` (1), `DS8_DM` (1), `DS8_DP` (1), `USB_DM` (1), `USB_DP` (1)
-
-Reason: the scripted router found no legal path without overlapping other copper; most are in or next to the two 0.5 mm BGA via fields (10 x 10 balls, 0.4 mm through vias, all layers blocked at every via) and in the receptacle-to-mux strips. They need interactive routing, a finer (HDI) via rule agreed with a fabricator, or placement changes.
-
-## Vias added for return current and heat
-
-Ground return vias beside SuperSpeed signal vias: 0 added, 19 with no room.
-
-## Intra-pair length skew (budget 0.12 mm, AN91378 p.16)
-
-SuperSpeed: 52 of 64 connected, 4 over 0.12 mm; USB2: 4 of 8 connected, 2 over 0.12 mm (`tools/verify_netlist.py`, pad to pad, shortest copper path). Serpentines were added to the shorter leg where there was room; open pairs are not listed here.
-
-| Pair | Skew (mm) |
-|---|---|
-| DS6_HRX | 1.498 |
-| DS3_HTX | 1.059 |
-| DS6_USB2 | 0.873 |
-| DS3_USB2 | 0.793 |
-| J7_TX2 | 0.745 |
-| J4_TX2 | 0.683 |
+| `+5V_A` | 1 | Track [+5V_A] at (78.80, 34.30) to Pad 1 [+5V_A] of R4004 at (124.55, 33.46) |
+| `DS3_DM` | 1 | Pad 73 [DS3_DM] of U1 at (71.80, 32.08) to Track [DS3_DM] at (139.47, 17.25) |
+| `DS3_DP` | 1 | Track [DS3_DP] at (139.47, 16.75) to Pad 74 [DS3_DP] of U1 at (71.40, 32.08) |
+| `DS6_DM` | 1 | Track [DS6_DM] at (141.60, 82.62) to Pad A7 [DS6_DM] of J6 at (141.85, 82.05) |
+| `DS8_DP` | 1 | Pad A6 [DS8_DP] of J8 at (141.85, 124.25) to Track [DS8_DP] at (140.68, 123.95) |
+| `J1_RX2_N` | 1 | Track [J1_RX2_N] at (10.07, 38.70) to Pad 18 [J1_RX2_N] of UM1 at (16.75, 36.00) |
+| `J1_RX2_P` | 1 | Track [J1_RX2_P] at (10.07, 39.20) to Pad 19 [J1_RX2_P] of UM1 at (16.75, 36.40) |
+| `J2_RX2_N` | 1 | Track [J2_RX2_N] at (10.07, 94.70) to Pad 18 [J2_RX2_N] of UM2 at (16.75, 92.00) |
+| `J2_RX2_P` | 1 | Track [J2_RX2_P] at (10.07, 95.20) to Pad 19 [J2_RX2_P] of UM2 at (16.75, 92.40) |
+| `J3_RX2_N` | 1 | Track [J3_RX2_N] at (140.12, 14.60) to Pad 18 [J3_RX2_N] of UM3 at (133.25, 17.20) |
+| `J3_RX2_P` | 1 | Track [J3_RX2_P] at (140.12, 14.10) to Pad 19 [J3_RX2_P] of UM3 at (133.25, 16.80) |
+| `J4_RX2_N` | 1 | Track [J4_RX2_N] at (139.93, 35.20) to Pad 18 [J4_RX2_N] of UM4 at (133.25, 37.80) |
+| `J4_RX2_P` | 1 | Track [J4_RX2_P] at (139.93, 34.70) to Pad 19 [J4_RX2_P] of UM4 at (133.25, 37.40) |
+| `J5_RX2_N` | 1 | Track [J5_RX2_N] at (140.12, 55.80) to Pad 18 [J5_RX2_N] of UM5 at (133.25, 58.40) |
+| `J5_RX2_P` | 1 | Track [J5_RX2_P] at (140.12, 55.30) to Pad 19 [J5_RX2_P] of UM5 at (133.25, 58.00) |

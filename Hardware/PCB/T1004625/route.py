@@ -10,7 +10,7 @@ generate_kicad.py replays routes.json, so regeneration stays deterministic.
 
 usage: route.py            (needs g++, numpy, KiCad 10 pcbnew and kicad-cli)
 """
-import ctypes, json, math, os, random, subprocess, sys, time
+import ctypes, json, math, os, pickle, random, re, subprocess, sys, time
 import numpy as np
 import pcbnew
 
@@ -155,7 +155,7 @@ class Pad:
         self.tht = p.GetAttribute() in (pcbnew.PAD_ATTRIB_PTH, pcbnew.PAD_ATTRIB_NPTH)
         if self.tht:
             self.layers = (0, 1, 2, 3)
-        self.bga = self.ref in ("U1", "U2")
+        self.bga = False                  # 88-QFN hubs: no ball-grid via field
         self.w, self.h = self.rect[2] - self.rect[0], self.rect[3] - self.rect[1]
         self.virtual = False
 
@@ -326,10 +326,11 @@ class Router:
         self.lib = load_core()
         self.board = board
         self.pads = read_pads(board)
-        self.by_key = {}
+        self.by_key, self.all_pads = {}, {}
         for p in self.pads:
             if p.num:
                 self.by_key.setdefault((p.ref, p.num), p)
+                self.all_pads.setdefault((p.ref, p.num), []).append(p)
         names = sorted({p.net for p in self.pads if p.net})
         self.nid = {n: i + 1 for i, n in enumerate(names)}
         self.static = {k: np.zeros(NL * N, np.int32) for k in CLS}
@@ -501,8 +502,9 @@ class Router:
         return (cls_of(width), np.unique(np.array(out, np.int64)))
 
     def probe_via(self, p):
-        node = int(round(p[1] / RES)) * NX + int(round(p[0] / RES))
-        return ("V", np.array([l * N + node for l in range(NL)], np.int64))
+        xs = {int(math.floor(p[0] / RES + 1e-6)), int(math.ceil(p[0] / RES - 1e-6))}
+        ys = {int(math.floor(p[1] / RES + 1e-6)), int(math.ceil(p[1] / RES - 1e-6))}
+        return ("V", np.array([l * N + j * NX + i for l in range(NL) for i in xs for j in ys], np.int64))
 
     # ---- single nets and plane fan-out
     def width_for(self, net, a, b):
@@ -529,6 +531,8 @@ class Router:
         dx, dy = min(width / 2, p.w / 2), min(width / 2, p.h / 2)
         if p.bga:
             dx = dy = p.w / 2 - 0.01
+        elif p.ref.startswith("TP"):        # round pad: stay near the centre, the box corners are bare laminate
+            dx = dy = p.w * 0.3
         elif p.tht:
             dx, dy = p.w * 0.3, p.h * 0.3
         xs = range(int(math.ceil((x0 + dx) / RES - 1e-6)), int((x1 - dx) / RES + 1e-6) + 1)
@@ -818,13 +822,22 @@ class Router:
         return True
 
     # ---- negotiation
+    def route_thru(self, u, pres):
+        a, b = u.pads
+        if u.nets[0] == "GND":        # one via between pins 3 and 8, the two ground pads of a DQA array
+            mid = ((a.c[0] + b.c[0]) / 2, (a.c[1] + b.c[1]) / 2)
+            u.vias.append(("GND", mid))
+            u.probe.append(self.probe_via(mid))
+        u.tracks.append((0, u.nets[0], a.c, b.c, WID[0]))
+        u.probe.append(self.probe_path([a.c, b.c], 0, WID[0]))
+
     def reroute(self, u, pres):
         self.apply(u, -1)
         sib = self.siblings(u)
         for v in sib:
             self.apply(v, -1, u.nets)
         u.tracks, u.vias, u.probe, u.failed, u.stamps = [], [], [], None, {}
-        {"pair": self.route_pair, "net": self.route_net, "fan": self.route_fan, "leg": self.route_leg}[u.kind](u, pres)
+        {"pair": self.route_pair, "net": self.route_net, "fan": self.route_fan, "leg": self.route_leg, "thru": self.route_thru}[u.kind](u, pres)
         self.make_stamps(u)
         for v in sib:
             self.apply(v, 1, u.nets)
@@ -903,7 +916,8 @@ def settle(R, units, budget, seed=1004625):
     best, best_snap, t0 = score(), snapshot(), time.time()
     print(f"settle: start unrouted units {len(queue)} score {best}", flush=True)
     step = 0
-    while queue and step < budget:
+    limit = float(os.environ.get("SETTLE_S", "600"))      # wall-clock bound; what is left is reported, not dropped
+    while queue and step < budget and time.time() - t0 < limit:
         step += 1
         u = queue.pop(0)
         if u.tracks or u.vias:
@@ -1001,7 +1015,36 @@ def make_units(R):
             leg.kind, leg.pads = "leg", [ball, v]
             units.append(leg)
         u.pads = u.pads[:k] + vs + u.pads[k + 2:]
+    def esd_split(name, p, n, outer_end, far):
+        """net with a flow-through array: connector -> array, straight through the package, array -> far end"""
+        sides = {}
+        for net in (p, n):
+            k = [key for key in nets[net] if key[0].startswith("D") and key[0][-2:] in ("01", "02", "03")]
+            assert len(k) == 2, (net, k)
+            c = pad[outer_end[net]].c
+            sides[net] = sorted((pad[x] for x in k), key=lambda q: math.dist(q.c, c))
+        (op, ip), (on, inn) = sides[p], sides[n]
+        for net, o, i in ((p, op, ip), (n, on, inn)):
+            t = Unit(f"{net}@thru", (net,))
+            t.kind, t.pads, t.direct = "thru", [o, i], True
+            units.append(t)
+        cp, cn = pad[outer_end[p]], pad[outer_end[n]]
+        fp_, fn_ = pad[far[p]], pad[far[n]]
+        ext = Unit(name + ".ext", (p, n))
+        ext.kind, ext.swappable, ext.pads = "pair", False, [cp, cn, op, on]
+        inner = Unit(name + ".int", (p, n))
+        inner.kind, inner.swappable, inner.pads = "pair", fp_.ref == fn_.ref and fp_.ref.startswith("UM"), [ip, inn, fp_, fn_]
+        for u in (ext, inner):
+            u.real = list(u.pads)
+            units.append(u)
+
     for name, p, n in D.SS_PAIRS:
+        if any(k[0].startswith("D") for k in nets[p]):
+            conn = {m: next(k for k in nets[m] if k[0].startswith("J")) for m in (p, n)}
+            far = {m: next(k for k in nets[m] if k[0][0] not in "JD") for m in (p, n)}
+            esd_split(name, p, n, conn, far)
+            paired[p], paired[n] = set(nets[p]), set(nets[n])
+            continue
         a, b = sorted(nets[p], key=rank), sorted(nets[n], key=rank)
         assert len(a) == 2 and len(b) == 2, name
         u = Unit(name, (p, n))
@@ -1010,7 +1053,6 @@ def make_units(R):
         u.real = list(u.pads)
         units.append(u)
         paired[p], paired[n] = set(nets[p]), set(nets[n])
-        escape(u, 2)
     # USB 2.0: coupled from the connector's A-side pads to the hub; the B-side pads are a short stub
     for net in sorted(nets):
         m = [x for x in (net.endswith("_DP"),) if x]
@@ -1022,15 +1064,17 @@ def make_units(R):
         if len(conn) != 1 or len(hub) != 1:
             continue
         j, h = conn.pop(), hub.pop()
-        first = lambda n: min(x for x in nets[n] if x[0] == j and x[1].startswith("A"))
+        row = "B" if j[0] == "J" and int(j[1:]) in D.USB2_FLIP else "A"
+        first = lambda n: min(x for x in nets[n] if x[0] == j and x[1].startswith(row))
         ball = lambda n: next(x for x in nets[n] if x[0] == h)
-        u = Unit(net[:-3] + "_USB2", (net, neg))
-        u.kind, u.swappable = "pair", False
-        u.pads = [pad[ball(net)], pad[ball(neg)], pad[first(net)], pad[first(neg)]]
-        u.real = list(u.pads)
+        esd_split(net[:-3] + "_USB2", net, neg, {net: first(net), neg: first(neg)}, {net: ball(net), neg: ball(neg)})
+        for m in (net, neg):
+            paired[m] = {ball(m), first(m)} | {k for k in nets[m] if k[0].startswith("D")}
+    arrays = sorted({k[0] for k in nets["GND"] if re.match(r"D\d0[123]$", k[0])})
+    for ref in arrays:
+        u = Unit(f"GND@{ref}", ("GND",))
+        u.kind, u.pads, u.direct = "thru", [pad[(ref, "3")], pad[(ref, "8")]], True
         units.append(u)
-        escape(u, 0)
-        paired[net], paired[neg] = {ball(net), first(net)}, {ball(neg), first(neg)}
     planes = {n for n, *_ in R.plane}
     zmasks = {n: R.zone_mask(n) & (R.vstatic.reshape(-1) != -1) for n in planes}
     for net in sorted(nets):
@@ -1038,7 +1082,7 @@ def make_units(R):
         if net in planes:
             for ref, num in sorted(keys):
                 p = pad[(ref, num)]
-                if p.tht:
+                if p.tht or (ref in ("U1", "U2") and num == "89") or ref in arrays:
                     continue
                 if ref.startswith("UM") and num == "31":
                     cnt = 4
@@ -1054,7 +1098,7 @@ def make_units(R):
                     u.zmask = z.ravel()
                 units.append(u)
             continue
-        ps = [pad[k] for k in sorted(keys)]
+        ps = [p for k in sorted(keys) for p in R.all_pads[k]]     # every physical pad (shields have four "SH")
         if net in paired:
             if not net.endswith(("_DP", "_DM")):
                 continue
@@ -1066,7 +1110,7 @@ def make_units(R):
         done, rest = [ps[0]], ps[1:]
         while rest:
             a, b = min(((a, b) for a in done for b in rest), key=lambda t: (math.dist(t[0].c, t[1].c), t[1].ref, t[1].num))
-            u = Unit(f"{net}:{a.ref}.{a.num}-{b.ref}.{b.num}", (net,))
+            u = Unit(f"{net}:{a.ref}.{a.num}-{b.ref}.{b.num}#{len(done)}", (net,))
             u.kind, u.pads = "net", [a, b]
             units.append(u)
             done.append(b)
@@ -1083,6 +1127,8 @@ def order_units(units):
         return math.dist(u.pads[0].c, u.pads[-1].c)
 
     def key(u):
+        if u.kind == "thru":
+            return (-1, 0, u.name)
         if u.kind == "fan" and u.pads[0].bga:
             return (0, 0, u.name)
         if u.kind == "leg":
@@ -1150,7 +1196,7 @@ def save(units, extra_vias=(), extra_tracks=None, pairs=(), meta=None):
 
 def drc():
     """build the board from routes.json in a scratch directory and run KiCad DRC"""
-    out = "/tmp/t1004625_drc"
+    out = os.environ.get("DRCDIR", "/tmp/t1004625_drc")
     os.makedirs(out, exist_ok=True)
     env = dict(os.environ, T1004625_OUT=out)
     subprocess.run([sys.executable, "-c", "import generate_kicad as G; G.build('routes.json', quiet=True)"], check=True, env=env, cwd=HERE)
@@ -1231,31 +1277,39 @@ def bump(world, items, a, b, layer, net, width, need, hmax):
     return None, 0
 
 
+def channel(name):
+    """end-to-end channel of a pair unit: connector/ESD/AC-cap segments of one lane belong together"""
+    return re.sub(r"_M$", "", re.sub(r"\.(ext|int)$", "", name))
+
+
 def tune(R, pairs, tracks, vias):
-    """lengthen the shorter leg of every pair until |P - N| <= 0.10 mm"""
-    lens = {}
-    for t in tracks:
-        lens[t[1]] = lens.get(t[1], 0) + math.dist((T(t[2]), T(t[3])), (T(t[4]), T(t[5])))
-    report = []
+    """lengthen the shorter side of every channel until |P - N| <= 0.10 mm, using any of its segments"""
+    groups = {}
     for u in pairs:
-        if not u.tracks:
-            report.append(dict(pair=u.name, ok=False, why="not routed"))
-            continue
-        netP, netN = u.nets
-        lp, ln = pair_len(tracks, u, netP), pair_len(tracks, u, netN)
+        groups.setdefault(channel(u.name), []).append(u)
+    report = []
+    for name, us in groups.items():
+        def lengths():
+            tot = [0.0, 0.0]
+            for u in us:
+                for k in (0, 1):
+                    tot[k] += pair_len(tracks, u, u.nets[k])
+            return tot
+        lp, ln = lengths()
         if max(lp, ln) > 1e8:            # a leg is open: nothing to match
-            report.append(dict(pair=u.name, ok=False, why="not routed"))
+            report.append(dict(pair=name, ok=False, why="not routed"))
             continue
         before = abs(lp - ln)
-        for rnd in range(6):
-            lp, ln = pair_len(tracks, u, netP), pair_len(tracks, u, netN)
+        for rnd in range(10):
+            lp, ln = lengths()
             need = abs(lp - ln)
             if need <= 0.10:
                 break
-            short = netP if lp < ln else netN
+            k = 0 if lp < ln else 1
+            short = {u.nets[k] for u in us}
             need -= 0.03
             world, _ = geom_world(R, tracks, vias)
-            idx = sorted((i for i, t in enumerate(tracks) if t[1] == short),
+            idx = sorted((i for i, t in enumerate(tracks) if t[1] in short),
                          key=lambda i: -math.dist((T(tracks[i][2]), T(tracks[i][3])), (T(tracks[i][4]), T(tracks[i][5]))))
             for i in idx:
                 lname, net, x1, y1, x2, y2, wd = tracks[i]
@@ -1266,13 +1320,17 @@ def tune(R, pairs, tracks, vias):
                 new = [[lname, net, G.mm(p[0]), G.mm(p[1]), G.mm(q[0]), G.mm(q[1]), wd] for p, q in zip(pts, pts[1:])]
                 new = [t for t in new if (t[2], t[3]) != (t[4], t[5])]
                 new[0][2], new[0][3], new[-1][4], new[-1][5] = x1, y1, x2, y2
+                old = tracks[i]
                 tracks[i:i + 1] = new
-                break
+                la, lb = lengths()
+                if abs(la - lb) < abs(lp - ln) - 1e-3:
+                    break
+                tracks[i:i + len(new)] = [old]      # not on a measured path: undo
             else:
                 break
-        lp, ln = pair_len(tracks, u, netP), pair_len(tracks, u, netN)
-        report.append(dict(pair=u.name, ok=True, len_p=round(lp, 3), len_n=round(ln, 3), skew=round(abs(lp - ln), 3),
-                           skew_before_tuning=round(before, 3), **u.info))
+        lp, ln = lengths()
+        report.append(dict(pair=name, ok=True, len_p=round(lp, 3), len_n=round(ln, 3), skew=round(abs(lp - ln), 3),
+                           skew_before_tuning=round(before, 3)))
     return tracks, report
 
 
@@ -1383,15 +1441,10 @@ def extra_vias(R, tracks, vias):
         else:
             missing += 1
     n_return = len(added)
-    # thermal vias: interstitial sites inside each BGA, then a ring out to 5 mm
+    # thermal vias: the QFN footprint carries 16 through vias in the exposed pad; add a ring just outside the pads
     thermal = {}
     for hub, (hx, hy) in G.HUB_XY.items():
-        for j in range(9):
-            for i in range(9):
-                p = (round(hx - 2.0 + 0.5 * i, 3), round(hy - 2.0 + 0.5 * j, 3))
-                if world.clear_via(p, ("GND",)) and all(math.dist(p, (x, y)) >= VIA + 0.04 for _, x, y in have):
-                    put(p)
-        for r10 in range(34, 51, 7):
+        for r10 in range(64, 81, 8):
             r = r10 / 10
             n = int(8 * r / 0.7)
             for k in range(n):
@@ -1415,13 +1468,44 @@ def main():
         if u.kind == "pair":
             R.prepare_pair(u)
     print("units", {k: sum(u.kind == k for u in units) for k in ("pair", "leg", "net", "fan")}, flush=True)
-    R.negotiate(units, units, max_iter=int(os.environ.get("ITERS", "14")))
-    settle(R, units, int(os.environ.get("BUDGET", "6000")))
+    ck = os.environ.get("CHECKPOINT", "/tmp/t1004625_units.pkl")
+    if os.environ.get("RESUME") and os.path.exists(ck):
+        state = pickle.load(open(ck, "rb"))
+        for u in units:
+            if u.name in state:
+                u.tracks, u.vias, u.probe, u.swap, u.info, u.failed = state[u.name]
+                R.make_stamps(u)
+                R.apply(u, 1)
+            else:
+                u.failed = "new"
+        print("resumed", sum(u.name in state for u in units), "of", len(units), flush=True)
+        settle(R, units, int(os.environ.get("BUDGET", "1500")))
+    else:
+        R.negotiate(units, units, max_iter=int(os.environ.get("ITERS", "14")))
+        settle(R, units, int(os.environ.get("BUDGET", "6000")))
+    pickle.dump({u.name: (u.tracks, u.vias, u.probe, u.swap, u.info, u.failed) for u in units}, open(ck, "wb"))
+    pairs = [u for u in units if u.kind == "pair"]
+    # a pair with no legal coupled path is routed as two single traces (length-matched afterwards, reported as uncoupled)
+    legs = []
+    for u in [u for u in pairs if u.failed or R.conflicted(u)]:
+        unroute(R, u)
+        units.remove(u)
+        u.failed, u.uncoupled, u.swap = None, True, None
+        for k, n in enumerate(u.nets):
+            R.net_units[n].remove(u)
+            leg = Unit(f"{u.name}.leg{'PN'[k]}", (n,))
+            leg.kind, leg.pads, leg.info, leg.swap = "net", [u.pads[k], u.pads[k + 2]], {}, None
+            R.net_units[n].append(leg)
+            units.append(leg)
+            legs.append(leg)
+        print("UNCOUPLED", u.name, flush=True)
+    if legs:
+        R.negotiate(units, legs, start_iter=6, max_iter=8)
+        settle(R, units, int(os.environ.get("BUDGET", "6000")), seed=7)
     for u in units:
         if u.failed or R.conflicted(u):
             print("UNRESOLVED", u.name, u.kind, u.failed)
-    set_endpoints(units)
-    pairs = [u for u in units if u.kind == "pair"]
+    set_endpoints(pairs)
     for rnd in range(int(os.environ.get("DRC_ROUNDS", "8"))):
         save(units)
         rep, board = drc()
@@ -1460,7 +1544,7 @@ def main():
             unroute(R, u)
             u.failed = "drc"
         settle(R, units, 1500, seed=rnd)
-        set_endpoints(units)
+        set_endpoints(pairs)
     tracks, vias = routes_dict(units)
     tracks, report = tune(R, pairs, tracks, vias)
     d = save(units, extra_tracks=tracks, pairs=report)
