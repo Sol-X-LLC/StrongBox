@@ -55,4 +55,4 @@ So the 5.15-5.25 V supply window (OWN-PRD P-6) is required at the limit; a 4.75-
 Needs Barklee / Blaze: PRD and repository access, the temperature, frame-rate, input-voltage, port-current and board-size decisions, review and merge. Needs money or hardware: fab quote and coupon, bench, thermal-vacuum and vibration tests, ordering (QFN hub stock is thin).
 
 ## Owed and doable without them
-Re-route the uncoupled pair sections and the mismatched USB 2.0 orientation branches; run a full-channel S-parameter solve; clear the 5 mm mount rule; fit the screw-lock receptacle if the larger board is accepted; assign passive part numbers.
+Re-route the uncoupled pair sections and the mismatched USB 2.0 orientation branches; run a full-channel S-parameter solve; clear the 5 mm mount rule; fit the screw-lock receptacle if the larger board is accepted; close the C101/C201 value and check capacitor DC bias.
