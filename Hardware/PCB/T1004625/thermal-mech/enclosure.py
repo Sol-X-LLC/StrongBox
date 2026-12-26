@@ -34,18 +34,40 @@ def box(x0, y0, z0, dx, dy, dz):
 def cyl(x, y, z0, d, h):
     return cq.Workplane("XY").circle(d / 2).extrude(h).translate((x, y, z0))
 
+def screwlock_cut(side, p, g, L, W, ztop):
+    """Amphenol recommended panel cutout (19.05 x 5.55 R1.25, 2 x 2.60 on 23.50, centre 3.15 above PCB),
+    panel locally thinned to 2.0 by an outside counterbore; flange seats on the inner face."""
+    w, t, zc = P["wall"], 2.0, ztop + 3.15
+    def prism(u, du, dz, d0, d1, r=0.0, round_=False):
+        s = cq.Workplane("XY")
+        s = s.circle(du / 2).extrude(d1 - d0) if round_ else s.box(du, dz, d1 - d0, centered=(True, True, False))
+        if r: s = s.edges("|Z").fillet(r)
+        return s.translate((u, zc, d0))            # local (u, z, depth outward from inner face)
+    cut = prism(0, 19.05, 5.55, -0.5, w + 0.5, r=1.25).union(prism(0, 30.0, 12.0, t, w + 0.5))
+    for du in (-11.75, 11.75):
+        for d0, d1, dia in ((-0.5, w + 0.5, 2.6), (t - 1.1, t + 0.01, 4.4)):
+            cut = cut.union(cq.Workplane("XY").circle(dia / 2).extrude(d1 - d0).translate((du, zc, d0)))
+    solid = cut.val()
+    n = {"+x": (1, 0, 0), "-x": (-1, 0, 0), "+y": (0, 1, 0), "-y": (0, -1, 0)}[side]
+    face = {"+x": (L + g["+x"], p, 0), "-x": (-g["-x"], p, 0), "+y": (p, W + g["+y"], 0), "-y": (p, -g["-y"], 0)}[side]
+    xdir = (-n[1], n[0], 0)                        # local u along the wall
+    # local Z = outward normal, local Y = global +z
+    plane = cq.Plane(origin=face, xDir=xdir, normal=n)
+    return cq.Workplane("XY").newObject([solid.transformShape(plane.rG)])
+
 def build(name, v):
     L, W = v["L"], v["W"]
     c, w, f = P["clear"], P["wall"], P["flange"]
-    ox0, oy0 = -c - w, -c - w                      # board lower-left corner is (0,0), floor z=0
-    OL, OW = L + 2 * (c + w), W + 2 * (c + w)
+    g = {k: c for k in ("-x", "+x", "-y", "+y")}; g.update(v.get("gap", {}))   # board edge to inner wall face
+    ox0, oy0 = -g["-x"] - w, -g["-y"] - w                                      # board lower-left is (0,0), floor z=0
+    OL, OW = L + g["-x"] + g["+x"] + 2 * w, W + g["-y"] + g["+y"] + 2 * w
     H = P["standoff_h"] + P["board_t"] + P["top_clear"]
     zb, bt = P["standoff_h"], P["base_t"]
-    holes = [(P["hole_inset"], P["hole_inset"]), (L - P["hole_inset"], P["hole_inset"]),
-             (P["hole_inset"], W - P["hole_inset"]), (L - P["hole_inset"], W - P["hole_inset"])]
+    holes = v.get("holes") or [(P["hole_inset"], P["hole_inset"]), (L - P["hole_inset"], P["hole_inset"]),
+                               (P["hole_inset"], W - P["hole_inset"]), (L - P["hole_inset"], W - P["hole_inset"])]
 
     base = box(ox0 - f, oy0, -bt, OL + 2 * f, OW, bt)
-    base = base.union(box(ox0, oy0, 0, OL, OW, H).cut(box(-c, -c, 0, L + 2 * c, W + 2 * c, H)))
+    base = base.union(box(ox0, oy0, 0, OL, OW, H).cut(box(-g["-x"], -g["-y"], 0, L + g["-x"] + g["+x"], W + g["-y"] + g["+y"], H)))
     for x, y in holes:
         base = base.union(cyl(x, y, 0, P["boss_d"], zb))
         base = base.cut(cyl(x, y, zb - 7.0, P["tap_d"], 7.0))
@@ -53,8 +75,8 @@ def build(name, v):
     pads = []
     for centres, s in ((v["hubs"], P["hub_ped"]), (v["regs"], P["reg_ped"])):
         for x, y in centres:
-            y0 = min(max(y - s / 2, -c), W + c - s)
-            x0 = min(max(x - s / 2, -c), L + c - s)
+            y0 = min(max(y - s / 2, -g["-y"]), W + g["+y"] - s)
+            x0 = min(max(x - s / 2, -g["-x"]), L + g["+x"] - s)
             base = base.union(box(x0, y0, 0, s, s, ped_h))
             pads.append(box(x0, y0, ped_h, s, s, P["pad_t"]))
     merged = pads[0]
@@ -65,10 +87,13 @@ def build(name, v):
         pw, ph = P["port"]
         z = zb + P["board_t"] + 1.6 - ph / 2      # receptacle mid-height ASSUMED 1.6 above board
         for p in centres:
-            if wall_id == "+y": cut = box(p - pw / 2, W + c - 0.5, z, pw, w + 1, ph)
+            if wall_id in v.get("screwlock", ()):
+                base = base.cut(screwlock_cut(wall_id, p, g, L, W, zb + P["board_t"]))
+                continue
+            if wall_id == "+y": cut = box(p - pw / 2, W + g["+y"] - 0.5, z, pw, w + 1, ph)
             elif wall_id == "-y": cut = box(p - pw / 2, oy0 - 0.5, z, pw, w + 1, ph)
             elif wall_id == "-x": cut = box(ox0 - 0.5, p - pw / 2, z, w + 1, pw, ph)
-            else: cut = box(L + c - 0.5, p - pw / 2, z, w + 1, pw, ph)
+            else: cut = box(L + g["+x"] - 0.5, p - pw / 2, z, w + 1, pw, ph)
             base = base.cut(cut)
     lid_screws = [(ox0 + w / 2, oy0 + w / 2), (ox0 + OL - w / 2, oy0 + w / 2),
                   (ox0 + w / 2, oy0 + OW - w / 2), (ox0 + OL - w / 2, oy0 + OW - w / 2)]
@@ -95,7 +120,8 @@ def build(name, v):
     heater = box(L / 2 - hx / 2, W / 2 - hy / 2, -bt - ht, hx, hy, ht)
     td, th = P["tstat"]
     tstats = [cyl(ox0 - f / 2, W / 2, 0, td, th), cyl(ox0 + OL + f / 2, W / 2, 0, td, th)]
-    sensor = box(L / 2 - 2, W / 2 - 1.5, 0, 4, 3, 1)
+    sx_, sy_ = v.get("sensor", (L / 2, W / 2))
+    sensor = box(sx_ - 2, sy_ - 1.5, 0, 4, 3, 1)
     spacers = [cyl(x, y, -bt - P["spacer_h"], P["spacer_od"], P["spacer_h"])
                .cut(cyl(x, y, -bt - P["spacer_h"], P["mount_d"], P["spacer_h"])) for x, y in mounts]
 
@@ -105,10 +131,16 @@ def build(name, v):
     parts.update({f"thermostat_{i+1}": s for i, s in enumerate(tstats)})
     parts.update({f"g10_spacer_{i+1}": s for i, s in enumerate(spacers)})
 
+    parts.update(v.get("extra", {}))           # component envelopes from the board, if any
     interf = []
     names = list(parts)
     for i, a in enumerate(names):
         for b in names[i + 1:]:
+            if a.startswith("env_") and b.startswith("env_"): continue   # board-level, KiCad DRC owns it
+            ba, bb_ = parts[a].val().BoundingBox(), parts[b].val().BoundingBox()
+            if (ba.xmax < bb_.xmin or bb_.xmax < ba.xmin or ba.ymax < bb_.ymin or bb_.ymax < ba.ymin
+                    or ba.zmax < bb_.zmin or bb_.zmax < ba.zmin): continue
+            if {a[:7], b[:4]} == {"gap_pad", "env_"}: continue    # pad conforms over B-side parts (listed separately)
             s = parts[a].val().intersect(parts[b].val())
             vol = s.Volume() if not s.isNull() else 0.0
             if vol > 0.01: interf.append((a, b, round(vol, 2)))
@@ -116,6 +148,7 @@ def build(name, v):
     assert len(base.solids().vals()) == 1, "base is not one solid"
     asm = cq.Assembly(name=f"T1004625_hub_enclosure_{name}")
     for n, s in parts.items():
+        if n.startswith("env_") and s.val().BoundingBox().zlen < 2.0: continue   # checked above; small parts left out of the STEP
         asm.add(s, name=n)
     fn = f"T1004625-hub-enclosure-{name}.step"
     asm.export(fn)
@@ -135,6 +168,7 @@ def build(name, v):
                 port_to_corner_pad_mm=clear_pad, ports_cut=sum(map(len, v["ports"].values())),
                 reimported_solids=len(back.solids().vals()))
 
-res = {n: build(n, v) for n, v in VARIANTS.items()}
-json.dump(res, open("enclosure.json", "w"), indent=1)
-print(json.dumps(res))
+if __name__ == "__main__":
+    res = {n: build(n, v) for n, v in VARIANTS.items()}
+    json.dump(res, open("enclosure.json", "w"), indent=1)
+    print(json.dumps(res))
