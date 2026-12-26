@@ -1,3 +1,25 @@
+# 90 ohm on every routed signal layer (2026-12-26, simulated, not measured)
+
+| Layers (same cross-section) | w / gap mm | fd2d.py (own 2D) | openEMS v0.37.0 full-wave, 16 / 10 / 6 um | atlc 4.6.1, 2 / 1 um |
+|---|---|---|---|---|
+| F.Cu, B.Cu (masked microstrip) | 0.14 / 0.11 | 89.89 | 91.7 / 91.0 / 90.5 | 90.2 / 89.3 |
+| In2.Cu, In5.Cu (offset stripline) | 0.11 / 0.13 | 90.24 | 91.8 / 91.4 / 90.8 | 90.3 / 90.7 |
+
+Three solvers per cross-section; values in `results/allayers_summary.json`. In1, In3 and In6 are ground planes and In4 is split power: no pairs are solved there. In5 is bounded on its near side (0.084 mm) by the split In4 layer; the solve assumes unbroken copper under the whole pair, so any In5 run over a split is outside this result. Core Dk 3.55, prepreg 3.52 for the stripline. Rerun: `python3 allayers.py fd2d|atlc 0.14 0.11 0.11 0.13`, `python3 openems_allayers.py ms|sl <mesh_um> <w_um> <s_um>`.
+
+**Not covered (gap):** no S-parameter result (no insertion/return loss, mode conversion or eye for vias, connectors, ESD parts, AC capacitors or crosstalk) and no coupon or TDR measurement. The antmicro wrapper disagreed with the cross-section solvers and is not used (below). Closing it needs a full-channel 3D solve of the routed pairs, then a fabricated impedance coupon measured by TDR/VNA; any fabrication step is subject to export classification (EAR 9A515 / ITAR, undetermined).
+
+# 90 ohm on every routed signal layer (2026-12-26, simulated, not measured)
+
+| Layers (same cross-section) | w / gap mm | fd2d.py (own 2D) | openEMS v0.37.0 full-wave, 16 / 10 / 6 um | atlc 4.6.1, 2 / 1 um |
+|---|---|---|---|---|
+| F.Cu, B.Cu (masked microstrip) | 0.14 / 0.11 | 89.89 | 91.7 / 91.0 / 90.5 | 90.2 / 89.3 |
+| In2.Cu, In5.Cu (offset stripline) | 0.11 / 0.13 | 90.24 | 91.8 / 91.4 / 90.8 | 90.3 / 90.7 |
+
+Three solvers per cross-section; values in `results/allayers_summary.json`. In1, In3 and In6 are ground planes and In4 is split power: no pairs are solved there. In5 is bounded on its near side (0.084 mm) by the split In4 layer; the solve assumes unbroken copper under the whole pair, so any In5 run over a split is outside this result. Core Dk 3.55, prepreg 3.52 for the stripline. Rerun: `python3 allayers.py fd2d|atlc 0.14 0.11 0.11 0.13`, `python3 openems_allayers.py ms|sl <mesh_um> <w_um> <s_um>`.
+
+**Not covered (gap):** no S-parameter result (no insertion/return loss, mode conversion or eye for vias, connectors, ESD parts, AC capacitors or crosstalk) and no coupon or TDR measurement. The antmicro wrapper disagreed with the cross-section solvers and is not used (below). Closing it needs a full-channel 3D solve of the routed pairs, then a fabricated impedance coupon measured by TDR/VNA; any fabrication step is subject to export classification (EAR 9A515 / ITAR, undetermined).
+
 # Differential impedance of the SuperSpeed pairs (board geometry: w 0.14 mm, gap 0.11 mm)
 
 Outer microstrip on one ply RO4450F (0.102 mm, Dk 3.52) over a solid plane, 35 um copper, LPI mask assumed Dk 3.5 / 20 um. 2.5 GHz. Simulated, not measured.

@@ -1,0 +1,39 @@
+{
+ "status": "simulated 2026-12-26; nothing measured",
+ "f_GHz": 2.5,
+ "solver_count_per_cross_section": 3,
+ "layers": {
+  "F.Cu and B.Cu": {
+   "w_s_mm": [
+    0.14,
+    0.11
+   ],
+   "fd2d_extrapolated": 89.89,
+   "openems_v0.37.0": {
+    "16um": 91.705,
+    "10um": 90.984,
+    "6um": 90.508
+   },
+   "atlc_4.6.1": {
+    "2um": 90.162,
+    "1um": 89.326
+   }
+  },
+  "In2.Cu and In5.Cu": {
+   "w_s_mm": [
+    0.11,
+    0.13
+   ],
+   "fd2d_extrapolated": 90.24,
+   "openems_v0.37.0": {
+    "16um": 91.818,
+    "10um": 91.367,
+    "6um": 90.845
+   },
+   "atlc_4.6.1": {
+    "2um": 90.253,
+    "1um": 90.686
+   }
+  }
+ }
+}
