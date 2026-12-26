@@ -53,7 +53,9 @@ def length(net, a, b):
         for l, e in taps:
             if L2 and (l is None or l == layer or str(l).startswith("pad")):
                 t = ((e[0] - p[0]) * dx + (e[1] - p[1]) * dy) / L2
-                if 0 < t < 1 and math.dist(e, (p[0] + t * dx, p[1] + t * dy)) < (60000 if str(l).startswith("pad") else 2000):
+                if 0 < t < 1 and ((str(l).startswith("pad") and pads[eval(l[3:])].IsOnLayer(layer) and
+                                   pads[eval(l[3:])].HitTest(pcbnew.VECTOR2I(round(p[0] + t * dx), round(p[1] + t * dy)))) or
+                                  math.dist(e, (p[0] + t * dx, p[1] + t * dy)) < 50000):
                     cuts[t] = (round(p[0] + t * dx), round(p[1] + t * dy)) if str(l).startswith("pad") else e
         chain = [join(cuts[t]) for t in sorted(cuts)]
         for u, v in zip(chain, chain[1:]):

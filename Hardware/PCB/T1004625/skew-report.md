@@ -36,7 +36,7 @@ Budget 0.12 mm (AN91378 p.16). Pad to pad, shortest copper path; via barrels not
 | J5_RX2 | SuperSpeed | 9.863 | 9.822 | 0.041 | yes |
 | J5_TX1 | SuperSpeed | 8.271 | 8.354 | 0.083 | yes |
 | J5_TX2 | SuperSpeed | 14.955 | 14.925 | 0.030 | yes |
-| J6_RX1 | SuperSpeed | 38.705 | 38.735 | 0.030 | yes |
+| J6_RX1 | SuperSpeed | 37.034 | 37.064 | 0.030 | yes |
 | J6_RX2 | SuperSpeed | 10.029 | 9.999 | 0.030 | yes |
 | J6_TX1 | SuperSpeed | 8.271 | 8.354 | 0.083 | yes |
 | J6_TX2 | SuperSpeed | 17.364 | 17.394 | 0.030 | yes |
@@ -52,15 +52,15 @@ Budget 0.12 mm (AN91378 p.16). Pad to pad, shortest copper path; via barrels not
 | USA_HTX | SuperSpeed | 47.730 | 47.813 | 0.083 | yes |
 | USB_HRX | SuperSpeed | 49.138 | 49.138 | 0.000 | yes |
 | USB_HTX | SuperSpeed | 55.742 | 55.712 | 0.030 | yes |
-| DS3 D+/D- | USB2 | 95.852 | 95.802 | 0.050 | yes |
+| DS3 D+/D- | USB2 | 94.552 | 94.502 | 0.050 | yes |
 | DS4 D+/D- | USB2 | 76.505 | 76.564 | 0.058 | yes |
-| DS5 D+/D- | USB2 | open | 113.779 | open | no (open) |
-| DS6 D+/D- | USB2 | 92.092 | 92.062 | 0.030 | yes |
+| DS5 D+/D- | USB2 | open | 111.178 | open | no (open) |
+| DS6 D+/D- | USB2 | 90.792 | 90.762 | 0.030 | yes |
 | DS7 D+/D- | USB2 | 82.210 | 82.240 | 0.030 | yes |
-| DS8 D+/D- | USB2 | open | 109.818 | open | no (open) |
+| DS8 D+/D- | USB2 | 102.060 | 107.217 | 5.157 | NO |
 | USA D+/D- | USB2 | 70.472 | 70.442 | 0.030 | yes |
-| USB D+/D- | USB2 | 71.781 | 70.077 | 1.705 | NO |
+| USB D+/D- | USB2 | 71.781 | 71.751 | 0.030 | yes |
 
 SuperSpeed: 48 of 48 channels connected, 2 over 0.12 mm, worst 0.810 mm
 
-USB2: 6 of 8 channels connected, 1 over 0.12 mm, worst 1.705 mm
+USB2: 7 of 8 channels connected, 1 over 0.12 mm, worst 5.157 mm
