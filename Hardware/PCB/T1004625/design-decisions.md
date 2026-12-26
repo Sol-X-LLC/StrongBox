@@ -1,5 +1,7 @@
 # T1004625 part selection and design decisions (2026-12-25)
 
+**Later decisions (2026-12-26): `parts-decisions.md` supersedes this file on the hub package, Grade 1 parts, port current limit, crystal and USB-C receptacle.**
+
 "UNVERIFIED" marks anything not read from a primary document. Nothing here has been built or tested.
 
 ## 0. Sources
