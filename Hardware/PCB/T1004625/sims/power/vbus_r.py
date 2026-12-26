@@ -3,7 +3,7 @@
 board's tracks and vias. Run with KiCad's python: vbus_r.py board.kicad_pcb out.json
 Copper 35 um outer / 18 um inner, rho 1.72e-8 ohm m at 20 C, via 1 mohm each (assumed). Zones ignored."""
 import json, sys, collections
-import numpy as np, pcbnew as P
+import pcbnew as P
 
 b = P.LoadBoard(sys.argv[1]); out = {}
 for n in range(3, 9):
@@ -43,11 +43,26 @@ for n in range(3, 9):
             for p, l, i in ends:
                 if pad.IsOnLayer(l) and pad.HitTest(p):
                     res(tgt, i, 1e-6)
-    N = len(nodes); M = np.eye(N) * 1e-9
+    adj = collections.defaultdict(dict)
     for (a, c), g in G.items():
-        M[a, a] += g; M[c, c] += g; M[a, c] -= g; M[c, a] -= g
-    I = np.zeros(N); I[src] = 1; I[dst] -= 1
-    v = np.linalg.solve(M, I); r = float(v[src] - v[dst])
+        adj[a][c] = adj[a].get(c, 0) + g; adj[c][a] = adj[c].get(a, 0) + g
+    # Gauss-Seidel with over-relaxation: 1 A into src, dst held at 0 V
+    x = [0.0] * len(nodes); w = 1.9; d = 1.0
+    reach = {src}; q = [src]
+    while q:
+        for m in adj[q.pop()]:
+            if m not in reach: reach.add(m); q.append(m)
+    if dst in reach:
+        for it in range(200000):
+            d = 0.0
+            for i in reach:
+                if i == dst: continue
+                new = ((1.0 if i == src else 0.0) + sum(g * x[j] for j, g in adj[i].items())) / sum(adj[i].values())
+                new = x[i] + w * (new - x[i]); d = max(d, abs(new - x[i])); x[i] = new
+            if d < 1e-10: break
+        r = x[src]
+    else:
+        r = 1e9
     out[f'J{n}'] = round(r, 5) if r < 10 else None
     print(net, 'ohm', out[f'J{n}'], 'tracks', len(tracks))
 json.dump(out, open(sys.argv[2], 'w'), indent=1)
