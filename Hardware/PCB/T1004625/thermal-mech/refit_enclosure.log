@@ -5,7 +5,7 @@
   150.0,
   31.1
  ],
- "base_mass_g": 574.5,
+ "base_mass_g": 575.2,
  "lid_mass_g": 91.4,
  "envelope_area_m2": 0.0808,
  "interference_mm3": [],
@@ -19,31 +19,31 @@
   76
  ],
  "gap_pad_note": "B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
- "board_sha256": "6bd56c8f25113efcca388cfee02f2cc742178a90ba5d0824aab84c31719fe46b",
+ "board_sha256": "580b34dcff8009272dff3891d58ba9f0be142d50825ed16f7e8aa8861ca8b66a",
  "board_mm": [
   150.0,
   140.0,
   1.6
  ],
- "mounts": 11,
+ "mounts": 13,
  "hubs_cad": [
   [
-   70.05,
-   102.95
+   70.0,
+   103.0
   ],
   [
-   70.05,
-   46.95
+   70.0,
+   47.0
   ]
  ],
  "regs_cad": [
   [
    46.0,
-   64.0
+   30.0
   ],
   [
    46.0,
-   30.0
+   120.0
   ],
   [
    46.0,
@@ -51,27 +51,11 @@
   ],
   [
    46.0,
-   120.0
+   64.0
   ]
  ],
  "usb_port_side_and_edge_gap_mm": {
-  "J8": [
-   "+x",
-   -0.06
-  ],
-  "J7": [
-   "+x",
-   -0.06
-  ],
-  "J1": [
-   "-x",
-   -0.07
-  ],
-  "J2": [
-   "-x",
-   -0.07
-  ],
-  "J4": [
+  "J3": [
    "+x",
    -0.06
   ],
@@ -79,11 +63,27 @@
    "+x",
    -0.06
   ],
-  "J3": [
+  "J4": [
    "+x",
    -0.06
   ],
   "J6": [
+   "+x",
+   -0.06
+  ],
+  "J1": [
+   "-x",
+   -0.07
+  ],
+  "J7": [
+   "+x",
+   -0.06
+  ],
+  "J2": [
+   "-x",
+   -0.07
+  ],
+  "J8": [
    "+x",
    -0.06
   ]
@@ -113,22 +113,22 @@
   ]
  },
  "under_pedestals": {
-  "pedestal(70.05,102.95)": {
-   "B_side_parts": 43,
+  "pedestal(70,103)": {
+   "B_side_parts": 44,
    "max_height_mm": 0.9,
    "tht_tails": 0
   },
-  "pedestal(70.05,46.95)": {
-   "B_side_parts": 43,
+  "pedestal(70,47)": {
+   "B_side_parts": 44,
    "max_height_mm": 0.9,
    "tht_tails": 0
   },
-  "pedestal(46,64)": {
+  "pedestal(46,30)": {
    "B_side_parts": 0,
    "max_height_mm": 0,
    "tht_tails": 0
   },
-  "pedestal(46,30)": {
+  "pedestal(46,120)": {
    "B_side_parts": 0,
    "max_height_mm": 0,
    "tht_tails": 0
@@ -138,7 +138,7 @@
    "max_height_mm": 0,
    "tht_tails": 0
   },
-  "pedestal(46,120)": {
+  "pedestal(46,64)": {
    "B_side_parts": 0,
    "max_height_mm": 0,
    "tht_tails": 0
@@ -147,12 +147,12 @@
  "boss_bside_clash": [],
  "boss_tht_near": [],
  "tht_tail_floor_clearance_mm": 1.7,
- "bside_parts": 86,
+ "bside_parts": 88,
  "tallest_top_part": [
   "J9",
   10.0
  ],
  "lid_clearance_over_tallest_mm": 8.0,
- "envelopes_in_step": 441,
+ "envelopes_in_step": 489,
  "envelope_heights": "ASSUMED (pcbread.HEIGHTS)"
 }

@@ -9,5 +9,6 @@ python3 refit_enclosure.py "$pcb" > refit_enclosure.log
 python3 electrothermal.py "$pcb" > refit_electrothermal.log
 cd "$here/../impact-electronics"
 PYTHONPATH=.:../thermal-mech python3 refit40g.py "$pcb" > refit40g.log
+python3 shock.py >> refit40g.log
 rm -rf work40g
 echo REFIT-OK

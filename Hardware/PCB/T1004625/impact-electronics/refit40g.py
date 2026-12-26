@@ -11,7 +11,7 @@ B = pr.read(sys.argv[1]); W, H, F = B["W"], B["H"], B["footprints"]; fea.T = B["
 MH = [f for f in F if "MountingHole" in f["lib"]]; HOLES = B["holes"]
 MASS = (("XAL4030", .25), ("XAL4020", .15), ("7343", .45), ("TSSOP", .1), ("D_SMB", .1), ("RNH0030", .03), ("VSON", .03),
         ("VFBGA", .12), ("QFN", .2), ("Crystal", .03), ("SOT", .015), ("0805", .02), ("0603", .006), ("0402", .0015), ("0201", .0003),
-        ("TestPoint", 0.0), ("Fiducial", 0.0))
+        ("DQA0010A", .008), ("DPY0002A", .001), ("TestPoint", 0.0), ("Fiducial", 0.0))
 unknown = []
 def mass(f):   # g: (body, mated plug / cable stub)
     l = f["lib"]

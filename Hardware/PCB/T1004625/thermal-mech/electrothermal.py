@@ -112,6 +112,10 @@ def net_model(net, T):
                     if abs(P[k][0] - p["x"]) <= p["ex"] + .05 and abs(P[k][1] - p["y"]) <= p["ey"] + .05:
                         key = (l, round(P[k][0], 3), round(P[k][1], 3), "t")
                         if key in ids: link(c, ids[key], JOIN)
+    for n_, (f, p, c) in enumerate(padnodes):     # overlapping pad shapes of one part are one piece of copper
+        for g_, q, d in padnodes[n_ + 1:]:
+            if g_ is f and abs(p["x"] - q["x"]) <= p["ex"] + q["ex"] and abs(p["y"] - q["y"]) <= p["ey"] + q["ey"]:
+                link(c, d, JOIN)
     for (l, x, y, kind), i in list(ids.items()):  # anything inside a same-net fill joins it
         if kind == "z" or l not in zn: continue
         d, k = zn[l][0].query((meta[i][1], meta[i][2]))
@@ -286,6 +290,11 @@ def copper_integral(layer):
                 j0, j1 = max(int((cy - r) / FINE), 0), min(int((cy + r) / FINE) + 1, m.shape[1])
                 I, J = np.ogrid[i0:i1, j0:j1]
                 m[i0:i1, j0:j1] |= np.hypot((I + .5) * FINE - cx, (J + .5) * FINE - cy) <= r
+        for f in F:                                       # footprint pads are copper too (hub EPAD etc.)
+            for p in f["pads"]:
+                if p["type"] == "np_thru_hole" or not (layer in p["layers"] or "*.Cu" in p["layers"] or "F&B.Cu" in p["layers"] and layer in ("F.Cu", "B.Cu")): continue
+                m[max(int((p["x"] - p["ex"]) / FINE), 0):int((p["x"] + p["ex"]) / FINE) + 1,
+                  max(int((p["y"] - p["ey"]) / FINE), 0):int((p["y"] + p["ey"]) / FINE) + 1] = True
         sat = np.zeros((m.shape[0] + 1, m.shape[1] + 1))
         sat[1:, 1:] = m.cumsum(0, dtype=np.float64).cumsum(1)
         FRAC_CACHE[layer] = sat
@@ -328,7 +337,9 @@ def thermal(case, heat, joule, kscale, dx=0.25, src_hub=None):
             b.Kx[:, :, k] = kk; b.Kz[:, :, k] = kk
     zk = {n: k for k, (n, t, m) in enumerate(B["stack"])}
     cnt = np.zeros(b.shape[:2])
-    for x, y, size, drill, _ in B["vias"]:
+    # board vias plus the plated thermal holes inside the hub footprints (barrel only, unfilled)
+    epad = [(p["x"], p["y"], 0, p["drill"], "") for f in hubs for p in f["pads"] if p["type"] == "thru_hole" and 0 < p["drill"] <= 0.6]
+    for x, y, size, drill, _ in B["vias"] + epad:
         i, j = ix(x), iy(y)
         cnt[i, j] += math.pi * (drill - TP * 1e3) * TP * 1e3       # mm2 barrel copper
     b.Kz += np.minimum(cnt / (b.area * 1e6), 0.5)[:, :, None] * fv.K_CU * kscale
@@ -374,6 +385,7 @@ def thermal(case, heat, joule, kscale, dx=0.25, src_hub=None):
                 part_rise_K=parts)
 
 res = dict(board_sha256=B["sha256"], status="SIMULATION; nothing built or measured", vacuum="conduction only",
+           hub_footprint_thermal_holes={f["ref"]: sum(p["type"] == "thru_hole" and 0 < p["drill"] <= 0.6 for p in f["pads"]) for f in F if pr.is_hub(f)},
            electrical=[], thermal=[])
 HEAT = {}
 for case in CASES:

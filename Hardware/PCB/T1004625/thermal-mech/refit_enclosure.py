@@ -62,7 +62,8 @@ TAIL = 3.3   # ASSUMED THT tail below the board (Micro-Fit 43045 class)
 peds = [(c, P["hub_ped"]) for c in v["hubs"]] + [(c, P["reg_ped"]) for c in v["regs"]]
 in_ped = lambda x, y: any(abs(x - cx) <= s / 2 and abs(y - cy) <= s / 2 for (cx, cy), s in peds)
 def dist_box(p, b): return math.hypot(max(b[0] - p[0], 0, p[0] - b[2]), max(b[1] - p[1], 0, p[1] - b[3]))
-tht = [(*cad(p["x"], p["y"]), f["ref"]) for f in F if "MountingHole" not in f["lib"] for p in f["pads"] if p["type"] == "thru_hole"]
+tht = [(*cad(p["x"], p["y"]), f["ref"]) for f in F if "MountingHole" not in f["lib"] for p in f["pads"] if p["type"] == "thru_hole"
+       and not (pr.is_hub(f) and p["drill"] <= 0.6)]   # hub thermal holes have no leads
 bside = [f for f in F if f["side"] == "B.Cu"]
 under = {}
 for (cx, cy), s in peds:
