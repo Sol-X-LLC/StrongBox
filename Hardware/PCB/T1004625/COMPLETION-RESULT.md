@@ -1,4 +1,4 @@
-# T1004625 completion result (2026-12-26, board commit 7d549ee)
+# T1004625 completion result (2026-12-26, board commit d72f88a)
 
 **Bottom line:** the board is now fully routed (0 unconnected, DRC 0, ERC 0, schematic parity 0), up from 35 unconnected on d35c658. **It is not fab-ready and several requirements are not met.** The routed pairs are not signal-integrity clean: much of the pair copper is not at the 90 ohm geometry, and the unreported plug orientation of several USB 2.0 pairs is badly mismatched. Everything numeric is simulation or calculation; nothing was built or measured. Export classification (EAR 9A515 / ITAR) is undetermined and must be settled before any fabrication or vendor step.
 
@@ -8,13 +8,13 @@ PR: https://github.com/Sol-X-LLC/StrongBox/pull/4 (fork branch `Xmas-Token-Maxxi
 
 | Requirement | State | Evidence / what is left |
 |---|---|---|
-| Schematic and PCB pass ERC/DRC | **Met** | Independent re-run, KiCad 10.0.9, on 7d549ee: ERC 0, DRC 0, unconnected 0, parity 0, also with zones refilled (`sims/verify/results/`). Rules, severities, exclusions, net classes and `.kicad_dru` are unchanged from d35c658; no exclusion was added. KiCad's five default ignored checks remain ignored |
+| Schematic and PCB pass ERC/DRC | **Met** | Independent re-run, KiCad 10.0.9, on d72f88a: ERC 0, DRC 0, unconnected 0, parity 0, also with zones refilled (`sims/verify/results/`). Rules, severities, exclusions, net classes and `.kicad_dru` are unchanged from d35c658; no exclusion was added. KiCad's five default ignored checks remain ignored |
 | Netlist and pinout | **Met (paper)** | Design = schematic = PCB (339 nets, 0 mismatches). New hub QFN pin table checked against datasheet Rev *W (only two parser false positives, checked by hand); eFuse, buck and port-switch pins and set resistors checked against TI datasheets. Crystal pin numbering and three footprint lands remain unverified (`parts-decisions.md`) |
 | 90 ohm differential, cross-section | **Met on paper** | 3 solvers per cross-section, F.Cu/B.Cu and In2/In5: 89.3 to 91.8 ohm (`si/README.md`) |
 | 90 ohm differential, routed board | **Not met** | Only about 45 % of SuperSpeed and 21 % of USB 2.0 pair copper is at the solved width and gap (`sims/verify/results/pair-geometry.txt`). Uncoupled sections solve to about 103-130 ohm (one solver), outside 81-99. 18 of 48 SuperSpeed and 4 of 8 USB 2.0 channels are coupled under half their length. In5 runs next to the split In4 power layer |
 | S-parameter / impedance coupon | **Not done** | No channel insertion/return loss, mode conversion, crosstalk or eye for the routed board; no coupon or TDR/VNA |
 | SuperSpeed intra-pair skew <= 0.12 mm (AN91378) | **Met** | Measured independently: 48 of 48 channels connected, 0 over, worst 0.083 mm (end to end, via barrels not counted) |
-| USB 2.0 intra-pair skew <= 1.25 mm (AN91378), either plug orientation | **Partial** | 8 of 8 connected. One receptacle row of each pair matches; the **other row does not** on DS4 (7.8 mm), DS7 (7.8 mm), upstream A and B (8.4 mm) and DS8 (1.27 mm). `skew-report.md` reports only the better row. Owner: layout |
+| USB 2.0 intra-pair skew <= 1.25 mm (AN91378), either plug orientation | **Partial** | 8 of 8 connected. Every pair has one receptacle row that matches; the **other row does not** on DS4 (7.8 mm), DS7 (7.8 mm), upstream A and B (8.4 mm) and DS8 (1.27 mm) (own measurement; `skew-report.md` now shows both rows and names the same five, up to 8.19 mm with its pad-to-pad convention). Cause: unequal branch between the two receptacle pad rows. Owner: layout |
 | Ports stay >= 4.75 V, several loaded | **Partial** | See the next section. Met at the camera's own draw with a 5.15-5.25 V supply; not met at 900 mA per port |
 | 900 mA per port (USB 3 default) | **Not met** | TPS2553-Q1 limits at about 0.364 / 0.406 / 0.455 A (min / typ / max). That covers the camera (0.196 A maximum, datasheet-derived, unmeasured) with about 1.8x margin, but the muxes advertise Default current, so these are dedicated camera ports and not compliant USB sources (`parts-decisions.md` s6) |
 | Three ports at the current limit without an eFuse trip | **Marginal (paper)** | 3 x 0.455 A + 0.47 A hub load = 1.84 A against an eFuse minimum of 1.85 A |
@@ -25,23 +25,23 @@ PR: https://github.com/Sol-X-LLC/StrongBox/pull/4 (fork branch `Xmas-Token-Maxxi
 | "+-4 VDC" input | **Open, not met as written** | Design is 5 V; a nominal or bipolar 4 V reading needs another input stage (`parts-decisions.md` s5) |
 | 30 x 30 mm board | **Not met** | 150 x 140 mm |
 | ESD protection and test points | **Met (paper)** | ESD arrays at all 8 receptacles, 30 test points; netlist verified, no ESD test |
-| Mounting holes | **Partial** | 13 holes; the project's own 5 mm courtyard-to-hole rule **fails** (smallest gap 3.86 mm) |
-| Crystal placement | **Partial** | Moved to about 3-4 mm from the hub pins; no guard ring or rule area |
+| Mounting holes | **Partial** | 14 holes (one added at (60,136) in pass 3); the project's own 5 mm courtyard-to-hole rule still **fails** (smallest gap 3.86 mm). The rule was not lowered |
+| Crystal placement | **Partial** | About 3-4 mm from the hub pins, now with an F.Cu ground guard pour at each; not a stitched ring, no inner-layer keepout |
 | BOM | **Partial** | One generated `bom.csv` (`generate_bom.py`, commit 5528fd6; `bom-board.csv` removed): 489 board parts, **399 without a part number**, 3 part numbers without a verified rating; no stock quote |
 | Harness | **Partial** | `harness.json` passes schema v1, pin orders match the board; harness.design app import blocked (needs an account and an upload) |
-| Cold plate, heater, enclosure, STEP fitted to the final placement | **Met (CAD)** | Refit by the enclosure lane on 59a26d8 (5a9a21f, `thermal-mech/DESIGN.md` s9); footprint positions are identical on 7d549ee (only copper moved). 208 x 150 x 31.1 mm, no solid interference; heights assumed. Nothing made |
-| Thermal, powered in vacuum | **Partial (model on 59a26d8 copper)** | Needs a sink at or below about 25 C at the design case (20 C allowing for mesh), 39 C typical; 24 V heater is 2 K short of -40 C with hubs off (s9.2-9.3). Mesh not fully converged |
+| Cold plate, heater, enclosure, STEP fitted to the final placement | **Partial (CAD, one boss owed)** | Fitted on 59a26d8/7d549ee (`thermal-mech/DESIGN.md` s9): 208 x 150 x 31.1 mm, 13 bosses, no solid interference, heights assumed. **d72f88a adds a 14th hole at (60,136) that has no boss in this STEP**; all other footprint positions are identical. Nothing made |
+| Thermal, powered in vacuum | **Partial (model on 7d549ee copper)** | Needs a sink at or below about 25 C at the design case (20 C allowing for mesh), 39 C typical; 24 V heater is 2 K short of -40 C with hubs off (s9.2-9.3). Mesh not fully converged |
 | -40 to +125 C unpowered survival | **Not met** | With sink and surroundings at +125 C everything reaches 125 C (s9.4) |
-| 40 g static / random (electronics, simulation) | **Partial** | 13 mounts: 0.12-0.18 mm at 40 g; strain under the 500 ue screen. Steinberg screen passes with a 140 mm span and fails with the 26.6 mm median mount spacing (`impact-electronics/ANALYSIS.md` s11). Masses assumed; no test; connector locking not shown |
-| Power copper current density | **Open** | Enclosure lane found a 0.1 mm +5V_IN segment near U3 (about 35.6, 16.3) at 0.22-0.46 A, near an approximate 10 K rise limit (s9.2). Owner: layout |
+| 40 g static / random (electronics, simulation) | **Partial** | Modelled on 7d549ee with 13 mounts, not the 14th (`impact-electronics/ANALYSIS.md` s11): 0.12-0.18 mm at 40 g; strain under the 500 ue screen. Steinberg screen passes with a 140 mm span and fails with the 26.6 mm median mount spacing. Not rerun for d72f88a. Masses assumed; no test; connector locking not shown |
+| +5V_IN track width | **Met (geometry)** | The 0.1 mm segments by U3 and its copy that the enclosure lane flagged (`thermal-mech/DESIGN.md` s9.2) are gone: all 12 are now 0.25 mm, which is the +5V_IN minimum on the board file. Current density not re-simulated |
 | 100 mph survival | **Not met / not claimed** | `impact-electronics/ANALYSIS.md`, simulation |
 | 8-layer Rogers stackup, outline +-0.05 mm, trace +-0.005 mm | **Blocked** | Needs a fabricator's confirmation and quote; none contacted |
-| Notes.md under 4 paragraphs | **Met** | 3 paragraphs. Its skew sentences describe 59a26d8 and are stale after 7d549ee |
-| Own PRD | **Met (v0.1)** | `OWN-PRD.md`; D-10 text also still cites the 59a26d8 skew figures. Blaze's PRD is unreadable (repository returns 404) |
+| Notes.md under 4 paragraphs | **Met** | 3 paragraphs, updated to d72f88a (d43096f); its pair-geometry percentages were measured on 7d549ee and are the same on d72f88a |
+| Own PRD | **Met (v0.1)** | `OWN-PRD.md`, re-tagged to d72f88a. Blaze's PRD is unreadable (repository returns 404) |
 | PR #5 comparison refresh | **Not checked here** | Runs after this board head; see PR #5 |
 
 ## Port voltage (ngspice, simulation)
-`sims/power/ports.py grade1` with the fitted parts (TPS25940-Q1, TPS2553-Q1, T598) and copper resistance computed from this board's VBUS tracks (83 to 111 mohm per port, `sims/verify/results/vbus_r.json`). Stated assumptions: supply plus cable 50 mohm and 500 nH, J9 contacts 10 mohm, eFuse 42/64 mohm and switch 85/135 mohm (typ/max), 0.47 A hub load per eFuse, 1 us load step (`sims/power/results/assumptions_grade1.json`). Minimum supply voltage that keeps every loaded receptacle at 4.75 V or more, worst-case parts:
+`sims/power/ports.py grade1` with the fitted parts (TPS25940-Q1, TPS2553-Q1, T598) and copper resistance computed from this board's VBUS tracks (identical on d72f88a) (83 to 111 mohm per port, `sims/verify/results/vbus_r.json`). Stated assumptions: supply plus cable 50 mohm and 500 nH, J9 contacts 10 mohm, eFuse 42/64 mohm and switch 85/135 mohm (typ/max), 0.47 A hub load per eFuse, 1 us load step (`sims/power/results/assumptions_grade1.json`). Minimum supply voltage that keeps every loaded receptacle at 4.75 V or more, worst-case parts:
 
 | Load per port | 1 port | 3 ports on one hub | 6 ports |
 |---|---|---|---|
@@ -55,4 +55,4 @@ So the 5.15-5.25 V supply window (OWN-PRD P-6) is required at the limit; a 4.75-
 Needs Barklee / Blaze: PRD and repository access, the temperature, frame-rate, input-voltage, port-current and board-size decisions, review and merge. Needs money or hardware: fab quote and coupon, bench, thermal-vacuum and vibration tests, ordering (QFN hub stock is thin).
 
 ## Owed and doable without them
-Re-route the uncoupled pair sections and the mismatched USB 2.0 orientation branches; run a full-channel S-parameter solve; clear the 5 mm mount rule; fit the screw-lock receptacle if the larger board is accepted; assign passive part numbers; refresh the skew statements in `Notes.md` and `OWN-PRD.md`.
+Re-route the uncoupled pair sections and the mismatched USB 2.0 orientation branches; run a full-channel S-parameter solve; clear the 5 mm mount rule; model the 14th hole and add its boss; fit the screw-lock receptacle if the larger board is accepted; assign passive part numbers.

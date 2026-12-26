@@ -1,12 +1,12 @@
 
 SuperSpeed: 48 of 48 channels connected, 0 over 0.12 mm, worst 0.083 mm; 18 coupled over less than half their length
 
-USB2: 8 of 8 channels connected, 0 over 0.12 mm, worst 0.058 mm; 4 coupled over less than half their length
+USB2: 16 of 16 channels connected, 8 over 0.12 mm, worst 8.188 mm; 8 coupled over less than half their length
 NETCHECK schematic: design nets 339, schematic nets 339, mismatches 0 []
 NETCHECK pcb: design nets 339, pcb nets 339, mismatches 0 []
 PINCHECK U1: pads 89 symbol pins 89 table 89 name mismatches 0
 PINCHECK U2: pads 89 symbol pins 89 table 89 name mismatches 0
-MOUNTCHECK: holes 13, smallest courtyard-to-hole-edge gap 3.86 mm (FAIL)
+MOUNTCHECK: holes 14, smallest courtyard-to-hole-edge gap 3.86 mm (FAIL)
 PITCHCHECK J1..J2: min 56.00 mm (ok)
 PITCHCHECK J3..J8: min 20.60 mm (ok)
 PEDESTALCHECK U1: B-side parts in 18x18 44 (all 0201, 0.33 mm), taller than 0.5 mm 0; GND vias within 6x6 0, within 18x18 53
