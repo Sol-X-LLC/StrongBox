@@ -1,32 +1,84 @@
-ref,qty,part,manufacturer,function,temp_rating_c,grade,status,notes
-U1-U2,2,CYUSB3314-BVXI,Infineon,USB3 hub controller,-40..+85 ambient TJ<=125,Grade-3 span (no AEC claim found),FROZEN-GAP,"Fails +125C operating; conditioned hub zone required; BGA 1W active limit"
-CAM1-6,6,MU051CG-SY,Ximea,5MP USB3 camera,0..50 operating housing<=65 storage -25..+70,none,FROZEN-GAP,"Fails -40 and +125 operating and survival; camera zone +5..+40 target"
-W01-W02,2,U3HLA01C12-010,Newnex,1m A-to-C dual screw-lock cable,-30..+80,none,SELECTED,"5V/3A at 1m; P-clamp Type-A end; VBUS gauge verify >=22AWG spec"
-W03-W08,6,U4S5C02C02-010,Newnex,1m C-to-C dual screw-lock both ends,UNVERIFIED,none,SELECTED-PENDING-TEMP,"USB3.2 60W 20V/3A; vendor temp confirmation required before commit"
-W09-W14,6,CBL-S-M5-3P-PT-5M0-S,Ximea,5m shielded sync pigtail,-25..+80 (M5 connector class),none,SELECTED,"Keep untrimmed equal length; verify pinout/colours by continuity"
-W15,1,CUSTOM-PWR-14AWG-1M,Custom,4x14AWG power feed 2x+5V 2xGND,spec >=105 insulation,none,SPEC-TBD,"Exact wire/crimp P/Ns TBD; 1m max; P-clamp"
-W16,1,CUSTOM-SYNC-TRUNK-1M,Custom,10-conductor Orin GPIO trunk,spec -40..+125 insulation,none,SPEC-TBD,"Exact wire P/N TBD; shielded; Datamate both ends"
-J9,1,76829-0004,Molex,Mega-Fit 4-pos dual-row power header,-40..+105 tin,none,SELECTED,"Family up to 23A/circuit; imposed design limit 6A/circuit; gold +120C family exact P/N TBD; temp-rise + vibration test owed"
-J9-MATE,1,Mega-Fit receptacle housing + crimps 14AWG,Molex,Power mating housing,spec -40..+105,none,SPEC-TBD,"Exact housing/terminal P/Ns verify against 76829-0004"
-J10,1,Datamate J-Tek 20-pos (10+10) jackscrew,Harwin,Sync distribution 18 conductors + shield + spare,-55..+125,none,SPEC-TBD,"3A/contact family; exact board + mating P/Ns TBD verify"
-J17+ORIN-GPIO,2,Datamate J-Tek 10-pos (5+5) jackscrew,Harwin,Sync trunk connectors,-55..+125,none,SPEC-TBD,"Exact P/Ns TBD verify"
-J1-J8,8,USB-C screw-lock receptacle exact P/N TBD,TBD,Hub upstream/downstream USB-C,spec zone -20..+70 inside rating,none,SPEC-TBD,"Molex 205714 class -30..+85 in lane-c; thread sample-verify; no -40..+125 part found"
-U3-U4,2,TPS25940-Q1,Texas Instruments,Per-hub eFuse limit 1.5A nominal,-40..+125,AEC-Q100 Grade 1,SELECTED,"0.6-5.3A adjustable; reverse blocking; variant latch-off preferred verify suffix"
-U5-U10,6,TPS2553-Q1,Texas Instruments,Per-port VBUS switch limit 0.35A nominal,-40..+125,AEC-Q100 Grade 1,SELECTED,"EN from PWREN FAULT to OVRCURR polarity verify; RILM from datasheet"
-U11-U14,4,TPS62813-Q1,Texas Instruments,Buck 5V->3.3V x2 and 5V->1.2V x2,-40..+125,AEC-Q100 Grade 1,SELECTED,"2.75-6V in 3A; ripple <=20mVpp AVDD gate measure; exact orderable verify"
-U15-U18,4,SN74LVC244A-Q1,Texas Instruments,Sync trigger/strobe buffers x4,-40..+125,AEC-Q100,SELECTED,"tpd max 5.9ns at 3.3V; 3 of 8 channels used each; split by hub power domain"
-Y1-Y2,2,26MHz crystal +-150ppm exact P/N TBD,TBD,Hub crystal,spec -40..+125,AEC-Q200 class spec,SPEC-TBD,"Load caps per lane-b; startup at cold verify"
-C-BULK-DS,6,150uF effective per DS port exact P/N TBD,TBD,Downstream VBUS bulk,spec -40..+125,AEC-Q200 class spec,SPEC-TBD,"Effective at 5V bias/temp; tantalum >=50% voltage derating if tantalum"
-C-MLCC,lot,X7R/C0G MLCC exact P/Ns TBD,TBD,Decoupling/rail caps,-55..+125,AEC-Q200,SELECTED-CLASS,"KEMET AEC-Q200 X7R class; values/DC-bias derating at capture"
-L-BUCK,4,Buck inductor exact P/N TBD,TBD,TPS62813-Q1 inductor,spec -40..+125,AEC-Q200 class spec,SPEC-TBD,"Saturation/temp rise at capture"
-R-CC,16,56k Rp x8 + 5.1k Rd x8 exact P/N TBD,TBD,USB-C CC network,-55..+125,AEC-Q200 class spec,SPEC-TBD,"Host Rp downstream device Rd upstream; mux still owed"
-R-SYNC,lot,47R trigger series / 100R strobe / 1M pulldown exact P/N TBD,TBD,Sync conditioning,-55..+125,AEC-Q200 class spec,SPEC-TBD,"Values design targets verify by measurement"
-D-TVS,1,5V TVS exact P/N TBD,TBD,J9 input transient,spec -40..+125,none,SPEC-TBD,"Clamp above 5.5V below downstream abs max; energy from source spec TBD"
-D-ESD,lot,Low-capacitance USB ESD exact P/N TBD,TBD,SS/DP/DM protection,spec -40..+125,none,SPEC-TBD,"<=0.5pF class flow-through per lane-c; stub-free layout"
-SUPERVISOR,1,Reset/thermal supervisor exact P/N TBD,TBD,Rail sequencing + thermal interlocks,spec -40..+125,Grade 1 spec,SPEC-TBD,"Camera/hub power inhibit by zone temperature"
-HEATER-HUB,2,Polyimide film heater dual circuit exact P/N TBD,TBD,Hub zone heater,spec zone rating with margin,none,SPEC-TBD,"Separate thermal power feed not J9; independent cutout <=80C"
-HEATER-CAM,12,Polyimide film heater dual circuit exact P/N TBD,TBD,Camera zone heaters x6 zones,spec zone rating with margin,none,SPEC-TBD,"Independent cutout <=55C per zone; outgassing screen"
-SENSOR-TEMP,8,Temperature sensor exact P/N TBD,TBD,Zone sensing hub + cameras + plate,spec -40..+125,Grade 1 spec,SPEC-TBD,"Redundant sensor per critical zone preferred"
-COLDPLATE,1,Aluminium cold plate + gap pads + strap,TBD,Conduction path to sink,n/a,none,SPEC-TBD,"Sink temp/conductance undefined - programme input owed; TIM outgassing screen"
-MLI,1,MLI blanket + low-conductivity mounts,TBD,Enclosure insulation,n/a,none,SPEC-TBD,"G_par measured by thermal balance; materials outgassing screen"
-PCLAMP,lot,P-clamps / strain relief / labels,TBD,Cable retention,n/a,none,SPEC-TBD,"Mandatory at Type-A ends and J9; torque witness marks on screw-locks"
+section,qty,refs,value,manufacturer,mpn,footprint,dnp,status,temp_c,grade,notes
+board,2,C101 C201,1.5uF,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,C102 C202,1uF 10V,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,4,C103 C104 C203 C204,6pF C0G,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,20,C105 C107 C109 C111 C113 C115 C117 C119 C121 C123 C205 C207 C209 C211 C213 C215 C217 C219 C221 C223,1nF,,,Capacitor_SMD:C_0201_0603Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,44,C106 C108 C110 C112 C114 C116 C118 C120 C122 C124 C125 C127 C129 C131 C133 C135 C137 C139 C141 C143 C145 C147 C206 C208 C210 C212 C214 C216 C218 C220 C222 C224 C225 C227 C229 C231 C233 C235 C237 C239 C241 C243 C245 C247,10nF,,,Capacitor_SMD:C_0201_0603Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,56,C126 C128 C130 C132 C134 C136 C138 C140 C142 C144 C146 C148 C226 C228 C230 C232 C234 C236 C238 C240 C242 C244 C246 C248 C1003 C1004 C1005 C1006 C2003 C2004 C2005 C2006 C3003 C3004 C3005 C3006 C4003 C4004 C4005 C4006 C5003 C5004 C5005 C5006 C6003 C6004 C6005 C6006 C7003 C7004 C7005 C7006 C8003 C8004 C8005 C8006,100nF,,,Capacitor_SMD:C_0201_0603Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,42,C149 C152 C163 C249 C252 C263 C901 C902 C1007 C1008 C2007 C2008 C3007 C3008 C3010 C3012 C3013 C4007 C4008 C4010 C4012 C4013 C5007 C5008 C5010 C5012 C5013 C6007 C6008 C6010 C6012 C6013 C7007 C7008 C7010 C7012 C7013 C8007 C8008 C8010 C8012 C8013,100nF,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,12,C150 C153 C155 C156 C158 C160 C250 C253 C255 C256 C258 C260,1uF,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,4,C151 C154 C251 C254,22uF,,,Capacitor_SMD:C_0805_2012Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,8,C157 C159 C161 C162 C257 C259 C261 C262,10uF,,,Capacitor_SMD:C_0805_2012Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,6,C164 C170 C176 C264 C270 C276,10nF,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,C165 C265,22nF,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,C166 C266,100nF 25V,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,C167 C267,10uF 25V,,,Capacitor_SMD:C_0805_2012Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,22,C168 C169 C171 C172 C175 C177 C178 C179 C268 C269 C271 C272 C275 C277 C278 C279 C3009 C4009 C5009 C6009 C7009 C8009,22uF 10V,,,Capacitor_SMD:C_0805_2012Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,C173 C273,10uF 10V,,,Capacitor_SMD:C_0805_2012Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,4,C174 C180 C274 C280,10pF C0G,,,Capacitor_SMD:C_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,8,C1001 C2001 C3001 C4001 C5001 C6001 C7001 C8001,100nF 50V,,,Capacitor_SMD:C_0603_1608Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,8,C1002 C2002 C3002 C4002 C5002 C6002 C7002 C8002,10nF 50V,,,Capacitor_SMD:C_0603_1608Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,6,C3011 C4011 C5011 C6011 C7011 C8011,150uF 10V polymer,KEMET,KEMET T598D157M010ATE045,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,,MPN,-55..+125,AEC-Q200,
+board,1,D9,SMBJ6.0A,,SMBJ6.0A,Diode_SMD:D_SMB,,"MPN, rating UNVERIFIED",UNVERIFIED,UNVERIFIED,
+board,16,D101 D102 D201 D202 D301 D302 D401 D402 D501 D502 D601 D602 D701 D702 D801 D802,TPD4E02B04QDQARQ1,Texas Instruments,TPD4E02B04QDQARQ1,T1004625:TI_DQA0010A_USON-10_1x2.5mm,,MPN,-40..+125,AEC-Q101,
+board,8,D103 D203 D303 D403 D503 D603 D703 D803,TPD4E05U06QDQARQ1,Texas Instruments,TPD4E05U06QDQARQ1,T1004625:TI_DQA0010A_USON-10_1x2.5mm,,MPN,-40..+125,AEC-Q101,
+board,8,D104 D204 D304 D404 D504 D604 D704 D804,TPD1E10B06QDPYRQ1,Texas Instruments,TPD1E10B06QDPYRQ1,T1004625:TI_DPY0002A_X1SON-2,,MPN,-40..+125,AEC-Q101,
+board,4,FB101 FB102 FB201 FB202,220R@100MHz,Murata,Murata BLM21PG221SN1D,Inductor_SMD:L_0805_2012Metric,,"MPN, rating UNVERIFIED",UNVERIFIED,UNVERIFIED,
+board,8,J1 J2 J3 J4 J5 J6 J7 J8,USB-C Upstream A (Orin) / USB-C Upstream B (Orin) / USB-C Cam01 / USB-C Cam02 / USB-C Cam03 / USB-C Cam04 / USB-C Cam05 / USB-C Cam06,Molex,Molex 105450-0101,Connector_USB:USB_C_Receptacle_Molex_105450-0101,,MPN,-30..+85,none,No screw lock
+board,1,J9,PWR 5.2V IN,Molex,Molex 43045-0412,Connector_Molex:Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical,,MPN,-40..+105,none,Fails +125C
+board,1,J10,SYNC 6x camera,Molex,Molex 43045-2012,Connector_Molex:Molex_Micro-Fit_3.0_43045-2012_2x10_P3.00mm_Vertical,,MPN,-40..+105,none,Fails +125C
+board,1,J11,SYNC to Orin J30,Molex,Molex 43045-1412,Connector_Molex:Molex_Micro-Fit_3.0_43045-1412_2x07_P3.00mm_Vertical,,MPN,-40..+105,none,Fails +125C
+board,4,L101 L102 L201 L202,0.47uH,Coilcraft,Coilcraft XEL4030-471MEB,Inductor_SMD:L_Coilcraft_XAL4030-XXX,,"MPN, rating UNVERIFIED",UNVERIFIED,UNVERIFIED,
+board,48,R101 R102 R103 R104 R105 R106 R107 R108 R109 R110 R111 R112 R113 R114 R115 R116 R117 R120 R201 R202 R203 R204 R205 R206 R207 R208 R209 R210 R211 R212 R213 R214 R215 R216 R217 R220 R3008 R3010 R4008 R4010 R5008 R5010 R6008 R6010 R7008 R7010 R8008 R8010,10k,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R118 R218,6.04k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R119 R219,200 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,4,R121 R122 R221 R222,10k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R123 R223,0R,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R124 R224,0R DNP,,,Resistor_SMD:R_0402_1005Metric,DNP,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R125 R225,90.9k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R126 R226,6.98k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R127 R227,20.0k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R128 R228,44.2k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,4,R129 R130 R229 R230,68k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R131 R231,88.7k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,2,R132 R232,19.6k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,6,R901 R902 R903 R904 R905 R906,68 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,13,R907 R909 R911 R913 R915 R917 R919 R3009 R4009 R5009 R6009 R7009 R8009,100k,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,6,R908 R910 R912 R914 R916 R918,1k,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,8,R1001 R2001 R3001 R4001 R5001 R6001 R7001 R8001,1M,,,Resistor_SMD:R_0603_1608Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,8,R1002 R2002 R3002 R4002 R5002 R6002 R7002 R8002,887k 0.5%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,14,R1003 R2003 R3003 R3005 R4003 R4005 R5003 R5005 R6003 R6005 R7003 R7005 R8003 R8005,200k,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,6,R3004 R4004 R5004 R6004 R7004 R8004,4.7k,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,6,R3006 R4006 R5006 R6006 R7006 R8006,64.9k 1%,,,Resistor_SMD:R_0402_1005Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,6,R3007 R4007 R5007 R6007 R7007 R8007,1.5k 1%,,,Resistor_SMD:R_0805_2012Metric,,value only: MPN not selected,UNVERIFIED,UNVERIFIED,
+board,1,U1,CYUSB3314-88LTXI Hub A,Infineon,CYUSB3314-88LTXI,T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm,,MPN,-40..+85,none,Fails +125C operating
+board,1,U2,CYUSB3314-88LTXI Hub B,Infineon,CYUSB3314-88LTXI,T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm,,MPN,-40..+85,none,Fails +125C operating
+board,2,U3 U4,TPS25940AQRVCRQ1,Texas Instruments,TPS25940AQRVCRQ1,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm_ThermalVias,,MPN,-40..+125,AEC-Q100 grade 1,
+board,4,U5 U6 U7 U8,TPS62813QWRWYRQ1,Texas Instruments,TPS62813QWRWYRQ1,T1004625:Texas_RWY0009A_VQFN-HR-9_2x3mm_P0.5mm,,MPN,-40..+125,AEC-Q100 grade 1,
+board,6,UG3 UG4 UG5 UG6 UG7 UG8,SN74LVC1G02BDBVRQ1,Texas Instruments,SN74LVC1G02BDBVRQ1,Package_TO_SOT_SMD:SOT-23-5,,MPN,-40..+125,AEC-Q100 grade 1,
+board,8,UM1 UM2 UM3 UM4 UM5 UM6 UM7 UM8,HD3SS3220IRNHR,Texas Instruments,HD3SS3220IRNHR,Package_DFN_QFN:Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm,,MPN,-40..+85,none,Fails +125C operating; no -Q1 version found
+board,6,UP3 UP4 UP5 UP6 UP7 UP8,TPS2553QDBVRQ1,Texas Instruments,TPS2553QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6,,MPN,-40..+125,AEC-Q100 grade 1,
+board,2,US1 US2,SN74LVC244AQPWRQ1,Texas Instruments,SN74LVC244AQPWRQ1,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,MPN,-40..+125,"AEC-Q100, grade not stated",
+board,2,Y1 Y2,26MHz CL8pF,Murata,Murata XRCGE26M000FXA2AR0,Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm,,MPN,-40..+125,AEC-Q200,
+cable,2,W01 W02,"1.0m USB-A to USB-C dual screw-lock (C end), OD 6.3mm, min bend 12xOD (drawing rev A), Rp 56k in C plug, 10Gbps@1m, 5V/3A, -30..+80C (reseller figure, not on drawing); P-clamp A end; VBUS/GND gauge verify with vendor, spec >=22AWG",Newnex,U3HLA01C12-010,,,harness.json,-30..+80 (reseller figure),none,
+cable,6,W03 W04 W05 W06 W07 W08,"1.0m USB-C to USB-C BOTH ends dual screw-lock, USB 3.2, 60W 20V/3A, OD 4.6mm TPE (drawing rev A); second SS lane pair, SBU not modelled; VCONN NC; operating temperature UNVERIFIED - vendor confirmation required, do not assume -30..+80C",Newnex,U4S5C02C02-010,,,harness.json,UNVERIFIED,none,Vendor confirmation required
+cable,6,W09 W10 W11 W12 W13 W14,"5.0m shielded M5 3-pole sync pigtail, keep untrimmed equal length (~25ns); free end crimped into J10 mating plug (26 AWG); core colours are PLACEHOLDERS, verify pinout/colours by continuity",Ximea,CBL-S-M5-3P-PT-5M0-S,,,harness.json,-25..+80 (connector class),none,
+cable,1,W15,"1.0m max, unshielded, 4x 18AWG (2x +5V parallel, 2x GND parallel), Micro-Fit terminals, P-clamp/strain relief; wire insulation spec >=105C, exact wire P/N TBD",Custom assembly,"CUSTOM-PWR-18AWG-1M (spec, not a vendor P/N)",,,harness.json,UNVERIFIED,UNVERIFIED,
+cable,1,W16,"1.0m max J11 to Orin J30, 14 conductors 26AWG spec, shielded; exact wire P/N TBD, spec -40..+125C insulation",Custom assembly,"CUSTOM-SYNC-TRUNK-1M (spec, not a vendor P/N)",,,harness.json,UNVERIFIED,UNVERIFIED,
+connector (off-board end),2,ORIN_A1 ORIN_A2,"Jetson AGX Orin USB 3.2 Type-A receptacle; no lock, P-clamp required; carrier temp rating UNVERIFIED",NVIDIA / carrier,ORIN-USB-A (carrier TBD),,,harness.json,UNVERIFIED,UNVERIFIED,"Some are on equipment already bought (camera, Orin); check before ordering"
+connector (off-board end),6,CAM1_USB CAM2_USB CAM3_USB CAM4_USB CAM5_USB CAM6_USB,"Camera USB-C port via adapter; camera operating 0..50C, housing <=65C, storage -25..+70C",Ximea,MU051CG-SY USB-C adapter (verify),,,harness.json,UNVERIFIED,UNVERIFIED,"Some are on equipment already bought (camera, Orin); check before ordering"
+connector (off-board end),6,CAM1_M5 CAM2_M5 CAM3_M5 CAM4_M5 CAM5_M5 CAM6_M5,"Camera sync M5 male panel, IP67 screw lock, -25..+80C (lane-c S29); pin numbering verify by continuity",Binder,Binder M5 3-pole panel (09 3105 81 03 class),,,harness.json,UNVERIFIED,UNVERIFIED,"Some are on equipment already bought (camera, Orin); check before ordering"
+connector (off-board end),1,ORIN_GPIO,"Orin 40-pin J30 end; no latch, strain-relieve; only the 14 used pins are modelled",Harwin,"2x20 2.54mm housing (Harwin M20-1072000, UNVERIFIED P/N)",,,harness.json,UNVERIFIED,UNVERIFIED,"Some are on equipment already bought (camera, Orin); check before ordering"
+connector (off-board end),1,PWR_SRC,Power source mating housing,Molex,43025-0400 receptacle + 43030 terminals (18 AWG),,,harness.json,UNVERIFIED,UNVERIFIED,"Some are on equipment already bought (camera, Orin); check before ordering"
+off-board,1,J9-MATE,Micro-Fit receptacle 2x2 for J9 (W15 board end),Molex,43025-0400,,,verify mate,UNVERIFIED,none,Plus 43030 terminals
+off-board,1,J10-MATE,Micro-Fit receptacle 2x10 for J10 (sync pigtails),Molex,43025-2000,,,verify mate,UNVERIFIED,none,"Plus 43030 terminals, 26 AWG"
+off-board,1,J11-MATE,Micro-Fit receptacle 2x7 for J11 (W16 board end),Molex,43025-1400,,,verify mate,UNVERIFIED,none,"Plus 43030 terminals, 26 AWG"
+off-board,6,CAM1-CAM6,5 MP USB3 camera,Ximea,MU051CG-SY,,,SELECTED (task prompt),0..50 operating; -25..+70 storage,none,Fails -40 and +125
+off-board,2,HEATER-HUB,"Polyimide film heater, dual circuit",,,,,SPEC-TBD,zone rating with margin,none,"Separate heater feed, not J9; independent cutout"
+off-board,12,HEATER-CAM,"Polyimide film heater, dual circuit, 6 camera zones",,,,,SPEC-TBD,zone rating with margin,none,Outgassing screen
+off-board,8,SENSOR-TEMP,Zone temperature sensor,,,,,SPEC-TBD,-40..+125 required,UNVERIFIED,Not on the board schematic
+off-board,1,SUPERVISOR,Thermal interlock / power inhibit,,,,,SPEC-TBD,-40..+125 required,UNVERIFIED,Not on the board schematic
+off-board,1,COLDPLATE,"Aluminium cold plate / enclosure, gap pads, thermal strap",,,,,SPEC-TBD,n/a,none,See thermal-mech/; sink temperature is a programme input
+off-board,1,MLI,MLI blanket and low-conductivity mounts,,,,,SPEC-TBD,n/a,none,Outgassing screen
+off-board,1,HARDWARE,"Mounting screws, P-clamps, strain relief, labels (lot)",,,,,SPEC-TBD,n/a,none,Clamp every cable near its plug
+not-applied,8,J1 J2 J3 J4 J5 J6 J7 J8,asked: MUSBRM1CBQ0,,,,,NOT APPLIED,,,board has: Molex 105450-0101

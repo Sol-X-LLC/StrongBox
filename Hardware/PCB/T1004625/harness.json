@@ -3345,7 +3345,7 @@
     },
     {
       "id": "note_2",
-      "text": "J9 Micro-Fit 43045-0412 (pins 1,2 +5V; 3,4 GND). Load 2.11A max, 2.95A at 1.4x. The 7A figure is unsubstantiated.",
+      "text": "J9 Micro-Fit 43045-0412 (pins 1,2 +5V; 3,4 GND). Load 2.11A max, 2.95A at 1.4x (calculated before the 88-QFN and regulator swaps). The 7A figure is unsubstantiated.",
       "schematicPosition": {
         "x": 90,
         "y": 120
@@ -3365,7 +3365,7 @@
     },
     {
       "id": "note_4",
-      "text": "Downstream W03-W08 locking C-to-C both ends. Upstream Type-A ends have no lock: P-clamp mandatory.",
+      "text": "W01-W08 have screw-lock C plugs, but J1-J8 as fitted have no threads, so no USB link is locked at the board. Type-A ends have no lock. P-clamp every end.",
       "schematicPosition": {
         "x": 90,
         "y": 300
@@ -3418,9 +3418,9 @@
     },
     {
       "id": "part_usbc_rec",
-      "partNumber": "USB-C screw-lock receptacle (exact P/N TBD)",
-      "manufacturer": "TBD (Molex 205714 class -30..+85C in lane-c)",
-      "description": "Board J1-J8 USB-C screw-lock receptacle; thread compatibility with cable screws MUST be sample-verified; -40..+125C NOT met",
+      "partNumber": "105450-0101",
+      "manufacturer": "Molex",
+      "description": "Board J1-J8 USB-C receptacle as fitted: NO screw lock, -30..+85C. Selected screw-lock part MUSBRM1CBQ0 is not on this board; cable screws have nothing to engage",
       "numberOfCavities": 9,
       "hasShell": true,
       "designationStrategy": {

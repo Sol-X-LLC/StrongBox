@@ -104,9 +104,8 @@ def cable(cid, label, part_id, core_defs, length_m, shield="both"):
 # ---- connector parts (temperature in description; format has no temp field)
 conn_part("part_orin_a", "ORIN-USB-A (carrier TBD)", "NVIDIA / carrier",
           "Jetson AGX Orin USB 3.2 Type-A receptacle; no lock, P-clamp required; carrier temp rating UNVERIFIED", 9)
-conn_part("part_usbc_rec", "USB-C screw-lock receptacle (exact P/N TBD)",
-          "TBD (Molex 205714 class -30..+85C in lane-c)",
-          "Board J1-J8 USB-C screw-lock receptacle; thread compatibility with cable screws MUST be sample-verified; -40..+125C NOT met", 9)
+conn_part("part_usbc_rec", "105450-0101", "Molex",
+          "Board J1-J8 USB-C receptacle as fitted: NO screw lock, -30..+85C. Selected screw-lock part MUSBRM1CBQ0 is not on this board; cable screws have nothing to engage", 9)
 conn_part("part_cam_usbc", "MU051CG-SY USB-C adapter (verify)",
           "Ximea", "Camera USB-C port via adapter; camera operating 0..50C, housing <=65C, storage -25..+70C", 9)
 conn_part("part_cam_m5", "Binder M5 3-pole panel (09 3105 81 03 class)",
@@ -230,9 +229,9 @@ cable("W16", "W16 ORIN J30>J11", "part_cable_trunk", [
 
 for i, text in enumerate([
     "T1004625 harness v1.3 per-cable model. NOT fab/flight release. Verify import in harness.design.",
-    "J9 Micro-Fit 43045-0412 (pins 1,2 +5V; 3,4 GND). Load 2.11A max, 2.95A at 1.4x. The 7A figure is unsubstantiated.",
+    "J9 Micro-Fit 43045-0412 (pins 1,2 +5V; 3,4 GND). Load 2.11A max, 2.95A at 1.4x (calculated before the 88-QFN and regulator swaps). The 7A figure is unsubstantiated.",
     "J10 Micro-Fit 2x10 carries 18 sync conductors (6x GND/TRIG/STROBE) + 2 GND; J11 Micro-Fit 2x7 goes to Orin J30.",
-    "Downstream W03-W08 locking C-to-C both ends. Upstream Type-A ends have no lock: P-clamp mandatory.",
+    "W01-W08 have screw-lock C plugs, but J1-J8 as fitted have no threads, so no USB link is locked at the board. Type-A ends have no lock. P-clamp every end.",
     "CC Rp/Rd and orientation are inside the eight HD3SS3220 muxes on the board; no discrete resistors.",
     "Temperature: external -40..+125C is NOT met by frozen camera/hub/cables. See power-thermal-environment.md engineered zones.",
     "Sync pigtails keep 5.0m untrimmed equal length. Verify M5 pinout by continuity before power.",
@@ -281,6 +280,31 @@ for c in connectors + cables:
     for k in ("schematicPosition", "layoutPosition"):
         if k in c:
             assert c[k]["x"] % 30 == 0 and c[k]["y"] % 30 == 0, c["id"]
+
+# ---- J9/J10/J11 cavity order must match the pad nets on the board
+import generate_bom as kicad
+_board = kicad.parse(Path(__file__).with_name(kicad.NAME + ".kicad_pcb").read_text())
+_nets = {}
+for fp in kicad.kids(_board, "footprint"):
+    ref = kicad.props(fp).get("Reference")
+    if ref in ("J9", "J10", "J11"):
+        _nets[ref] = {p[1]: kicad.kids(p, "net")[0][-1] for p in kicad.kids(fp, "pad") if p[1]}
+
+def net_of(ref, signal):
+    if signal.startswith("GND"):
+        return "GND"
+    if signal.startswith("P5V"):
+        return "+5V_IN"
+    for prefix, fmt in (("TRIG_IN", "TRIG_IN"), ("TRIG", "CAM{}_TRIG"), ("STROBE", "CAM{}_STROBE" if ref == "J10" else "RET{}")):
+        if signal.startswith(prefix):
+            return fmt.format(signal[len(prefix):])
+    raise ValueError(signal)
+
+for c in connectors:
+    if c["id"] in _nets:
+        for pin, cav in enumerate(c["cavities"], 1):
+            want = net_of(c["id"], cav["signal"])
+            assert _nets[c["id"]][str(pin)] == want, (c["id"], pin, want, _nets[c["id"]][str(pin)])
 
 out = Path(__file__).with_name("harness.json")
 out.write_text(json.dumps(doc, indent=2) + "\n")
