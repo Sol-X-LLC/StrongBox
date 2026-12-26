@@ -29,16 +29,16 @@ PR: https://github.com/Sol-X-LLC/StrongBox/pull/4 (fork branch `Xmas-Token-Maxxi
 | Crystal placement | **Partial** | About 3-4 mm from the hub pins, now with an F.Cu ground guard pour at each; not a stitched ring, no inner-layer keepout |
 | BOM | **Partial** | One generated `bom.csv` (`generate_bom.py`, commit 5528fd6; `bom-board.csv` removed): 489 board parts, **399 without a part number**, 3 part numbers without a verified rating; no stock quote |
 | Harness | **Partial** | `harness.json` passes schema v1, pin orders match the board; harness.design app import blocked (needs an account and an upload) |
-| Cold plate, heater, enclosure, STEP fitted to the final placement | **Partial (CAD, one boss owed)** | Fitted on 59a26d8/7d549ee (`thermal-mech/DESIGN.md` s9): 208 x 150 x 31.1 mm, 13 bosses, no solid interference, heights assumed. **d72f88a adds a 14th hole at (60,136) that has no boss in this STEP**; all other footprint positions are identical. Nothing made |
+| Cold plate, heater, enclosure, STEP fitted to the final placement | **Met (CAD only)** | Rerun on d72f88a (9ea6aa6): boss added for the 14th hole at (60,136), no solid interference, heights assumed (`thermal-mech/DESIGN.md` s9). Nothing made |
 | Thermal, powered in vacuum | **Partial (model on 7d549ee copper)** | Needs a sink at or below about 25 C at the design case (20 C allowing for mesh), 39 C typical; 24 V heater is 2 K short of -40 C with hubs off (s9.2-9.3). Mesh not fully converged |
 | -40 to +125 C unpowered survival | **Not met** | With sink and surroundings at +125 C everything reaches 125 C (s9.4) |
-| 40 g static / random (electronics, simulation) | **Partial** | Modelled on 7d549ee with 13 mounts, not the 14th (`impact-electronics/ANALYSIS.md` s11): 0.12-0.18 mm at 40 g; strain under the 500 ue screen. Steinberg screen passes with a 140 mm span and fails with the 26.6 mm median mount spacing. Not rerun for d72f88a. Masses assumed; no test; connector locking not shown |
+| 40 g static / random (electronics, simulation) | **Partial** | Rerun on d72f88a with 14 mounts (`impact-electronics/ANALYSIS.md` s11): 0.057 / 0.101 mm at 40 g (clamped / point). Steinberg screen passes with a 140 mm span; with the 23.0 mm median mount spacing, 40 g passes clamped and fails point support by 7 %, random fails both. Masses assumed; no test; no screw lock |
 | +5V_IN track width | **Met (geometry)** | The 0.1 mm segments by U3 and its copy that the enclosure lane flagged (`thermal-mech/DESIGN.md` s9.2) are gone: all 12 are now 0.25 mm, which is the +5V_IN minimum on the board file. Current density not re-simulated |
 | 100 mph survival | **Not met / not claimed** | `impact-electronics/ANALYSIS.md`, simulation |
 | 8-layer Rogers stackup, outline +-0.05 mm, trace +-0.005 mm | **Blocked** | Needs a fabricator's confirmation and quote; none contacted |
 | Notes.md under 4 paragraphs | **Met** | 3 paragraphs, updated to d72f88a (d43096f); its pair-geometry percentages were measured on 7d549ee and are the same on d72f88a |
 | Own PRD | **Met (v0.1)** | `OWN-PRD.md`, re-tagged to d72f88a. Blaze's PRD is unreadable (repository returns 404) |
-| PR #5 comparison refresh | **Not checked here** | Runs after this board head; see PR #5 |
+| PR #5 comparison refresh | **Met** | `COMPARISON.md` refreshed against 7d549ee (PR #5 commit a3321e2): do not replace T1004625 yet. Its thermal/vibration figures predate the 14th mount |
 
 ## Port voltage (ngspice, simulation)
 `sims/power/ports.py grade1` with the fitted parts (TPS25940-Q1, TPS2553-Q1, T598) and copper resistance computed from this board's VBUS tracks (identical on d72f88a) (83 to 111 mohm per port, `sims/verify/results/vbus_r.json`). Stated assumptions: supply plus cable 50 mohm and 500 nH, J9 contacts 10 mohm, eFuse 42/64 mohm and switch 85/135 mohm (typ/max), 0.47 A hub load per eFuse, 1 us load step (`sims/power/results/assumptions_grade1.json`). Minimum supply voltage that keeps every loaded receptacle at 4.75 V or more, worst-case parts:
@@ -55,4 +55,4 @@ So the 5.15-5.25 V supply window (OWN-PRD P-6) is required at the limit; a 4.75-
 Needs Barklee / Blaze: PRD and repository access, the temperature, frame-rate, input-voltage, port-current and board-size decisions, review and merge. Needs money or hardware: fab quote and coupon, bench, thermal-vacuum and vibration tests, ordering (QFN hub stock is thin).
 
 ## Owed and doable without them
-Re-route the uncoupled pair sections and the mismatched USB 2.0 orientation branches; run a full-channel S-parameter solve; clear the 5 mm mount rule; model the 14th hole and add its boss; fit the screw-lock receptacle if the larger board is accepted; assign passive part numbers.
+Re-route the uncoupled pair sections and the mismatched USB 2.0 orientation branches; run a full-channel S-parameter solve; clear the 5 mm mount rule; fit the screw-lock receptacle if the larger board is accepted; assign passive part numbers.
