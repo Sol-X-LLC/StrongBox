@@ -41,9 +41,23 @@ def length(net, a, b):
     def edge(u, v, d):
         g.setdefault(u, []).append((v, d))
         g.setdefault(v, []).append((u, d))
-    for layer, p, q in segs.get(net, ()):
-        p, q = join(p), join(q)
-        edge((layer,) + p, (layer,) + q, T(math.dist(p, q)))
+    mine = segs.get(net, ())
+    taps = [(None, v) for v in vias.get(net, ())] + [(l, e) for l, p, q in mine for e in (p, q)]
+    for key in NETS[net]:
+        c = pads[key].GetPosition()
+        taps.append(("pad" + str(key), (c.x, c.y)))
+    for layer, p, q in mine:           # split each segment where a via, another end or a pad centre taps it mid-way
+        dx, dy = q[0] - p[0], q[1] - p[1]
+        L2 = dx * dx + dy * dy
+        cuts = {0.0: p, 1.0: q}
+        for l, e in taps:
+            if L2 and (l is None or l == layer or str(l).startswith("pad")):
+                t = ((e[0] - p[0]) * dx + (e[1] - p[1]) * dy) / L2
+                if 0 < t < 1 and math.dist(e, (p[0] + t * dx, p[1] + t * dy)) < (60000 if str(l).startswith("pad") else 2000):
+                    cuts[t] = (round(p[0] + t * dx), round(p[1] + t * dy)) if str(l).startswith("pad") else e
+        chain = [join(cuts[t]) for t in sorted(cuts)]
+        for u, v in zip(chain, chain[1:]):
+            edge((layer,) + u, (layer,) + v, T(math.dist(u, v)))
     at = {}
     for node in list(g):
         at.setdefault(node[1:], []).append(node)

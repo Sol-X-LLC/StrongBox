@@ -23,7 +23,8 @@ def main():
             uu[p.m_Uuid.AsString()] = (p.GetNetname(), (T(p.GetPosition().x), T(p.GetPosition().y)))
     for t in board.GetTracks():
         uu[t.m_Uuid.AsString()] = (t.GetNetname(), (T(t.GetStart().x), T(t.GetStart().y)))
-    for item in rep["unconnected_items"]:
+    first = os.environ.get("FIRST", "")              # net to route before the others
+    for item in sorted(rep["unconnected_items"], key=lambda i: first not in i["items"][0]["description"].split("[")[-1].split("]")[0] if first else 0):
         hit = [uu[i["uuid"]] for i in item["items"] if i["uuid"] in uu]
         if len(hit) != 2:
             continue
