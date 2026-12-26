@@ -1,0 +1,37 @@
+{
+ "supply_R_ohm": 0.05,
+ "supply_L_H": 5e-07,
+ "j9_R_ohm": 0.01,
+ "plane_in_R_ohm": 0.0027,
+ "plane_5v_R_ohm": 0.0027,
+ "cin_F": 2e-05,
+ "cin_ESR": 0.005,
+ "c5v_F": 6e-05,
+ "c5v_ESR": 0.005,
+ "hub_A": 0.47,
+ "cbulk_F": 0.00015,
+ "cbulk_ESR": 0.045,
+ "cable_R": 0.25,
+ "cdev_F": 1e-05,
+ "step_s": 1e-06,
+ "vbus_R_default": 0.04,
+ "corners": {
+  "typ": [
+   0.042,
+   0.085
+  ],
+  "max": [
+   0.064,
+   0.135
+  ]
+ },
+ "vbus_R_per_port": {
+  "J3": 0.09031,
+  "J4": 0.10083,
+  "J5": 0.08266,
+  "J6": 0.11057,
+  "J7": 0.09618,
+  "J8": 0.09507
+ },
+ "ngspice": "ngspice-44.2 : Circuit level simulation program"
+}

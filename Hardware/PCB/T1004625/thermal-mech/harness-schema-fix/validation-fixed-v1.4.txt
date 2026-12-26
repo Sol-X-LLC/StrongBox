@@ -1,0 +1,14 @@
+wrote /work/out/harness.json: 27 connectors, 16 cables, 16 bundles, 18 sync conductors, 465 unique ids
+schema errors: 1
+  1 x version: 1 was expected
+rule errors: 0
+connectors=27 cables=16 conductors(wires+cores+shields)=119 splices=1 unique_ids=465
+unwired cavities not marked N/C: ['J1_CC', 'J2_CC']
+free-plan limit 100 connections (ToS): EXCEEDED (counting every conductor; the app's exact counting rule is not verified)
+--- same file with version set to 1 (the schema const), check only ---
+schema errors: 0
+rule errors: 0
+connectors=27 cables=16 conductors(wires+cores+shields)=119 splices=1 unique_ids=465
+unwired cavities not marked N/C: ['J1_CC', 'J2_CC']
+free-plan limit 100 connections (ToS): EXCEEDED (counting every conductor; the app's exact counting rule is not verified)
+[dt exit=0 0.8s]

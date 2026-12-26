@@ -1,0 +1,1 @@
+HTTP response body: {"path":"/api/sandbox","timestamp":"2026-12-26T00:38:57.586Z","statusCode":400,"error":"Bad Request","message":"Total disk limit exceeded. Maximum allowed: 300GiB.\nConsider archiving your unused Sandboxes to free up available storage.\nTo increase concurrency limits, upgrade your organization's Tier by visiting https://app.daytona.io/dashboard/limits."}

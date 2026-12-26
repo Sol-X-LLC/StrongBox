@@ -1,0 +1,607 @@
+{
+ "refs": {
+  "refs/heads/Xmas-Token-Maxxing": {
+   "commit": "e05689801ccf00ceaea43a3d80f4c2566d0974e6",
+   "step_stl_iges": [],
+   "sc": [
+    "Hardware/StrongBoxDesign.sc",
+    "Hardware/ThrusterBlock.sc",
+    "Hardware/ThrusterBlock_Session2.sc"
+   ]
+  },
+  "refs/remotes/all/origin/HEAD": {
+   "commit": "c481043ed472d350ba9767234461ac60ed5716e4",
+   "step_stl_iges": [],
+   "sc": []
+  },
+  "refs/remotes/all/origin/Xmas-Token-Maxxing": {
+   "commit": "e05689801ccf00ceaea43a3d80f4c2566d0974e6",
+   "step_stl_iges": [],
+   "sc": [
+    "Hardware/StrongBoxDesign.sc",
+    "Hardware/ThrusterBlock.sc",
+    "Hardware/ThrusterBlock_Session2.sc"
+   ]
+  },
+  "refs/remotes/all/origin/chore/add-dependabot-automerge": {
+   "commit": "9fe5ffdba89c855dd3a93787bac6b7260b901979",
+   "step_stl_iges": [],
+   "sc": []
+  },
+  "refs/remotes/all/origin/chore/dependabot-dry-config-20250812-221736": {
+   "commit": "c15362581d86225cc7f1739b57e9a3c2fdf6b220",
+   "step_stl_iges": [],
+   "sc": []
+  },
+  "refs/remotes/all/origin/deps/replace-orjson-20261225": {
+   "commit": "0d6fdaa1f266a1f92a4b4b77cc3488da754b5c6d",
+   "step_stl_iges": [],
+   "sc": []
+  },
+  "refs/remotes/all/origin/main": {
+   "commit": "c481043ed472d350ba9767234461ac60ed5716e4",
+   "step_stl_iges": [],
+   "sc": []
+  },
+  "refs/remotes/all/origin/refactor/production-ready": {
+   "commit": "6e54a939094de736f5d1e80d665bf5a17d7ebec3",
+   "step_stl_iges": [],
+   "sc": []
+  },
+  "refs/remotes/all/origin/t1004625-orin-camera-pcb": {
+   "commit": "be9705a869e61fae57d5a582a04dad3cef9fbdb8",
+   "step_stl_iges": [],
+   "sc": [
+    "Hardware/StrongBoxDesign.sc",
+    "Hardware/ThrusterBlock.sc",
+    "Hardware/ThrusterBlock_Session2.sc"
+   ]
+  },
+  "refs/remotes/all/upstream/Blaze-CAD": {
+   "commit": "71271ef734f5602ab152167f92f20b13b5b164eb",
+   "step_stl_iges": [],
+   "sc": [
+    "Hardware/StrongBoxDesign.sc",
+    "Hardware/ThrusterBlock.sc",
+    "Hardware/ThrusterBlock_Session2.sc"
+   ]
+  },
+  "refs/remotes/all/upstream/main": {
+   "commit": "5cfb659fe03e2d505e6fce5bf9b0438b9f049ce7",
+   "step_stl_iges": [],
+   "sc": [
+    "Hardware/StrongBoxDesign.sc",
+    "Hardware/ThrusterBlock.sc",
+    "Hardware/ThrusterBlock_Session2.sc"
+   ]
+  },
+  "refs/remotes/origin/HEAD": {
+   "commit": "e05689801ccf00ceaea43a3d80f4c2566d0974e6",
+   "step_stl_iges": [],
+   "sc": [
+    "Hardware/StrongBoxDesign.sc",
+    "Hardware/ThrusterBlock.sc",
+    "Hardware/ThrusterBlock_Session2.sc"
+   ]
+  },
+  "refs/remotes/origin/Xmas-Token-Maxxing": {
+   "commit": "e05689801ccf00ceaea43a3d80f4c2566d0974e6",
+   "step_stl_iges": [],
+   "sc": [
+    "Hardware/StrongBoxDesign.sc",
+    "Hardware/ThrusterBlock.sc",
+    "Hardware/ThrusterBlock_Session2.sc"
+   ]
+  },
+  "refs/remotes/origin/main": {
+   "commit": "c481043ed472d350ba9767234461ac60ed5716e4",
+   "step_stl_iges": [],
+   "sc": []
+  }
+ },
+ "sc": {
+  "980567ac5800df8f": {
+   "seen_at": [
+    "refs/heads/Xmas-Token-Maxxing:Hardware/StrongBoxDesign.sc",
+    "refs/remotes/all/origin/Xmas-Token-Maxxing:Hardware/StrongBoxDesign.sc",
+    "refs/remotes/all/origin/t1004625-orin-camera-pcb:Hardware/StrongBoxDesign.sc",
+    "refs/remotes/all/upstream/main:Hardware/StrongBoxDesign.sc",
+    "refs/remotes/origin/HEAD:Hardware/StrongBoxDesign.sc",
+    "refs/remotes/origin/Xmas-Token-Maxxing:Hardware/StrongBoxDesign.sc"
+   ],
+   "name": "StrongBoxDesignV2",
+   "units": "mm",
+   "format": "solidcraft/93",
+   "params": {
+    "d1": "304.8/2",
+    "d2": "304.8",
+    "d3": "100",
+    "d4": "100",
+    "d5": "152.4",
+    "d6": "100",
+    "d7": "100",
+    "d8": "304.8",
+    "d9": "100",
+    "d10": "100",
+    "d11": "100",
+    "d12": "100",
+    "d13": "6.35",
+    "d16": "100",
+    "d17": "100",
+    "d18": "100",
+    "d19": "6.35",
+    "d21": "100",
+    "d22": "100",
+    "d23": "100",
+    "d24": "100",
+    "d25": "10",
+    "d27": "100",
+    "d28": "100",
+    "d29": "10",
+    "d31": "100",
+    "d32": "100",
+    "d34": "100",
+    "d35": "10",
+    "d37": "50.8",
+    "d38": "50.8",
+    "d39": "2.09",
+    "d40": "50.8",
+    "d41": "50.8",
+    "d42": "50.8",
+    "d43": "50.8",
+    "d44": "50.8",
+    "d45": "50.8",
+    "d49": "63.5+25.4/2",
+    "d50": "25.4",
+    "d52": "63.5+25.4/2",
+    "d53": "25.4",
+    "d55": "80",
+    "d56": "6.35",
+    "d67": "5",
+    "d51": "10",
+    "d54": "10",
+    "d59": "50.8",
+    "d60": "50.8",
+    "d61": "50.8",
+    "d62": "50.8",
+    "d63": "25.4",
+    "d64": "25.4",
+    "d70": "25.4 mm",
+    "d72": "25.4"
+   },
+   "extrudes": [
+    {
+     "name": "Extrude1",
+     "op": "new_body",
+     "distance": "599.6",
+     "bodies": [
+      "Body1",
+      "Body1 (2)",
+      "Body1 (3)",
+      "Body1 (4)"
+     ]
+    },
+    {
+     "name": "Extrude2",
+     "op": "new_body",
+     "distance": "206 mm",
+     "bodies": [
+      "Body5",
+      "Body6"
+     ]
+    },
+    {
+     "name": "Extrude3",
+     "op": "new_body",
+     "distance": "205.989403 mm",
+     "bodies": [
+      "Body7",
+      "Body7 (2)"
+     ]
+    },
+    {
+     "name": "Extrude4",
+     "op": "new_body",
+     "distance": "205.989403 mm",
+     "bodies": [
+      "Body9"
+     ]
+    },
+    {
+     "name": "Extrude5",
+     "op": "new_body",
+     "distance": "208.089494 mm",
+     "bodies": [
+      "Body11",
+      "Body11 (2)"
+     ]
+    },
+    {
+     "name": "Extrude6",
+     "op": "cut",
+     "distance": "50.8",
+     "bodies": null
+    },
+    {
+     "name": "Extrude9",
+     "op": "new_body",
+     "distance": "350.5 mm",
+     "bodies": [
+      "Body13"
+     ]
+    },
+    {
+     "name": "Extrude13",
+     "op": "new_body",
+     "distance": "-115.00 mm",
+     "bodies": [
+      "Body18",
+      "Body19"
+     ]
+    },
+    {
+     "name": "Extrude17",
+     "op": "join",
+     "distance": "100 mm",
+     "bodies": null
+    },
+    {
+     "name": "Extrude7",
+     "op": "new_body",
+     "distance": "304.8 mm",
+     "bodies": [
+      "Body20",
+      "Body21"
+     ]
+    },
+    {
+     "name": "Extrude8",
+     "op": "cut",
+     "distance": "-10 mm",
+     "bodies": null
+    },
+    {
+     "name": "Extrude10",
+     "op": "new_body",
+     "distance": "-10",
+     "bodies": [
+      "Body24",
+      "Body25"
+     ]
+    },
+    {
+     "name": "Extrude11",
+     "op": "new_body",
+     "distance": "-10 mm",
+     "bodies": [
+      "Body22",
+      "Body23"
+     ]
+    },
+    {
+     "name": "Extrude12",
+     "op": "cut",
+     "distance": "-30.00 mm",
+     "bodies": null
+    },
+    {
+     "name": "Extrude14",
+     "op": "cut",
+     "distance": "-12.00 mm",
+     "bodies": null
+    }
+   ],
+   "embedded": []
+  },
+  "2b7fe953940d2976": {
+   "seen_at": [
+    "refs/heads/Xmas-Token-Maxxing:Hardware/ThrusterBlock.sc",
+    "refs/remotes/all/origin/Xmas-Token-Maxxing:Hardware/ThrusterBlock.sc",
+    "refs/remotes/all/origin/t1004625-orin-camera-pcb:Hardware/ThrusterBlock.sc",
+    "refs/remotes/all/upstream/Blaze-CAD:Hardware/ThrusterBlock.sc",
+    "refs/remotes/all/upstream/main:Hardware/ThrusterBlock.sc",
+    "refs/remotes/origin/HEAD:Hardware/ThrusterBlock.sc",
+    "refs/remotes/origin/Xmas-Token-Maxxing:Hardware/ThrusterBlock.sc"
+   ],
+   "name": "ThrusterBlock",
+   "units": "in",
+   "format": "solidcraft/75",
+   "params": {
+    "d1": ".5 in",
+    "d3": ".5 in",
+    "d4": ".5 in",
+    "d22": ".025 in",
+    "d23": ".025 in"
+   },
+   "extrudes": [
+    {
+     "name": "Extrude1",
+     "op": "new_body",
+     "distance": "6 in",
+     "bodies": [
+      "Body1"
+     ]
+    }
+   ],
+   "embedded": [
+    {
+     "member": "blobs/2b4d1edb64b69deb861b026313192e54803c656784deae1838cffc25fb8d7b42.step",
+     "bytes": 16509,
+     "sha256": "2b4d1edb64b69deb861b026313192e54803c656784deae1838cffc25fb8d7b42",
+     "saved_as": "embedded_thruster_part_NOT_FRAME.step",
+     "header": "ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('SolidCraft model'),'2;1');\nFILE_NAME('','',(''),('SolidCraft independent reassigned body'),'SolidCraft','SolidCraft','');\nFILE_SCHEMA(('AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }'));\nENDSEC;\nDATA;\n#1=APPLICATION_CONTEXT('managed model based 3d engineering');\n#2=APPLICATION_PROTOCOL_DEFINITION('international standard','ap242_managed_model_based_3d_engineering',2014,#1);\n#3=PRODUCT_CONTEXT('',#1,'mechanical');\n#4=PRODUCT_DEFINITION_CONTEXT('part definition',#1,'design');\n#5=(LENGTH_UNIT()NAMED_UNIT(*)SI_UNIT(.MILLI.,.METRE.));"
+    }
+   ]
+  },
+  "511fd089dbccbb96": {
+   "seen_at": [
+    "refs/heads/Xmas-Token-Maxxing:Hardware/ThrusterBlock_Session2.sc",
+    "refs/remotes/all/origin/Xmas-Token-Maxxing:Hardware/ThrusterBlock_Session2.sc",
+    "refs/remotes/all/origin/t1004625-orin-camera-pcb:Hardware/ThrusterBlock_Session2.sc",
+    "refs/remotes/all/upstream/Blaze-CAD:Hardware/ThrusterBlock_Session2.sc",
+    "refs/remotes/all/upstream/main:Hardware/ThrusterBlock_Session2.sc",
+    "refs/remotes/origin/HEAD:Hardware/ThrusterBlock_Session2.sc",
+    "refs/remotes/origin/Xmas-Token-Maxxing:Hardware/ThrusterBlock_Session2.sc"
+   ],
+   "name": "ThrusterBlock_Session2",
+   "units": "in",
+   "format": "solidcraft/75",
+   "params": {
+    "d1": ".5 in",
+    "d3": ".5 in",
+    "d4": ".5 in",
+    "d22": ".025 in",
+    "d23": ".025 in"
+   },
+   "extrudes": [
+    {
+     "name": "Extrude1",
+     "op": "new_body",
+     "distance": "6 in",
+     "bodies": [
+      "Body1"
+     ]
+    },
+    {
+     "name": "Extrude2",
+     "op": "new_body",
+     "distance": ".25 in",
+     "bodies": [
+      "Body2"
+     ]
+    },
+    {
+     "name": "Extrude3",
+     "op": "new_body",
+     "distance": ".5 in",
+     "bodies": [
+      "Body3"
+     ]
+    },
+    {
+     "name": "Extrude4",
+     "op": "cut",
+     "distance": "-0.04 in",
+     "bodies": null
+    },
+    {
+     "name": "Extrude5",
+     "op": "new_body",
+     "distance": "0.05in",
+     "bodies": [
+      "Body4"
+     ]
+    },
+    {
+     "name": "Extrude6",
+     "op": "join",
+     "distance": "0.05 in",
+     "bodies": null
+    },
+    {
+     "name": "Extrude7",
+     "op": "join",
+     "distance": "0.01 in",
+     "bodies": null
+    }
+   ],
+   "embedded": [
+    {
+     "member": "blobs/2b4d1edb64b69deb861b026313192e54803c656784deae1838cffc25fb8d7b42.step",
+     "bytes": 16509,
+     "sha256": "2b4d1edb64b69deb861b026313192e54803c656784deae1838cffc25fb8d7b42",
+     "saved_as": "embedded_thruster_part_NOT_FRAME.step",
+     "header": "ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('SolidCraft model'),'2;1');\nFILE_NAME('','',(''),('SolidCraft independent reassigned body'),'SolidCraft','SolidCraft','');\nFILE_SCHEMA(('AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }'));\nENDSEC;\nDATA;\n#1=APPLICATION_CONTEXT('managed model based 3d engineering');\n#2=APPLICATION_PROTOCOL_DEFINITION('international standard','ap242_managed_model_based_3d_engineering',2014,#1);\n#3=PRODUCT_CONTEXT('',#1,'mechanical');\n#4=PRODUCT_DEFINITION_CONTEXT('part definition',#1,'design');\n#5=(LENGTH_UNIT()NAMED_UNIT(*)SI_UNIT(.MILLI.,.METRE.));"
+    }
+   ]
+  },
+  "4213bac716241249": {
+   "seen_at": [
+    "refs/remotes/all/upstream/Blaze-CAD:Hardware/StrongBoxDesign.sc"
+   ],
+   "name": "StrongBoxDesignV2",
+   "units": "mm",
+   "format": "solidcraft/93",
+   "params": {
+    "d1": "304.8/2",
+    "d2": "304.8",
+    "d3": "100",
+    "d4": "100",
+    "d5": "152.4",
+    "d6": "100",
+    "d7": "100",
+    "d8": "304.8",
+    "d9": "100",
+    "d10": "100",
+    "d11": "100",
+    "d12": "100",
+    "d13": "6.35",
+    "d16": "100",
+    "d17": "100",
+    "d18": "100",
+    "d19": "6.35",
+    "d21": "100",
+    "d22": "100",
+    "d23": "100",
+    "d24": "100",
+    "d25": "10",
+    "d27": "100",
+    "d28": "100",
+    "d29": "10",
+    "d31": "100",
+    "d32": "100",
+    "d34": "100",
+    "d35": "10",
+    "d37": "50.8",
+    "d38": "50.8",
+    "d39": "2.09",
+    "d40": "50.8",
+    "d41": "50.8",
+    "d42": "50.8",
+    "d43": "50.8",
+    "d44": "50.8",
+    "d45": "50.8",
+    "d49": "63.5+25.4/2",
+    "d50": "25.4",
+    "d52": "63.5+25.4/2",
+    "d53": "25.4",
+    "d55": "80",
+    "d56": "6.35",
+    "d67": "5",
+    "d51": "10",
+    "d54": "10",
+    "d59": "50.8",
+    "d60": "50.8",
+    "d61": "50.8",
+    "d62": "50.8",
+    "d63": "25.4",
+    "d64": "25.4",
+    "d70": "25.4 mm",
+    "d72": "25.4"
+   },
+   "extrudes": [
+    {
+     "name": "Extrude1",
+     "op": "new_body",
+     "distance": "340.5",
+     "bodies": [
+      "Body1",
+      "Body1 (2)",
+      "Body1 (3)",
+      "Body1 (4)"
+     ]
+    },
+    {
+     "name": "Extrude2",
+     "op": "new_body",
+     "distance": "206 mm",
+     "bodies": [
+      "Body5",
+      "Body6"
+     ]
+    },
+    {
+     "name": "Extrude3",
+     "op": "new_body",
+     "distance": "205.989403 mm",
+     "bodies": [
+      "Body7",
+      "Body7 (2)"
+     ]
+    },
+    {
+     "name": "Extrude4",
+     "op": "new_body",
+     "distance": "205.989403 mm",
+     "bodies": [
+      "Body9"
+     ]
+    },
+    {
+     "name": "Extrude5",
+     "op": "new_body",
+     "distance": "208.089494 mm",
+     "bodies": [
+      "Body11",
+      "Body11 (2)"
+     ]
+    },
+    {
+     "name": "Extrude6",
+     "op": "cut",
+     "distance": "50.8",
+     "bodies": null
+    },
+    {
+     "name": "Extrude9",
+     "op": "new_body",
+     "distance": "350.5 mm",
+     "bodies": [
+      "Body13"
+     ]
+    },
+    {
+     "name": "Extrude13",
+     "op": "new_body",
+     "distance": "-115.00 mm",
+     "bodies": [
+      "Body18",
+      "Body19"
+     ]
+    },
+    {
+     "name": "Extrude17",
+     "op": "join",
+     "distance": "100 mm",
+     "bodies": null
+    },
+    {
+     "name": "Extrude7",
+     "op": "new_body",
+     "distance": "304.8 mm",
+     "bodies": [
+      "Body20",
+      "Body21"
+     ]
+    },
+    {
+     "name": "Extrude8",
+     "op": "cut",
+     "distance": "-10 mm",
+     "bodies": null
+    },
+    {
+     "name": "Extrude10",
+     "op": "new_body",
+     "distance": "-10",
+     "bodies": [
+      "Body24",
+      "Body25"
+     ]
+    },
+    {
+     "name": "Extrude11",
+     "op": "new_body",
+     "distance": "-10 mm",
+     "bodies": [
+      "Body22",
+      "Body23"
+     ]
+    },
+    {
+     "name": "Extrude12",
+     "op": "cut",
+     "distance": "-30.00 mm",
+     "bodies": null
+    },
+    {
+     "name": "Extrude14",
+     "op": "cut",
+     "distance": "-12.00 mm",
+     "bodies": null
+    }
+   ],
+   "embedded": []
+  }
+ }
+}

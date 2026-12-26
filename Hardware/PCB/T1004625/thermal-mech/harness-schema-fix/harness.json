@@ -1,0 +1,3651 @@
+{
+  "version": 1.3,
+  "lengthUnit": "m",
+  "gaugeUnit": "AWG",
+  "connectors": [
+    {
+      "id": "ORIN_A1",
+      "label": "ORIN USB-A1",
+      "schematicPosition": {
+        "x": 90,
+        "y": 0
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 0
+      },
+      "cavities": [
+        {
+          "id": "ORIN_A1_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "ORIN_A1_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "ORIN_A1_GND_DRAIN",
+          "signal": "GND_DRAIN"
+        },
+        {
+          "id": "ORIN_A1_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "ORIN_A1_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "ORIN_A1_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "ORIN_A1_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "ORIN_A1_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "ORIN_A1_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_orin_a",
+      "shell": {
+        "id": "ORIN_A1_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "ORIN_A2",
+      "label": "ORIN USB-A2",
+      "schematicPosition": {
+        "x": 90,
+        "y": 600
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 600
+      },
+      "cavities": [
+        {
+          "id": "ORIN_A2_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "ORIN_A2_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "ORIN_A2_GND_DRAIN",
+          "signal": "GND_DRAIN"
+        },
+        {
+          "id": "ORIN_A2_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "ORIN_A2_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "ORIN_A2_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "ORIN_A2_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "ORIN_A2_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "ORIN_A2_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_orin_a",
+      "shell": {
+        "id": "ORIN_A2_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J1",
+      "label": "J1 HUB-A US",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 1200
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 1200
+      },
+      "cavities": [
+        {
+          "id": "J1_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J1_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J1_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J1_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J1_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J1_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J1_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J1_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J1_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J1_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J2",
+      "label": "J2 HUB-B US",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 1800
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 1800
+      },
+      "cavities": [
+        {
+          "id": "J2_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J2_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J2_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J2_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J2_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J2_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J2_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J2_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J2_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J2_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J3",
+      "label": "J3 DS CAM1",
+      "schematicPosition": {
+        "x": 90,
+        "y": 2400
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 2400
+      },
+      "cavities": [
+        {
+          "id": "J3_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J3_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J3_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J3_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J3_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J3_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J3_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J3_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J3_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J3_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J4",
+      "label": "J4 DS CAM2",
+      "schematicPosition": {
+        "x": 90,
+        "y": 3000
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 3000
+      },
+      "cavities": [
+        {
+          "id": "J4_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J4_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J4_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J4_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J4_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J4_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J4_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J4_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J4_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J4_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J5",
+      "label": "J5 DS CAM3",
+      "schematicPosition": {
+        "x": 90,
+        "y": 3600
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 3600
+      },
+      "cavities": [
+        {
+          "id": "J5_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J5_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J5_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J5_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J5_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J5_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J5_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J5_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J5_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J5_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J6",
+      "label": "J6 DS CAM4",
+      "schematicPosition": {
+        "x": 90,
+        "y": 4200
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 4200
+      },
+      "cavities": [
+        {
+          "id": "J6_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J6_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J6_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J6_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J6_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J6_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J6_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J6_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J6_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J6_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J7",
+      "label": "J7 DS CAM5",
+      "schematicPosition": {
+        "x": 90,
+        "y": 4800
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 4800
+      },
+      "cavities": [
+        {
+          "id": "J7_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J7_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J7_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J7_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J7_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J7_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J7_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J7_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J7_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J7_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J8",
+      "label": "J8 DS CAM6",
+      "schematicPosition": {
+        "x": 90,
+        "y": 5400
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 5400
+      },
+      "cavities": [
+        {
+          "id": "J8_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "J8_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "J8_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "J8_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "J8_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "J8_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "J8_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "J8_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "J8_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_usbc_rec",
+      "shell": {
+        "id": "J8_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM1_USB",
+      "label": "CAM1 USB-C",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 6000
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 6000
+      },
+      "cavities": [
+        {
+          "id": "CAM1_USB_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "CAM1_USB_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "CAM1_USB_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "CAM1_USB_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "CAM1_USB_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "CAM1_USB_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "CAM1_USB_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "CAM1_USB_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "CAM1_USB_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_usbc",
+      "shell": {
+        "id": "CAM1_USB_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM2_USB",
+      "label": "CAM2 USB-C",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 6600
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 6600
+      },
+      "cavities": [
+        {
+          "id": "CAM2_USB_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "CAM2_USB_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "CAM2_USB_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "CAM2_USB_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "CAM2_USB_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "CAM2_USB_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "CAM2_USB_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "CAM2_USB_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "CAM2_USB_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_usbc",
+      "shell": {
+        "id": "CAM2_USB_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM3_USB",
+      "label": "CAM3 USB-C",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 7200
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 7200
+      },
+      "cavities": [
+        {
+          "id": "CAM3_USB_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "CAM3_USB_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "CAM3_USB_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "CAM3_USB_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "CAM3_USB_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "CAM3_USB_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "CAM3_USB_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "CAM3_USB_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "CAM3_USB_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_usbc",
+      "shell": {
+        "id": "CAM3_USB_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM4_USB",
+      "label": "CAM4 USB-C",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 7800
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 7800
+      },
+      "cavities": [
+        {
+          "id": "CAM4_USB_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "CAM4_USB_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "CAM4_USB_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "CAM4_USB_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "CAM4_USB_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "CAM4_USB_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "CAM4_USB_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "CAM4_USB_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "CAM4_USB_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_usbc",
+      "shell": {
+        "id": "CAM4_USB_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM5_USB",
+      "label": "CAM5 USB-C",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 8400
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 8400
+      },
+      "cavities": [
+        {
+          "id": "CAM5_USB_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "CAM5_USB_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "CAM5_USB_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "CAM5_USB_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "CAM5_USB_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "CAM5_USB_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "CAM5_USB_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "CAM5_USB_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "CAM5_USB_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_usbc",
+      "shell": {
+        "id": "CAM5_USB_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM6_USB",
+      "label": "CAM6 USB-C",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 9000
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 9000
+      },
+      "cavities": [
+        {
+          "id": "CAM6_USB_VBUS",
+          "signal": "VBUS"
+        },
+        {
+          "id": "CAM6_USB_GND",
+          "signal": "GND"
+        },
+        {
+          "id": "CAM6_USB_CC",
+          "signal": "CC"
+        },
+        {
+          "id": "CAM6_USB_DP",
+          "signal": "DP"
+        },
+        {
+          "id": "CAM6_USB_DM",
+          "signal": "DM"
+        },
+        {
+          "id": "CAM6_USB_SSTX_P",
+          "signal": "SSTX_P"
+        },
+        {
+          "id": "CAM6_USB_SSTX_N",
+          "signal": "SSTX_N"
+        },
+        {
+          "id": "CAM6_USB_SSRX_P",
+          "signal": "SSRX_P"
+        },
+        {
+          "id": "CAM6_USB_SSRX_N",
+          "signal": "SSRX_N"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_usbc",
+      "shell": {
+        "id": "CAM6_USB_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM1_M5",
+      "label": "CAM1 M5 SYNC",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 9600
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 9600
+      },
+      "cavities": [
+        {
+          "id": "CAM1_M5_GPIO_GND",
+          "signal": "GPIO_GND"
+        },
+        {
+          "id": "CAM1_M5_IN",
+          "signal": "IN"
+        },
+        {
+          "id": "CAM1_M5_OUT",
+          "signal": "OUT"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_m5",
+      "shell": {
+        "id": "CAM1_M5_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM2_M5",
+      "label": "CAM2 M5 SYNC",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 10200
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 10200
+      },
+      "cavities": [
+        {
+          "id": "CAM2_M5_GPIO_GND",
+          "signal": "GPIO_GND"
+        },
+        {
+          "id": "CAM2_M5_IN",
+          "signal": "IN"
+        },
+        {
+          "id": "CAM2_M5_OUT",
+          "signal": "OUT"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_m5",
+      "shell": {
+        "id": "CAM2_M5_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM3_M5",
+      "label": "CAM3 M5 SYNC",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 10800
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 10800
+      },
+      "cavities": [
+        {
+          "id": "CAM3_M5_GPIO_GND",
+          "signal": "GPIO_GND"
+        },
+        {
+          "id": "CAM3_M5_IN",
+          "signal": "IN"
+        },
+        {
+          "id": "CAM3_M5_OUT",
+          "signal": "OUT"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_m5",
+      "shell": {
+        "id": "CAM3_M5_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM4_M5",
+      "label": "CAM4 M5 SYNC",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 11400
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 11400
+      },
+      "cavities": [
+        {
+          "id": "CAM4_M5_GPIO_GND",
+          "signal": "GPIO_GND"
+        },
+        {
+          "id": "CAM4_M5_IN",
+          "signal": "IN"
+        },
+        {
+          "id": "CAM4_M5_OUT",
+          "signal": "OUT"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_m5",
+      "shell": {
+        "id": "CAM4_M5_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM5_M5",
+      "label": "CAM5 M5 SYNC",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 12000
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 12000
+      },
+      "cavities": [
+        {
+          "id": "CAM5_M5_GPIO_GND",
+          "signal": "GPIO_GND"
+        },
+        {
+          "id": "CAM5_M5_IN",
+          "signal": "IN"
+        },
+        {
+          "id": "CAM5_M5_OUT",
+          "signal": "OUT"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_m5",
+      "shell": {
+        "id": "CAM5_M5_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "CAM6_M5",
+      "label": "CAM6 M5 SYNC",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 12600
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 12600
+      },
+      "cavities": [
+        {
+          "id": "CAM6_M5_GPIO_GND",
+          "signal": "GPIO_GND"
+        },
+        {
+          "id": "CAM6_M5_IN",
+          "signal": "IN"
+        },
+        {
+          "id": "CAM6_M5_OUT",
+          "signal": "OUT"
+        }
+      ],
+      "width": 150,
+      "partId": "part_cam_m5",
+      "shell": {
+        "id": "CAM6_M5_SHELL",
+        "signal": "SHIELD"
+      }
+    },
+    {
+      "id": "J10",
+      "label": "J10 SYNC DIST 20P",
+      "schematicPosition": {
+        "x": 90,
+        "y": 13200
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 13200
+      },
+      "cavities": [
+        {
+          "id": "J10_TRIG1",
+          "signal": "TRIG1"
+        },
+        {
+          "id": "J10_STROBE1",
+          "signal": "STROBE1"
+        },
+        {
+          "id": "J10_GND1",
+          "signal": "GND1"
+        },
+        {
+          "id": "J10_TRIG2",
+          "signal": "TRIG2"
+        },
+        {
+          "id": "J10_STROBE2",
+          "signal": "STROBE2"
+        },
+        {
+          "id": "J10_GND2",
+          "signal": "GND2"
+        },
+        {
+          "id": "J10_TRIG3",
+          "signal": "TRIG3"
+        },
+        {
+          "id": "J10_STROBE3",
+          "signal": "STROBE3"
+        },
+        {
+          "id": "J10_GND3",
+          "signal": "GND3"
+        },
+        {
+          "id": "J10_TRIG4",
+          "signal": "TRIG4"
+        },
+        {
+          "id": "J10_STROBE4",
+          "signal": "STROBE4"
+        },
+        {
+          "id": "J10_GND4",
+          "signal": "GND4"
+        },
+        {
+          "id": "J10_TRIG5",
+          "signal": "TRIG5"
+        },
+        {
+          "id": "J10_STROBE5",
+          "signal": "STROBE5"
+        },
+        {
+          "id": "J10_GND5",
+          "signal": "GND5"
+        },
+        {
+          "id": "J10_TRIG6",
+          "signal": "TRIG6"
+        },
+        {
+          "id": "J10_STROBE6",
+          "signal": "STROBE6"
+        },
+        {
+          "id": "J10_GND6",
+          "signal": "GND6"
+        },
+        {
+          "id": "J10_SHIELD_DRAIN",
+          "signal": "SHIELD_DRAIN"
+        },
+        {
+          "id": "J10_SPARE",
+          "notConnected": true
+        }
+      ],
+      "width": 150,
+      "partId": "part_j10"
+    },
+    {
+      "id": "J17",
+      "label": "J17 SYNC IN 10P",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 13800
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 13800
+      },
+      "cavities": [
+        {
+          "id": "J17_TRIG_IN",
+          "signal": "TRIG_IN"
+        },
+        {
+          "id": "J17_STROBE1",
+          "signal": "STROBE1"
+        },
+        {
+          "id": "J17_STROBE2",
+          "signal": "STROBE2"
+        },
+        {
+          "id": "J17_STROBE3",
+          "signal": "STROBE3"
+        },
+        {
+          "id": "J17_STROBE4",
+          "signal": "STROBE4"
+        },
+        {
+          "id": "J17_STROBE5",
+          "signal": "STROBE5"
+        },
+        {
+          "id": "J17_STROBE6",
+          "signal": "STROBE6"
+        },
+        {
+          "id": "J17_GND_A",
+          "signal": "GND_A"
+        },
+        {
+          "id": "J17_GND_B",
+          "signal": "GND_B"
+        },
+        {
+          "id": "J17_SHIELD_DRAIN",
+          "signal": "SHIELD_DRAIN"
+        }
+      ],
+      "width": 150,
+      "partId": "part_j17"
+    },
+    {
+      "id": "ORIN_GPIO",
+      "label": "ORIN GPIO (40P HDR, PINS TBD)",
+      "schematicPosition": {
+        "x": 90,
+        "y": 14400
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 14400
+      },
+      "cavities": [
+        {
+          "id": "ORIN_GPIO_TRIG_IN",
+          "signal": "TRIG_IN"
+        },
+        {
+          "id": "ORIN_GPIO_STROBE1",
+          "signal": "STROBE1"
+        },
+        {
+          "id": "ORIN_GPIO_STROBE2",
+          "signal": "STROBE2"
+        },
+        {
+          "id": "ORIN_GPIO_STROBE3",
+          "signal": "STROBE3"
+        },
+        {
+          "id": "ORIN_GPIO_STROBE4",
+          "signal": "STROBE4"
+        },
+        {
+          "id": "ORIN_GPIO_STROBE5",
+          "signal": "STROBE5"
+        },
+        {
+          "id": "ORIN_GPIO_STROBE6",
+          "signal": "STROBE6"
+        },
+        {
+          "id": "ORIN_GPIO_GND_A",
+          "signal": "GND_A"
+        },
+        {
+          "id": "ORIN_GPIO_GND_B",
+          "signal": "GND_B"
+        }
+      ],
+      "width": 150,
+      "partId": "part_orin_gpio"
+    },
+    {
+      "id": "J9",
+      "label": "J9 PWR IN 5V",
+      "schematicPosition": {
+        "x": 1710,
+        "y": 15000
+      },
+      "layoutPosition": {
+        "x": 1710,
+        "y": 15000
+      },
+      "cavities": [
+        {
+          "id": "J9_P5V_1",
+          "signal": "P5V_1"
+        },
+        {
+          "id": "J9_P5V_2",
+          "signal": "P5V_2"
+        },
+        {
+          "id": "J9_GND_1",
+          "signal": "GND_1"
+        },
+        {
+          "id": "J9_GND_2",
+          "signal": "GND_2"
+        }
+      ],
+      "width": 150,
+      "partId": "part_j9"
+    },
+    {
+      "id": "PWR_SRC",
+      "label": "PWR SOURCE 5V",
+      "schematicPosition": {
+        "x": 90,
+        "y": 15600
+      },
+      "layoutPosition": {
+        "x": 90,
+        "y": 15600
+      },
+      "cavities": [
+        {
+          "id": "PWR_SRC_P5V_1",
+          "signal": "P5V_1"
+        },
+        {
+          "id": "PWR_SRC_P5V_2",
+          "signal": "P5V_2"
+        },
+        {
+          "id": "PWR_SRC_GND_1",
+          "signal": "GND_1"
+        },
+        {
+          "id": "PWR_SRC_GND_2",
+          "signal": "GND_2"
+        }
+      ],
+      "width": 150,
+      "partId": "part_pwrsrc"
+    }
+  ],
+  "wires": [
+    {
+      "id": "WD1",
+      "color": "Black",
+      "identLabel": "SYNC SHIELD DRAIN",
+      "source": {
+        "id": "SP_SHLD",
+        "handle": "Splice"
+      },
+      "target": {
+        "id": "J10",
+        "handle": "J10_SHIELD_DRAIN"
+      }
+    }
+  ],
+  "splices": [
+    {
+      "id": "SP_SHLD",
+      "schematicPosition": {
+        "x": 450,
+        "y": 7200
+      },
+      "layoutPosition": {
+        "x": 450,
+        "y": 7200
+      }
+    }
+  ],
+  "cables": [
+    {
+      "id": "W01",
+      "partId": "part_cable_ac",
+      "schematicPosition": {
+        "x": 900,
+        "y": 16200
+      },
+      "cores": [
+        {
+          "id": "W01_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_VBUS"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_VBUS"
+          }
+        },
+        {
+          "id": "W01_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_GND"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_GND"
+          }
+        },
+        {
+          "id": "W01_core3",
+          "color": "Black",
+          "identLabel": "GND_DRAIN (A pin 7)",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_GND_DRAIN"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_GND"
+          }
+        },
+        {
+          "id": "W01_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_DP"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_DP"
+          }
+        },
+        {
+          "id": "W01_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_DM"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_DM"
+          }
+        },
+        {
+          "id": "W01_core6",
+          "color": "Yellow",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_SSTX_P"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_SSRX_P"
+          }
+        },
+        {
+          "id": "W01_core7",
+          "color": "Blue",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_SSTX_N"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_SSRX_N"
+          }
+        },
+        {
+          "id": "W01_core8",
+          "color": "Orange",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_SSRX_P"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_SSTX_P"
+          }
+        },
+        {
+          "id": "W01_core9",
+          "color": "Violet",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "ORIN_A1",
+            "handle": "ORIN_A1_SSRX_N"
+          },
+          "target": {
+            "id": "J1",
+            "handle": "J1_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W01_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "ORIN_A1",
+          "handle": "ORIN_A1_SHELL"
+        },
+        "target": {
+          "id": "J1",
+          "handle": "J1_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W02",
+      "partId": "part_cable_ac",
+      "schematicPosition": {
+        "x": 900,
+        "y": 16800
+      },
+      "cores": [
+        {
+          "id": "W02_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_VBUS"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_VBUS"
+          }
+        },
+        {
+          "id": "W02_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_GND"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_GND"
+          }
+        },
+        {
+          "id": "W02_core3",
+          "color": "Black",
+          "identLabel": "GND_DRAIN (A pin 7)",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_GND_DRAIN"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_GND"
+          }
+        },
+        {
+          "id": "W02_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_DP"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_DP"
+          }
+        },
+        {
+          "id": "W02_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_DM"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_DM"
+          }
+        },
+        {
+          "id": "W02_core6",
+          "color": "Yellow",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_SSTX_P"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_SSRX_P"
+          }
+        },
+        {
+          "id": "W02_core7",
+          "color": "Blue",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_SSTX_N"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_SSRX_N"
+          }
+        },
+        {
+          "id": "W02_core8",
+          "color": "Orange",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_SSRX_P"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_SSTX_P"
+          }
+        },
+        {
+          "id": "W02_core9",
+          "color": "Violet",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "ORIN_A2",
+            "handle": "ORIN_A2_SSRX_N"
+          },
+          "target": {
+            "id": "J2",
+            "handle": "J2_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W02_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "ORIN_A2",
+          "handle": "ORIN_A2_SHELL"
+        },
+        "target": {
+          "id": "J2",
+          "handle": "J2_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W03",
+      "partId": "part_cable_cc",
+      "schematicPosition": {
+        "x": 900,
+        "y": 17400
+      },
+      "cores": [
+        {
+          "id": "W03_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "J3",
+            "handle": "J3_VBUS"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_VBUS"
+          }
+        },
+        {
+          "id": "W03_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "J3",
+            "handle": "J3_GND"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_GND"
+          }
+        },
+        {
+          "id": "W03_core3",
+          "color": "White",
+          "identLabel": "CC",
+          "source": {
+            "id": "J3",
+            "handle": "J3_CC"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_CC"
+          }
+        },
+        {
+          "id": "W03_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "J3",
+            "handle": "J3_DP"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_DP"
+          }
+        },
+        {
+          "id": "W03_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "J3",
+            "handle": "J3_DM"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_DM"
+          }
+        },
+        {
+          "id": "W03_core6",
+          "color": "Blue",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "J3",
+            "handle": "J3_SSTX_P"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_SSRX_P"
+          }
+        },
+        {
+          "id": "W03_core7",
+          "color": "White",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "J3",
+            "handle": "J3_SSTX_N"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_SSRX_N"
+          }
+        },
+        {
+          "id": "W03_core8",
+          "color": "Yellow",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "J3",
+            "handle": "J3_SSRX_P"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_SSTX_P"
+          }
+        },
+        {
+          "id": "W03_core9",
+          "color": "White",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "J3",
+            "handle": "J3_SSRX_N"
+          },
+          "target": {
+            "id": "CAM1_USB",
+            "handle": "CAM1_USB_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W03_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "J3",
+          "handle": "J3_SHELL"
+        },
+        "target": {
+          "id": "CAM1_USB",
+          "handle": "CAM1_USB_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W04",
+      "partId": "part_cable_cc",
+      "schematicPosition": {
+        "x": 900,
+        "y": 18000
+      },
+      "cores": [
+        {
+          "id": "W04_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "J4",
+            "handle": "J4_VBUS"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_VBUS"
+          }
+        },
+        {
+          "id": "W04_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "J4",
+            "handle": "J4_GND"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_GND"
+          }
+        },
+        {
+          "id": "W04_core3",
+          "color": "White",
+          "identLabel": "CC",
+          "source": {
+            "id": "J4",
+            "handle": "J4_CC"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_CC"
+          }
+        },
+        {
+          "id": "W04_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "J4",
+            "handle": "J4_DP"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_DP"
+          }
+        },
+        {
+          "id": "W04_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "J4",
+            "handle": "J4_DM"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_DM"
+          }
+        },
+        {
+          "id": "W04_core6",
+          "color": "Blue",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "J4",
+            "handle": "J4_SSTX_P"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_SSRX_P"
+          }
+        },
+        {
+          "id": "W04_core7",
+          "color": "White",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "J4",
+            "handle": "J4_SSTX_N"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_SSRX_N"
+          }
+        },
+        {
+          "id": "W04_core8",
+          "color": "Yellow",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "J4",
+            "handle": "J4_SSRX_P"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_SSTX_P"
+          }
+        },
+        {
+          "id": "W04_core9",
+          "color": "White",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "J4",
+            "handle": "J4_SSRX_N"
+          },
+          "target": {
+            "id": "CAM2_USB",
+            "handle": "CAM2_USB_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W04_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "J4",
+          "handle": "J4_SHELL"
+        },
+        "target": {
+          "id": "CAM2_USB",
+          "handle": "CAM2_USB_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W05",
+      "partId": "part_cable_cc",
+      "schematicPosition": {
+        "x": 900,
+        "y": 18600
+      },
+      "cores": [
+        {
+          "id": "W05_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "J5",
+            "handle": "J5_VBUS"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_VBUS"
+          }
+        },
+        {
+          "id": "W05_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "J5",
+            "handle": "J5_GND"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_GND"
+          }
+        },
+        {
+          "id": "W05_core3",
+          "color": "White",
+          "identLabel": "CC",
+          "source": {
+            "id": "J5",
+            "handle": "J5_CC"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_CC"
+          }
+        },
+        {
+          "id": "W05_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "J5",
+            "handle": "J5_DP"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_DP"
+          }
+        },
+        {
+          "id": "W05_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "J5",
+            "handle": "J5_DM"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_DM"
+          }
+        },
+        {
+          "id": "W05_core6",
+          "color": "Blue",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "J5",
+            "handle": "J5_SSTX_P"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_SSRX_P"
+          }
+        },
+        {
+          "id": "W05_core7",
+          "color": "White",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "J5",
+            "handle": "J5_SSTX_N"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_SSRX_N"
+          }
+        },
+        {
+          "id": "W05_core8",
+          "color": "Yellow",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "J5",
+            "handle": "J5_SSRX_P"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_SSTX_P"
+          }
+        },
+        {
+          "id": "W05_core9",
+          "color": "White",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "J5",
+            "handle": "J5_SSRX_N"
+          },
+          "target": {
+            "id": "CAM3_USB",
+            "handle": "CAM3_USB_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W05_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "J5",
+          "handle": "J5_SHELL"
+        },
+        "target": {
+          "id": "CAM3_USB",
+          "handle": "CAM3_USB_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W06",
+      "partId": "part_cable_cc",
+      "schematicPosition": {
+        "x": 900,
+        "y": 19200
+      },
+      "cores": [
+        {
+          "id": "W06_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "J6",
+            "handle": "J6_VBUS"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_VBUS"
+          }
+        },
+        {
+          "id": "W06_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "J6",
+            "handle": "J6_GND"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_GND"
+          }
+        },
+        {
+          "id": "W06_core3",
+          "color": "White",
+          "identLabel": "CC",
+          "source": {
+            "id": "J6",
+            "handle": "J6_CC"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_CC"
+          }
+        },
+        {
+          "id": "W06_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "J6",
+            "handle": "J6_DP"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_DP"
+          }
+        },
+        {
+          "id": "W06_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "J6",
+            "handle": "J6_DM"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_DM"
+          }
+        },
+        {
+          "id": "W06_core6",
+          "color": "Blue",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "J6",
+            "handle": "J6_SSTX_P"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_SSRX_P"
+          }
+        },
+        {
+          "id": "W06_core7",
+          "color": "White",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "J6",
+            "handle": "J6_SSTX_N"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_SSRX_N"
+          }
+        },
+        {
+          "id": "W06_core8",
+          "color": "Yellow",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "J6",
+            "handle": "J6_SSRX_P"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_SSTX_P"
+          }
+        },
+        {
+          "id": "W06_core9",
+          "color": "White",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "J6",
+            "handle": "J6_SSRX_N"
+          },
+          "target": {
+            "id": "CAM4_USB",
+            "handle": "CAM4_USB_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W06_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "J6",
+          "handle": "J6_SHELL"
+        },
+        "target": {
+          "id": "CAM4_USB",
+          "handle": "CAM4_USB_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W07",
+      "partId": "part_cable_cc",
+      "schematicPosition": {
+        "x": 900,
+        "y": 19800
+      },
+      "cores": [
+        {
+          "id": "W07_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "J7",
+            "handle": "J7_VBUS"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_VBUS"
+          }
+        },
+        {
+          "id": "W07_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "J7",
+            "handle": "J7_GND"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_GND"
+          }
+        },
+        {
+          "id": "W07_core3",
+          "color": "White",
+          "identLabel": "CC",
+          "source": {
+            "id": "J7",
+            "handle": "J7_CC"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_CC"
+          }
+        },
+        {
+          "id": "W07_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "J7",
+            "handle": "J7_DP"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_DP"
+          }
+        },
+        {
+          "id": "W07_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "J7",
+            "handle": "J7_DM"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_DM"
+          }
+        },
+        {
+          "id": "W07_core6",
+          "color": "Blue",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "J7",
+            "handle": "J7_SSTX_P"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_SSRX_P"
+          }
+        },
+        {
+          "id": "W07_core7",
+          "color": "White",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "J7",
+            "handle": "J7_SSTX_N"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_SSRX_N"
+          }
+        },
+        {
+          "id": "W07_core8",
+          "color": "Yellow",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "J7",
+            "handle": "J7_SSRX_P"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_SSTX_P"
+          }
+        },
+        {
+          "id": "W07_core9",
+          "color": "White",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "J7",
+            "handle": "J7_SSRX_N"
+          },
+          "target": {
+            "id": "CAM5_USB",
+            "handle": "CAM5_USB_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W07_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "J7",
+          "handle": "J7_SHELL"
+        },
+        "target": {
+          "id": "CAM5_USB",
+          "handle": "CAM5_USB_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W08",
+      "partId": "part_cable_cc",
+      "schematicPosition": {
+        "x": 900,
+        "y": 20400
+      },
+      "cores": [
+        {
+          "id": "W08_core1",
+          "color": "Red",
+          "identLabel": "VBUS",
+          "source": {
+            "id": "J8",
+            "handle": "J8_VBUS"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_VBUS"
+          }
+        },
+        {
+          "id": "W08_core2",
+          "color": "Black",
+          "identLabel": "GND",
+          "source": {
+            "id": "J8",
+            "handle": "J8_GND"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_GND"
+          }
+        },
+        {
+          "id": "W08_core3",
+          "color": "White",
+          "identLabel": "CC",
+          "source": {
+            "id": "J8",
+            "handle": "J8_CC"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_CC"
+          }
+        },
+        {
+          "id": "W08_core4",
+          "color": "Green",
+          "identLabel": "D+",
+          "source": {
+            "id": "J8",
+            "handle": "J8_DP"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_DP"
+          }
+        },
+        {
+          "id": "W08_core5",
+          "color": "White",
+          "identLabel": "D-",
+          "source": {
+            "id": "J8",
+            "handle": "J8_DM"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_DM"
+          }
+        },
+        {
+          "id": "W08_core6",
+          "color": "Blue",
+          "identLabel": "SSTX+>SSRX+",
+          "source": {
+            "id": "J8",
+            "handle": "J8_SSTX_P"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_SSRX_P"
+          }
+        },
+        {
+          "id": "W08_core7",
+          "color": "White",
+          "identLabel": "SSTX->SSRX-",
+          "source": {
+            "id": "J8",
+            "handle": "J8_SSTX_N"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_SSRX_N"
+          }
+        },
+        {
+          "id": "W08_core8",
+          "color": "Yellow",
+          "identLabel": "SSRX+<SSTX+",
+          "source": {
+            "id": "J8",
+            "handle": "J8_SSRX_P"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_SSTX_P"
+          }
+        },
+        {
+          "id": "W08_core9",
+          "color": "White",
+          "identLabel": "SSRX-<SSTX-",
+          "source": {
+            "id": "J8",
+            "handle": "J8_SSRX_N"
+          },
+          "target": {
+            "id": "CAM6_USB",
+            "handle": "CAM6_USB_SSTX_N"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W08_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "J8",
+          "handle": "J8_SHELL"
+        },
+        "target": {
+          "id": "CAM6_USB",
+          "handle": "CAM6_USB_SHELL"
+        }
+      }
+    },
+    {
+      "id": "W09",
+      "partId": "part_cable_sync",
+      "schematicPosition": {
+        "x": 900,
+        "y": 21000
+      },
+      "cores": [
+        {
+          "id": "W09_core1",
+          "color": "Black",
+          "identLabel": "GND1",
+          "source": {
+            "id": "J10",
+            "handle": "J10_GND1"
+          },
+          "target": {
+            "id": "CAM1_M5",
+            "handle": "CAM1_M5_GPIO_GND"
+          }
+        },
+        {
+          "id": "W09_core2",
+          "color": "White",
+          "identLabel": "TRIG1",
+          "source": {
+            "id": "J10",
+            "handle": "J10_TRIG1"
+          },
+          "target": {
+            "id": "CAM1_M5",
+            "handle": "CAM1_M5_IN"
+          }
+        },
+        {
+          "id": "W09_core3",
+          "color": "Blue",
+          "identLabel": "STROBE1",
+          "source": {
+            "id": "J10",
+            "handle": "J10_STROBE1"
+          },
+          "target": {
+            "id": "CAM1_M5",
+            "handle": "CAM1_M5_OUT"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W09_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "SP_SHLD",
+          "handle": "Splice"
+        }
+      }
+    },
+    {
+      "id": "W10",
+      "partId": "part_cable_sync",
+      "schematicPosition": {
+        "x": 900,
+        "y": 21600
+      },
+      "cores": [
+        {
+          "id": "W10_core1",
+          "color": "Black",
+          "identLabel": "GND2",
+          "source": {
+            "id": "J10",
+            "handle": "J10_GND2"
+          },
+          "target": {
+            "id": "CAM2_M5",
+            "handle": "CAM2_M5_GPIO_GND"
+          }
+        },
+        {
+          "id": "W10_core2",
+          "color": "White",
+          "identLabel": "TRIG2",
+          "source": {
+            "id": "J10",
+            "handle": "J10_TRIG2"
+          },
+          "target": {
+            "id": "CAM2_M5",
+            "handle": "CAM2_M5_IN"
+          }
+        },
+        {
+          "id": "W10_core3",
+          "color": "Blue",
+          "identLabel": "STROBE2",
+          "source": {
+            "id": "J10",
+            "handle": "J10_STROBE2"
+          },
+          "target": {
+            "id": "CAM2_M5",
+            "handle": "CAM2_M5_OUT"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W10_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "SP_SHLD",
+          "handle": "Splice"
+        }
+      }
+    },
+    {
+      "id": "W11",
+      "partId": "part_cable_sync",
+      "schematicPosition": {
+        "x": 900,
+        "y": 22200
+      },
+      "cores": [
+        {
+          "id": "W11_core1",
+          "color": "Black",
+          "identLabel": "GND3",
+          "source": {
+            "id": "J10",
+            "handle": "J10_GND3"
+          },
+          "target": {
+            "id": "CAM3_M5",
+            "handle": "CAM3_M5_GPIO_GND"
+          }
+        },
+        {
+          "id": "W11_core2",
+          "color": "White",
+          "identLabel": "TRIG3",
+          "source": {
+            "id": "J10",
+            "handle": "J10_TRIG3"
+          },
+          "target": {
+            "id": "CAM3_M5",
+            "handle": "CAM3_M5_IN"
+          }
+        },
+        {
+          "id": "W11_core3",
+          "color": "Blue",
+          "identLabel": "STROBE3",
+          "source": {
+            "id": "J10",
+            "handle": "J10_STROBE3"
+          },
+          "target": {
+            "id": "CAM3_M5",
+            "handle": "CAM3_M5_OUT"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W11_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "SP_SHLD",
+          "handle": "Splice"
+        }
+      }
+    },
+    {
+      "id": "W12",
+      "partId": "part_cable_sync",
+      "schematicPosition": {
+        "x": 900,
+        "y": 22800
+      },
+      "cores": [
+        {
+          "id": "W12_core1",
+          "color": "Black",
+          "identLabel": "GND4",
+          "source": {
+            "id": "J10",
+            "handle": "J10_GND4"
+          },
+          "target": {
+            "id": "CAM4_M5",
+            "handle": "CAM4_M5_GPIO_GND"
+          }
+        },
+        {
+          "id": "W12_core2",
+          "color": "White",
+          "identLabel": "TRIG4",
+          "source": {
+            "id": "J10",
+            "handle": "J10_TRIG4"
+          },
+          "target": {
+            "id": "CAM4_M5",
+            "handle": "CAM4_M5_IN"
+          }
+        },
+        {
+          "id": "W12_core3",
+          "color": "Blue",
+          "identLabel": "STROBE4",
+          "source": {
+            "id": "J10",
+            "handle": "J10_STROBE4"
+          },
+          "target": {
+            "id": "CAM4_M5",
+            "handle": "CAM4_M5_OUT"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W12_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "SP_SHLD",
+          "handle": "Splice"
+        }
+      }
+    },
+    {
+      "id": "W13",
+      "partId": "part_cable_sync",
+      "schematicPosition": {
+        "x": 900,
+        "y": 23400
+      },
+      "cores": [
+        {
+          "id": "W13_core1",
+          "color": "Black",
+          "identLabel": "GND5",
+          "source": {
+            "id": "J10",
+            "handle": "J10_GND5"
+          },
+          "target": {
+            "id": "CAM5_M5",
+            "handle": "CAM5_M5_GPIO_GND"
+          }
+        },
+        {
+          "id": "W13_core2",
+          "color": "White",
+          "identLabel": "TRIG5",
+          "source": {
+            "id": "J10",
+            "handle": "J10_TRIG5"
+          },
+          "target": {
+            "id": "CAM5_M5",
+            "handle": "CAM5_M5_IN"
+          }
+        },
+        {
+          "id": "W13_core3",
+          "color": "Blue",
+          "identLabel": "STROBE5",
+          "source": {
+            "id": "J10",
+            "handle": "J10_STROBE5"
+          },
+          "target": {
+            "id": "CAM5_M5",
+            "handle": "CAM5_M5_OUT"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W13_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "SP_SHLD",
+          "handle": "Splice"
+        }
+      }
+    },
+    {
+      "id": "W14",
+      "partId": "part_cable_sync",
+      "schematicPosition": {
+        "x": 900,
+        "y": 24000
+      },
+      "cores": [
+        {
+          "id": "W14_core1",
+          "color": "Black",
+          "identLabel": "GND6",
+          "source": {
+            "id": "J10",
+            "handle": "J10_GND6"
+          },
+          "target": {
+            "id": "CAM6_M5",
+            "handle": "CAM6_M5_GPIO_GND"
+          }
+        },
+        {
+          "id": "W14_core2",
+          "color": "White",
+          "identLabel": "TRIG6",
+          "source": {
+            "id": "J10",
+            "handle": "J10_TRIG6"
+          },
+          "target": {
+            "id": "CAM6_M5",
+            "handle": "CAM6_M5_IN"
+          }
+        },
+        {
+          "id": "W14_core3",
+          "color": "Blue",
+          "identLabel": "STROBE6",
+          "source": {
+            "id": "J10",
+            "handle": "J10_STROBE6"
+          },
+          "target": {
+            "id": "CAM6_M5",
+            "handle": "CAM6_M5_OUT"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W14_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "SP_SHLD",
+          "handle": "Splice"
+        }
+      }
+    },
+    {
+      "id": "W15",
+      "partId": "part_cable_pwr",
+      "schematicPosition": {
+        "x": 900,
+        "y": 24600
+      },
+      "cores": [
+        {
+          "id": "W15_core1",
+          "color": "Red",
+          "identLabel": "+5V_1",
+          "source": {
+            "id": "PWR_SRC",
+            "handle": "PWR_SRC_P5V_1"
+          },
+          "target": {
+            "id": "J9",
+            "handle": "J9_P5V_1"
+          }
+        },
+        {
+          "id": "W15_core2",
+          "color": "Red",
+          "identLabel": "+5V_2",
+          "source": {
+            "id": "PWR_SRC",
+            "handle": "PWR_SRC_P5V_2"
+          },
+          "target": {
+            "id": "J9",
+            "handle": "J9_P5V_2"
+          }
+        },
+        {
+          "id": "W15_core3",
+          "color": "Black",
+          "identLabel": "GND_1",
+          "source": {
+            "id": "PWR_SRC",
+            "handle": "PWR_SRC_GND_1"
+          },
+          "target": {
+            "id": "J9",
+            "handle": "J9_GND_1"
+          }
+        },
+        {
+          "id": "W15_core4",
+          "color": "Black",
+          "identLabel": "GND_2",
+          "source": {
+            "id": "PWR_SRC",
+            "handle": "PWR_SRC_GND_2"
+          },
+          "target": {
+            "id": "J9",
+            "handle": "J9_GND_2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "W16",
+      "partId": "part_cable_trunk",
+      "schematicPosition": {
+        "x": 900,
+        "y": 25200
+      },
+      "cores": [
+        {
+          "id": "W16_core1",
+          "color": "Red",
+          "identLabel": "TRIG_IN",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_TRIG_IN"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_TRIG_IN"
+          }
+        },
+        {
+          "id": "W16_core2",
+          "color": "Black",
+          "identLabel": "STROBE1",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_STROBE1"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_STROBE1"
+          }
+        },
+        {
+          "id": "W16_core3",
+          "color": "White",
+          "identLabel": "STROBE2",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_STROBE2"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_STROBE2"
+          }
+        },
+        {
+          "id": "W16_core4",
+          "color": "Green",
+          "identLabel": "STROBE3",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_STROBE3"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_STROBE3"
+          }
+        },
+        {
+          "id": "W16_core5",
+          "color": "Blue",
+          "identLabel": "STROBE4",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_STROBE4"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_STROBE4"
+          }
+        },
+        {
+          "id": "W16_core6",
+          "color": "Yellow",
+          "identLabel": "STROBE5",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_STROBE5"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_STROBE5"
+          }
+        },
+        {
+          "id": "W16_core7",
+          "color": "Orange",
+          "identLabel": "STROBE6",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_STROBE6"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_STROBE6"
+          }
+        },
+        {
+          "id": "W16_core8",
+          "color": "Violet",
+          "identLabel": "GND_A",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_GND_A"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_GND_A"
+          }
+        },
+        {
+          "id": "W16_core9",
+          "color": "Gray",
+          "identLabel": "GND_B",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_GND_B"
+          },
+          "target": {
+            "id": "J17",
+            "handle": "J17_GND_B"
+          }
+        }
+      ],
+      "shield": {
+        "id": "W16_shield",
+        "color": "Shield",
+        "identLabel": "SHIELD",
+        "source": {
+          "id": "J17",
+          "handle": "J17_SHIELD_DRAIN"
+        }
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "id": "bundle_W01",
+      "label": "W01 ORIN-A1>J1 1.0 m",
+      "sourceId": "ORIN_A1",
+      "targetId": "J1",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W02",
+      "label": "W02 ORIN-A2>J2 1.0 m",
+      "sourceId": "ORIN_A2",
+      "targetId": "J2",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W03",
+      "label": "W03 J3>CAM1 1.0 m",
+      "sourceId": "J3",
+      "targetId": "CAM1_USB",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W04",
+      "label": "W04 J4>CAM2 1.0 m",
+      "sourceId": "J4",
+      "targetId": "CAM2_USB",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W05",
+      "label": "W05 J5>CAM3 1.0 m",
+      "sourceId": "J5",
+      "targetId": "CAM3_USB",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W06",
+      "label": "W06 J6>CAM4 1.0 m",
+      "sourceId": "J6",
+      "targetId": "CAM4_USB",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W07",
+      "label": "W07 J7>CAM5 1.0 m",
+      "sourceId": "J7",
+      "targetId": "CAM5_USB",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W08",
+      "label": "W08 J8>CAM6 1.0 m",
+      "sourceId": "J8",
+      "targetId": "CAM6_USB",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W09",
+      "label": "W09 J10>CAM1 SYNC 5.0 m",
+      "sourceId": "J10",
+      "targetId": "CAM1_M5",
+      "length": {
+        "value": 5.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W10",
+      "label": "W10 J10>CAM2 SYNC 5.0 m",
+      "sourceId": "J10",
+      "targetId": "CAM2_M5",
+      "length": {
+        "value": 5.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W11",
+      "label": "W11 J10>CAM3 SYNC 5.0 m",
+      "sourceId": "J10",
+      "targetId": "CAM3_M5",
+      "length": {
+        "value": 5.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W12",
+      "label": "W12 J10>CAM4 SYNC 5.0 m",
+      "sourceId": "J10",
+      "targetId": "CAM4_M5",
+      "length": {
+        "value": 5.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W13",
+      "label": "W13 J10>CAM5 SYNC 5.0 m",
+      "sourceId": "J10",
+      "targetId": "CAM5_M5",
+      "length": {
+        "value": 5.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W14",
+      "label": "W14 J10>CAM6 SYNC 5.0 m",
+      "sourceId": "J10",
+      "targetId": "CAM6_M5",
+      "length": {
+        "value": 5.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W15",
+      "label": "W15 PWR>J9 1.0 m",
+      "sourceId": "PWR_SRC",
+      "targetId": "J9",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "bundle_W16",
+      "label": "W16 ORIN GPIO>J17 1.0 m",
+      "sourceId": "ORIN_GPIO",
+      "targetId": "J17",
+      "length": {
+        "value": 1.0,
+        "unit": "m"
+      }
+    }
+  ],
+  "schematicNotes": [
+    {
+      "id": "note_1",
+      "text": "T1004625 harness v1.3 per-cable model. NOT fab/flight release. Verify import in harness.design.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 30
+      },
+      "color": "Yellow",
+      "width": 270
+    },
+    {
+      "id": "note_2",
+      "text": "J9 reselected Mega-Fit 4-pos (2x+5V,2xGND), design limit 6A/circuit. Old Binder M5 1A/contact deleted.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 120
+      },
+      "color": "Yellow",
+      "width": 270
+    },
+    {
+      "id": "note_3",
+      "text": "J10 Datamate 20-pos carries 18 sync conductors (6x TRIG/STROBE/GND) + shield drain + spare. Old 12P deleted.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 210
+      },
+      "color": "Yellow",
+      "width": 270
+    },
+    {
+      "id": "note_4",
+      "text": "Downstream W03-W08 locking C-to-C both ends. Upstream Type-A ends have no lock: P-clamp mandatory.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 300
+      },
+      "color": "Yellow",
+      "width": 270
+    },
+    {
+      "id": "note_5",
+      "text": "No CC Rp/Rd or orientation mux on board yet: CC core modelled, plug-flip behaviour unresolved. Label orientation.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 390
+      },
+      "color": "Yellow",
+      "width": 270
+    },
+    {
+      "id": "note_6",
+      "text": "Temperature: external -40..+125C is NOT met by frozen camera/hub/cables. See power-thermal-environment.md engineered zones.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 480
+      },
+      "color": "Yellow",
+      "width": 270
+    },
+    {
+      "id": "note_7",
+      "text": "Sync pigtails keep 5.0m untrimmed equal length. Verify M5 pinout by continuity before power.",
+      "schematicPosition": {
+        "x": 90,
+        "y": 570
+      },
+      "color": "Yellow",
+      "width": 270
+    }
+  ],
+  "connectorParts": [
+    {
+      "id": "part_orin_a",
+      "partNumber": "ORIN-USB-A (carrier TBD)",
+      "manufacturer": "NVIDIA / carrier",
+      "description": "Jetson AGX Orin USB 3.2 Type-A receptacle; no lock, P-clamp required; carrier temp rating UNVERIFIED",
+      "numberOfCavities": 9,
+      "hasShell": true,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_usbc_rec",
+      "partNumber": "USB-C screw-lock receptacle (exact P/N TBD)",
+      "manufacturer": "TBD (Molex 205714 class -30..+85C in lane-c)",
+      "description": "Board J1-J8 USB-C screw-lock receptacle; thread compatibility with cable screws MUST be sample-verified; -40..+125C NOT met",
+      "numberOfCavities": 9,
+      "hasShell": true,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_cam_usbc",
+      "partNumber": "MU051CG-SY USB-C adapter (verify)",
+      "manufacturer": "Ximea",
+      "description": "Camera USB-C port via adapter; camera operating 0..50C, housing <=65C, storage -25..+70C",
+      "numberOfCavities": 9,
+      "hasShell": true,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_cam_m5",
+      "partNumber": "Binder M5 3-pole panel (09 3105 81 03 class)",
+      "manufacturer": "Binder",
+      "description": "Camera sync M5 male panel, IP67 screw lock, -25..+80C (lane-c S29); pin numbering verify by continuity",
+      "numberOfCavities": 3,
+      "hasShell": true,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_j10",
+      "partNumber": "M80-5102042 (board half; cable mate TBD)",
+      "manufacturer": "Harwin",
+      "description": "J10 sync distribution, -55..+125C, 3A/contact family rating; 18 sync conductors + shield drain + spare",
+      "numberOfCavities": 20,
+      "hasShell": false,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_j17",
+      "partNumber": "Datamate J-Tek 10-pos (5+5) jackscrew, exact P/N TBD",
+      "manufacturer": "Harwin",
+      "description": "J17 / Orin GPIO sync trunk, -55..+125C family; exact mating P/Ns TBD verify",
+      "numberOfCavities": 10,
+      "hasShell": false,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_j9",
+      "partNumber": "76829-0004 Mega-Fit vertical header 4-pos tin",
+      "manufacturer": "Molex",
+      "description": "J9 RESELECTED power inlet, dual-row 4-pos, -40..+105C tin (gold family -40..+120C, exact gold P/N TBD), family up to 23A/circuit; design limit 6A/circuit imposed here; latch + P-clamp, not screw-lock",
+      "numberOfCavities": 4,
+      "hasShell": false,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_pwrsrc",
+      "partNumber": "Mega-Fit receptacle housing 4-pos + crimps (exact P/N TBD)",
+      "manufacturer": "Molex",
+      "description": "Power source mating housing, 14 AWG crimps; exact housing/terminal P/Ns TBD verify against 76829-0004",
+      "numberOfCavities": 4,
+      "hasShell": false,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_orin_gpio",
+      "partNumber": "Orin 40-pin expansion header mating housing (TBD)",
+      "manufacturer": "TBD",
+      "description": "Carrier-side end of W16. Pin numbers, GPIO assignment, 3.3V drive capability through the carrier level shifters and retention are UNVERIFIED; 2.54mm header has no positive lock",
+      "numberOfCavities": 9,
+      "hasShell": false,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    }
+  ],
+  "cableParts": [
+    {
+      "id": "part_cable_ac",
+      "partNumber": "U3HLA01C12-010",
+      "manufacturer": "Newnex",
+      "description": "1.0m USB-A to USB-C dual screw-lock (C end), OD 6.3mm, min bend 12xOD (drawing rev A), Rp 56k in C plug, 10Gbps@1m, 5V/3A, -30..+80C (reseller figure, not on drawing); P-clamp A end; VBUS/GND gauge verify with vendor, spec >=22AWG",
+      "shielded": true,
+      "cores": [
+        {
+          "id": "part_cable_ac_core1",
+          "color": "Red",
+          "gauge": {
+            "value": 22,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_ac_core2",
+          "color": "Black",
+          "gauge": {
+            "value": 22,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_ac_core3",
+          "color": "Black"
+        },
+        {
+          "id": "part_cable_ac_core4",
+          "color": "Green",
+          "twistedWithNext": true
+        },
+        {
+          "id": "part_cable_ac_core5",
+          "color": "White"
+        },
+        {
+          "id": "part_cable_ac_core6",
+          "color": "Yellow",
+          "twistedWithNext": true
+        },
+        {
+          "id": "part_cable_ac_core7",
+          "color": "Blue"
+        },
+        {
+          "id": "part_cable_ac_core8",
+          "color": "Orange",
+          "twistedWithNext": true
+        },
+        {
+          "id": "part_cable_ac_core9",
+          "color": "Violet"
+        }
+      ]
+    },
+    {
+      "id": "part_cable_cc",
+      "partNumber": "U4S5C02C02-010",
+      "manufacturer": "Newnex",
+      "description": "1.0m USB-C to USB-C BOTH ends dual screw-lock, USB 3.2, 60W 20V/3A, OD 4.6mm TPE (drawing rev A); second SS lane pair, SBU not modelled; VCONN NC; operating temperature UNVERIFIED - vendor confirmation required, do not assume -30..+80C",
+      "shielded": true,
+      "cores": [
+        {
+          "id": "part_cable_cc_core1",
+          "color": "Red",
+          "gauge": {
+            "value": 22,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_cc_core2",
+          "color": "Black",
+          "gauge": {
+            "value": 22,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_cc_core3",
+          "color": "White"
+        },
+        {
+          "id": "part_cable_cc_core4",
+          "color": "Green",
+          "twistedWithNext": true
+        },
+        {
+          "id": "part_cable_cc_core5",
+          "color": "White"
+        },
+        {
+          "id": "part_cable_cc_core6",
+          "color": "Blue",
+          "twistedWithNext": true
+        },
+        {
+          "id": "part_cable_cc_core7",
+          "color": "White"
+        },
+        {
+          "id": "part_cable_cc_core8",
+          "color": "Yellow",
+          "twistedWithNext": true
+        },
+        {
+          "id": "part_cable_cc_core9",
+          "color": "White"
+        }
+      ]
+    },
+    {
+      "id": "part_cable_sync",
+      "partNumber": "CBL-S-M5-3P-PT-5M0-S",
+      "manufacturer": "Ximea",
+      "description": "5.0m shielded M5 3-pole sync pigtail, keep untrimmed equal length (~25ns); free end crimped into J10 mating plug; core colours are PLACEHOLDERS, verify pinout/colours by continuity",
+      "shielded": true,
+      "cores": [
+        {
+          "id": "part_cable_sync_core1",
+          "color": "Black"
+        },
+        {
+          "id": "part_cable_sync_core2",
+          "color": "White"
+        },
+        {
+          "id": "part_cable_sync_core3",
+          "color": "Blue"
+        }
+      ]
+    },
+    {
+      "id": "part_cable_pwr",
+      "partNumber": "CUSTOM-PWR-14AWG-1M (spec, not a vendor P/N)",
+      "manufacturer": "Custom assembly",
+      "description": "1.0m max, unshielded, 4x 14AWG (2x +5V parallel, 2x GND parallel), Mega-Fit crimps both ends as applicable, P-clamp/strain relief; wire insulation temp rating spec >=105C, exact wire P/N TBD",
+      "shielded": false,
+      "cores": [
+        {
+          "id": "part_cable_pwr_core1",
+          "color": "Red",
+          "gauge": {
+            "value": 14,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_pwr_core2",
+          "color": "Red",
+          "gauge": {
+            "value": 14,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_pwr_core3",
+          "color": "Black",
+          "gauge": {
+            "value": 14,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_pwr_core4",
+          "color": "Black",
+          "gauge": {
+            "value": 14,
+            "unit": "AWG"
+          }
+        }
+      ]
+    },
+    {
+      "id": "part_cable_trunk",
+      "partNumber": "CUSTOM-SYNC-TRUNK-1M (spec, not a vendor P/N)",
+      "manufacturer": "Custom assembly",
+      "description": "1.0m max Orin GPIO to J17, 9 conductors 26AWG spec + overall shield (drain to J17 only); Datamate jackscrew at J17, Orin-end header housing TBD; exact wire P/N TBD, spec -40..+125C insulation",
+      "shielded": true,
+      "cores": [
+        {
+          "id": "part_cable_trunk_core1",
+          "color": "Red",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core2",
+          "color": "Black",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core3",
+          "color": "White",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core4",
+          "color": "Green",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core5",
+          "color": "Blue",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core6",
+          "color": "Yellow",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core7",
+          "color": "Orange",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core8",
+          "color": "Violet",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core9",
+          "color": "Gray",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        }
+      ]
+    }
+  ]
+}

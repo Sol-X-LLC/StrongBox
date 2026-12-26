@@ -1,0 +1,30 @@
+SS conductor mm 3415 at solved 90-ohm geometry 1523 (45%)
+    ('F.Cu', 0.14, 0.11) 935.2
+    ('F.Cu', 0.1, 'uncoupled') 539.5
+    ('In2.Cu', 0.11, 0.13) 389.6
+    ('F.Cu', 0.14, 'uncoupled') 345.1
+    ('In2.Cu', 0.1, 'uncoupled') 243.4
+    ('B.Cu', 0.14, 0.11) 195.4
+    ('In5.Cu', 0.1, 'uncoupled') 194.0
+    ('In2.Cu', 0.11, 'uncoupled') 166.8
+    ('F.Cu', 0.14, 0.26) 140.5
+    ('B.Cu', 0.1, 'uncoupled') 45.1
+    ('F.Cu', 0.1, 0.11) 42.4
+    ('B.Cu', 0.14, 'uncoupled') 41.8
+    ('F.Cu', 0.1, 0.1) 34.9
+    ('F.Cu', 0.14, 0.21) 25.2
+USB2 conductor mm 1473 at solved 90-ohm geometry 315 (21%)
+    ('In2.Cu', 0.11, 0.13) 256.9
+    ('In2.Cu', 0.1, 'uncoupled') 212.8
+    ('In5.Cu', 0.1, 'uncoupled') 194.1
+    ('In2.Cu', 0.11, 'uncoupled') 141.4
+    ('B.Cu', 0.1, 'uncoupled') 139.6
+    ('In2.Cu', 0.1, 0.1) 119.9
+    ('B.Cu', 0.14, 'uncoupled') 91.2
+    ('F.Cu', 0.1, 'uncoupled') 78.4
+    ('In2.Cu', 0.14, 'uncoupled') 75.7
+    ('B.Cu', 0.14, 0.11) 57.8
+    ('F.Cu', 0.14, 'uncoupled') 42.3
+    ('In2.Cu', 0.1, 0.11) 25.0
+    ('F.Cu', 0.1, 0.3) 7.6
+    ('In2.Cu', 0.15, 'uncoupled') 6.5

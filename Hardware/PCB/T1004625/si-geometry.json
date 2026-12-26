@@ -1,0 +1,122 @@
+{
+ "status": "field-solved 2026-12-26 (own 2D FD, openEMS v0.37.0, atlc 4.6.1); foil-laminated outer layers; pressed thicknesses need fab confirmation",
+ "outer": {
+  "width_mm": 0.14,
+  "gap_mm": 0.11
+ },
+ "solved": {
+  "f_GHz": 2.5,
+  "dielectric": "1 ply RO4450F 0.102 mm, Dk 3.52, over In1/In6",
+  "copper_mm": 0.035,
+  "mask_er_assumed": 3.5,
+  "mask_mm_assumed": 0.02,
+  "zdiff_ohm": {
+   "fd2d_extrapolated": 89.89,
+   "openems_6um": 90.51,
+   "atlc_1um": 89.33
+  },
+  "tolerance_pct": 10
+ },
+ "stackup_name": "8L RO4003C/RO4450F 1.600 mm, foil-laminated outer",
+ "stackup": [
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t_mm": 0.035
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.102,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "core",
+   "t_mm": 0.305,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.101,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "core",
+   "t_mm": 0.406,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.101,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "core",
+   "t_mm": 0.305,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.102,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t_mm": 0.035
+  }
+ ],
+ "inner": {
+  "width_mm": 0.11,
+  "gap_mm": 0.13,
+  "layer": "In2.Cu",
+  "type": "offset stripline, 0.305 core to In1 above, 0.084 RO4450F to In3 below",
+  "zdiff_ohm": {
+   "fd2d_extrapolated": 90.4
+  },
+  "solvers_note": "own 2D FD only; no full-wave cross-check for this layer"
+ }
+}

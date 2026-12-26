@@ -1,0 +1,43 @@
+value,footprint,mpn,manufacturer,temp_c,grade,rating,evidence,as_of,note
+1.5uF,C_0402_1005Metric,,,,,,,,No MPN: no 1.5 uF 0402 part rated -40..+125 C was found. Fix requested in PCB-REQUEST: 1uF + 22k reset RC (parts-decisions.md s7)
+1uF 10V,C_0402_1005Metric,GCM155C71A105KE38D,Murata,-55..+125,AEC-Q200,10V X7S 10%,https://www.findchips.com/search/GCM155C71A105KE38D,2026-12-26,On 5 V VBUS (50% of rating); DC-bias loss not checked against a maker curve
+1uF,C_0402_1005Metric,GCM155C71A105KE38D,Murata,-55..+125,AEC-Q200,10V X7S 10%,https://www.findchips.com/search/GCM155C71A105KE38D,2026-12-26,1.2/3.3 V rails
+6pF C0G,C_0402_1005Metric,GCM1555C1H6R0DA16D,Murata,-55..+125,AEC-Q200,50V C0G +-0.5pF,https://www.findchips.com/search/GCM1555C1H6R0DA16D,2026-12-26,
+10pF C0G,C_0402_1005Metric,GCM1555C1H100JA16D,Murata,-55..+125,AEC-Q200,50V C0G 5%,https://www.findchips.com/search/GCM1555C1H100JA16D,2026-12-26,
+1nF,C_0201_0603Metric,GCM033R71E102KA03D,Murata,-55..+125,AEC-Q200,25V X7R 10%,https://www.findchips.com/search/GCM033R71E102KA03D,2026-12-26,
+10nF,C_0201_0603Metric,GCM033R71A103KA03D,Murata,-55..+125,AEC-Q200,10V X7R 10%,https://www.findchips.com/search/GCM033R71A103KA03D,2026-12-26,1.2/3.3 V rails
+100nF,C_0201_0603Metric,GCM033C71A104KE02D,Murata,-55..+125,AEC-Q200,10V X7S 10%,https://www.findchips.com/search/GCM033C71A104KE02D,2026-12-26,1.2/3.3 V rails and SuperSpeed AC coupling; DC-bias loss not checked against a maker curve
+100nF,C_0402_1005Metric,GCM155R71C104KA55D,Murata,-55..+125,AEC-Q200,16V X7R 10%,https://www.findchips.com/search/GCM155R71C104KA55D,2026-12-26,Rails up to 5 V
+100nF 25V,C_0402_1005Metric,GCM155R71E104KE02D,Murata,-55..+125,AEC-Q200,25V X7R 10%,https://jlcsearch.tscircuit.com/api/search?q=GCM155R71E104KE02D,2026-12-26,
+10nF,C_0402_1005Metric,GCM155R71H103KA55D,Murata,-55..+125,AEC-Q200,50V X7R 10%,https://www.findchips.com/search/GCM155R71H103KA55D,2026-12-26,
+22nF,C_0402_1005Metric,GCM155R71E223KA55D,Murata,-55..+125,AEC-Q200,25V X7R 10%,https://www.findchips.com/search/GCM155R71E223KA55D,2026-12-26,
+10uF,C_0805_2012Metric,GCM21BR71A106KE22L,Murata,-55..+125,AEC-Q200,10V X7R 10%,https://www.findchips.com/search/GCM21BR71A106KE22L,2026-12-26,1.2/3.3 V rails; DC-bias loss not checked against a maker curve
+10uF 10V,C_0805_2012Metric,GCM21BR71A106KE22L,Murata,-55..+125,AEC-Q200,10V X7R 10%,https://www.findchips.com/search/GCM21BR71A106KE22L,2026-12-26,1.2 V rails
+10uF 25V,C_0805_2012Metric,GRT21BC71E106KE13L,Murata,-55..+125,AEC-Q200,25V X7S 10%,https://jlcsearch.tscircuit.com/api/search?q=GRT21BC71E106KE13L,2026-12-26,On +5V_IN; DC-bias loss not checked against a maker curve
+22uF,C_0805_2012Metric,GRT21BD71A226ME13L,Murata,-55..+125,AEC-Q200,10V X7T 20%,https://www.digikey.com/en/products/detail/murata-electronics/GRT21BD71A226ME13L/13905009,2026-12-26,1.2 V rails; DC bias: parts-decisions.md s7
+22uF 10V,C_0805_2012Metric,GRT21BD71A226ME13L,Murata,-55..+125,AEC-Q200,10V X7T 20%,https://www.digikey.com/en/products/detail/murata-electronics/GRT21BD71A226ME13L/13905009,2026-12-26,"Includes 5 V rails: DC bias: parts-decisions.md s7"
+100nF 50V,C_0603_1608Metric,GCM188R71H104KA57D,Murata,-55..+125,AEC-Q200,50V X7R 10%,https://www.findchips.com/search/GCM188R71H104KA57D,2026-12-26,
+10nF 50V,C_0603_1608Metric,GCM188R71H103KA37D,Murata,-55..+125,AEC-Q200,50V X7R 10%,https://jlcsearch.tscircuit.com/api/search?q=GCM188R71H103KA37D,2026-12-26,
+10k,R_0402_1005Metric,ERJ2RKF1002X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF1002X,2026-12-26,
+10k 1%,R_0402_1005Metric,ERJ2RKF1002X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF1002X,2026-12-26,
+6.04k 1%,R_0402_1005Metric,ERJ2RKF6041X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF6041X,2026-12-26,
+200 1%,R_0402_1005Metric,ERJ2RKF2000X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF2000X,2026-12-26,
+90.9k 1%,R_0402_1005Metric,ERJ2RKF9092X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF9092X,2026-12-26,
+6.98k 1%,R_0402_1005Metric,ERJ2RKF6981X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF6981X,2026-12-26,
+20.0k 1%,R_0402_1005Metric,ERJ2RKF2002X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF2002X,2026-12-26,
+44.2k 1%,R_0402_1005Metric,ERJ2RKF4422X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF4422X,2026-12-26,
+68k 1%,R_0402_1005Metric,ERJ2RKF6802X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF6802X,2026-12-26,
+88.7k 1%,R_0402_1005Metric,ERJ2RKF8872X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF8872X,2026-12-26,
+19.6k 1%,R_0402_1005Metric,ERJ2RKF1962X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF1962X,2026-12-26,
+68 1%,R_0402_1005Metric,ERJ2RKF68R0X,Panasonic,-55..+155,AEC-Q200,1%,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF68R0X,2026-12-26,
+100k,R_0402_1005Metric,ERJ2RKF1003X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF1003X,2026-12-26,
+1k,R_0402_1005Metric,ERJ2RKF1001X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF1001X,2026-12-26,
+200k,R_0402_1005Metric,ERJ2RKF2003X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF2003X,2026-12-26,
+4.7k,R_0402_1005Metric,ERJ2RKF4701X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF4701X,2026-12-26,
+64.9k 1%,R_0402_1005Metric,ERJ2RKF6492X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://jlcsearch.tscircuit.com/api/search?q=ERJ2RKF6492X,2026-12-26,
+0R,R_0402_1005Metric,ERJ2GE0R00X,Panasonic,-55..+155,AEC-Q200,jumper,https://jlcsearch.tscircuit.com/api/search?q=ERJ2GE0R00X,2026-12-26,
+0R DNP,R_0402_1005Metric,ERJ2GE0R00X,Panasonic,-55..+155,AEC-Q200,jumper,https://jlcsearch.tscircuit.com/api/search?q=ERJ2GE0R00X,2026-12-26,Not fitted
+1M,R_0603_1608Metric,ERJ3EKF1004V,Panasonic,-55..+155,AEC-Q200,1% 75V,https://jlcsearch.tscircuit.com/api/search?q=ERJ3EKF1004V,2026-12-26,
+1.5k 1%,R_0805_2012Metric,ERJ6ENF1501V,Panasonic,-55..+155,AEC-Q200,1% 200V,https://jlcsearch.tscircuit.com/api/search?q=ERJ6ENF1501V,2026-12-26,ERJ-6EN is not on the current Panasonic NRFND list
+887k 0.5%,R_0402_1005Metric,ERJ-PA2D8873X,Panasonic,-55..+155,AEC-Q200,0.5%,https://www.digikey.dk/en/products/detail/panasonic-industry/ERJ-PA2D8873X/9814851,2026-12-26,"DigiKey: Active, not stocked, 15 week lead time"
+22k 1%,R_0402_1005Metric,ERJ2RKF2202X,Panasonic,-55..+155,AEC-Q200,1% 50V,https://www.digikey.com/en/products/result?keywords=ERJ-2RKF2202X,2026-12-26,Hub reset resistor (PCB-REQUEST)

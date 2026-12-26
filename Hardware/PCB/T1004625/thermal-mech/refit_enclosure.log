@@ -1,0 +1,158 @@
+{
+ "step": "T1004625-hub-enclosure-150x140.step",
+ "outer_mm": [
+  208.0,
+  150.0,
+  31.1
+ ],
+ "base_mass_g": 575.5,
+ "lid_mass_g": 91.4,
+ "envelope_area_m2": 0.0808,
+ "interference_mm3": [],
+ "ports_cut": 8,
+ "reimported_solids": 39,
+ "screwlock_fitted": false,
+ "wall_offset_from_board_mm": {},
+ "flange_front_beyond_edge_mm": {},
+ "temp_sensor_cad": [
+  69,
+  76
+ ],
+ "gap_pad_note": "B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
+ "board_sha256": "39d696cdb2eb0630716a68e88889edd2b1ea4b859608935612f6aa98be5583f2",
+ "board_mm": [
+  150.0,
+  140.0,
+  1.6
+ ],
+ "mounts": 14,
+ "hubs_cad": [
+  [
+   70.0,
+   47.0
+  ],
+  [
+   70.0,
+   103.0
+  ]
+ ],
+ "regs_cad": [
+  [
+   46.0,
+   120.0
+  ],
+  [
+   46.0,
+   30.0
+  ],
+  [
+   46.0,
+   84.0
+  ],
+  [
+   46.0,
+   64.0
+  ]
+ ],
+ "usb_port_side_and_edge_gap_mm": {
+  "J1": [
+   "-x",
+   -0.07
+  ],
+  "J4": [
+   "+x",
+   -0.06
+  ],
+  "J7": [
+   "+x",
+   -0.06
+  ],
+  "J8": [
+   "+x",
+   -0.06
+  ],
+  "J5": [
+   "+x",
+   -0.06
+  ],
+  "J6": [
+   "+x",
+   -0.06
+  ],
+  "J3": [
+   "+x",
+   -0.06
+  ],
+  "J2": [
+   "-x",
+   -0.07
+  ]
+ },
+ "port_pitch_mm": {
+  "-x": [
+   56.0
+  ],
+  "+x": [
+   20.6,
+   20.6,
+   25.1,
+   20.6,
+   20.6
+  ]
+ },
+ "overmold_gap_mm": {
+  "-x": [
+   36.6
+  ],
+  "+x": [
+   1.2,
+   1.2,
+   5.7,
+   1.2,
+   1.2
+  ]
+ },
+ "under_pedestals": {
+  "pedestal(70,47)": {
+   "B_side_parts": 44,
+   "max_height_mm": 0.9,
+   "tht_tails": 0
+  },
+  "pedestal(70,103)": {
+   "B_side_parts": 44,
+   "max_height_mm": 0.9,
+   "tht_tails": 0
+  },
+  "pedestal(46,120)": {
+   "B_side_parts": 0,
+   "max_height_mm": 0,
+   "tht_tails": 0
+  },
+  "pedestal(46,30)": {
+   "B_side_parts": 0,
+   "max_height_mm": 0,
+   "tht_tails": 0
+  },
+  "pedestal(46,84)": {
+   "B_side_parts": 0,
+   "max_height_mm": 0,
+   "tht_tails": 0
+  },
+  "pedestal(46,64)": {
+   "B_side_parts": 0,
+   "max_height_mm": 0,
+   "tht_tails": 0
+  }
+ },
+ "boss_bside_clash": [],
+ "boss_tht_near": [],
+ "tht_tail_floor_clearance_mm": 1.7,
+ "bside_parts": 88,
+ "tallest_top_part": [
+  "J9",
+  10.0
+ ],
+ "lid_clearance_over_tallest_mm": 8.0,
+ "envelopes_in_step": 489,
+ "envelope_heights": "ASSUMED (pcbread.HEIGHTS)"
+}

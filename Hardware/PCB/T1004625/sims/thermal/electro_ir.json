@@ -1,0 +1,81 @@
+{
+ "note": "In4 VBUS_5V 58x43 mm, 18 um, 85% coverage; GND return = In1+In3+In6 (18 um, 90%) in parallel. Connector/eFuse/cable/via resistances excluded.",
+ "cases": [
+  {
+   "path": "In4 plane + GND planes",
+   "T_C": 20,
+   "load": "typical_load",
+   "I_A": 1.4550588235294117,
+   "sheet_R_5V_mohm_sq": 1.1241830065359477,
+   "drop_5V_mV": 2.936350107036199,
+   "drop_GND_mV": 0.9244065151771839,
+   "joule_W": 0.005283866259088772
+  },
+  {
+   "path": "2 mm x 35 um B.Cu track pair (as drawn, 45 mm, full current end-to-end)",
+   "T_C": 20,
+   "load": "typical_load",
+   "I_A": 1.4550588235294117,
+   "R_each_mohm": 11.057142857142857,
+   "drop_roundtrip_mV": 32.17758655462185,
+   "joule_W": 0.04682028123618389
+  },
+  {
+   "path": "In4 plane + GND planes",
+   "T_C": 20,
+   "load": "spec_7A",
+   "I_A": 7.0,
+   "sheet_R_5V_mohm_sq": 1.1241830065359477,
+   "drop_5V_mV": 14.126199172756627,
+   "drop_GND_mV": 4.4471367766043395,
+   "joule_W": 0.12228883140333874
+  },
+  {
+   "path": "2 mm x 35 um B.Cu track pair (as drawn, 45 mm, full current end-to-end)",
+   "T_C": 20,
+   "load": "spec_7A",
+   "I_A": 7.0,
+   "R_each_mohm": 11.057142857142857,
+   "drop_roundtrip_mV": 154.79999999999998,
+   "joule_W": 1.0836000000000001
+  },
+  {
+   "path": "In4 plane + GND planes",
+   "T_C": 125,
+   "load": "typical_load",
+   "I_A": 1.4550588235294117,
+   "sheet_R_5V_mohm_sq": 1.5880771241830065,
+   "drop_5V_mV": 4.148034978703363,
+   "drop_GND_mV": 1.3058628636651355,
+   "joule_W": 0.007464253670900025
+  },
+  {
+   "path": "2 mm x 35 um B.Cu track pair (as drawn, 45 mm, full current end-to-end)",
+   "T_C": 125,
+   "load": "typical_load",
+   "I_A": 1.4550588235294117,
+   "R_each_mohm": 15.619872857142857,
+   "drop_roundtrip_mV": 45.45566764638655,
+   "joule_W": 0.06614067028829516
+  },
+  {
+   "path": "In4 plane + GND planes",
+   "T_C": 125,
+   "load": "spec_7A",
+   "I_A": 7.0,
+   "sheet_R_5V_mohm_sq": 1.5880771241830065,
+   "drop_5V_mV": 19.955375261388266,
+   "drop_GND_mV": 6.282247767470532,
+   "joule_W": 0.17275131768188637
+  },
+  {
+   "path": "2 mm x 35 um B.Cu track pair (as drawn, 45 mm, full current end-to-end)",
+   "T_C": 125,
+   "load": "spec_7A",
+   "I_A": 7.0,
+   "R_each_mohm": 15.619872857142857,
+   "drop_roundtrip_mV": 218.67821999999998,
+   "joule_W": 1.53074754
+  }
+ ]
+}

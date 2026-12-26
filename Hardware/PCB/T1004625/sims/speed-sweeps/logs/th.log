@@ -1,0 +1,38 @@
+== th-ccx-a
+done ccx:holes_novia:3:1.0:0.25 13.5s
+done ccx:backside_via:3:0.644:5 11.8s
+== th-ccx-b
+done ccx:edge_via:8:1.0:1 13.1s
+done ccx:holes_via:8:0.72:2 13.2s
+== th-conv-back
+done conv:backside_via:3 7.6s
+== th-conv-novia
+done conv:holes_novia:3 8.8s
+== th-main-backsidevia
+done main:backside_via:3 13.0s
+done main:backside_via:8 13.6s
+done keff:backside_via 11.6s
+done tim:backside_via 3.8s
+== th-main-edgevia
+done main:edge_via:3 13.9s
+done main:edge_via:8 13.9s
+done keff:edge_via 13.0s
+done tim:edge_via 4.3s
+== th-main-holesnovia
+done main:holes_novia:3 12.1s
+done main:holes_novia:8 12.1s
+done keff:holes_novia 12.3s
+done tim:holes_novia 3.9s
+== th-main-holesvia
+done main:holes_via:3 14.4s
+done main:holes_via:8 14.0s
+done keff:holes_via 14.2s
+done tim:holes_via 4.6s
+== th-rad-backsidevia
+done rad:backside_via 20.2s
+== th-rad-edgevia
+done rad:edge_via 20.6s
+== th-rad-holesnovia
+done rad:holes_novia 20.7s
+== th-rad-holesvia
+done rad:holes_via 23.3s

@@ -1,0 +1,35 @@
+{
+ "case": "ccx_holes_novia_3_1p0_0p25",
+ "footprint_mm": 3.0,
+ "vias": 0,
+ "bc": "holes",
+ "nodes": 251321,
+ "elements": 234784,
+ "R_sink_KW": 0.25,
+ "P_hub_W": 1.0,
+ "hubA": {
+  "fv_max_K": 82.43687685990629,
+  "ccx_max_K": 80.723685,
+  "max_diff_pct": -2.0781862743511015,
+  "fv_mean_K": 75.16860657492471,
+  "ccx_mean_K": 72.61660159722221,
+  "mean_diff_pct": -3.395040953910422
+ },
+ "hubB": {
+  "fv_max_K": 82.97708773548882,
+  "ccx_max_K": 81.2639475,
+  "max_diff_pct": -2.064594314215873,
+  "fv_mean_K": 75.72310575521864,
+  "ccx_mean_K": 73.1711195138889,
+  "mean_diff_pct": -3.3701552727898654
+ },
+ "shard": "ccx:holes_novia:3:1.0:0.25",
+ "config": "holes_novia",
+ "dx_mm": 0.5,
+ "nz_diel": 2,
+ "ccx_version": "This is Version 2.20",
+ "wall_s": 13.447156437992817,
+ "work_dir": "/work/out/ccx_holes_novia_3_1p0_0p25_work",
+ "max_abs_hub_max_diff_pct": 2.0781862743511015,
+ "max_abs_hub_mean_diff_pct": 3.395040953910422
+}

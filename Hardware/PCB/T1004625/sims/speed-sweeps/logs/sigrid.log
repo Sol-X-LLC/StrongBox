@@ -1,0 +1,62 @@
+== sigrid-00
+w0.28_g0.14_even_L1_mask Z2.5=74.017 Z5=74.022 eeff=2.983 cells=108000 86s
+w0.28_g0.17_even_L1_mask Z2.5=72.561 Z5=72.549 eeff=2.988 cells=110400 89s
+w0.28_g0.24_odd_L1_mask Z2.5=50.825 Z5=50.842 eeff=2.581 cells=115200 70s
+w0.34_g0.17_even_L1_mask Z2.5=65.118 Z5=65.126 eeff=3.023 cells=117600 94s
+w0.36_g0.24_odd_L1_mask Z2.5=45.263 Z5=45.288 eeff=2.614 cells=124800 77s
+== sigrid-01
+w0.30_g0.14_even_L1_mask Z2.5=71.240 Z5=71.250 eeff=2.996 cells=110400 86s
+w0.28_g0.28_even_L1_mask Z2.5=68.642 Z5=68.632 eeff=2.992 cells=117600 93s
+w0.30_g0.20_odd_L1_mask Z2.5=47.567 Z5=47.586 eeff=2.580 cells=115200 72s
+w0.36_g0.17_even_L1_mask Z2.5=62.984 Z5=62.990 eeff=3.034 cells=120000 99s
+spotcheck_w0.28_g0.27_odd_L1_bare Z2.5=54.381 Z5=54.394 eeff=2.349 cells=113680 53s
+== sigrid-02
+w0.32_g0.14_even_L1_mask Z2.5=68.685 Z5=68.689 eeff=3.008 cells=112800 87s
+w0.30_g0.28_even_L1_mask Z2.5=66.240 Z5=66.232 eeff=3.004 cells=120000 98s
+w0.28_g0.20_odd_L1_mask Z2.5=49.017 Z5=49.021 eeff=2.572 cells=112800 75s
+w0.34_g0.20_odd_L1_mask Z2.5=44.971 Z5=44.994 eeff=2.594 cells=120000 91s
+== sigrid-03
+w0.34_g0.14_even_L1_mask Z2.5=66.289 Z5=66.309 eeff=3.020 cells=115200 93s
+w0.32_g0.28_even_L1_mask Z2.5=64.024 Z5=64.014 eeff=3.013 cells=122400 100s
+w0.30_g0.17_odd_L1_mask Z2.5=45.953 Z5=45.966 eeff=2.573 cells=112800 69s
+w0.36_g0.20_odd_L1_mask Z2.5=43.794 Z5=43.809 eeff=2.602 cells=122400 91s
+== sigrid-04
+w0.36_g0.14_even_L1_mask Z2.5=64.091 Z5=64.096 eeff=3.030 cells=117600 101s
+w0.34_g0.28_even_L1_mask Z2.5=61.954 Z5=61.940 eeff=3.024 cells=124800 110s
+w0.32_g0.17_odd_L1_mask Z2.5=44.693 Z5=44.712 eeff=2.580 cells=115200 72s
+w0.28_g0.27_even_L1_mask Z2.5=68.904 Z5=68.905 eeff=2.991 cells=117600 90s
+== sigrid-05
+w0.30_g0.14_odd_L1_mask Z2.5=43.932 Z5=43.951 eeff=2.570 cells=110400 65s
+w0.36_g0.28_even_L1_mask Z2.5=59.998 Z5=60.010 eeff=3.035 cells=127200 113s
+w0.34_g0.17_odd_L1_mask Z2.5=43.512 Z5=43.528 eeff=2.588 cells=117600 86s
+w0.30_g0.24_even_L1_mask Z2.5=67.361 Z5=67.361 eeff=3.004 cells=117600 88s
+== sigrid-06
+w0.28_g0.14_odd_L1_mask Z2.5=45.174 Z5=45.189 eeff=2.563 cells=108000 63s
+w0.32_g0.14_odd_L1_mask Z2.5=42.770 Z5=42.790 eeff=2.575 cells=112800 71s
+w0.36_g0.17_odd_L1_mask Z2.5=42.408 Z5=42.421 eeff=2.595 cells=120000 91s
+w0.32_g0.24_even_L1_mask Z2.5=65.070 Z5=65.062 eeff=3.015 cells=120000 98s
+== sigrid-07
+w0.34_g0.14_odd_L1_mask Z2.5=41.686 Z5=41.701 eeff=2.583 cells=115200 71s
+w0.28_g0.28_odd_L1_mask Z2.5=52.247 Z5=52.268 eeff=2.592 cells=117600 84s
+w0.28_g0.24_even_L1_mask Z2.5=69.841 Z5=69.830 eeff=2.993 cells=115200 99s
+w0.34_g0.24_even_L1_mask Z2.5=62.919 Z5=62.928 eeff=3.027 cells=122400 101s
+== sigrid-08
+w0.30_g0.28_odd_L1_mask Z2.5=50.634 Z5=50.657 eeff=2.601 cells=120000 83s
+w0.36_g0.14_odd_L1_mask Z2.5=40.672 Z5=40.678 eeff=2.590 cells=117600 86s
+w0.30_g0.20_even_L1_mask Z2.5=68.692 Z5=68.689 eeff=3.004 cells=115200 97s
+w0.36_g0.24_even_L1_mask Z2.5=60.935 Z5=60.928 eeff=3.037 cells=124800 104s
+== sigrid-09
+w0.28_g0.20_even_L1_mask Z2.5=71.261 Z5=71.263 eeff=2.992 cells=112800 88s
+w0.32_g0.28_odd_L1_mask Z2.5=49.139 Z5=49.154 eeff=2.609 cells=122400 93s
+w0.30_g0.24_odd_L1_mask Z2.5=49.304 Z5=49.308 eeff=2.589 cells=117600 75s
+w0.32_g0.20_even_L1_mask Z2.5=66.300 Z5=66.309 eeff=3.015 cells=117600 96s
+== sigrid-10
+w0.30_g0.17_even_L1_mask Z2.5=69.866 Z5=69.881 eeff=3.001 cells=112800 85s
+w0.34_g0.28_odd_L1_mask Z2.5=47.735 Z5=47.756 eeff=2.618 cells=124800 99s
+w0.34_g0.20_even_L1_mask Z2.5=64.085 Z5=64.086 eeff=3.026 cells=120000 97s
+w0.32_g0.24_odd_L1_mask Z2.5=47.861 Z5=47.887 eeff=2.597 cells=120000 89s
+== sigrid-11
+w0.32_g0.17_even_L1_mask Z2.5=67.416 Z5=67.417 eeff=3.012 cells=115200 94s
+w0.36_g0.28_odd_L1_mask Z2.5=46.414 Z5=46.440 eeff=2.626 cells=127200 101s
+w0.34_g0.24_odd_L1_mask Z2.5=46.513 Z5=46.546 eeff=2.605 cells=122400 87s
+w0.36_g0.20_even_L1_mask Z2.5=62.014 Z5=62.019 eeff=3.037 cells=122400 98s

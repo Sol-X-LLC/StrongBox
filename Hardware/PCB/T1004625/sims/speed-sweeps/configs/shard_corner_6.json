@@ -1,0 +1,28 @@
+[
+ {
+  "id": "w0.30_g0.16_even_L1_mask",
+  "name": "even w=0.30 gap=0.16 L1 mask",
+  "w": 0.3,
+  "gap": 0.16,
+  "mode": "even",
+  "level": "L1",
+  "res": 0.0167,
+  "mask": true,
+  "corner_of": [
+   "0.28:0.14"
+  ]
+ },
+ {
+  "id": "w0.36_g0.22_even_L1_mask",
+  "name": "even w=0.36 gap=0.22 L1 mask",
+  "w": 0.36,
+  "gap": 0.22,
+  "mode": "even",
+  "level": "L1",
+  "res": 0.0167,
+  "mask": true,
+  "corner_of": [
+   "0.34:0.20"
+  ]
+ }
+]

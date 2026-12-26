@@ -1,0 +1,33 @@
+nominal washer 1.5 218.2 [443, 509, 516] defl 0.0571 J1 hub {'U2': 44, 'U1': 59} peak J1 245 N 9.9 rand 0.143
+nominal point 1.5 218.2 [327, 371, 387] defl 0.1012 C167 hub {'U2': 54, 'U1': 67} peak J1 287 N 10.4 rand 0.217
+conv washer 3 218.2 [430, 500, 505] defl 0.0596 J1 hub {'U2': 44, 'U1': 60} peak J1 263 N 9.9 rand 0.147
+conv washer 2 218.2 [437, 509, 513] defl 0.0581 J1 hub {'U2': 45, 'U1': 59} peak J1 258 N 9.9 rand 0.144
+conv washer 1.25 218.2 [437, 500, 506] defl 0.0585 J1 hub {'U2': 45, 'U1': 59} peak J1 256 N 9.9 rand 0.145
+conv point 3 218.2 [336, 389, 401] defl 0.0952 C167 hub {'U2': 52, 'U1': 66} peak J1 299 N 10.3 rand 0.208
+conv point 2 218.2 [331, 382, 395] defl 0.0982 C167 hub {'U2': 55, 'U1': 66} peak J1 298 N 10.4 rand 0.212
+conv point 1.25 218.2 [322, 367, 383] defl 0.1018 C167 hub {'U2': 55, 'U1': 66} peak J1 298 N 10.4 rand 0.217
+E14 washer 1.5 218.2 [375, 432, 437] defl 0.0796 J1 hub {'U2': 61, 'U1': 82} peak J1 342 N 9.9 rand 0.183
+E24 washer 1.5 218.2 [492, 565, 573] defl 0.0464 J1 hub {'U2': 36, 'U1': 48} peak J1 199 N 9.9 rand 0.122
+heatsink10g washer 1.5 238.2 [435, 498, 512] defl 0.0665 R129 hub {'U2': 109, 'U1': 135} peak J1 248 N 11.6 rand 0.165
+Z board/span 0.616 0.094 span 23.0
+{'x': 132.0, 'y': 92.8, 'nearest_fp': 'C7009', 'fp_gap_mm': 5.61, 'track_edge_mm': 5.0, 'via_edge_mm': 5.58}
+{'x': 75.0, 'y': 4.0, 'nearest_fp': 'D9', 'fp_gap_mm': 19.35, 'track_edge_mm': 15.28, 'via_edge_mm': 15.38}
+{'x': 132.0, 'y': 113.4, 'nearest_fp': 'C8009', 'fp_gap_mm': 5.61, 'track_edge_mm': 3.46, 'via_edge_mm': 5.27}
+{'x': 75.0, 'y': 70.0, 'nearest_fp': 'R7010', 'fp_gap_mm': 12.59, 'track_edge_mm': 3.46, 'via_edge_mm': 3.65}
+{'x': 60.0, 'y': 136.0, 'nearest_fp': 'J10', 'fp_gap_mm': 6.92, 'track_edge_mm': 7.55, 'via_edge_mm': 8.03}
+{'x': 83.0, 'y': 136.0, 'nearest_fp': 'R916', 'fp_gap_mm': 17.05, 'track_edge_mm': 7.55, 'via_edge_mm': 16.99}
+{'x': 132.0, 'y': 47.2, 'nearest_fp': 'C5009', 'fp_gap_mm': 5.52, 'track_edge_mm': 3.46, 'via_edge_mm': 5.12}
+{'x': 4.0, 'y': 4.0, 'nearest_fp': 'TP27', 'fp_gap_mm': 15.0, 'track_edge_mm': 15.58, 'via_edge_mm': 15.52}
+{'x': 4.0, 'y': 70.0, 'nearest_fp': 'R2001', 'fp_gap_mm': 13.96, 'track_edge_mm': 15.07, 'via_edge_mm': 15.9}
+{'x': 132.0, 'y': 26.6, 'nearest_fp': 'C4009', 'fp_gap_mm': 5.52, 'track_edge_mm': 3.47, 'via_edge_mm': 5.58}
+{'x': 132.0, 'y': 4.0, 'nearest_fp': 'C3010', 'fp_gap_mm': 6.99, 'track_edge_mm': 6.68, 'via_edge_mm': 6.6}
+{'x': 146.0, 'y': 136.0, 'nearest_fp': 'C8001', 'fp_gap_mm': 6.93, 'track_edge_mm': 6.1, 'via_edge_mm': 8.1}
+{'x': 132.0, 'y': 70.0, 'nearest_fp': 'C5013', 'fp_gap_mm': 7.22, 'track_edge_mm': 6.98, 'via_edge_mm': 6.9}
+{'x': 4.0, 'y': 136.0, 'nearest_fp': 'TP29', 'fp_gap_mm': 10.05, 'track_edge_mm': 10.82, 'via_edge_mm': 10.86}
+unknown masses []
+{'support': 'washer', 'total_stroke_mm': 100.0, 'equiv_g': 1949, 'defl_mm': 2.783, 'hub_ue': 2874, 'peak_part_ue': 11936}
+{'support': 'washer', 'total_stroke_mm': 300.0, 'equiv_g': 553, 'defl_mm': 0.79, 'hub_ue': 816, 'peak_part_ue': 3387}
+{'support': 'washer', 'total_stroke_mm': 2547.0, 'equiv_g': 63, 'defl_mm': 0.09, 'hub_ue': 93, 'peak_part_ue': 385}
+{'support': 'point', 'total_stroke_mm': 100.0, 'equiv_g': 2298, 'defl_mm': 5.812, 'hub_ue': 3849, 'peak_part_ue': 16487}
+{'support': 'point', 'total_stroke_mm': 300.0, 'equiv_g': 553, 'defl_mm': 1.398, 'hub_ue': 926, 'peak_part_ue': 3966}
+{'support': 'point', 'total_stroke_mm': 2547.0, 'equiv_g': 63, 'defl_mm': 0.159, 'hub_ue': 105, 'peak_part_ue': 451}

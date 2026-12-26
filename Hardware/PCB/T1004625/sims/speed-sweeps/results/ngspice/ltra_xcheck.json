@@ -1,0 +1,56 @@
+[
+ {
+  "geom": "lane_c",
+  "length_mm": 50,
+  "rise_ps": 100,
+  "overshoot_pct": 0.024412134399320884,
+  "settle_2pct_ps": 365.0,
+  "final_V": 0.389920842,
+  "wall_s": 2.0258121490478516
+ },
+ {
+  "geom": "lane_c",
+  "length_mm": 50,
+  "rise_ps": 50,
+  "overshoot_pct": 0.027606636654531336,
+  "settle_2pct_ps": 315.0,
+  "final_V": 0.389920733,
+  "wall_s": 2.0226619243621826
+ },
+ {
+  "geom": "lane_c",
+  "length_mm": 100,
+  "rise_ps": 50,
+  "overshoot_pct": 0.05969475961618009,
+  "settle_2pct_ps": 583.0,
+  "final_V": 0.380336568,
+  "wall_s": 1.9872276782989502
+ },
+ {
+  "geom": "as_routed",
+  "length_mm": 100,
+  "rise_ps": 50,
+  "overshoot_pct": 0.03934594387744461,
+  "settle_2pct_ps": 585.0,
+  "final_V": 0.380336536,
+  "wall_s": 1.9946184158325195
+ },
+ {
+  "geom": "best_new",
+  "length_mm": 100,
+  "rise_ps": 50,
+  "overshoot_pct": 9.11969358918796e-05,
+  "settle_2pct_ps": 585.0,
+  "final_V": 0.382688296,
+  "wall_s": 1.9843695163726807
+ },
+ {
+  "geom": "best_new",
+  "length_mm": 50,
+  "rise_ps": 100,
+  "overshoot_pct": 0.0,
+  "settle_2pct_ps": 365.0,
+  "final_V": 0.391152697,
+  "wall_s": 2.01206111907959
+ }
+]

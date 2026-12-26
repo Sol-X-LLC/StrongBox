@@ -1,0 +1,51 @@
+{
+ "total_mm": 1.6,
+ "cases": [
+  {
+   "entry": "F.Cu",
+   "exit": "In2",
+   "stub_mm": 1.242,
+   "stub_mil": 48.9,
+   "f_res_GHz_Dk3.54": 32.1,
+   "x_Nyquist_2p5GHz": 12.8,
+   "x_5GHz": 6.4,
+   "TI_15mil_rule": "FAIL (>15 mil -> TI says back-drill)"
+  },
+  {
+   "entry": "F.Cu",
+   "exit": "In5",
+   "stub_mm": 0.376,
+   "stub_mil": 14.8,
+   "f_res_GHz_Dk3.54": 105.9,
+   "x_Nyquist_2p5GHz": 42.4,
+   "x_5GHz": 21.2,
+   "TI_15mil_rule": "PASS"
+  },
+  {
+   "entry": "B.Cu",
+   "exit": "In5",
+   "stub_mm": 1.242,
+   "stub_mil": 48.9,
+   "f_res_GHz_Dk3.54": 32.1,
+   "x_Nyquist_2p5GHz": 12.8,
+   "x_5GHz": 6.4,
+   "TI_15mil_rule": "FAIL (>15 mil -> TI says back-drill)"
+  },
+  {
+   "entry": "B.Cu",
+   "exit": "In2",
+   "stub_mm": 0.376,
+   "stub_mil": 14.8,
+   "f_res_GHz_Dk3.54": 105.9,
+   "x_Nyquist_2p5GHz": 42.4,
+   "x_5GHz": 21.2,
+   "TI_15mil_rule": "PASS"
+  },
+  {
+   "entry": "F.Cu",
+   "exit": "B.Cu",
+   "stub_mm": 0.0,
+   "note": "through transition, no stub"
+  }
+ ]
+}

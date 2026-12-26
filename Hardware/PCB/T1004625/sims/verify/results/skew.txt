@@ -1,0 +1,3 @@
+SS net pairs 64 measured 64 open/unmeasured 0 max skew 0.173 over0.12 11 over0.127 5
+USB2 net pairs 8 measured 8 open/unmeasured 0 max skew 8.446 over0.12 8 over0.635 5
+pair nets with copper over missing reference: 3 mm 0.5
