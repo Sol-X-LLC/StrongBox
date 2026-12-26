@@ -188,7 +188,7 @@ for j in range(1, 9):
 # eleven M3 mounts, adapted from the 40 g screen's recommended pattern to this placement; no footprint
 # courtyard closer than HOLE_CLEAR to a hole edge, and a copper keep-out of WASHER_R on every layer
 HOLES = [(4.0, 4.0), (75.0, 4.0), (132.0, 4.0), (132.0, 26.6), (132.0, 47.2), (4.0, 70.0), (75.0, 70.0), (132.0, 70.0),
-         (132.0, 92.8), (132.0, 113.4), (4.0, BH - 4.0), (83.0, BH - 4.0), (BW - 4.0, BH - 4.0)]
+         (132.0, 92.8), (132.0, 113.4), (4.0, BH - 4.0), (83.0, BH - 4.0), (BW - 4.0, BH - 4.0), (60.0, BH - 4.0)]
 HOLE_CLEAR = 5.0
 WASHER_R = 3.45                    # no signal copper inside this radius
 PEDESTAL = 18.0                    # square cold-plate pedestal under each hub, B side (thermal-mech/DESIGN.md)
@@ -505,6 +505,8 @@ def pedestal_outlines(board):
 
 def planes(board):
     pedestal_outlines(board)
+    for i, (x, y) in enumerate(HUB_XY.values(), 1):     # ground guard pour round each crystal and its load caps
+        zone(board, "GND", "F.Cu", rect(x + 0.6, y - 10.2, x + 7.6, y - 6.2), f"XTAL_GUARD_{i}", 3)
     for net, layer, (x0, y0, x1, y1), prio in plane_rects():
         zone(board, net, layer, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], f"{net}_{layer}", prio)
 

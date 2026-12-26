@@ -105,25 +105,20 @@ def channels():
         yield name, "SuperSpeed", [(p, n)] + ([(p + "_M", n + "_M")] if m else [])
     for net in sorted(NETS):
         if re.match(r"(US[AB]|DS\d)_DP$", net):
-            yield net[:-3] + " D+/D-", "USB2", [(net, net[:-1] + "M")]
+            for row in "AB":                 # one channel per plug orientation
+                yield f"{net[:-3]} D+/D- (row {row})", "USB2", [(net, net[:-1] + "M")]
 
 
-def totals(kind, parts):
-    """[P length, N length] of a channel, None where open. USB2: both receptacle rows are on the net;
-    the row both legs reach with the smaller difference is the one reported."""
+def totals(name, kind, parts):
+    """[P length, N length] of a channel, None where open. USB2: to the receptacle row named in the channel
+    (A6/A7 or B6/B7): each plug orientation uses one of the two."""
     if kind == "USB2":
-        p, n = parts[0]
-        best, last = None, [None, None]
-        for row in "AB":
-            v = []
-            for net in (p, n):
-                j = sorted(k for k in NETS[net] if k[0].startswith("J") and k[1].startswith(row))[0]
-                hub = next(k for k in NETS[net] if k[0] in ("U1", "U2"))
-                v.append(length(net, j, hub))
-            last = v
-            if None not in v and (best is None or abs(v[0] - v[1]) < abs(best[0] - best[1])):
-                best = v
-        return best or last
+        row, v = name[-2], []
+        for net in parts[0]:
+            j = sorted(k for k in NETS[net] if k[0].startswith("J") and k[1].startswith(row))[0]
+            hub = next(k for k in NETS[net] if k[0] in ("U1", "U2"))
+            v.append(length(net, j, hub))
+        return v
     tot = [0.0, 0.0]
     for pair in parts:
         for k, net in enumerate(pair):
@@ -156,7 +151,7 @@ def main():
     load(pcbnew.LoadBoard(sys.argv[1] if len(sys.argv) > 1 else f"{HERE}/T1004625-Orin-Camera-Connection.kicad_pcb"))
     rows = []
     for name, kind, parts in channels():
-        tot = totals(kind, parts)
+        tot = totals(name, kind, parts)
         open_ = None in tot
         c = [coupled(*pair) for pair in parts]
         frac = sum(h for h, _ in c) / max(1e-9, sum(t for _, t in c))

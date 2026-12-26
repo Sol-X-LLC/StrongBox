@@ -54,15 +54,23 @@ Coupled = share of P copper with N copper beside it on the same layer (centres w
 | USA_HTX | SuperSpeed | 47.730 | 47.813 | 0.083 | yes | 90% |
 | USB_HRX | SuperSpeed | 49.138 | 49.138 | 0.000 | yes | 100% |
 | USB_HTX | SuperSpeed | 55.742 | 55.712 | 0.030 | yes | 89% |
-| DS3 D+/D- | USB2 | 95.852 | 95.802 | 0.050 | yes | 63% |
-| DS4 D+/D- | USB2 | 76.505 | 76.564 | 0.058 | yes | 4% |
-| DS5 D+/D- | USB2 | 113.749 | 113.779 | 0.030 | yes | 64% |
-| DS6 D+/D- | USB2 | 92.092 | 92.062 | 0.030 | yes | 21% |
-| DS7 D+/D- | USB2 | 82.210 | 82.240 | 0.030 | yes | 3% |
-| DS8 D+/D- | USB2 | 109.788 | 109.818 | 0.030 | yes | 67% |
-| USA D+/D- | USB2 | 70.472 | 70.442 | 0.030 | yes | 62% |
-| USB D+/D- | USB2 | 71.781 | 71.751 | 0.030 | yes | 2% |
+| DS3 D+/D- (row A) | USB2 | 96.322 | 96.634 | 0.312 | NO | 63% |
+| DS3 D+/D- (row B) | USB2 | 95.852 | 95.802 | 0.050 | yes | 63% |
+| DS4 D+/D- (row A) | USB2 | 76.505 | 76.564 | 0.058 | yes | 4% |
+| DS4 D+/D- (row B) | USB2 | 78.078 | 85.603 | 7.525 | NO | 4% |
+| DS5 D+/D- (row A) | USB2 | 114.101 | 114.612 | 0.511 | NO | 64% |
+| DS5 D+/D- (row B) | USB2 | 113.749 | 113.779 | 0.030 | yes | 64% |
+| DS6 D+/D- (row A) | USB2 | 92.563 | 92.936 | 0.373 | NO | 21% |
+| DS6 D+/D- (row B) | USB2 | 92.092 | 92.062 | 0.030 | yes | 21% |
+| DS7 D+/D- (row A) | USB2 | 82.210 | 82.240 | 0.030 | yes | 3% |
+| DS7 D+/D- (row B) | USB2 | 83.783 | 91.279 | 7.496 | NO | 3% |
+| DS8 D+/D- (row A) | USB2 | 110.140 | 111.413 | 1.274 | NO | 67% |
+| DS8 D+/D- (row B) | USB2 | 109.788 | 109.818 | 0.030 | yes | 67% |
+| USA D+/D- (row A) | USB2 | 70.472 | 70.442 | 0.030 | yes | 62% |
+| USA D+/D- (row B) | USB2 | 72.045 | 80.233 | 8.188 | NO | 62% |
+| USB D+/D- (row A) | USB2 | 71.781 | 71.751 | 0.030 | yes | 2% |
+| USB D+/D- (row B) | USB2 | 73.354 | 81.542 | 8.188 | NO | 2% |
 
 SuperSpeed: 48 of 48 channels connected, 0 over 0.12 mm, worst 0.083 mm; 18 coupled over less than half their length
 
-USB2: 8 of 8 channels connected, 0 over 0.12 mm, worst 0.058 mm; 4 coupled over less than half their length
+USB2: 16 of 16 channels connected, 8 over 0.12 mm, worst 8.188 mm; 8 coupled over less than half their length
