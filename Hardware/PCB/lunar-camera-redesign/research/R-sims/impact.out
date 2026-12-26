@@ -1,0 +1,42 @@
+== stopping distance [m] and pulse duration [ms] by peak g
+-- Apollo LM design vertical 10 ft/s (3.05 m/s); equivalent lunar free-fall height 2.9 m
+      10 g: const   0.0474 m (  31.10 ms)   half-sine   0.0745 m (  48.85 ms)
+      40 g: const   0.0119 m (   7.78 ms)   half-sine   0.0186 m (  12.21 ms)
+      50 g: const   0.0095 m (   6.22 ms)   half-sine   0.0149 m (   9.77 ms)
+     140 g: const   0.0034 m (   2.22 ms)   half-sine   0.0053 m (   3.49 ms)
+     500 g: const   0.0009 m (   0.62 ms)   half-sine   0.0015 m (   0.98 ms)
+    1000 g: const   0.0005 m (   0.31 ms)   half-sine   0.0007 m (   0.49 ms)
+-- 2x design hard landing (6.0 m/s); equivalent lunar free-fall height 11.1 m
+      10 g: const   0.1835 m (  61.18 ms)   half-sine   0.2883 m (  96.11 ms)
+      40 g: const   0.0459 m (  15.30 ms)   half-sine   0.0721 m (  24.03 ms)
+      50 g: const   0.0367 m (  12.24 ms)   half-sine   0.0577 m (  19.22 ms)
+     140 g: const   0.0131 m (   4.37 ms)   half-sine   0.0206 m (   6.86 ms)
+     500 g: const   0.0037 m (   1.22 ms)   half-sine   0.0058 m (   1.92 ms)
+    1000 g: const   0.0018 m (   0.61 ms)   half-sine   0.0029 m (   0.96 ms)
+-- failed braking (15.0 m/s); equivalent lunar free-fall height 69.4 m
+      10 g: const   1.1472 m ( 152.96 ms)   half-sine   1.8020 m ( 240.26 ms)
+      40 g: const   0.2868 m (  38.24 ms)   half-sine   0.4505 m (  60.07 ms)
+      50 g: const   0.2294 m (  30.59 ms)   half-sine   0.3604 m (  48.05 ms)
+     140 g: const   0.0819 m (  10.93 ms)   half-sine   0.1287 m (  17.16 ms)
+     500 g: const   0.0229 m (   3.06 ms)   half-sine   0.0360 m (   4.81 ms)
+    1000 g: const   0.0115 m (   1.53 ms)   half-sine   0.0180 m (   2.40 ms)
+-- 100 mph (44.7 m/s); equivalent lunar free-fall height 616.7 m
+      10 g: const  10.1874 m ( 455.81 ms)   half-sine  16.0024 m ( 715.99 ms)
+      40 g: const   2.5469 m ( 113.95 ms)   half-sine   4.0006 m ( 179.00 ms)
+      50 g: const   2.0375 m (  91.16 ms)   half-sine   3.2005 m ( 143.20 ms)
+     140 g: const   0.7277 m (  32.56 ms)   half-sine   1.1430 m (  51.14 ms)
+     500 g: const   0.2037 m (   9.12 ms)   half-sine   0.3200 m (  14.32 ms)
+    1000 g: const   0.1019 m (   4.56 ms)   half-sine   0.1600 m (   7.16 ms)
+== peak g for a given available stroke at 44.7 m/s
+   s=     5 mm: const    20375 g   half-sine    32005 g
+   s=    20 mm: const     5094 g   half-sine     8001 g
+   s=    50 mm: const     2037 g   half-sine     3200 g
+   s=   100 mm: const     1019 g   half-sine     1600 g
+   s=   300 mm: const      340 g   half-sine      533 g
+   s=   730 mm: const      140 g   half-sine      219 g
+   s=  1000 mm: const      102 g   half-sine      160 g
+   s=  2550 mm: const       40 g   half-sine       63 g
+== 4 kg box: energy at 44.7 m/s 4.0 kJ; force at 40 g 1.57 kN; at 1000 g 39.2 kN
+   M4 A286 preload ~4 kN each; 4 bolts friction(0.2) capacity 3.2 kN
+   crush pad 0.5 MPa for 140 g: area 110 cm2, stroke 1040 mm thick (70% crush)
+   crush pad 2.0 MPa for 140 g: area 27 cm2, stroke 1040 mm thick (70% crush)

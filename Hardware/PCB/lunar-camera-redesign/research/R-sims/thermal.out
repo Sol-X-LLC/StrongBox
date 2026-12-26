@@ -1,0 +1,81 @@
+== 1. Radiator area [m2] per subsystem, alpha=0.3 (dusty/EOL), Orin TTP <= 70 C
+case                                                   15W             30W             60W
+noon equator, zenith rad                     0.498@  44C    41.331@  30C     FAILS@   3C  
+noon equator, vertical rad                   FAILS@  44C     FAILS@  30C     FAILS@   3C  
+polar, vertical anti-sun 200K                0.091@  44C     0.159@  30C     0.390@   3C  
+polar, vertical sunlit 200K                  0.865@  44C     FAILS@  30C     FAILS@   3C  
+polar, zenith rad (sun 7 deg)                0.093@  44C     0.164@  30C     0.406@   3C  
+low orbit over subsolar, zenith(space)       0.498@  44C    41.331@  30C     FAILS@   3C  
+low orbit, radiator nadir-facing             FAILS@  44C     FAILS@  30C     FAILS@   3C  
+
+== 2. Sweep alpha and TTP limit, 30 W mode [m2]
+noon equator, zenith rad         alpha=0.1  TTP60/70/80: 0.265 / 0.216 / 0.179
+noon equator, zenith rad         alpha=0.2  TTP60/70/80: 0.685 / 0.429 / 0.304
+noon equator, zenith rad         alpha=0.3  TTP60/70/80: FAILS / 41.331 / 1.015
+noon equator, zenith rad         alpha=0.5  TTP60/70/80: FAILS / FAILS / FAILS
+noon equator, zenith rad         alpha=0.8  TTP60/70/80: FAILS / FAILS / FAILS
+polar, vertical sunlit 200K      alpha=0.1  TTP60/70/80: 0.317 / 0.248 / 0.201
+polar, vertical sunlit 200K      alpha=0.2  TTP60/70/80: 1.165 / 0.578 / 0.372
+polar, vertical sunlit 200K      alpha=0.3  TTP60/70/80: FAILS / FAILS / 2.551
+polar, vertical sunlit 200K      alpha=0.5  TTP60/70/80: FAILS / FAILS / FAILS
+polar, vertical sunlit 200K      alpha=0.8  TTP60/70/80: FAILS / FAILS / FAILS
+polar, vertical anti-sun 200K    alpha=0.1  TTP60/70/80: 0.184 / 0.158 / 0.138
+polar, vertical anti-sun 200K    alpha=0.2  TTP60/70/80: 0.184 / 0.159 / 0.138
+polar, vertical anti-sun 200K    alpha=0.3  TTP60/70/80: 0.185 / 0.159 / 0.138
+polar, vertical anti-sun 200K    alpha=0.5  TTP60/70/80: 0.186 / 0.160 / 0.139
+polar, vertical anti-sun 200K    alpha=0.8  TTP60/70/80: 0.187 / 0.161 / 0.139
+
+== 2b. Polar vertical radiator vs local surface temperature, 30 W, alpha 0.3
+  surface 100 K: 0.146 m2
+  surface 150 K: 0.149 m2
+  surface 200 K: 0.159 m2
+  surface 250 K: 0.186 m2
+  surface 300 K: 0.266 m2
+  surface 350 K: 0.926 m2
+
+== 3. Descent transient (15 min, start 20 C): peak Orin TTP C / final box C
+  15W A=0.00:  33.9 /  31.8
+  15W A=0.05:  30.4 /  27.0
+  15W A=0.10:  28.4 /  24.3
+  15W A=0.15:  27.3 /  22.6
+  30W A=0.00:  42.4 /  36.6
+  30W A=0.05:  38.6 /  31.4
+  30W A=0.10:  36.5 /  28.5
+  30W A=0.15:  35.3 /  26.7
+  60W A=0.00:  59.1 /  45.8
+  60W A=0.05:  54.7 /  39.9
+  60W A=0.10:  52.4 /  36.6
+  60W A=0.15:  51.1 /  34.6
+  continuous (10 h) 30 W mode:
+  A=0.05: 142.6 / 132.6
+  A=0.10:  94.3 /  84.3
+  A=0.15:  68.2 /  58.2
+  A=0.20:  50.9 /  40.9
+
+== 4. Heater power per box to hold -35 C in darkness (A_rad=0.12 m2), and night energy
+  equatorial night 95 K  heat_switch=False P= 23.3 W  150 h:   3489 Wh ->  29.1 kg battery/box
+  equatorial night 95 K  heat_switch=False P= 23.3 W  354 h:   8235 Wh ->  68.6 kg battery/box
+  equatorial night 95 K  heat_switch=True  P= 10.0 W  150 h:   1503 Wh ->  12.5 kg battery/box
+  equatorial night 95 K  heat_switch=True  P= 10.0 W  354 h:   3548 Wh ->  29.6 kg battery/box
+  polar shadow 50 K      heat_switch=False P= 23.5 W  150 h:   3519 Wh ->  29.3 kg battery/box
+  polar shadow 50 K      heat_switch=False P= 23.5 W  354 h:   8304 Wh ->  69.2 kg battery/box
+  polar shadow 50 K      heat_switch=True  P= 10.0 W  150 h:   1506 Wh ->  12.5 kg battery/box
+  polar shadow 50 K      heat_switch=True  P= 10.0 W  354 h:   3553 Wh ->  29.6 kg battery/box
+  sweep hold temp, 95 K, heat switch: -40 C: 9.6 W, -35 C: 10.0 W, -25 C: 11.0 W, 0 C: 13.5 W
+
+== 5. Camera head equilibrium [C]  (1.5 W electronics, MLI + aperture + mount 0.05 W/K)
+  hot: noon, sun on lens   G=0.05:   95.7   G=0.2:   69.1   +0.005 m2 radiator:   80.9
+  polar day, shaded        G=0.05:   -2.8   G=0.2:  -17.5   +0.005 m2 radiator:  -17.5
+  polar, grazing sun       G=0.05:   17.2   G=0.2:  -11.8   +0.005 m2 radiator:   -1.8
+  shadow, powered          G=0.05:  -95.2   G=0.2: -116.0   +0.005 m2 radiator:  -99.2
+  night, off               G=0.05: -153.5   G=0.2: -153.2   +0.005 m2 radiator: -154.3
+  heater per camera to hold -35 C:
+    G_mount=0.02: 2.7 W/camera, 16 W per 6
+    G_mount=0.05: 6.2 W/camera, 37 W per 6
+    G_mount=0.2: 24.0 W/camera, 144 W per 6
+
+== 6. Sweep box->radiator conductance, polar anti-sun 200 K, TTP<=70 C, radiator m2
+  G=1 W/K: 15W 0.122  30W 0.253  60W 1.002
+  G=2 W/K: 15W 0.091  30W 0.159  60W 0.390
+  G=4 W/K: 15W 0.079  30W 0.129  60W 0.269
+  G=8 W/K: 15W 0.074  30W 0.117  60W 0.227

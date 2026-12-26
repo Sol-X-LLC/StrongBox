@@ -1,0 +1,41 @@
+* short_cib_v11
+Vrail rail 0 PWL(0 0 0.5m 11.4)
+* protector: Ron 0.3 ohm, saturating at ILIM
+Vsense rail pin 0
+Bprot pin vpoc I = 0.4*tanh((v(pin)-v(vpoc))/(0.3*0.4))
+Cv vpoc cvr 1e-05
+Rcv cvr 0 0.01
+Rcc vpoc c1 0.35
+L2c c1 c2 4.7u
+Rp2c c1 c2 2k
+Rdc c2 c3 0.288
+L1c c3 c4 10u
+Rp1c c3 c4 4.02k
+Rfc c4 c5 1.5
+Lfc c5 coaxA 3.6u
+Rpfc c5 coaxA 5.4k
+Rx1 coaxA x1 0.9210000000000002
+Lx x1 coaxB 0.75u
+Cx coaxB 0 300p
+Rch vhead h1 0.35
+L2h h1 h2 4.7u
+Rp2h h1 h2 2k
+Rdh h2 h3 0.288
+L1h h3 h4 10u
+Rp1h h3 h4 4.02k
+Rfh h4 h5 1.5
+Lfh h5 coaxB 3.6u
+Rpfh h5 coaxB 5.4k
+Ch vhead chr 1e-05
+Resr chr 0 0.02
+Vp p 0 PWL(0 1.2 6m 1.2 6.001m 2.2 9m 2.2 9.001m 1.2)
+Bload vhead 0 I = (v(p)/max(v(vhead),3))*0.5*(1+tanh((v(vhead)-5)/0.1))
+Vg g 0 PWL(0 0 6m 0 6.0001m 1)
+Ssh coaxA 0 g 0 sw
+.model sw SW(Ron=0.02 Roff=10Meg Vt=0.5 Vh=0.1)
+.options method=gear reltol=1e-4
+.control
+tran 1u 0.012 0 0.5u
+wrdata short_cib_v11.dat v(vhead) i(Vsense) v(vpoc) i(L1c) v(coaxA) v(coaxB) i(L1h)
+.endc
+.end

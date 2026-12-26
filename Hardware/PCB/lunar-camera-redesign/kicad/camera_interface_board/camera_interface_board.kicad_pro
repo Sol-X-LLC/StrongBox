@@ -1,0 +1,514 @@
+{
+ "meta": {
+  "filename": "camera_interface_board.kicad_pro",
+  "version": 3
+ },
+ "net_settings": {
+  "meta": {
+   "version": 4
+  },
+  "classes": [
+   {
+    "name": "Default",
+    "track_width": 0.15,
+    "clearance": 0.127,
+    "via_diameter": 0.55,
+    "via_drill": 0.3,
+    "diff_pair_width": 0.18,
+    "diff_pair_gap": 0.18,
+    "diff_pair_via_gap": 0.25,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "priority": 2147483647,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "tuning_profile": ""
+   },
+   {
+    "name": "CSI_100R_DIFF",
+    "track_width": 0.226,
+    "clearance": 0.127,
+    "via_diameter": 0.5,
+    "via_drill": 0.25,
+    "diff_pair_width": 0.226,
+    "diff_pair_gap": 0.2,
+    "diff_pair_via_gap": 0.25,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "priority": 0,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "tuning_profile": ""
+   },
+   {
+    "name": "RF_50R",
+    "track_width": 0.349,
+    "clearance": 0.127,
+    "via_diameter": 0.55,
+    "via_drill": 0.3,
+    "diff_pair_width": 0.18,
+    "diff_pair_gap": 0.18,
+    "diff_pair_via_gap": 0.25,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "priority": 1,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "tuning_profile": ""
+   },
+   {
+    "name": "PWR",
+    "track_width": 0.3,
+    "clearance": 0.127,
+    "via_diameter": 0.55,
+    "via_drill": 0.3,
+    "diff_pair_width": 0.18,
+    "diff_pair_gap": 0.18,
+    "diff_pair_via_gap": 0.25,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "priority": 2,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "tuning_profile": ""
+   },
+   {
+    "name": "PWR12",
+    "track_width": 0.4,
+    "clearance": 0.127,
+    "via_diameter": 0.6,
+    "via_drill": 0.3,
+    "diff_pair_width": 0.18,
+    "diff_pair_gap": 0.18,
+    "diff_pair_via_gap": 0.25,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "priority": 3,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "tuning_profile": ""
+   }
+  ],
+  "netclass_patterns": [
+   {
+    "netclass": "PWR",
+    "pattern": "1V8_D1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "1V8_D2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "1V8_D3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "BK1_SW"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "BK2_SW"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "BK3_SW"
+   },
+   {
+    "netclass": "RF_50R",
+    "pattern": "COAX1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX1_P1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX1_P2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX1_P3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX1_P4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX1_TN"
+   },
+   {
+    "netclass": "RF_50R",
+    "pattern": "COAX2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX2_P1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX2_P2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX2_P3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX2_P4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX2_TN"
+   },
+   {
+    "netclass": "RF_50R",
+    "pattern": "COAX3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX3_P1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX3_P2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX3_P3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX3_P4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX3_TN"
+   },
+   {
+    "netclass": "RF_50R",
+    "pattern": "COAX4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX4_P1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX4_P2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX4_P3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX4_P4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX4_TN"
+   },
+   {
+    "netclass": "RF_50R",
+    "pattern": "COAX5"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX5_P1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX5_P2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX5_P3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX5_P4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX5_TN"
+   },
+   {
+    "netclass": "RF_50R",
+    "pattern": "COAX6"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX6_P1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX6_P2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX6_P3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX6_P4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "COAX6_TN"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_CLK_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_CLK_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D0_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D0_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D1_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D1_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D2_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D2_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D3_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIA_D3_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_CLK_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_CLK_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D0_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D0_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D1_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D1_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D2_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D2_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D3_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIC_D3_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_CLK_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_CLK_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D0_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D0_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D1_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D1_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D2_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D2_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D3_N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "CSIE_D3_P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES1_RIN0N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES1_RIN0P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES1_RIN1N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES1_RIN1P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES2_RIN0N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES2_RIN0P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES2_RIN1N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES2_RIN1P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES3_RIN0N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES3_RIN0P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES3_RIN1N"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "DES3_RIN1P"
+   },
+   {
+    "netclass": "CSI_100R_DIFF",
+    "pattern": "SYNC_ORIN"
+   },
+   {
+    "netclass": "PWR12",
+    "pattern": "V12"
+   },
+   {
+    "netclass": "PWR12",
+    "pattern": "VIN_F"
+   },
+   {
+    "netclass": "PWR12",
+    "pattern": "VIN_RAW"
+   },
+   {
+    "netclass": "PWR12",
+    "pattern": "VIN_RP"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "VPOC1"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "VPOC2"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "VPOC3"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "VPOC4"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "VPOC5"
+   },
+   {
+    "netclass": "PWR",
+    "pattern": "VPOC6"
+   }
+  ],
+  "netclass_assignments": null,
+  "net_colors": null
+ },
+ "board": {
+  "design_settings": {
+   "rules": {
+    "min_clearance": 0.127,
+    "min_track_width": 0.127,
+    "min_via_diameter": 0.45,
+    "min_through_hole_diameter": 0.2,
+    "min_via_annular_width": 0.1,
+    "min_copper_edge_clearance": 0.3,
+    "min_hole_clearance": 0.2,
+    "min_hole_to_hole": 0.25,
+    "min_microvia_diameter": 0.2,
+    "min_microvia_drill": 0.1,
+    "solder_mask_to_copper_clearance": 0.0,
+    "min_resolved_spokes": 1
+   }
+  }
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ }
+}
