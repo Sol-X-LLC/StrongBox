@@ -38,31 +38,31 @@ Coupled = share of P copper with N copper beside it on the same layer (centres w
 | J5_RX2 | SuperSpeed | 9.863 | 9.822 | 0.041 | yes | 8% |
 | J5_TX1 | SuperSpeed | 8.271 | 8.354 | 0.083 | yes | 25% |
 | J5_TX2 | SuperSpeed | 14.955 | 14.925 | 0.030 | yes | 60% |
-| J6_RX1 | SuperSpeed | 37.034 | 37.064 | 0.030 | yes | 65% |
+| J6_RX1 | SuperSpeed | 38.705 | 38.735 | 0.030 | yes | 65% |
 | J6_RX2 | SuperSpeed | 10.029 | 9.999 | 0.030 | yes | 8% |
 | J6_TX1 | SuperSpeed | 8.271 | 8.354 | 0.083 | yes | 25% |
 | J6_TX2 | SuperSpeed | 17.364 | 17.394 | 0.030 | yes | 58% |
 | J7_RX1 | SuperSpeed | 14.531 | 14.501 | 0.030 | yes | 70% |
 | J7_RX2 | SuperSpeed | 9.863 | 9.822 | 0.041 | yes | 8% |
 | J7_TX1 | SuperSpeed | 8.271 | 8.354 | 0.083 | yes | 25% |
-| J7_TX2 | SuperSpeed | 13.688 | 12.878 | 0.810 | NO | 51% |
+| J7_TX2 | SuperSpeed | 13.688 | 13.624 | 0.064 | yes | 51% |
 | J8_RX1 | SuperSpeed | 13.517 | 13.487 | 0.030 | yes | 65% |
 | J8_RX2 | SuperSpeed | 10.319 | 10.349 | 0.030 | yes | 8% |
 | J8_TX1 | SuperSpeed | 8.271 | 8.354 | 0.083 | yes | 25% |
-| J8_TX2 | SuperSpeed | 13.630 | 12.820 | 0.810 | NO | 45% |
+| J8_TX2 | SuperSpeed | 13.630 | 13.600 | 0.030 | yes | 49% |
 | USA_HRX | SuperSpeed | 49.080 | 49.080 | 0.000 | yes | 100% |
 | USA_HTX | SuperSpeed | 47.730 | 47.813 | 0.083 | yes | 90% |
 | USB_HRX | SuperSpeed | 49.138 | 49.138 | 0.000 | yes | 100% |
 | USB_HTX | SuperSpeed | 55.742 | 55.712 | 0.030 | yes | 89% |
-| DS3 D+/D- | USB2 | 94.552 | 94.502 | 0.050 | yes | 63% |
+| DS3 D+/D- | USB2 | 95.852 | 95.802 | 0.050 | yes | 63% |
 | DS4 D+/D- | USB2 | 76.505 | 76.564 | 0.058 | yes | 4% |
-| DS5 D+/D- | USB2 | open | 111.178 | open | no (open) | 86% |
-| DS6 D+/D- | USB2 | 90.792 | 90.762 | 0.030 | yes | 21% |
+| DS5 D+/D- | USB2 | 113.749 | 113.779 | 0.030 | yes | 64% |
+| DS6 D+/D- | USB2 | 92.092 | 92.062 | 0.030 | yes | 21% |
 | DS7 D+/D- | USB2 | 82.210 | 82.240 | 0.030 | yes | 3% |
-| DS8 D+/D- | USB2 | 102.060 | 107.217 | 5.157 | NO | 88% |
+| DS8 D+/D- | USB2 | 109.788 | 109.818 | 0.030 | yes | 67% |
 | USA D+/D- | USB2 | 70.472 | 70.442 | 0.030 | yes | 62% |
 | USB D+/D- | USB2 | 71.781 | 71.751 | 0.030 | yes | 2% |
 
-SuperSpeed: 48 of 48 channels connected, 2 over 0.12 mm, worst 0.810 mm; 18 coupled over less than half their length
+SuperSpeed: 48 of 48 channels connected, 0 over 0.12 mm, worst 0.083 mm; 18 coupled over less than half their length
 
-USB2: 7 of 8 channels connected, 1 over 0.12 mm, worst 5.157 mm; 4 coupled over less than half their length
+USB2: 8 of 8 channels connected, 0 over 0.12 mm, worst 0.058 mm; 4 coupled over less than half their length
