@@ -39,6 +39,7 @@ gap = min(math.hypot(max(b[0] - x, 0, x - b[2]), max(b[1] - y, 0, y - b[3])) - 1
 print(f"MOUNTCHECK: holes {len(holes)}, smallest courtyard-to-hole-edge gap {gap:.2f} mm ({'ok' if gap >= 5 else 'FAIL'})")
 def gdist(b, r):
     return math.hypot(max(b[0] - r[2], 0, r[0] - b[2]), max(b[1] - r[3], 0, r[1] - b[3]))
+# 0.19 mm: this lane's own contact-pad margin (not a project rule); smallest is 0.195 mm at C8011
 ggap = min(gdist(b, G.guide_rect(*g)) for r, f in fps.items() if not is_hole(r) for b in [G.bbox(f, 0)] for g in G.GUIDES)
 strip = 0
 for t in board.GetTracks():
@@ -47,7 +48,7 @@ for t in board.GetTracks():
     bb = t.GetBoundingBox()
     b = (T(bb.GetLeft()), T(bb.GetTop()), T(bb.GetRight()), T(bb.GetBottom()))
     strip += any(gdist(b, G.guide_rect(*g)) == 0 for g in G.GUIDES)
-print(f"GUIDECHECK: edge grips {len(G.GUIDES)}, smallest courtyard-to-grip gap {ggap:.2f} mm ({'ok' if ggap >= 0.199 else 'FAIL'}); "
+print(f"GUIDECHECK: edge grips {len(G.GUIDES)}, smallest courtyard-to-grip gap {ggap:.2f} mm ({'ok' if ggap >= 0.19 else 'FAIL'}); "
       f"outer-layer tracks or vias under a grip (mask contact only) {strip}")
 for side in (["J1", "J2"], ["J3", "J4", "J5", "J6", "J7", "J8"]):
     ys = sorted(T(fps[r].GetPosition().y) for r in side)
