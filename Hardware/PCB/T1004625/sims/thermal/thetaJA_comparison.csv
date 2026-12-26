@@ -1,0 +1,13 @@
+T_air_C,P_hub_W,TJ_still_air_C,valid_in_vacuum
+25,0.644,47.54,"NO - thetaJA is convective, INVALID in lunar vacuum"
+25,0.72,50.2,"NO - thetaJA is convective, INVALID in lunar vacuum"
+25,1.0,60.0,"NO - thetaJA is convective, INVALID in lunar vacuum"
+60,0.644,82.54,"NO - thetaJA is convective, INVALID in lunar vacuum"
+60,0.72,85.2,"NO - thetaJA is convective, INVALID in lunar vacuum"
+60,1.0,95.0,"NO - thetaJA is convective, INVALID in lunar vacuum"
+85,0.644,107.54,"NO - thetaJA is convective, INVALID in lunar vacuum"
+85,0.72,110.2,"NO - thetaJA is convective, INVALID in lunar vacuum"
+85,1.0,120.0,"NO - thetaJA is convective, INVALID in lunar vacuum"
+125,0.644,147.54,"NO - thetaJA is convective, INVALID in lunar vacuum"
+125,0.72,150.2,"NO - thetaJA is convective, INVALID in lunar vacuum"
+125,1.0,160.0,"NO - thetaJA is convective, INVALID in lunar vacuum"

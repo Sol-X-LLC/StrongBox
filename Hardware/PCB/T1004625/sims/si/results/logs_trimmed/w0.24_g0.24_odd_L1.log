@@ -1,0 +1,41 @@
+# trimmed: last 40 lines of openEMS log for w0.24_g0.24_odd_L1 (full logs ~100 KB each, omitted)
+-----------------------------------
+--- Excitation Extension ---
+Voltage excitations	: 150	 (0, 0, 150)
+Current excitations	: 0	 (0, 0, 0)
+Excitation Length (TS)	: 29914
+Excitation Length (s)	: 7.7428e-10
+--- Mur ABC Extension ---
+ Active direction	: y at line: 45
+--- Mur ABC Extension ---
+ Active direction	: z at line: 29
+--- Uniaxial PML Extension ---
+ PML range		: [0,0,0] to [8,45,29]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [72,0,0] to [80,45,29]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+-----------------------------------
+Creation time for operator: 0.393432 s
+FDTD simulation size: 81x46x30 --> 111780 FDTD cells 
+FDTD timestep is: 2.58835e-14 s; Nyquist rate: 2575 timesteps @7.50186e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 29914 timesteps (7.7428e-10s)
+Max. number of timesteps: 1000000000 ( --> 33429.2 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Multithreaded engine using 1 threads. Utilization: (81)
+Setting up processing...
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         4501 || Speed:  112.8 MC/s (9.913e-04 s/TS) || Energy: ~1.47e-18 (- 0.00dB)
+[@        8s] Timestep:         9002 || Speed:  112.9 MC/s (9.897e-04 s/TS) || Energy: ~4.30e-16 (- 0.00dB)
+[@       13s] Timestep:        13503 || Speed:  114.3 MC/s (9.779e-04 s/TS) || Energy: ~3.14e-15 (- 0.00dB)
+[@       17s] Timestep:        18004 || Speed:  113.3 MC/s (9.862e-04 s/TS) || Energy: ~7.48e-16 (-12.91dB)
+[@       22s] Timestep:        22505 || Speed:  113.5 MC/s (9.846e-04 s/TS) || Energy: ~1.17e-16 (-20.97dB)
+[@       26s] Timestep:        27006 || Speed:  114.0 MC/s (9.807e-04 s/TS) || Energy: ~9.11e-18 (-32.06dB)
+[@       31s] Timestep:        31507 || Speed:  113.7 MC/s (9.830e-04 s/TS) || Energy: ~3.90e-18 (-35.74dB)
+[@       35s] Timestep:        36008 || Speed:  113.5 MC/s (9.847e-04 s/TS) || Energy: ~1.17e-18 (-40.96dB)
+[@       39s] Timestep:        39866 || Speed:  107.2 MC/s (1.042e-03 s/TS) || Energy: ~4.90e-19 (-44.75dB)
+[@       43s] Timestep:        43724 || Speed:   99.6 MC/s (1.122e-03 s/TS) || Energy: ~1.45e-19 (-50.03dB)
+RunFDTD: end-criteria of -50.00dB reached after 43724 timesteps (-50.03dB)
+Time for 43724 iterations with 111780.00 cells : 43.81 sec
+Speed: 111.56 MCells/s 
