@@ -1,17 +1,17 @@
 # T1004625 unrouted nets (KiCad 10.0.9 DRC on the committed board)
 
-DRC: 0 violations, **69 unconnected items** on 54 of 331 nets (previous commit: 141 on 114). Every one is listed here. The board cannot work until they are routed.
+DRC: 0 violations, **50 unconnected items** on 50 of 331 nets (previous commit: 141 on 114). Every one is listed here. The board cannot work until they are routed.
 
 | Class | Nets | Items |
 |---|---|---|
-| Control, strap, CC, crystal, shield, sync | 16 | 31 |
+| Control, strap, CC, crystal, shield, sync | 12 | 12 |
 | Power and ground | 4 | 4 |
 | SuperSpeed | 26 | 26 |
 | USB 2.0 D+/D- | 8 | 8 |
 
 ## Control, strap, CC, crystal, shield, sync
 
-`J1_SHIELD` (3), `J2_SHIELD` (3), `J3_SHIELD` (3), `J4_SHIELD` (3), `J5_SHIELD` (3), `J6_SHIELD` (3), `J7_SHIELD` (3), `J8_SHIELD` (2), `RREF_USB2_B` (1), `STRAP_A_D2` (1), `STRAP_A_F4` (1), `STRAP_B_D3` (1), `STRAP_B_F4` (1), `XTL_IN_A` (1), `XTL_IN_B` (1), `XTL_OUT_B` (1)
+`J1_SHIELD` (1), `J2_SHIELD` (1), `J3_SHIELD` (1), `J4_SHIELD` (1), `J5_SHIELD` (1), `J6_SHIELD` (1), `J7_SHIELD` (1), `RREF_USB2_B` (1), `STRAP_A_D2` (1), `STRAP_A_F4` (1), `STRAP_B_D3` (1), `STRAP_B_F4` (1)
 
 ## Power and ground
 
@@ -27,42 +27,15 @@ DRC: 0 violations, **69 unconnected items** on 54 of 331 nets (previous commit: 
 
 Reason: the scripted router found no legal path without overlapping other copper; most are in or next to the two 0.5 mm BGA via fields (10 x 10 balls, 0.4 mm through vias, all layers blocked at every via) and in the receptacle-to-mux strips. They need interactive routing, a finer (HDI) via rule agreed with a fabricator, or placement changes.
 
+## Vias added for return current and heat
+
+Ground return vias beside SuperSpeed signal vias: 33 added, 17 with no room.
+
 ## Intra-pair length skew (budget 0.12 mm, AN91378 p.16)
 
-SuperSpeed: 51 of 64 connected, 29 over 0.12 mm; USB2: 4 of 8 connected, 4 over 0.12 mm (`tools/verify_netlist.py`, pad to pad, shortest copper path). Skew tuning is not finished.
+SuperSpeed: 51 of 64 connected, 0 over 0.12 mm; USB2: 4 of 8 connected, 2 over 0.12 mm (`tools/verify_netlist.py`, pad to pad, shortest copper path). Serpentines were added to the shorter leg where there was room; open pairs are not listed here.
 
 | Pair | Skew (mm) |
 |---|---|
-| DS7_HTX | 1.714 |
-| USA_HTX | 1.615 |
-| DS3_USB2 | 1.316 |
-| J3_TX2 | 1.046 |
-| J5_TX2 | 1.046 |
-| J1_TX2 | 0.828 |
-| J2_TX2 | 0.828 |
-| J4_TX2 | 0.828 |
-| J7_TX2 | 0.712 |
-| J6_TX2 | 0.57 |
-| J8_TX2 | 0.528 |
-| DS6_HTX | 0.456 |
-| J1_RX1 | 0.439 |
-| J2_RX1 | 0.439 |
-| J7_RX1 | 0.439 |
-| J8_RX1 | 0.439 |
-| USA_USB2 | 0.423 |
-| DS7_USB2 | 0.414 |
-| J5_RX1 | 0.373 |
-| J6_RX1 | 0.373 |
-| J3_RX1 | 0.356 |
-| J4_RX1 | 0.356 |
-| J1_TX1 | 0.249 |
-| J2_TX1 | 0.249 |
-| DS6_USB2 | 0.242 |
-| J1_TX2_M | 0.124 |
-| J2_TX2_M | 0.124 |
-| J3_TX2_M | 0.124 |
-| J4_TX2_M | 0.124 |
-| J5_TX2_M | 0.124 |
-| J6_TX2_M | 0.124 |
-| J7_TX2_M | 0.124 |
-| J8_TX2_M | 0.124 |
+| DS6_USB2 | 0.873 |
+| DS3_USB2 | 0.793 |

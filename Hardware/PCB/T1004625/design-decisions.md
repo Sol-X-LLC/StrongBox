@@ -136,7 +136,7 @@ Shield: 1M || 100 nF || 10 nF to GND (AN Fig. 6, p8). AN also puts a BLM21PG221S
 ## h) Regenerating
 
 - Byte-identical rebuild of the committed files: run `python3 generate_kicad.py` with KiCad 10.0.9's Python. `routes.json` holds the copper; UUIDs are uuid5 / seeded KIID.
-- Re-routing from scratch (hours of CPU are not needed, about 40 minutes on one core; needs g++, numpy, KiCad 10): `python3 route.py`, then `python3 tools/finalize_routes.py`, then `python3 generate_kicad.py`. `finalize_routes.py` only removes copper that DRC rejects.
+- Re-routing from scratch (hours of CPU are not needed, about 40 minutes on one core; needs g++, numpy, KiCad 10): `python3 route.py`, then `tools/finalize_routes.py`, `tools/complete_nets.py` (shields, crystal and other single-ended leftovers), `tools/finalize_routes.py`, `tools/tune_skew.py` (length matching, return and thermal vias), `tools/finalize_routes.py`, `generate_kicad.py`. The committed copper is the best of several such runs, so a re-route will differ in detail. `finalize_routes.py` only removes copper that DRC rejects.
 - Netlist, ball map, placement rules and pad-to-pad skew: `python3 tools/verify_netlist.py $PWD`.
 - DRC rules are in the generated `.kicad_pro`: clearance and track 0.09 mm, via 0.4 / 0.2 mm (unchanged). The fabricator must confirm them.
 
@@ -153,3 +153,4 @@ Shield: 1M || 100 nF || 10 nF to GND (AN Fig. 6, p8). AN also puts a BLM21PG221S
 | Thermal vias | ground vias within 6 x 6 mm / 18 x 18 mm of centre: U1 8 / 40, U2 10 / 42 (`tools/verify_netlist.py`) | fewer than the 6 % copper fraction over 3 x 3 mm assumed by `thermal-mech/`; thermal result not recomputed; vias in pads must be filled and capped |
 | AC capacitors | 100 nF 0201 (was 0402) | smaller pads, room for the pair between them; MPN not selected |
 | Parts swap to Grade 1 (TPS25940-Q1, TPS62813-Q1, TPS2553-Q1) | **not done** in this pass | routing came first |
+| Crystals | **not acceptable as placed**: load capacitors 8-18 mm from Y1/Y2, 33-40 mm of trace with vias per crystal net | the hub keep-out used by the placer pushed the capacitors away; move them next to the crystal and re-route before any build |
