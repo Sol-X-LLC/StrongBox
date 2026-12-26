@@ -1,7 +1,7 @@
 
-SuperSpeed: 48 of 48 channels connected, 2 over 0.12 mm, worst 0.810 mm
+SuperSpeed: 48 of 48 channels connected, 0 over 0.12 mm, worst 0.083 mm; 18 coupled over less than half their length
 
-USB2: 7 of 8 channels connected, 1 over 0.12 mm, worst 5.157 mm
+USB2: 8 of 8 channels connected, 0 over 0.12 mm, worst 0.058 mm; 4 coupled over less than half their length
 NETCHECK schematic: design nets 339, schematic nets 339, mismatches 0 []
 NETCHECK pcb: design nets 339, pcb nets 339, mismatches 0 []
 PINCHECK U1: pads 89 symbol pins 89 table 89 name mismatches 0

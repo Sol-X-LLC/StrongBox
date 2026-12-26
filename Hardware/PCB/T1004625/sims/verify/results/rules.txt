@@ -1,0 +1,14 @@
+rules SAME 
+drc_severities SAME 
+   value None
+drc_exclusions SAME 
+   value None
+erc_severities SAME 
+   value None
+erc_exclusions SAME 
+   value None
+erc_pin_map SAME 
+netclasses SAME 
+dru SAME 
+pcb_local_overrides CHANGED {"base": {"clearance": 93, "thermal_bridge_width": 29, "solder_mask_margin": 200, "zone_connect": 8}, "head": {"clearance": 95, "zone_connect": 46, "thermal_bridge_width": 31}}
+sch_erc_excl SAME 
