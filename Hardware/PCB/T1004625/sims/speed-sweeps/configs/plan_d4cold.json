@@ -1,0 +1,22 @@
+{
+ "out": "out/res/d4cold",
+ "timing": "out/timing_d4cold.csv",
+ "shards": [
+  {
+   "name": "d4cold",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 8,
+   "poll": 5,
+   "files": {
+    "out/code/build_openems.sh": "/work/build.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "sed -i 's/NJOBS=4/NJOBS=2/; s/PARALLEL_LEVEL=4/PARALLEL_LEVEL=2/' /work/build.sh; bash /work/build.sh > /work/build.log 2>&1; tail -3 /work/build.log",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/venv/bin/python d4_case.py si:0.28:0.14"
+  }
+ ]
+}

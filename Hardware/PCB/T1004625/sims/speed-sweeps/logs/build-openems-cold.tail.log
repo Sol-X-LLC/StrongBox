@@ -1,0 +1,40 @@
+    python3-setuptools-scm
+
+
+WARNING: the dependency check above did not pass. The build is
+         started anyway, but it may fail. To install what is
+         missing, run:
+
+         ./scripts/install_deps.sh --install --disable-gui --python
+
+         Pass --skip-dep-check to suppress this check.
+
+setting install path to: /work/opt/openEMS
+logging build output to: /work/src/openEMS-Project/build_20261226_002706.log
+configuring /work/src/openEMS-Project via CMake ... please wait
+compiling /work/src/openEMS-Project ... please wait
+Building python modules ... please wait
+build successful, cleaning up tmp dir ...
+ -------- 
+openEMS and all modules have been updated successfully...
+
+% add the required paths to Octave/Matlab:
+addpath('/work/opt/openEMS/share/openEMS/matlab')
+addpath('/work/opt/openEMS/share/CSXCAD/matlab')
+
+% optional additional packages:
+# Python extensions are installed to an isolated virtual environment
+# (venv) by default. Prior to using CSXCAD and openEMS in Python, activate
+# your venv in bash/zsh via:
+source /work/venv/bin/activate
+
+Have fun using openEMS
++ LD_LIBRARY_PATH=/work/opt/openEMS/lib
++ python -c 'import openEMS,CSXCAD,numpy;print("import ok",numpy.__version__)'
+import ok 2.2.4
++ tar -C /work -czf /work/openems-0.37.0.tgz venv opt
+++ date +%s
++ echo 'T total 213'
+T total 213
++ echo BUILD_DONE
+BUILD_DONE

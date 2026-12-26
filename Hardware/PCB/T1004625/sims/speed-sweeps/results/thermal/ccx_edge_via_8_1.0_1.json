@@ -1,0 +1,35 @@
+{
+ "case": "ccx_edge_via_8_1p0_1",
+ "footprint_mm": 8.0,
+ "vias": 1,
+ "bc": "edge",
+ "nodes": 251321,
+ "elements": 234784,
+ "R_sink_KW": 1.0,
+ "P_hub_W": 1.0,
+ "hubA": {
+  "fv_max_K": 25.7152768408597,
+  "ccx_max_K": 24.9134925,
+  "max_diff_pct": -3.117930037547656,
+  "fv_mean_K": 23.504031145598702,
+  "ccx_mean_K": 22.63030216796875,
+  "mean_diff_pct": -3.7173579809247514
+ },
+ "hubB": {
+  "fv_max_K": 25.96651103287749,
+  "ccx_max_K": 25.149227500000002,
+  "max_diff_pct": -3.147452238934545,
+  "fv_mean_K": 23.8716061729593,
+  "ccx_mean_K": 22.990686650390625,
+  "mean_diff_pct": -3.6902398447178686
+ },
+ "shard": "ccx:edge_via:8:1.0:1",
+ "config": "edge_via",
+ "dx_mm": 0.5,
+ "nz_diel": 2,
+ "ccx_version": "This is Version 2.20",
+ "wall_s": 13.095138853997923,
+ "work_dir": "/work/out/ccx_edge_via_8_1p0_1_work",
+ "max_abs_hub_max_diff_pct": 3.147452238934545,
+ "max_abs_hub_mean_diff_pct": 3.7173579809247514
+}

@@ -1,0 +1,198 @@
+{
+ "out": "out/res/sigrid",
+ "timing": "out/timing_sigrid.csv",
+ "shards": [
+  {
+   "name": "sigrid-00",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_0.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-01",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_1.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-02",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_2.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-03",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_3.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-04",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_4.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-05",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_5.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-06",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_6.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-07",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_7.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-08",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_8.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-09",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_9.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-10",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_10.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  },
+  {
+   "name": "sigrid-11",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/si_shards/run_11.json": "/work/jobs.json"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export LD_LIBRARY_PATH=/work/opt/openEMS/lib; cd /work; /work/venv/bin/python fdtd_msl.py jobs.json out 2 && rm -rf out/*/"
+  }
+ ]
+}

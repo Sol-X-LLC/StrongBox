@@ -1,0 +1,174 @@
+{
+ "out": "out/res/th",
+ "timing": "out/timing_thermal.csv",
+ "shards": [
+  {
+   "name": "th-main-holesnovia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py main:holes_novia:3 out || rc=1; python th_sweep.py main:holes_novia:8 out || rc=1; python th_sweep.py keff:holes_novia out || rc=1; python th_sweep.py tim:holes_novia out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-main-holesvia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py main:holes_via:3 out || rc=1; python th_sweep.py main:holes_via:8 out || rc=1; python th_sweep.py keff:holes_via out || rc=1; python th_sweep.py tim:holes_via out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-main-edgevia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py main:edge_via:3 out || rc=1; python th_sweep.py main:edge_via:8 out || rc=1; python th_sweep.py keff:edge_via out || rc=1; python th_sweep.py tim:edge_via out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-main-backsidevia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py main:backside_via:3 out || rc=1; python th_sweep.py main:backside_via:8 out || rc=1; python th_sweep.py keff:backside_via out || rc=1; python th_sweep.py tim:backside_via out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-rad-holesnovia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py rad:holes_novia out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-rad-holesvia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py rad:holes_via out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-rad-edgevia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py rad:edge_via out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-rad-backsidevia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py rad:backside_via out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-conv-novia",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py conv:holes_novia:3 out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-conv-back",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py conv:backside_via:3 out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-ccx-a",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py ccx:holes_novia:3:1.0:0.25 out || rc=1; python th_sweep.py ccx:backside_via:3:0.644:5 out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  },
+  {
+   "name": "th-ccx-b",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "files": {
+    "out/code/setup_th.sh": "/work/setup.sh",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/ckpt/ccx_crosscheck.py": "/work/ccx_crosscheck.py",
+    "out/code/src/th_sweep.py": "/work/th_sweep.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; rc=0; python th_sweep.py ccx:edge_via:8:1.0:1 out || rc=1; python th_sweep.py ccx:holes_via:8:0.72:2 out || rc=1; rm -rf out/*_work/*.frd out/*_work/*.inp out/*_work/*.dat; exit $rc"
+  }
+ ]
+}

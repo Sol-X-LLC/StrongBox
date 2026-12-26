@@ -1,0 +1,35 @@
+{
+ "case": "ccx_backside_via_3_0p644_5",
+ "footprint_mm": 3.0,
+ "vias": 1,
+ "bc": "backside",
+ "nodes": 251321,
+ "elements": 234784,
+ "R_sink_KW": 5.0,
+ "P_hub_W": 0.644,
+ "hubA": {
+  "fv_max_K": 18.173724959752366,
+  "ccx_max_K": 18.046755,
+  "max_diff_pct": -0.6986457648806343,
+  "fv_mean_K": 17.331355435107696,
+  "ccx_mean_K": 17.181881805555555,
+  "mean_diff_pct": -0.8624462761253837
+ },
+ "hubB": {
+  "fv_max_K": 18.463235950221947,
+  "ccx_max_K": 18.3362625,
+  "max_diff_pct": -0.6877096223233847,
+  "fv_mean_K": 17.61356658231007,
+  "ccx_mean_K": 17.464323541666666,
+  "mean_diff_pct": -0.8473186844128122
+ },
+ "shard": "ccx:backside_via:3:0.644:5",
+ "config": "backside_via",
+ "dx_mm": 0.5,
+ "nz_diel": 2,
+ "ccx_version": "This is Version 2.20",
+ "wall_s": 11.746981744014192,
+ "work_dir": "/work/out/ccx_backside_via_3_0p644_5_work",
+ "max_abs_hub_max_diff_pct": 0.6986457648806343,
+ "max_abs_hub_mean_diff_pct": 0.8624462761253837
+}

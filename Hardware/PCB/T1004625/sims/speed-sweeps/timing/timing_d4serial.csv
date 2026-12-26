@@ -1,0 +1,2 @@
+shard,sandbox,status,rc,start_utc,end_utc,image,vcpu,mem_GiB,disk_GiB,quota_wait_s,cap_hits,create_s,upload_s,setup_s,solve_s,harvest_s,delete_s,total_s,deleted
+d4serial,07ad1d99-93d3-4d6a-bcd6-a4ef055edf33,ok,0,2026-12-26T01:05:24+00:00,2026-12-26T01:15:24+00:00,debian:trixie,2,4,4,0.0,,11.5,65.1,41.3,474.5,5.2,2.5,599.9,True

@@ -1,0 +1,174 @@
+{
+ "out": "out/res/d4par",
+ "timing": "out/timing_d4par.csv",
+ "shards": [
+  {
+   "name": "d4par-0",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.28:0.14 th:holesnovia:3 ng:p_six_c150_r50"
+  },
+  {
+   "name": "d4par-1",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.30:0.17 th:holesnovia:8 ng:p_all8_c150_r50"
+  },
+  {
+   "name": "d4par-2",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.32:0.17 th:holesvia:3 ng:p_single_c47_r20"
+  },
+  {
+   "name": "d4par-3",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.32:0.20 th:holesvia:8 ng:p_hub4_c470_r100"
+  },
+  {
+   "name": "d4par-4",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.34:0.20 th:edgevia:3 ng:s_lane_c_L50_T90_r100"
+  },
+  {
+   "name": "d4par-5",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.36:0.24 th:edgevia:8 ng:s_as_routed_L50_T90_r100"
+  },
+  {
+   "name": "d4par-6",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.28:0.17 th:backvia:3 ng:s_best_new_L100_T90_r50"
+  },
+  {
+   "name": "d4par-7",
+   "image": "debian:trixie",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 4,
+   "poll": 5,
+   "files": {
+    "out/openems-0.37.0.tgz": "/work/openems.tgz",
+    "out/runtime-pkgs.txt": "/work/runtime-pkgs.txt",
+    "out/code/setup_si.sh": "/work/setup_si.sh",
+    "out/code/setup_d4.sh": "/work/setup.sh",
+    "out/ckpt/fdtd_msl.py": "/work/fdtd_msl.py",
+    "out/ckpt/si_common.py": "/work/si_common.py",
+    "out/ckpt/thermal_fv.py": "/work/thermal_fv.py",
+    "out/code/src/ng.py": "/work/ng.py",
+    "out/code/src/d4_case.py": "/work/d4_case.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "export OMP_NUM_THREADS=1; cd /work; /work/thv/bin/python d4_case.py si:0.28:0.27 th:backvia:8 ng:s_lane_c_L10_T100_r200"
+  }
+ ]
+}

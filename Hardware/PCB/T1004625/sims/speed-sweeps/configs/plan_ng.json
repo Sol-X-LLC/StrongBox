@@ -1,0 +1,110 @@
+{
+ "out": "out/res/ng",
+ "timing": "out/timing_ng.csv",
+ "shards": [
+  {
+   "name": "ng-0",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 0 8 out"
+  },
+  {
+   "name": "ng-1",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 1 8 out"
+  },
+  {
+   "name": "ng-2",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 2 8 out"
+  },
+  {
+   "name": "ng-3",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 3 8 out"
+  },
+  {
+   "name": "ng-4",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 4 8 out"
+  },
+  {
+   "name": "ng-5",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 5 8 out"
+  },
+  {
+   "name": "ng-6",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 6 8 out"
+  },
+  {
+   "name": "ng-7",
+   "image": "python:3.12-bookworm",
+   "cpu": 2,
+   "mem": 4,
+   "disk": 3,
+   "files": {
+    "out/code/setup_ng.sh": "/work/setup.sh",
+    "out/code/src/ng.py": "/work/ng.py"
+   },
+   "setup": "bash /work/setup.sh",
+   "run": "cd /work; export OMP_NUM_THREADS=1; export BEST_ZDIFF=89.94 BEST_EEFF=2.594 BEST_W=0.34; python ng.py run 7 8 out"
+  }
+ ]
+}
