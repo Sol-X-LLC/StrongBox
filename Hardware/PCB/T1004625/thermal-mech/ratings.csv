@@ -1,0 +1,22 @@
+item,part,rated_temp_C,rating_type,survival_-40_+125,40g_rating_found,evidence,source
+W01-W02 upstream A-to-C,Newnex U3HLA01C12-010,-30..+80,operating (reseller; not on drawing),FAIL both ends,no,fetched,https://www.industrialcomponent.com/newnex/u3hla01c12/ ; drawing https://newnex.com/documents/U3HLA01C12-010.PDF
+W03-W08 C-to-C,Newnex U4S5C02C02-010,not published,none,UNVERIFIED (treat as fail),no,fetched drawing has no temperature,https://newnex.com/documents/drawings/U4S5C02C02-010.PDF
+W09-W14 sync,Ximea CBL-S-M5-3P-PT-5M0-S (Binder 77 3550 class assumed),-25..+80 (moving -5..+80),Binder assembly; Ximea part unpublished,FAIL both ends,no,fetched (Binder equivalent only),https://www.binder-connector.com/en/products/automation-technology/m5/77-3550-0000-40003-0500-m5-female-cable-connector-contacts-3-shielded-moulded-on-cable-ip67-m5x05-pur-black-3-x-014-mm2-5-m
+Camera M5 panel,Binder 09 3105 81 03,-25..+80,operating,FAIL both ends,no,repo lane-c,lane-c-si-stackup-harness.md S29
+W15 power wire,spec (no P/N),>=105 spec only,requirement,FAIL +125 unless 150 C wire chosen,no,spec,bom.csv
+W16 trunk wire,spec (no P/N),-40..+125 spec only,requirement,meets if procured to spec,no,spec,bom.csv
+J1-J8 receptacle,Molex 205714 class (candidate),-30..+85 (a Molex multi-series sheet suggests -40),distributor/snippet,FAIL +125 (and -40 unconfirmed),no,search snippet + repo,https://www.digikey.ca/en/products/detail/molex/2057141001/10718534
+J9 header,Molex 76829-0004 (tin),-40..+105,operating,FAIL +125,no,search snippet,https://www.molex.com/en-us/products/part-detail/768290004
+J9 mate terminal,Molex 172063-0311,-40..+105,distributor snippet,FAIL +125,no,repo bom-sourcing,https://uk.farnell.com/molex/172063-0311/contact-socket-14awg-crimp/dp/2383189
+J10 header,Harwin M80-5102042,-55..+125,operating,PASS,no (test reports HT004/HT015 named; levels not read),fetched,https://www.harwin.com/products/M80-5102042
+J10 cable mate,not selected,unknown,-,UNVERIFIED,no,-,-
+J17 header,Harwin M80-5101042 (candidate),-55..+125,operating,PASS,no,repo bom-sourcing,https://www.harwin.com/products/M80-5101042
+W16 Orin end,40-pin header (not selected),unknown,-,UNVERIFIED,no; no positive lock,-,-
+Orin USB-A receptacle,carrier,unknown,-,UNVERIFIED,no lock,-,-
+CAM1-6,Ximea MU051CG-SY,0..+50 operating; -25..+70 storage,operating/storage,FAIL both ends,no,fetched,https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras/sony-imx568-usb3-color-ximu-smallest-camera
+Hub U1/U2,CYUSB3314-88LTXI,-40..+85 operating; storage -65..+150 (repo),operating/storage,unpowered PASS / powered FAIL above 85,n/a,repo,power-thermal-environment.md
+Mux x8,HD3SS3220IRNHR,-40..+85 operating,operating,powered FAIL above 85; storage UNVERIFIED,n/a,repo bom-sourcing,https://www.ti.com/lit/ds/symlink/hd3ss3220.pdf
+Gap pad,Laird Tflex 50000 (candidate) TML 0.29% CVCM 0.04%,-40..+200,datasheet table via search,PASS,n/a,search snippet (dated 2017 sheet),https://www.mouser.com/datasheet/2/987/tflex_50000_datasheet-3450070.pdf
+Heater film,Minco polyimide Thermofoil (size/P/N TBD),-200..+200,family,PASS,n/a,search snippet,https://www.minco.com/products/heat/polyimidethermofoilheaters
+Thermostat,Honeywell 3100 series (P/N TBD),operating -29..+260; exposure -62..+288,operating/exposure,PASS exposure (operates only above -29),not stated on page,fetched,https://automation.honeywell.com/us/en/products/sensing-solutions/sensors/temperature-and-humidity-sensors/thermostats/3100-series-thermostat
+Plate sensor,TI TMP117 (candidate; catalog grade not Q1),-55..+150,operating,PASS,n/a,fetched,https://www.ti.com/product/TMP117

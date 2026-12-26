@@ -1,0 +1,39 @@
+{
+ "60x45": {
+  "step": "T1004625-hub-enclosure-60x45.step",
+  "outer_mm": [
+   118.0,
+   55.0,
+   31.1
+  ],
+  "base_mass_g": 147.4,
+  "lid_mass_g": 12.1,
+  "envelope_area_m2": 0.0204,
+  "interference_mm3": [],
+  "port_to_corner_pad_mm": {
+   "+y": 1.1,
+   "-y": 1.1
+  },
+  "ports_cut": 4,
+  "reimported_solids": 14
+ },
+ "120x90": {
+  "step": "T1004625-hub-enclosure-120x90.step",
+  "outer_mm": [
+   178.0,
+   100.0,
+   31.1
+  ],
+  "base_mass_g": 346.7,
+  "lid_mass_g": 48.6,
+  "envelope_area_m2": 0.0492,
+  "interference_mm3": [],
+  "port_to_corner_pad_mm": {
+   "+y": 11.1,
+   "-y": 11.1,
+   "-x": 12.1
+  },
+  "ports_cut": 8,
+  "reimported_solids": 15
+ }
+}
