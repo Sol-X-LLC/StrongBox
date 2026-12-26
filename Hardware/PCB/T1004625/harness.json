@@ -1,5 +1,5 @@
 {
-  "version": 1.3,
+  "version": 1,
   "lengthUnit": "m",
   "gaugeUnit": "AWG",
   "connectors": [
@@ -24,8 +24,8 @@
           "signal": "GND"
         },
         {
-          "id": "ORIN_A1_CC",
-          "signal": "CC"
+          "id": "ORIN_A1_GND_DRAIN",
+          "signal": "GND_DRAIN"
         },
         {
           "id": "ORIN_A1_DP",
@@ -52,7 +52,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_orin_a",
       "shell": {
         "id": "ORIN_A1_SHELL",
@@ -80,8 +80,8 @@
           "signal": "GND"
         },
         {
-          "id": "ORIN_A2_CC",
-          "signal": "CC"
+          "id": "ORIN_A2_GND_DRAIN",
+          "signal": "GND_DRAIN"
         },
         {
           "id": "ORIN_A2_DP",
@@ -108,7 +108,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_orin_a",
       "shell": {
         "id": "ORIN_A2_SHELL",
@@ -137,7 +137,7 @@
         },
         {
           "id": "J1_CC",
-          "signal": "CC"
+          "notConnected": true
         },
         {
           "id": "J1_DP",
@@ -164,7 +164,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J1_SHELL",
@@ -193,7 +193,7 @@
         },
         {
           "id": "J2_CC",
-          "signal": "CC"
+          "notConnected": true
         },
         {
           "id": "J2_DP",
@@ -220,7 +220,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J2_SHELL",
@@ -276,7 +276,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J3_SHELL",
@@ -332,7 +332,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J4_SHELL",
@@ -388,7 +388,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J5_SHELL",
@@ -444,7 +444,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J6_SHELL",
@@ -500,7 +500,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J7_SHELL",
@@ -556,7 +556,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_usbc_rec",
       "shell": {
         "id": "J8_SHELL",
@@ -612,7 +612,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_usbc",
       "shell": {
         "id": "CAM1_USB_SHELL",
@@ -668,7 +668,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_usbc",
       "shell": {
         "id": "CAM2_USB_SHELL",
@@ -724,7 +724,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_usbc",
       "shell": {
         "id": "CAM3_USB_SHELL",
@@ -780,7 +780,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_usbc",
       "shell": {
         "id": "CAM4_USB_SHELL",
@@ -836,7 +836,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_usbc",
       "shell": {
         "id": "CAM5_USB_SHELL",
@@ -892,7 +892,7 @@
           "signal": "SSRX_N"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_usbc",
       "shell": {
         "id": "CAM6_USB_SHELL",
@@ -924,7 +924,7 @@
           "signal": "OUT"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_m5",
       "shell": {
         "id": "CAM1_M5_SHELL",
@@ -956,7 +956,7 @@
           "signal": "OUT"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_m5",
       "shell": {
         "id": "CAM2_M5_SHELL",
@@ -988,7 +988,7 @@
           "signal": "OUT"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_m5",
       "shell": {
         "id": "CAM3_M5_SHELL",
@@ -1020,7 +1020,7 @@
           "signal": "OUT"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_m5",
       "shell": {
         "id": "CAM4_M5_SHELL",
@@ -1052,7 +1052,7 @@
           "signal": "OUT"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_m5",
       "shell": {
         "id": "CAM5_M5_SHELL",
@@ -1084,7 +1084,7 @@
           "signal": "OUT"
         }
       ],
-      "width": 180,
+      "width": 150,
       "partId": "part_cam_m5",
       "shell": {
         "id": "CAM6_M5_SHELL",
@@ -1093,7 +1093,7 @@
     },
     {
       "id": "J10",
-      "label": "J10 SYNC DIST 20P",
+      "label": "J10 SYNC DIST 2x10",
       "schematicPosition": {
         "x": 90,
         "y": 13200
@@ -1104,6 +1104,10 @@
       },
       "cavities": [
         {
+          "id": "J10_GND1",
+          "signal": "GND1"
+        },
+        {
           "id": "J10_TRIG1",
           "signal": "TRIG1"
         },
@@ -1112,8 +1116,8 @@
           "signal": "STROBE1"
         },
         {
-          "id": "J10_GND1",
-          "signal": "GND1"
+          "id": "J10_GND2",
+          "signal": "GND2"
         },
         {
           "id": "J10_TRIG2",
@@ -1124,8 +1128,8 @@
           "signal": "STROBE2"
         },
         {
-          "id": "J10_GND2",
-          "signal": "GND2"
+          "id": "J10_GND3",
+          "signal": "GND3"
         },
         {
           "id": "J10_TRIG3",
@@ -1136,8 +1140,12 @@
           "signal": "STROBE3"
         },
         {
-          "id": "J10_GND3",
-          "signal": "GND3"
+          "id": "J10_GND_D1",
+          "signal": "GND_D1"
+        },
+        {
+          "id": "J10_GND4",
+          "signal": "GND4"
         },
         {
           "id": "J10_TRIG4",
@@ -1148,8 +1156,8 @@
           "signal": "STROBE4"
         },
         {
-          "id": "J10_GND4",
-          "signal": "GND4"
+          "id": "J10_GND5",
+          "signal": "GND5"
         },
         {
           "id": "J10_TRIG5",
@@ -1160,8 +1168,8 @@
           "signal": "STROBE5"
         },
         {
-          "id": "J10_GND5",
-          "signal": "GND5"
+          "id": "J10_GND6",
+          "signal": "GND6"
         },
         {
           "id": "J10_TRIG6",
@@ -1172,28 +1180,16 @@
           "signal": "STROBE6"
         },
         {
-          "id": "J10_GND6",
-          "signal": "GND6"
-        },
-        {
-          "id": "J10_SHIELD_DRAIN",
-          "signal": "SHIELD_DRAIN"
-        },
-        {
-          "id": "J10_SPARE",
-          "signal": "SPARE"
+          "id": "J10_GND_D2",
+          "signal": "GND_D2"
         }
       ],
-      "width": 180,
-      "partId": "part_j10",
-      "shell": {
-        "id": "J10_SHELL",
-        "signal": "SHIELD"
-      }
+      "width": 150,
+      "partId": "part_j10"
     },
     {
-      "id": "J17",
-      "label": "J17 SYNC IN 10P",
+      "id": "J11",
+      "label": "J11 SYNC IN 2x7",
       "schematicPosition": {
         "x": 1710,
         "y": 13800
@@ -1204,56 +1200,68 @@
       },
       "cavities": [
         {
-          "id": "J17_TRIG_IN",
+          "id": "J11_TRIG_IN",
           "signal": "TRIG_IN"
         },
         {
-          "id": "J17_STROBE1",
+          "id": "J11_STROBE1",
           "signal": "STROBE1"
         },
         {
-          "id": "J17_STROBE2",
+          "id": "J11_STROBE2",
           "signal": "STROBE2"
         },
         {
-          "id": "J17_STROBE3",
+          "id": "J11_STROBE3",
           "signal": "STROBE3"
         },
         {
-          "id": "J17_STROBE4",
+          "id": "J11_STROBE4",
           "signal": "STROBE4"
         },
         {
-          "id": "J17_STROBE5",
+          "id": "J11_STROBE5",
           "signal": "STROBE5"
         },
         {
-          "id": "J17_STROBE6",
+          "id": "J11_STROBE6",
           "signal": "STROBE6"
         },
         {
-          "id": "J17_GND_A",
-          "signal": "GND_A"
+          "id": "J11_GND_1",
+          "signal": "GND_1"
         },
         {
-          "id": "J17_GND_B",
-          "signal": "GND_B"
+          "id": "J11_GND_2",
+          "signal": "GND_2"
         },
         {
-          "id": "J17_SHIELD_DRAIN",
-          "signal": "SHIELD_DRAIN"
+          "id": "J11_GND_3",
+          "signal": "GND_3"
+        },
+        {
+          "id": "J11_GND_4",
+          "signal": "GND_4"
+        },
+        {
+          "id": "J11_GND_5",
+          "signal": "GND_5"
+        },
+        {
+          "id": "J11_GND_6",
+          "signal": "GND_6"
+        },
+        {
+          "id": "J11_GND_7",
+          "signal": "GND_7"
         }
       ],
-      "width": 180,
-      "partId": "part_j17",
-      "shell": {
-        "id": "J17_SHELL",
-        "signal": "SHIELD"
-      }
+      "width": 150,
+      "partId": "part_j11"
     },
     {
       "id": "ORIN_GPIO",
-      "label": "ORIN GPIO 10P",
+      "label": "ORIN J30 (pins 15,16,22,29,32,37,36 + GND)",
       "schematicPosition": {
         "x": 90,
         "y": 14400
@@ -1292,24 +1300,36 @@
           "signal": "STROBE6"
         },
         {
-          "id": "ORIN_GPIO_GND_A",
-          "signal": "GND_A"
+          "id": "ORIN_GPIO_GND_1",
+          "signal": "GND_1"
         },
         {
-          "id": "ORIN_GPIO_GND_B",
-          "signal": "GND_B"
+          "id": "ORIN_GPIO_GND_2",
+          "signal": "GND_2"
         },
         {
-          "id": "ORIN_GPIO_SHIELD_DRAIN",
-          "signal": "SHIELD_DRAIN"
+          "id": "ORIN_GPIO_GND_3",
+          "signal": "GND_3"
+        },
+        {
+          "id": "ORIN_GPIO_GND_4",
+          "signal": "GND_4"
+        },
+        {
+          "id": "ORIN_GPIO_GND_5",
+          "signal": "GND_5"
+        },
+        {
+          "id": "ORIN_GPIO_GND_6",
+          "signal": "GND_6"
+        },
+        {
+          "id": "ORIN_GPIO_GND_7",
+          "signal": "GND_7"
         }
       ],
-      "width": 180,
-      "partId": "part_j17",
-      "shell": {
-        "id": "ORIN_GPIO_SHELL",
-        "signal": "SHIELD"
-      }
+      "width": 150,
+      "partId": "part_orin_j30"
     },
     {
       "id": "J9",
@@ -1340,12 +1360,8 @@
           "signal": "GND_2"
         }
       ],
-      "width": 180,
-      "partId": "part_j9",
-      "shell": {
-        "id": "J9_SHELL",
-        "signal": "SHIELD"
-      }
+      "width": 150,
+      "partId": "part_j9"
     },
     {
       "id": "PWR_SRC",
@@ -1376,18 +1392,54 @@
           "signal": "GND_2"
         }
       ],
-      "width": 180,
-      "partId": "part_pwrsrc",
-      "shell": {
-        "id": "PWR_SRC_SHELL",
-        "signal": "SHIELD"
+      "width": 150,
+      "partId": "part_pwrsrc"
+    }
+  ],
+  "wires": [
+    {
+      "id": "WD1",
+      "color": "Black",
+      "identLabel": "SYNC SHIELD DRAIN",
+      "source": {
+        "id": "SP_SHLD",
+        "handle": "Splice"
+      },
+      "target": {
+        "id": "J10",
+        "handle": "J10_GND_D1"
+      }
+    },
+    {
+      "id": "WD2",
+      "color": "Black",
+      "identLabel": "SYNC SHIELD DRAIN",
+      "source": {
+        "id": "SP_SHLD",
+        "handle": "Splice"
+      },
+      "target": {
+        "id": "J10",
+        "handle": "J10_GND_D2"
+      }
+    }
+  ],
+  "splices": [
+    {
+      "id": "SP_SHLD",
+      "schematicPosition": {
+        "x": 450,
+        "y": 7200
+      },
+      "layoutPosition": {
+        "x": 450,
+        "y": 7200
       }
     }
   ],
   "cables": [
     {
       "id": "W01",
-      "label": "W01 ORIN-A1>J1",
       "partId": "part_cable_ac",
       "schematicPosition": {
         "x": 900,
@@ -1422,15 +1474,15 @@
         },
         {
           "id": "W01_core3",
-          "color": "White",
-          "identLabel": "CC",
+          "color": "Black",
+          "identLabel": "GND_DRAIN (A pin 7)",
           "source": {
             "id": "ORIN_A1",
-            "handle": "ORIN_A1_CC"
+            "handle": "ORIN_A1_GND_DRAIN"
           },
           "target": {
             "id": "J1",
-            "handle": "J1_CC"
+            "handle": "J1_GND"
           }
         },
         {
@@ -1448,7 +1500,7 @@
         },
         {
           "id": "W01_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "ORIN_A1",
@@ -1474,7 +1526,7 @@
         },
         {
           "id": "W01_core7",
-          "color": "Orange",
+          "color": "Blue",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "ORIN_A1",
@@ -1487,7 +1539,7 @@
         },
         {
           "id": "W01_core8",
-          "color": "Violet",
+          "color": "Orange",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "ORIN_A1",
@@ -1500,7 +1552,7 @@
         },
         {
           "id": "W01_core9",
-          "color": "Gray",
+          "color": "Violet",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "ORIN_A1",
@@ -1528,7 +1580,6 @@
     },
     {
       "id": "W02",
-      "label": "W02 ORIN-A2>J2",
       "partId": "part_cable_ac",
       "schematicPosition": {
         "x": 900,
@@ -1563,15 +1614,15 @@
         },
         {
           "id": "W02_core3",
-          "color": "White",
-          "identLabel": "CC",
+          "color": "Black",
+          "identLabel": "GND_DRAIN (A pin 7)",
           "source": {
             "id": "ORIN_A2",
-            "handle": "ORIN_A2_CC"
+            "handle": "ORIN_A2_GND_DRAIN"
           },
           "target": {
             "id": "J2",
-            "handle": "J2_CC"
+            "handle": "J2_GND"
           }
         },
         {
@@ -1589,7 +1640,7 @@
         },
         {
           "id": "W02_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "ORIN_A2",
@@ -1615,7 +1666,7 @@
         },
         {
           "id": "W02_core7",
-          "color": "Orange",
+          "color": "Blue",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "ORIN_A2",
@@ -1628,7 +1679,7 @@
         },
         {
           "id": "W02_core8",
-          "color": "Violet",
+          "color": "Orange",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "ORIN_A2",
@@ -1641,7 +1692,7 @@
         },
         {
           "id": "W02_core9",
-          "color": "Gray",
+          "color": "Violet",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "ORIN_A2",
@@ -1669,7 +1720,6 @@
     },
     {
       "id": "W03",
-      "label": "W03 J3>CAM1",
       "partId": "part_cable_cc",
       "schematicPosition": {
         "x": 900,
@@ -1730,7 +1780,7 @@
         },
         {
           "id": "W03_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "J3",
@@ -1743,7 +1793,7 @@
         },
         {
           "id": "W03_core6",
-          "color": "Yellow",
+          "color": "Blue",
           "identLabel": "SSTX+>SSRX+",
           "source": {
             "id": "J3",
@@ -1756,7 +1806,7 @@
         },
         {
           "id": "W03_core7",
-          "color": "Orange",
+          "color": "White",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "J3",
@@ -1769,7 +1819,7 @@
         },
         {
           "id": "W03_core8",
-          "color": "Violet",
+          "color": "Yellow",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "J3",
@@ -1782,7 +1832,7 @@
         },
         {
           "id": "W03_core9",
-          "color": "Gray",
+          "color": "White",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "J3",
@@ -1810,7 +1860,6 @@
     },
     {
       "id": "W04",
-      "label": "W04 J4>CAM2",
       "partId": "part_cable_cc",
       "schematicPosition": {
         "x": 900,
@@ -1871,7 +1920,7 @@
         },
         {
           "id": "W04_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "J4",
@@ -1884,7 +1933,7 @@
         },
         {
           "id": "W04_core6",
-          "color": "Yellow",
+          "color": "Blue",
           "identLabel": "SSTX+>SSRX+",
           "source": {
             "id": "J4",
@@ -1897,7 +1946,7 @@
         },
         {
           "id": "W04_core7",
-          "color": "Orange",
+          "color": "White",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "J4",
@@ -1910,7 +1959,7 @@
         },
         {
           "id": "W04_core8",
-          "color": "Violet",
+          "color": "Yellow",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "J4",
@@ -1923,7 +1972,7 @@
         },
         {
           "id": "W04_core9",
-          "color": "Gray",
+          "color": "White",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "J4",
@@ -1951,7 +2000,6 @@
     },
     {
       "id": "W05",
-      "label": "W05 J5>CAM3",
       "partId": "part_cable_cc",
       "schematicPosition": {
         "x": 900,
@@ -2012,7 +2060,7 @@
         },
         {
           "id": "W05_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "J5",
@@ -2025,7 +2073,7 @@
         },
         {
           "id": "W05_core6",
-          "color": "Yellow",
+          "color": "Blue",
           "identLabel": "SSTX+>SSRX+",
           "source": {
             "id": "J5",
@@ -2038,7 +2086,7 @@
         },
         {
           "id": "W05_core7",
-          "color": "Orange",
+          "color": "White",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "J5",
@@ -2051,7 +2099,7 @@
         },
         {
           "id": "W05_core8",
-          "color": "Violet",
+          "color": "Yellow",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "J5",
@@ -2064,7 +2112,7 @@
         },
         {
           "id": "W05_core9",
-          "color": "Gray",
+          "color": "White",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "J5",
@@ -2092,7 +2140,6 @@
     },
     {
       "id": "W06",
-      "label": "W06 J6>CAM4",
       "partId": "part_cable_cc",
       "schematicPosition": {
         "x": 900,
@@ -2153,7 +2200,7 @@
         },
         {
           "id": "W06_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "J6",
@@ -2166,7 +2213,7 @@
         },
         {
           "id": "W06_core6",
-          "color": "Yellow",
+          "color": "Blue",
           "identLabel": "SSTX+>SSRX+",
           "source": {
             "id": "J6",
@@ -2179,7 +2226,7 @@
         },
         {
           "id": "W06_core7",
-          "color": "Orange",
+          "color": "White",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "J6",
@@ -2192,7 +2239,7 @@
         },
         {
           "id": "W06_core8",
-          "color": "Violet",
+          "color": "Yellow",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "J6",
@@ -2205,7 +2252,7 @@
         },
         {
           "id": "W06_core9",
-          "color": "Gray",
+          "color": "White",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "J6",
@@ -2233,7 +2280,6 @@
     },
     {
       "id": "W07",
-      "label": "W07 J7>CAM5",
       "partId": "part_cable_cc",
       "schematicPosition": {
         "x": 900,
@@ -2294,7 +2340,7 @@
         },
         {
           "id": "W07_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "J7",
@@ -2307,7 +2353,7 @@
         },
         {
           "id": "W07_core6",
-          "color": "Yellow",
+          "color": "Blue",
           "identLabel": "SSTX+>SSRX+",
           "source": {
             "id": "J7",
@@ -2320,7 +2366,7 @@
         },
         {
           "id": "W07_core7",
-          "color": "Orange",
+          "color": "White",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "J7",
@@ -2333,7 +2379,7 @@
         },
         {
           "id": "W07_core8",
-          "color": "Violet",
+          "color": "Yellow",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "J7",
@@ -2346,7 +2392,7 @@
         },
         {
           "id": "W07_core9",
-          "color": "Gray",
+          "color": "White",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "J7",
@@ -2374,7 +2420,6 @@
     },
     {
       "id": "W08",
-      "label": "W08 J8>CAM6",
       "partId": "part_cable_cc",
       "schematicPosition": {
         "x": 900,
@@ -2435,7 +2480,7 @@
         },
         {
           "id": "W08_core5",
-          "color": "Blue",
+          "color": "White",
           "identLabel": "D-",
           "source": {
             "id": "J8",
@@ -2448,7 +2493,7 @@
         },
         {
           "id": "W08_core6",
-          "color": "Yellow",
+          "color": "Blue",
           "identLabel": "SSTX+>SSRX+",
           "source": {
             "id": "J8",
@@ -2461,7 +2506,7 @@
         },
         {
           "id": "W08_core7",
-          "color": "Orange",
+          "color": "White",
           "identLabel": "SSTX->SSRX-",
           "source": {
             "id": "J8",
@@ -2474,7 +2519,7 @@
         },
         {
           "id": "W08_core8",
-          "color": "Violet",
+          "color": "Yellow",
           "identLabel": "SSRX+<SSTX+",
           "source": {
             "id": "J8",
@@ -2487,7 +2532,7 @@
         },
         {
           "id": "W08_core9",
-          "color": "Gray",
+          "color": "White",
           "identLabel": "SSRX-<SSTX-",
           "source": {
             "id": "J8",
@@ -2515,7 +2560,6 @@
     },
     {
       "id": "W09",
-      "label": "W09 J10>CAM1 SYNC",
       "partId": "part_cable_sync",
       "schematicPosition": {
         "x": 900,
@@ -2524,7 +2568,7 @@
       "cores": [
         {
           "id": "W09_core1",
-          "color": "Red",
+          "color": "Black",
           "identLabel": "GND1",
           "source": {
             "id": "J10",
@@ -2537,7 +2581,7 @@
         },
         {
           "id": "W09_core2",
-          "color": "Black",
+          "color": "White",
           "identLabel": "TRIG1",
           "source": {
             "id": "J10",
@@ -2550,7 +2594,7 @@
         },
         {
           "id": "W09_core3",
-          "color": "White",
+          "color": "Blue",
           "identLabel": "STROBE1",
           "source": {
             "id": "J10",
@@ -2567,18 +2611,13 @@
         "color": "Shield",
         "identLabel": "SHIELD",
         "source": {
-          "id": "J10",
-          "handle": "J10_SHELL"
-        },
-        "target": {
-          "id": "CAM1_M5",
-          "handle": "CAM1_M5_SHELL"
+          "id": "SP_SHLD",
+          "handle": "Splice"
         }
       }
     },
     {
       "id": "W10",
-      "label": "W10 J10>CAM2 SYNC",
       "partId": "part_cable_sync",
       "schematicPosition": {
         "x": 900,
@@ -2587,7 +2626,7 @@
       "cores": [
         {
           "id": "W10_core1",
-          "color": "Red",
+          "color": "Black",
           "identLabel": "GND2",
           "source": {
             "id": "J10",
@@ -2600,7 +2639,7 @@
         },
         {
           "id": "W10_core2",
-          "color": "Black",
+          "color": "White",
           "identLabel": "TRIG2",
           "source": {
             "id": "J10",
@@ -2613,7 +2652,7 @@
         },
         {
           "id": "W10_core3",
-          "color": "White",
+          "color": "Blue",
           "identLabel": "STROBE2",
           "source": {
             "id": "J10",
@@ -2630,18 +2669,13 @@
         "color": "Shield",
         "identLabel": "SHIELD",
         "source": {
-          "id": "J10",
-          "handle": "J10_SHELL"
-        },
-        "target": {
-          "id": "CAM2_M5",
-          "handle": "CAM2_M5_SHELL"
+          "id": "SP_SHLD",
+          "handle": "Splice"
         }
       }
     },
     {
       "id": "W11",
-      "label": "W11 J10>CAM3 SYNC",
       "partId": "part_cable_sync",
       "schematicPosition": {
         "x": 900,
@@ -2650,7 +2684,7 @@
       "cores": [
         {
           "id": "W11_core1",
-          "color": "Red",
+          "color": "Black",
           "identLabel": "GND3",
           "source": {
             "id": "J10",
@@ -2663,7 +2697,7 @@
         },
         {
           "id": "W11_core2",
-          "color": "Black",
+          "color": "White",
           "identLabel": "TRIG3",
           "source": {
             "id": "J10",
@@ -2676,7 +2710,7 @@
         },
         {
           "id": "W11_core3",
-          "color": "White",
+          "color": "Blue",
           "identLabel": "STROBE3",
           "source": {
             "id": "J10",
@@ -2693,18 +2727,13 @@
         "color": "Shield",
         "identLabel": "SHIELD",
         "source": {
-          "id": "J10",
-          "handle": "J10_SHELL"
-        },
-        "target": {
-          "id": "CAM3_M5",
-          "handle": "CAM3_M5_SHELL"
+          "id": "SP_SHLD",
+          "handle": "Splice"
         }
       }
     },
     {
       "id": "W12",
-      "label": "W12 J10>CAM4 SYNC",
       "partId": "part_cable_sync",
       "schematicPosition": {
         "x": 900,
@@ -2713,7 +2742,7 @@
       "cores": [
         {
           "id": "W12_core1",
-          "color": "Red",
+          "color": "Black",
           "identLabel": "GND4",
           "source": {
             "id": "J10",
@@ -2726,7 +2755,7 @@
         },
         {
           "id": "W12_core2",
-          "color": "Black",
+          "color": "White",
           "identLabel": "TRIG4",
           "source": {
             "id": "J10",
@@ -2739,7 +2768,7 @@
         },
         {
           "id": "W12_core3",
-          "color": "White",
+          "color": "Blue",
           "identLabel": "STROBE4",
           "source": {
             "id": "J10",
@@ -2756,18 +2785,13 @@
         "color": "Shield",
         "identLabel": "SHIELD",
         "source": {
-          "id": "J10",
-          "handle": "J10_SHELL"
-        },
-        "target": {
-          "id": "CAM4_M5",
-          "handle": "CAM4_M5_SHELL"
+          "id": "SP_SHLD",
+          "handle": "Splice"
         }
       }
     },
     {
       "id": "W13",
-      "label": "W13 J10>CAM5 SYNC",
       "partId": "part_cable_sync",
       "schematicPosition": {
         "x": 900,
@@ -2776,7 +2800,7 @@
       "cores": [
         {
           "id": "W13_core1",
-          "color": "Red",
+          "color": "Black",
           "identLabel": "GND5",
           "source": {
             "id": "J10",
@@ -2789,7 +2813,7 @@
         },
         {
           "id": "W13_core2",
-          "color": "Black",
+          "color": "White",
           "identLabel": "TRIG5",
           "source": {
             "id": "J10",
@@ -2802,7 +2826,7 @@
         },
         {
           "id": "W13_core3",
-          "color": "White",
+          "color": "Blue",
           "identLabel": "STROBE5",
           "source": {
             "id": "J10",
@@ -2819,18 +2843,13 @@
         "color": "Shield",
         "identLabel": "SHIELD",
         "source": {
-          "id": "J10",
-          "handle": "J10_SHELL"
-        },
-        "target": {
-          "id": "CAM5_M5",
-          "handle": "CAM5_M5_SHELL"
+          "id": "SP_SHLD",
+          "handle": "Splice"
         }
       }
     },
     {
       "id": "W14",
-      "label": "W14 J10>CAM6 SYNC",
       "partId": "part_cable_sync",
       "schematicPosition": {
         "x": 900,
@@ -2839,7 +2858,7 @@
       "cores": [
         {
           "id": "W14_core1",
-          "color": "Red",
+          "color": "Black",
           "identLabel": "GND6",
           "source": {
             "id": "J10",
@@ -2852,7 +2871,7 @@
         },
         {
           "id": "W14_core2",
-          "color": "Black",
+          "color": "White",
           "identLabel": "TRIG6",
           "source": {
             "id": "J10",
@@ -2865,7 +2884,7 @@
         },
         {
           "id": "W14_core3",
-          "color": "White",
+          "color": "Blue",
           "identLabel": "STROBE6",
           "source": {
             "id": "J10",
@@ -2882,18 +2901,13 @@
         "color": "Shield",
         "identLabel": "SHIELD",
         "source": {
-          "id": "J10",
-          "handle": "J10_SHELL"
-        },
-        "target": {
-          "id": "CAM6_M5",
-          "handle": "CAM6_M5_SHELL"
+          "id": "SP_SHLD",
+          "handle": "Splice"
         }
       }
     },
     {
       "id": "W15",
-      "label": "W15 PWR>J9",
       "partId": "part_cable_pwr",
       "schematicPosition": {
         "x": 900,
@@ -2915,7 +2929,7 @@
         },
         {
           "id": "W15_core2",
-          "color": "Black",
+          "color": "Red",
           "identLabel": "+5V_2",
           "source": {
             "id": "PWR_SRC",
@@ -2928,7 +2942,7 @@
         },
         {
           "id": "W15_core3",
-          "color": "White",
+          "color": "Black",
           "identLabel": "GND_1",
           "source": {
             "id": "PWR_SRC",
@@ -2941,7 +2955,7 @@
         },
         {
           "id": "W15_core4",
-          "color": "Green",
+          "color": "Black",
           "identLabel": "GND_2",
           "source": {
             "id": "PWR_SRC",
@@ -2952,24 +2966,10 @@
             "handle": "J9_GND_2"
           }
         }
-      ],
-      "shield": {
-        "id": "W15_shield",
-        "color": "Shield",
-        "identLabel": "SHIELD",
-        "source": {
-          "id": "PWR_SRC",
-          "handle": "PWR_SRC_SHELL"
-        },
-        "target": {
-          "id": "J9",
-          "handle": "J9_SHELL"
-        }
-      }
+      ]
     },
     {
       "id": "W16",
-      "label": "W16 ORIN GPIO>J17",
       "partId": "part_cable_trunk",
       "schematicPosition": {
         "x": 900,
@@ -2979,131 +2979,183 @@
         {
           "id": "W16_core1",
           "color": "Red",
-          "identLabel": "TRIG_IN",
+          "identLabel": "TRIG_IN (J30 pin 15)",
           "source": {
             "id": "ORIN_GPIO",
             "handle": "ORIN_GPIO_TRIG_IN"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_TRIG_IN"
+            "id": "J11",
+            "handle": "J11_TRIG_IN"
           }
         },
         {
           "id": "W16_core2",
           "color": "Black",
-          "identLabel": "STROBE1",
+          "identLabel": "STROBE1 (J30 pin 16)",
           "source": {
             "id": "ORIN_GPIO",
             "handle": "ORIN_GPIO_STROBE1"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_STROBE1"
+            "id": "J11",
+            "handle": "J11_STROBE1"
           }
         },
         {
           "id": "W16_core3",
           "color": "White",
-          "identLabel": "STROBE2",
+          "identLabel": "STROBE2 (J30 pin 22)",
           "source": {
             "id": "ORIN_GPIO",
             "handle": "ORIN_GPIO_STROBE2"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_STROBE2"
+            "id": "J11",
+            "handle": "J11_STROBE2"
           }
         },
         {
           "id": "W16_core4",
           "color": "Green",
-          "identLabel": "STROBE3",
+          "identLabel": "STROBE3 (J30 pin 29)",
           "source": {
             "id": "ORIN_GPIO",
             "handle": "ORIN_GPIO_STROBE3"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_STROBE3"
+            "id": "J11",
+            "handle": "J11_STROBE3"
           }
         },
         {
           "id": "W16_core5",
           "color": "Blue",
-          "identLabel": "STROBE4",
+          "identLabel": "STROBE4 (J30 pin 32)",
           "source": {
             "id": "ORIN_GPIO",
             "handle": "ORIN_GPIO_STROBE4"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_STROBE4"
+            "id": "J11",
+            "handle": "J11_STROBE4"
           }
         },
         {
           "id": "W16_core6",
           "color": "Yellow",
-          "identLabel": "STROBE5",
+          "identLabel": "STROBE5 (J30 pin 37)",
           "source": {
             "id": "ORIN_GPIO",
             "handle": "ORIN_GPIO_STROBE5"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_STROBE5"
+            "id": "J11",
+            "handle": "J11_STROBE5"
           }
         },
         {
           "id": "W16_core7",
           "color": "Orange",
-          "identLabel": "STROBE6",
+          "identLabel": "STROBE6 (J30 pin 36)",
           "source": {
             "id": "ORIN_GPIO",
             "handle": "ORIN_GPIO_STROBE6"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_STROBE6"
+            "id": "J11",
+            "handle": "J11_STROBE6"
           }
         },
         {
           "id": "W16_core8",
           "color": "Violet",
-          "identLabel": "GND_A",
+          "identLabel": "GND_1 (J30 pin 6)",
           "source": {
             "id": "ORIN_GPIO",
-            "handle": "ORIN_GPIO_GND_A"
+            "handle": "ORIN_GPIO_GND_1"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_GND_A"
+            "id": "J11",
+            "handle": "J11_GND_1"
           }
         },
         {
           "id": "W16_core9",
           "color": "Gray",
-          "identLabel": "GND_B",
+          "identLabel": "GND_2 (J30 pin 9)",
           "source": {
             "id": "ORIN_GPIO",
-            "handle": "ORIN_GPIO_GND_B"
+            "handle": "ORIN_GPIO_GND_2"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_GND_B"
+            "id": "J11",
+            "handle": "J11_GND_2"
           }
         },
         {
           "id": "W16_core10",
           "color": "Brown",
-          "identLabel": "SHIELD_DRAIN",
+          "identLabel": "GND_3 (J30 pin 14)",
           "source": {
             "id": "ORIN_GPIO",
-            "handle": "ORIN_GPIO_SHIELD_DRAIN"
+            "handle": "ORIN_GPIO_GND_3"
           },
           "target": {
-            "id": "J17",
-            "handle": "J17_SHIELD_DRAIN"
+            "id": "J11",
+            "handle": "J11_GND_3"
+          }
+        },
+        {
+          "id": "W16_core11",
+          "color": "Pink",
+          "identLabel": "GND_4 (J30 pin 20)",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_GND_4"
+          },
+          "target": {
+            "id": "J11",
+            "handle": "J11_GND_4"
+          }
+        },
+        {
+          "id": "W16_core12",
+          "color": "Tan",
+          "identLabel": "GND_5 (J30 pin 25)",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_GND_5"
+          },
+          "target": {
+            "id": "J11",
+            "handle": "J11_GND_5"
+          }
+        },
+        {
+          "id": "W16_core13",
+          "color": "Red",
+          "identLabel": "GND_6 (J30 pin 30)",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_GND_6"
+          },
+          "target": {
+            "id": "J11",
+            "handle": "J11_GND_6"
+          }
+        },
+        {
+          "id": "W16_core14",
+          "color": "Black",
+          "identLabel": "GND_7 (J30 pin 34)",
+          "source": {
+            "id": "ORIN_GPIO",
+            "handle": "ORIN_GPIO_GND_7"
+          },
+          "target": {
+            "id": "J11",
+            "handle": "J11_GND_7"
           }
         }
       ],
@@ -3112,12 +3164,8 @@
         "color": "Shield",
         "identLabel": "SHIELD",
         "source": {
-          "id": "ORIN_GPIO",
-          "handle": "ORIN_GPIO_SHELL"
-        },
-        "target": {
-          "id": "J17",
-          "handle": "J17_SHELL"
+          "id": "SP_SHLD",
+          "handle": "Splice"
         }
       }
     }
@@ -3275,9 +3323,9 @@
     },
     {
       "id": "bundle_W16",
-      "label": "W16 ORIN GPIO>J17 1.0 m",
+      "label": "W16 ORIN J30>J11 1.0 m",
       "sourceId": "ORIN_GPIO",
-      "targetId": "J17",
+      "targetId": "J11",
       "length": {
         "value": 1.0,
         "unit": "m"
@@ -3293,27 +3341,27 @@
         "y": 30
       },
       "color": "Yellow",
-      "width": 360
+      "width": 270
     },
     {
       "id": "note_2",
-      "text": "J9 reselected Mega-Fit 4-pos (2x+5V,2xGND), design limit 5A/circuit. Old Binder M5 1A/contact deleted.",
+      "text": "J9 Micro-Fit 43045-0412 (pins 1,2 +5V; 3,4 GND). Load 2.11A max, 2.95A at 1.4x. The 7A figure is unsubstantiated.",
       "schematicPosition": {
         "x": 90,
         "y": 120
       },
       "color": "Yellow",
-      "width": 360
+      "width": 270
     },
     {
       "id": "note_3",
-      "text": "J10 Datamate 20-pos carries 18 sync conductors (6x TRIG/STROBE/GND) + shield drain + spare. Old 12P deleted.",
+      "text": "J10 Micro-Fit 2x10 carries 18 sync conductors (6x GND/TRIG/STROBE) + 2 GND; J11 Micro-Fit 2x7 goes to Orin J30.",
       "schematicPosition": {
         "x": 90,
         "y": 210
       },
       "color": "Yellow",
-      "width": 360
+      "width": 270
     },
     {
       "id": "note_4",
@@ -3323,17 +3371,17 @@
         "y": 300
       },
       "color": "Yellow",
-      "width": 360
+      "width": 270
     },
     {
       "id": "note_5",
-      "text": "No CC Rp/Rd or orientation mux on board yet: CC core modelled, plug-flip behaviour unresolved. Label orientation.",
+      "text": "CC Rp/Rd and orientation are inside the eight HD3SS3220 muxes on the board; no discrete resistors.",
       "schematicPosition": {
         "x": 90,
         "y": 390
       },
       "color": "Yellow",
-      "width": 360
+      "width": 270
     },
     {
       "id": "note_6",
@@ -3343,7 +3391,7 @@
         "y": 480
       },
       "color": "Yellow",
-      "width": 360
+      "width": 270
     },
     {
       "id": "note_7",
@@ -3353,17 +3401,7 @@
         "y": 570
       },
       "color": "Yellow",
-      "width": 360
-    },
-    {
-      "id": "note_8",
-      "text": "Bandwidth: 3 cameras share one 5Gbps hub upstream; 48fps full-frame 8-bit x3 = 5.88Gbps exceeds it (max ~40.8fps/camera @100%, ~32.7 @80% usable, 8-bit). fps/bit-depth requirement UNKNOWN without PRD.",
-      "schematicPosition": {
-        "x": 90,
-        "y": 660
-      },
-      "color": "Yellow",
-      "width": 360
+      "width": 270
     }
   ],
   "connectorParts": [
@@ -3413,44 +3451,55 @@
     },
     {
       "id": "part_j10",
-      "partNumber": "Datamate J-Tek 20-pos (10+10) jackscrew, exact P/N TBD",
-      "manufacturer": "Harwin",
-      "description": "J10 sync distribution, -55..+125C, 3A/contact family rating; 18 sync conductors + shield drain + spare",
+      "partNumber": "43045-2012 Micro-Fit 3.0 vertical header 2x10",
+      "manufacturer": "Molex",
+      "description": "J10 camera sync, -40..+105C, latching; 18 sync conductors + 2 GND/drain pins; 26 AWG terminals",
       "numberOfCavities": 20,
-      "hasShell": true,
+      "hasShell": false,
       "designationStrategy": {
         "type": "sequential"
       }
     },
     {
-      "id": "part_j17",
-      "partNumber": "Datamate J-Tek 10-pos (5+5) jackscrew, exact P/N TBD",
+      "id": "part_j11",
+      "partNumber": "43045-1412 Micro-Fit 3.0 vertical header 2x7",
+      "manufacturer": "Molex",
+      "description": "J11 Orin sync, -40..+105C, latching; 1 trigger in, 6 strobe returns, 7 GND",
+      "numberOfCavities": 14,
+      "hasShell": false,
+      "designationStrategy": {
+        "type": "sequential"
+      }
+    },
+    {
+      "id": "part_orin_j30",
+      "partNumber": "2x20 2.54mm housing (Harwin M20-1072000, UNVERIFIED P/N)",
       "manufacturer": "Harwin",
-      "description": "J17 / Orin GPIO sync trunk, -55..+125C family; exact mating P/Ns TBD verify",
-      "numberOfCavities": 10,
-      "hasShell": true,
+      "description": "Orin 40-pin J30 end; no latch, strain-relieve; only the 14 used pins are modelled",
+      "numberOfCavities": 14,
+      "hasShell": false,
       "designationStrategy": {
         "type": "sequential"
       }
     },
     {
       "id": "part_j9",
-      "partNumber": "76829-0004 Mega-Fit vertical header 4-pos tin",
+      "partNumber": "43045-0412 Micro-Fit 3.0 vertical header 2x2",
       "manufacturer": "Molex",
-      "description": "J9 RESELECTED power inlet, dual-row 4-pos, -40..+105C tin (gold family -40..+120C, exact gold P/N TBD), family up to 23A/circuit; design limit 5A/circuit imposed here; latch + P-clamp, not screw-lock",
+      "description": "J9 power inlet, -40..+105C including 30C rise, latching; 2x +5V, 2x GND; 6.5A/contact used (conservative)",
       "numberOfCavities": 4,
-      "hasShell": true,
+      "hasShell": false,
       "designationStrategy": {
         "type": "sequential"
       }
     },
     {
       "id": "part_pwrsrc",
-      "partNumber": "Mega-Fit receptacle housing 4-pos + crimps (exact P/N TBD)",
+      "partNumber": "43025-0400 receptacle + 43030 terminals (18 AWG)",
       "manufacturer": "Molex",
-      "description": "Power source mating housing, 14 AWG crimps; exact housing/terminal P/Ns TBD verify against 76829-0004",
+      "description": "Power source mating housing",
       "numberOfCavities": 4,
-      "hasShell": true,
+      "hasShell": false,
       "designationStrategy": {
         "type": "sequential"
       }
@@ -3461,7 +3510,7 @@
       "id": "part_cable_ac",
       "partNumber": "U3HLA01C12-010",
       "manufacturer": "Newnex",
-      "description": "1.0m USB-A to USB-C dual screw-lock (C end), 10Gbps@1m, 5V/3A, -30..+80C; P-clamp A end; VBUS/GND gauge verify with vendor, spec >=22AWG",
+      "description": "1.0m USB-A to USB-C dual screw-lock (C end), OD 6.3mm, min bend 12xOD (drawing rev A), Rp 56k in C plug, 10Gbps@1m, 5V/3A, -30..+80C (reseller figure, not on drawing); P-clamp A end; VBUS/GND gauge verify with vendor, spec >=22AWG",
       "shielded": true,
       "cores": [
         {
@@ -3482,7 +3531,7 @@
         },
         {
           "id": "part_cable_ac_core3",
-          "color": "White"
+          "color": "Black"
         },
         {
           "id": "part_cable_ac_core4",
@@ -3495,21 +3544,21 @@
         },
         {
           "id": "part_cable_ac_core6",
-          "color": "Blue",
-          "twistedWithNext": true
-        },
-        {
-          "id": "part_cable_ac_core7",
-          "color": "White"
-        },
-        {
-          "id": "part_cable_ac_core8",
           "color": "Yellow",
           "twistedWithNext": true
         },
         {
+          "id": "part_cable_ac_core7",
+          "color": "Blue"
+        },
+        {
+          "id": "part_cable_ac_core8",
+          "color": "Orange",
+          "twistedWithNext": true
+        },
+        {
           "id": "part_cable_ac_core9",
-          "color": "White"
+          "color": "Violet"
         }
       ]
     },
@@ -3517,7 +3566,7 @@
       "id": "part_cable_cc",
       "partNumber": "U4S5C02C02-010",
       "manufacturer": "Newnex",
-      "description": "1.0m USB-C to USB-C BOTH ends dual screw-lock, USB 3.2, 60W 20V/3A, OD 4.8mm TPE; operating temperature UNVERIFIED - vendor confirmation required, do not assume -30..+80C",
+      "description": "1.0m USB-C to USB-C BOTH ends dual screw-lock, USB 3.2, 60W 20V/3A, OD 4.6mm TPE (drawing rev A); second SS lane pair, SBU not modelled; VCONN NC; operating temperature UNVERIFIED - vendor confirmation required, do not assume -30..+80C",
       "shielded": true,
       "cores": [
         {
@@ -3573,7 +3622,7 @@
       "id": "part_cable_sync",
       "partNumber": "CBL-S-M5-3P-PT-5M0-S",
       "manufacturer": "Ximea",
-      "description": "5.0m shielded M5 3-pole sync pigtail, keep untrimmed equal length (~25ns); free end crimped into J10 mating plug; verify pinout/colours by continuity",
+      "description": "5.0m shielded M5 3-pole sync pigtail, keep untrimmed equal length (~25ns); free end crimped into J10 mating plug (26 AWG); core colours are PLACEHOLDERS, verify pinout/colours by continuity",
       "shielded": true,
       "cores": [
         {
@@ -3592,16 +3641,16 @@
     },
     {
       "id": "part_cable_pwr",
-      "partNumber": "CUSTOM-PWR-14AWG-1M (spec, not a vendor P/N)",
+      "partNumber": "CUSTOM-PWR-18AWG-1M (spec, not a vendor P/N)",
       "manufacturer": "Custom assembly",
-      "description": "1.0m max, 4x 14AWG (2x +5V parallel, 2x GND parallel), Mega-Fit crimps both ends as applicable, P-clamp/strain relief; wire insulation temp rating spec >=105C, exact wire P/N TBD",
-      "shielded": true,
+      "description": "1.0m max, unshielded, 4x 18AWG (2x +5V parallel, 2x GND parallel), Micro-Fit terminals, P-clamp/strain relief; wire insulation spec >=105C, exact wire P/N TBD",
+      "shielded": false,
       "cores": [
         {
           "id": "part_cable_pwr_core1",
           "color": "Red",
           "gauge": {
-            "value": 14,
+            "value": 18,
             "unit": "AWG"
           }
         },
@@ -3609,7 +3658,7 @@
           "id": "part_cable_pwr_core2",
           "color": "Red",
           "gauge": {
-            "value": 14,
+            "value": 18,
             "unit": "AWG"
           }
         },
@@ -3617,7 +3666,7 @@
           "id": "part_cable_pwr_core3",
           "color": "Black",
           "gauge": {
-            "value": 14,
+            "value": 18,
             "unit": "AWG"
           }
         },
@@ -3625,7 +3674,7 @@
           "id": "part_cable_pwr_core4",
           "color": "Black",
           "gauge": {
-            "value": 14,
+            "value": 18,
             "unit": "AWG"
           }
         }
@@ -3635,7 +3684,7 @@
       "id": "part_cable_trunk",
       "partNumber": "CUSTOM-SYNC-TRUNK-1M (spec, not a vendor P/N)",
       "manufacturer": "Custom assembly",
-      "description": "1.0m max Orin GPIO to J17, 10 conductors 26AWG spec, shielded, Datamate jackscrew both ends; exact wire P/N TBD, spec -40..+125C insulation",
+      "description": "1.0m max J11 to Orin J30, 14 conductors 26AWG spec, shielded; exact wire P/N TBD, spec -40..+125C insulation",
       "shielded": true,
       "cores": [
         {
@@ -3713,6 +3762,38 @@
         {
           "id": "part_cable_trunk_core10",
           "color": "Brown",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core11",
+          "color": "Pink",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core12",
+          "color": "Tan",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core13",
+          "color": "Red",
+          "gauge": {
+            "value": 26,
+            "unit": "AWG"
+          }
+        },
+        {
+          "id": "part_cable_trunk_core14",
+          "color": "Black",
           "gauge": {
             "value": 26,
             "unit": "AWG"

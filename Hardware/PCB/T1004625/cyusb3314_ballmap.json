@@ -1,0 +1,711 @@
+{
+ "part": "CYUSB3314-BVXI",
+ "source": "001-73643 Rev *U Figure 13 / Table 4",
+ "rows": "ABCDEFGHJK",
+ "skipped_row_letters": [
+  "I"
+ ],
+ "view": "top view, A1 top-left",
+ "balls": [
+  {
+   "ball": "A1",
+   "name": "DS3_PWREN/DS3_CDP_EN",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO; to DS3 power-switch EN# (active LOW). Tristate when port disabled"
+  },
+  {
+   "ball": "A2",
+   "name": "DS4_DM",
+   "type": "bidirectional",
+   "domain": "DS4 (unused)",
+   "required_connection": "No connect (DS4 disabled by PORT_DISABLE strap)"
+  },
+  {
+   "ball": "A3",
+   "name": "DS4_DP",
+   "type": "bidirectional",
+   "domain": "DS4 (unused)",
+   "required_connection": "No connect (DS4 disabled by PORT_DISABLE strap)"
+  },
+  {
+   "ball": "A4",
+   "name": "AVDD33",
+   "type": "power_in",
+   "domain": "AVDD33 USB2 PHY",
+   "required_connection": "+3V3. Per ball 10nF + 0.1uF; group 1uF + 10uF"
+  },
+  {
+   "ball": "A5",
+   "name": "DS2_DM",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "DS2 D-"
+  },
+  {
+   "ball": "A6",
+   "name": "DS2_DP",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "DS2 D+"
+  },
+  {
+   "ball": "A7",
+   "name": "AVDD33",
+   "type": "power_in",
+   "domain": "AVDD33 USB2 PHY",
+   "required_connection": "+3V3. Per ball 10nF + 0.1uF; group 1uF + 10uF"
+  },
+  {
+   "ball": "A8",
+   "name": "US_DM",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "Upstream D- (direct)"
+  },
+  {
+   "ball": "A9",
+   "name": "US_DP",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "Upstream D+ (direct, no series parts)"
+  },
+  {
+   "ball": "A10",
+   "name": "AVDD12",
+   "type": "power_in",
+   "domain": "AVDD12 XTAL",
+   "required_connection": "+1V2 (unfiltered side of core ferrite). Ball cap 10nF + 0.1uF; group 1uF"
+  },
+  {
+   "ball": "B1",
+   "name": "DS2_OVRCURR",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO; to DS2 power-switch open-drain FAULT# (active LOW)"
+  },
+  {
+   "ball": "B2",
+   "name": "DS2_PWREN/DS2_CDP_EN",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO; to DS2 power-switch EN# (active LOW). Tristate when port disabled"
+  },
+  {
+   "ball": "B3",
+   "name": "DS3_AMBER/VID_SEL[2]",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect (floating VID group = invalid, default Cypress VID kept)"
+  },
+  {
+   "ball": "B4",
+   "name": "VDD_IO",
+   "type": "power_in",
+   "domain": "VDD_IO",
+   "required_connection": "+3V3. 10uF + 0.1uF + 10nF for group; recommend 0.1uF per ball"
+  },
+  {
+   "ball": "B5",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "B6",
+   "name": "AVDD33",
+   "type": "power_in",
+   "domain": "AVDD33 USB2 PHY",
+   "required_connection": "+3V3. Per ball 10nF + 0.1uF; group 1uF + 10uF"
+  },
+  {
+   "ball": "B7",
+   "name": "DS3_OVRCURR",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO; to DS3 power-switch open-drain FAULT# (active LOW)"
+  },
+  {
+   "ball": "B8",
+   "name": "DS3_GREEN/VID_SEL[1]",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect (floating VID group = invalid, default Cypress VID kept)"
+  },
+  {
+   "ball": "B9",
+   "name": "DS3_LED_SS/PIN_STRAP",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO (enables pin-strap mode)"
+  },
+  {
+   "ball": "B10",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 SS TX",
+   "required_connection": "+1V2. Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "C1",
+   "name": "US_TXM",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near hub, then to host/connector SSRX-"
+  },
+  {
+   "ball": "C2",
+   "name": "DS1_AMBER/ACA_DOCK",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "Strap 0: 10k to GND (ACA-Dock disabled)"
+  },
+  {
+   "ball": "C3",
+   "name": "DS2_LED_SS/PWR_EN_SEL",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "Strap 0: 10k to GND (individual power switching)"
+  },
+  {
+   "ball": "C4",
+   "name": "DS3_DP",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "DS3 D+"
+  },
+  {
+   "ball": "C5",
+   "name": "DS3_DM",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "DS3 D-"
+  },
+  {
+   "ball": "C6",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "C7",
+   "name": "DS1_DP",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "DS1 D+"
+  },
+  {
+   "ball": "C8",
+   "name": "DS1_DM",
+   "type": "bidirectional",
+   "domain": "USB2",
+   "required_connection": "DS1 D-"
+  },
+  {
+   "ball": "C9",
+   "name": "AVDD12",
+   "type": "power_in",
+   "domain": "AVDD12 SS RX",
+   "required_connection": "+1V2 (unfiltered side of core ferrite). Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "C10",
+   "name": "DS1_RXM",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "DS1 SSRX- (direct)"
+  },
+  {
+   "ball": "D1",
+   "name": "US_TXP",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near hub, then to host/connector SSRX+"
+  },
+  {
+   "ball": "D2",
+   "name": "DS1_LED_SS/PORT_DISABLE[1]",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "Strap 0: 10k to GND"
+  },
+  {
+   "ball": "D3",
+   "name": "DS1_GREEN/PORT_DISABLE[0]",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "Strap 1: 10k to VDD_IO (PORT_DISABLE[1:0]=01: DS1-DS3 active)"
+  },
+  {
+   "ball": "D4",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 core",
+   "required_connection": "+1V2_CORE (+1V2 through BLM21PG221SN1D). Per ball 10nF + 0.1uF; group (with H3) 1uF + 10uF"
+  },
+  {
+   "ball": "D5",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "D6",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 core",
+   "required_connection": "+1V2_CORE (+1V2 through BLM21PG221SN1D). Per ball 10nF + 0.1uF; group (with H3) 1uF + 10uF"
+  },
+  {
+   "ball": "D7",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "D8",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 core",
+   "required_connection": "+1V2_CORE (+1V2 through BLM21PG221SN1D). Per ball 10nF + 0.1uF; group (with H3) 1uF + 10uF"
+  },
+  {
+   "ball": "D9",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "D10",
+   "name": "DS1_RXP",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "DS1 SSRX+ from device/connector (direct; far transmitter carries AC cap)"
+  },
+  {
+   "ball": "E1",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 SS TX",
+   "required_connection": "+1V2. Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "E2",
+   "name": "RREF_USB2",
+   "type": "passive",
+   "domain": "analog",
+   "required_connection": "6.04k 1% to GND, short path"
+  },
+  {
+   "ball": "E3",
+   "name": "DS2_GREEN/NON_REMOVABLE[1]",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "Strap 0: 10k to GND (00 = all ports removable; see REPORT if cameras are hard-wired)"
+  },
+  {
+   "ball": "E4",
+   "name": "DS2_AMBER/NON_REMOVABLE[0]",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "Strap 0: 10k to GND (00 = all ports removable; see REPORT if cameras are hard-wired)"
+  },
+  {
+   "ball": "E5",
+   "name": "XTL_IN",
+   "type": "input",
+   "domain": "AVDD12",
+   "required_connection": "26MHz crystal terminal; 10pF to GND (retune to crystal CL)"
+  },
+  {
+   "ball": "E6",
+   "name": "XTL_OUT",
+   "type": "output",
+   "domain": "AVDD12",
+   "required_connection": "26MHz crystal terminal; 10pF to GND; no series resistor"
+  },
+  {
+   "ball": "E7",
+   "name": "VDD_IO",
+   "type": "power_in",
+   "domain": "VDD_IO",
+   "required_connection": "+3V3. 10uF + 0.1uF + 10nF for group; recommend 0.1uF per ball"
+  },
+  {
+   "ball": "E8",
+   "name": "DS1_TXM",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near DS1 connector, then SSTX-"
+  },
+  {
+   "ball": "E9",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "E10",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 SS TX",
+   "required_connection": "+1V2. Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "F1",
+   "name": "US_RXM",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "Upstream SS RX- from host TX-"
+  },
+  {
+   "ball": "F2",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "F3",
+   "name": "AVDD33",
+   "type": "power_in",
+   "domain": "AVDD33 SS PHY",
+   "required_connection": "+3V3_SSPHY (+3V3 through BLM21PG221SN1D). 10nF + 0.1uF + 1uF + 10uF"
+  },
+  {
+   "ball": "F4",
+   "name": "MODE_SEL[1]",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO (internal ROM mode 11)"
+  },
+  {
+   "ball": "F5",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 core",
+   "required_connection": "+1V2_CORE (+1V2 through BLM21PG221SN1D). Per ball 10nF + 0.1uF; group (with H3) 1uF + 10uF"
+  },
+  {
+   "ball": "F6",
+   "name": "DS4_OVRCURR",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO (unused port; inactive level)"
+  },
+  {
+   "ball": "F7",
+   "name": "RESETN",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k to VDD_IO + 1.5uF to GND (15ms)"
+  },
+  {
+   "ball": "F8",
+   "name": "DS1_TXP",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near DS1 connector, then SSTX+"
+  },
+  {
+   "ball": "F9",
+   "name": "AVDD12",
+   "type": "power_in",
+   "domain": "AVDD12 SS RX",
+   "required_connection": "+1V2 (unfiltered side of core ferrite). Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "F10",
+   "name": "DS2_RXP",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "DS2 SSRX+ from device/connector (direct; far transmitter carries AC cap)"
+  },
+  {
+   "ball": "G1",
+   "name": "US_RXP",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "Upstream SS RX+ from host TX+ (AC cap is at the far transmitter)"
+  },
+  {
+   "ball": "G2",
+   "name": "VBUS_DS",
+   "type": "power_in",
+   "domain": "5V",
+   "required_connection": "Local +5V through 0R link (Apple charging enabled); fit alternate 0R to GND (not both) for BC1.2 compliance test"
+  },
+  {
+   "ball": "G3",
+   "name": "SUSPEND",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect (optional LED: series 330R to LED to GND)"
+  },
+  {
+   "ball": "G4",
+   "name": "RESERVED1",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO (mandatory)"
+  },
+  {
+   "ball": "G5",
+   "name": "MODE_SEL[0]",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO (internal ROM mode 11)"
+  },
+  {
+   "ball": "G6",
+   "name": "VDD_IO",
+   "type": "power_in",
+   "domain": "VDD_IO",
+   "required_connection": "+3V3. 10uF + 0.1uF + 10nF for group; recommend 0.1uF per ball"
+  },
+  {
+   "ball": "G7",
+   "name": "DS4_PWREN/DS4_CDP_EN",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect (tristate on disabled port; floating leaves the CDP_EN strap group invalid = default)"
+  },
+  {
+   "ball": "G8",
+   "name": "I2C_DATA",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect in internal ROM mode (optional DNP pull-up/test point)"
+  },
+  {
+   "ball": "G9",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "G10",
+   "name": "DS2_RXM",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "DS2 SSRX- (direct)"
+  },
+  {
+   "ball": "H1",
+   "name": "AVDD12",
+   "type": "power_in",
+   "domain": "AVDD12 SS RX",
+   "required_connection": "+1V2 (unfiltered side of core ferrite). Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "H2",
+   "name": "VBUS_US",
+   "type": "power_in",
+   "domain": "VBUS sense",
+   "required_connection": "Midpoint of 10k (to upstream connector VBUS) / 10k (to GND) divider; 1uF on connector VBUS. Never tie to local 5V on CYUSB3314"
+  },
+  {
+   "ball": "H3",
+   "name": "VDD_EFUSE",
+   "type": "power_in",
+   "domain": "VDD_EFUSE",
+   "required_connection": "+1V2_CORE (1.2V normal operation; 2.5V only for factory eFuse programming)"
+  },
+  {
+   "ball": "H4",
+   "name": "DS4_LED_SS",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO (mandatory when LED not used)"
+  },
+  {
+   "ball": "H5",
+   "name": "RREF_SS",
+   "type": "passive",
+   "domain": "analog",
+   "required_connection": "200R 1% to GND, short path"
+  },
+  {
+   "ball": "H6",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "H7",
+   "name": "DS2_TXM",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near DS2 connector, then SSTX-"
+  },
+  {
+   "ball": "H8",
+   "name": "DS2_TXP",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near DS2 connector, then SSTX+"
+  },
+  {
+   "ball": "H9",
+   "name": "DS4_GREEN/VID_SEL[0]",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect (floating VID group = invalid, default Cypress VID kept)"
+  },
+  {
+   "ball": "H10",
+   "name": "AVDD12",
+   "type": "power_in",
+   "domain": "AVDD12 SS RX",
+   "required_connection": "+1V2 (unfiltered side of core ferrite). Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "J1",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "J2",
+   "name": "AVDD12",
+   "type": "power_in",
+   "domain": "AVDD12 SS RX",
+   "required_connection": "+1V2 (unfiltered side of core ferrite). Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "J3",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "J4",
+   "name": "DS4_AMBER/I2C_DEV_ID",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect (only used in I2C slave mode)"
+  },
+  {
+   "ball": "J5",
+   "name": "US_PWREN/PWR_SW_POL",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "Strap PWR_SW_POL=0: 10k to GND (power enable and overcurrent active LOW)"
+  },
+  {
+   "ball": "J6",
+   "name": "I2C_CLK",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "No connect in internal ROM mode (optional DNP pull-up/test point)"
+  },
+  {
+   "ball": "J7",
+   "name": "DS1_PWREN/DS1_CDP_EN",
+   "type": "bidirectional",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO; to DS1 power-switch EN# (active LOW). Tristate when port disabled"
+  },
+  {
+   "ball": "J8",
+   "name": "DS1_OVRCURR",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO; to DS1 power-switch open-drain FAULT# (active LOW)"
+  },
+  {
+   "ball": "J9",
+   "name": "GND",
+   "type": "power_in",
+   "domain": "GND",
+   "required_connection": "Ground plane (named VSS in pinout figures, GND in pin table)"
+  },
+  {
+   "ball": "J10",
+   "name": "DS3_RXM",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "DS3 SSRX- (direct)"
+  },
+  {
+   "ball": "K1",
+   "name": "DS4_TXP",
+   "type": "output",
+   "domain": "DS4 (unused)",
+   "required_connection": "No connect (DS4 disabled by PORT_DISABLE strap)"
+  },
+  {
+   "ball": "K2",
+   "name": "DS4_TXM",
+   "type": "output",
+   "domain": "DS4 (unused)",
+   "required_connection": "No connect (DS4 disabled by PORT_DISABLE strap)"
+  },
+  {
+   "ball": "K3",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 SS TX",
+   "required_connection": "+1V2. Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "K4",
+   "name": "DS4_RXP",
+   "type": "input",
+   "domain": "DS4 (unused)",
+   "required_connection": "No connect (DS4 disabled by PORT_DISABLE strap)"
+  },
+  {
+   "ball": "K5",
+   "name": "DS4_RXM",
+   "type": "input",
+   "domain": "DS4 (unused)",
+   "required_connection": "No connect (DS4 disabled by PORT_DISABLE strap)"
+  },
+  {
+   "ball": "K6",
+   "name": "US_OVRCURR",
+   "type": "input",
+   "domain": "VDD_IO",
+   "required_connection": "10k pull-up to VDD_IO (mandatory)"
+  },
+  {
+   "ball": "K7",
+   "name": "DS3_TXP",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near DS3 connector, then SSTX+"
+  },
+  {
+   "ball": "K8",
+   "name": "DS3_TXM",
+   "type": "output",
+   "domain": "SS 5Gbps",
+   "required_connection": "0.1uF series cap near DS3 connector, then SSTX-"
+  },
+  {
+   "ball": "K9",
+   "name": "DVDD12",
+   "type": "power_in",
+   "domain": "DVDD12 SS TX",
+   "required_connection": "+1V2. Per ball 1nF + 10nF; group 0.1uF + 1uF + 22uF"
+  },
+  {
+   "ball": "K10",
+   "name": "DS3_RXP",
+   "type": "input",
+   "domain": "SS 5Gbps",
+   "required_connection": "DS3 SSRX+ from device/connector (direct; far transmitter carries AC cap)"
+  }
+ ]
+}

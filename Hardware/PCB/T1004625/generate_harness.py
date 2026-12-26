@@ -4,10 +4,11 @@
 Format reference: https://docs.harness.design/feature/local-files/json-format
 Per-cable objects: W01-W02 upstream A-to-C, W03-W08 downstream locking
 C-to-C, W09-W14 camera sync (18 conductors total into J10), W15 power
-feed into reselected J9, W16 Orin GPIO sync trunk into J17.
-This models functional conductors; USB-C second SuperSpeed lane / SBU are
-not modelled because the board has no orientation mux yet (see
-power-thermal-environment.md). Import into harness.design and verify
+feed into J9, W16 Orin GPIO sync trunk into J11.
+Connector selections and pinouts follow the board netlist (design.py).
+This models functional conductors; the second SuperSpeed lane and SBU are
+not modelled (a C-to-C cable carries one lane set; the board's HD3SS3220
+muxes select it by CC). Import into harness.design and verify
 before release -- this generator validates structure, not the app.
 """
 import json
@@ -41,7 +42,7 @@ def connector(cid, label, part_id, signals, x, shell=True):
         "schematicPosition": {"x": x, "y": y},
         "layoutPosition": {"x": x, "y": y},
         "cavities": [{"id": f"{cid}_{s}", "signal": s} for s in signals],
-        "width": 180,
+        "width": 150,
     }
     if part_id:
         c["partId"] = part_id
@@ -63,32 +64,37 @@ def cable_part(pid, part_number, manufacturer, description, cores, shielded=True
             core["twistedWithNext"] = True
         cp["cores"].append(core)
     cable_parts.append(cp)
+    PART_COLORS[pid] = [c["color"] for c in cp["cores"]]
 
 COLORS = ["Red", "Black", "White", "Green", "Blue", "Yellow",
           "Orange", "Violet", "Gray", "Brown", "Pink", "Tan"]
 
-def cable(cid, label, part_id, core_defs, length_m):
+PART_COLORS = {}
+
+def cable(cid, label, part_id, core_defs, length_m, shield="both"):
+    """shield: "both" (shell to shell), None, or (conn_or_splice_id, handle) = one end only."""
     """core_defs: list of (ident_label, (src_conn, src_sig), (tgt_conn, tgt_sig))"""
     y = next_y()
     cores = []
     for i, (ident, src, tgt) in enumerate(core_defs):
         cores.append({
-            "id": f"{cid}_core{i+1}", "color": COLORS[i % len(COLORS)],
+            "id": f"{cid}_core{i+1}", "color": PART_COLORS[part_id][i],
             "identLabel": ident,
             "source": {"id": src[0], "handle": f"{src[0]}_{src[1]}"},
             "target": {"id": tgt[0], "handle": f"{tgt[0]}_{tgt[1]}"},
         })
-    cables.append({
-        "id": cid, "label": label, "partId": part_id,
-        "schematicPosition": {"x": 900, "y": y},
-        "cores": cores,
-        "shield": {"id": f"{cid}_shield", "color": "Shield",
-                   "identLabel": "SHIELD",
-                   "source": {"id": core_defs[0][1][0],
-                              "handle": f"{core_defs[0][1][0]}_SHELL"},
-                   "target": {"id": core_defs[0][2][0],
-                              "handle": f"{core_defs[0][2][0]}_SHELL"}},
-    })
+    c = {"id": cid, "partId": part_id,
+         "schematicPosition": {"x": 900, "y": y}, "cores": cores}
+    if shield is not None:
+        sh = {"id": f"{cid}_shield", "color": "Shield", "identLabel": "SHIELD"}
+        if shield == "both":
+            s0, t0 = core_defs[0][1][0], core_defs[0][2][0]
+            sh["source"] = {"id": s0, "handle": f"{s0}_SHELL"}
+            sh["target"] = {"id": t0, "handle": f"{t0}_SHELL"}
+        else:
+            sh["source"] = {"id": shield[0], "handle": shield[1]}
+        c["shield"] = sh
+    cables.append(c)
     bundles.append({
         "id": f"bundle_{cid}", "label": f"{label} {length_m} m",
         "sourceId": core_defs[0][1][0], "targetId": core_defs[0][2][0],
@@ -105,21 +111,24 @@ conn_part("part_cam_usbc", "MU051CG-SY USB-C adapter (verify)",
           "Ximea", "Camera USB-C port via adapter; camera operating 0..50C, housing <=65C, storage -25..+70C", 9)
 conn_part("part_cam_m5", "Binder M5 3-pole panel (09 3105 81 03 class)",
           "Binder", "Camera sync M5 male panel, IP67 screw lock, -25..+80C (lane-c S29); pin numbering verify by continuity", 3)
-conn_part("part_j10", "Datamate J-Tek 20-pos (10+10) jackscrew, exact P/N TBD",
-          "Harwin", "J10 sync distribution, -55..+125C, 3A/contact family rating; 18 sync conductors + shield drain + spare", 20)
-conn_part("part_j17", "Datamate J-Tek 10-pos (5+5) jackscrew, exact P/N TBD",
-          "Harwin", "J17 / Orin GPIO sync trunk, -55..+125C family; exact mating P/Ns TBD verify", 10)
-conn_part("part_j9", "76829-0004 Mega-Fit vertical header 4-pos tin",
-          "Molex", "J9 RESELECTED power inlet, dual-row 4-pos, -40..+105C tin (gold family -40..+120C, exact gold P/N TBD), family up to 23A/circuit; design limit 5A/circuit imposed here; latch + P-clamp, not screw-lock", 4)
-conn_part("part_pwrsrc", "Mega-Fit receptacle housing 4-pos + crimps (exact P/N TBD)",
-          "Molex", "Power source mating housing, 14 AWG crimps; exact housing/terminal P/Ns TBD verify against 76829-0004", 4)
+conn_part("part_j10", "43045-2012 Micro-Fit 3.0 vertical header 2x10",
+          "Molex", "J10 camera sync, -40..+105C, latching; 18 sync conductors + 2 GND/drain pins; 26 AWG terminals", 20, shell=False)
+conn_part("part_j11", "43045-1412 Micro-Fit 3.0 vertical header 2x7",
+          "Molex", "J11 Orin sync, -40..+105C, latching; 1 trigger in, 6 strobe returns, 7 GND", 14, shell=False)
+conn_part("part_orin_j30", "2x20 2.54mm housing (Harwin M20-1072000, UNVERIFIED P/N)",
+          "Harwin", "Orin 40-pin J30 end; no latch, strain-relieve; only the 14 used pins are modelled", 14, shell=False)
+conn_part("part_j9", "43045-0412 Micro-Fit 3.0 vertical header 2x2",
+          "Molex", "J9 power inlet, -40..+105C including 30C rise, latching; 2x +5V, 2x GND; 6.5A/contact used (conservative)", 4, shell=False)
+conn_part("part_pwrsrc", "43025-0400 receptacle + 43030 terminals (18 AWG)",
+          "Molex", "Power source mating housing", 4, shell=False)
 
 USB_SIGNALS = ["VBUS", "GND", "CC", "DP", "DM",
                "SSTX_P", "SSTX_N", "SSRX_P", "SSRX_N"]
 # NOTE SSTX/SSRX crossover is applied in core_defs, not in cavity signals.
 
-connector("ORIN_A1", "ORIN USB-A1", "part_orin_a", USB_SIGNALS, 90)
-connector("ORIN_A2", "ORIN USB-A2", "part_orin_a", USB_SIGNALS, 90)
+A_SIGNALS = ["GND_DRAIN" if x == "CC" else x for x in USB_SIGNALS]
+connector("ORIN_A1", "ORIN USB-A1", "part_orin_a", A_SIGNALS, 90)
+connector("ORIN_A2", "ORIN USB-A2", "part_orin_a", A_SIGNALS, 90)
 connector("J1", "J1 HUB-A US", "part_usbc_rec", USB_SIGNALS, 1710)
 connector("J2", "J2 HUB-B US", "part_usbc_rec", USB_SIGNALS, 1710)
 for i in range(3, 9):
@@ -130,52 +139,55 @@ for i in range(1, 7):
     connector(f"CAM{i}_M5", f"CAM{i} M5 SYNC", "part_cam_m5",
               ["GPIO_GND", "IN", "OUT"], 1710)
 
-J10_SIGNALS = []
+J10_SIGNALS = []   # cavity order = J10 pin 1..20 on the board
 for i in range(1, 7):
-    J10_SIGNALS += [f"TRIG{i}", f"STROBE{i}", f"GND{i}"]
-J10_SIGNALS += ["SHIELD_DRAIN", "SPARE"]
-connector("J10", "J10 SYNC DIST 20P", "part_j10", J10_SIGNALS, 90)
+    J10_SIGNALS += [f"GND{i}", f"TRIG{i}", f"STROBE{i}"]
+    if i in (3, 6):
+        J10_SIGNALS += [f"GND_D{i // 3}"]
+connector("J10", "J10 SYNC DIST 2x10", "part_j10", J10_SIGNALS, 90, shell=False)
 
-J17_SIGNALS = ["TRIG_IN"] + [f"STROBE{i}" for i in range(1, 7)] + \
-              ["GND_A", "GND_B", "SHIELD_DRAIN"]
-connector("J17", "J17 SYNC IN 10P", "part_j17", J17_SIGNALS, 1710)
-connector("ORIN_GPIO", "ORIN GPIO 10P", "part_j17", J17_SIGNALS, 90)
+# J11 pin 1..14 on the board; Orin J30 pin numbers in the signal names
+J11_SIGNALS = ["TRIG_IN"] + [f"STROBE{i}" for i in range(1, 7)] + [f"GND_{i}" for i in range(1, 8)]
+J30_PINS = [15, 16, 22, 29, 32, 37, 36, 6, 9, 14, 20, 25, 30, 34]
+connector("J11", "J11 SYNC IN 2x7", "part_j11", J11_SIGNALS, 1710, shell=False)
+connector("ORIN_GPIO", "ORIN J30 (pins 15,16,22,29,32,37,36 + GND)", "part_orin_j30", J11_SIGNALS, 90, shell=False)
 
 PWR_SIGNALS = ["P5V_1", "P5V_2", "GND_1", "GND_2"]
-connector("J9", "J9 PWR IN 5V", "part_j9", PWR_SIGNALS, 1710)
-connector("PWR_SRC", "PWR SOURCE 5V", "part_pwrsrc", PWR_SIGNALS, 90)
+connector("J9", "J9 PWR IN 5V", "part_j9", PWR_SIGNALS, 1710, shell=False)
+connector("PWR_SRC", "PWR SOURCE 5V", "part_pwrsrc", PWR_SIGNALS, 90, shell=False)
 
 # ---- cable parts
 cable_part("part_cable_ac", "U3HLA01C12-010", "Newnex",
-           "1.0m USB-A to USB-C dual screw-lock (C end), 10Gbps@1m, 5V/3A, -30..+80C; P-clamp A end; VBUS/GND gauge verify with vendor, spec >=22AWG",
-           [("Red", 22, False), ("Black", 22, False), ("White", None, False),
+           "1.0m USB-A to USB-C dual screw-lock (C end), OD 6.3mm, min bend 12xOD (drawing rev A), Rp 56k in C plug, 10Gbps@1m, 5V/3A, -30..+80C (reseller figure, not on drawing); P-clamp A end; VBUS/GND gauge verify with vendor, spec >=22AWG",
+           [("Red", 22, False), ("Black", 22, False), ("Black", None, False),
             ("Green", None, True), ("White", None, False),
-            ("Blue", None, True), ("White", None, False),
-            ("Yellow", None, True), ("White", None, False)])
+            ("Yellow", None, True), ("Blue", None, False),
+            ("Orange", None, True), ("Violet", None, False)])
 cable_part("part_cable_cc", "U4S5C02C02-010", "Newnex",
-           "1.0m USB-C to USB-C BOTH ends dual screw-lock, USB 3.2, 60W 20V/3A, OD 4.8mm TPE; operating temperature UNVERIFIED - vendor confirmation required, do not assume -30..+80C",
+           "1.0m USB-C to USB-C BOTH ends dual screw-lock, USB 3.2, 60W 20V/3A, OD 4.6mm TPE (drawing rev A); second SS lane pair, SBU not modelled; VCONN NC; operating temperature UNVERIFIED - vendor confirmation required, do not assume -30..+80C",
            [("Red", 22, False), ("Black", 22, False), ("White", None, False),
             ("Green", None, True), ("White", None, False),
             ("Blue", None, True), ("White", None, False),
             ("Yellow", None, True), ("White", None, False)])
 cable_part("part_cable_sync", "CBL-S-M5-3P-PT-5M0-S", "Ximea",
-           "5.0m shielded M5 3-pole sync pigtail, keep untrimmed equal length (~25ns); free end crimped into J10 mating plug; verify pinout/colours by continuity",
+           "5.0m shielded M5 3-pole sync pigtail, keep untrimmed equal length (~25ns); free end crimped into J10 mating plug (26 AWG); core colours are PLACEHOLDERS, verify pinout/colours by continuity",
            [("Black", None, False), ("White", None, False), ("Blue", None, False)])
-cable_part("part_cable_pwr", "CUSTOM-PWR-14AWG-1M (spec, not a vendor P/N)",
+cable_part("part_cable_pwr", "CUSTOM-PWR-18AWG-1M (spec, not a vendor P/N)",
            "Custom assembly",
-           "1.0m max, 4x 14AWG (2x +5V parallel, 2x GND parallel), Mega-Fit crimps both ends as applicable, P-clamp/strain relief; wire insulation temp rating spec >=105C, exact wire P/N TBD",
-           [("Red", 14, False), ("Red", 14, False),
-            ("Black", 14, False), ("Black", 14, False)])
+           "1.0m max, unshielded, 4x 18AWG (2x +5V parallel, 2x GND parallel), Micro-Fit terminals, P-clamp/strain relief; wire insulation spec >=105C, exact wire P/N TBD",
+           [("Red", 18, False), ("Red", 18, False),
+            ("Black", 18, False), ("Black", 18, False)], shielded=False)
 cable_part("part_cable_trunk", "CUSTOM-SYNC-TRUNK-1M (spec, not a vendor P/N)",
            "Custom assembly",
-           "1.0m max Orin GPIO to J17, 10 conductors 26AWG spec, shielded, Datamate jackscrew both ends; exact wire P/N TBD, spec -40..+125C insulation",
-           [(COLORS[i % len(COLORS)], 26, False) for i in range(10)])
+           "1.0m max J11 to Orin J30, 14 conductors 26AWG spec, shielded; exact wire P/N TBD, spec -40..+125C insulation",
+           [(COLORS[i % len(COLORS)], 26, False) for i in range(14)])
 
-def usb_cores(src, tgt):
+def usb_cores(src, tgt, a_end=False):
     # SS crossover: source TX -> target RX and vice versa.
     return [
         ("VBUS", (src, "VBUS"), (tgt, "VBUS")),
         ("GND", (src, "GND"), (tgt, "GND")),
+        ("GND_DRAIN (A pin 7)", (src, "GND_DRAIN"), (tgt, "GND")) if a_end else
         ("CC", (src, "CC"), (tgt, "CC")),
         ("D+", (src, "DP"), (tgt, "DP")),
         ("D-", (src, "DM"), (tgt, "DM")),
@@ -185,8 +197,8 @@ def usb_cores(src, tgt):
         ("SSRX-<SSTX-", (src, "SSRX_N"), (tgt, "SSTX_N")),
     ]
 
-cable("W01", "W01 ORIN-A1>J1", "part_cable_ac", usb_cores("ORIN_A1", "J1"), 1.0)
-cable("W02", "W02 ORIN-A2>J2", "part_cable_ac", usb_cores("ORIN_A2", "J2"), 1.0)
+cable("W01", "W01 ORIN-A1>J1", "part_cable_ac", usb_cores("ORIN_A1", "J1", True), 1.0)
+cable("W02", "W02 ORIN-A2>J2", "part_cable_ac", usb_cores("ORIN_A2", "J2", True), 1.0)
 for i in range(1, 7):
     cable(f"W{2+i:02d}", f"W{2+i:02d} J{2+i}>CAM{i}",
           "part_cable_cc", usb_cores(f"J{2+i}", f"CAM{i}_USB"), 1.0)
@@ -195,35 +207,47 @@ for i in range(1, 7):
         (f"GND{i}", ("J10", f"GND{i}"), (f"CAM{i}_M5", "GPIO_GND")),
         (f"TRIG{i}", ("J10", f"TRIG{i}"), (f"CAM{i}_M5", "IN")),
         (f"STROBE{i}", ("J10", f"STROBE{i}"), (f"CAM{i}_M5", "OUT")),
-    ], 5.0)
+    ], 5.0, shield=("SP_SHLD", "Splice"))
+for _c in connectors:   # A-to-C cables carry no CC core: Rp is inside the C plug
+    for _x in _c["cavities"]:
+        if _x["id"] in ("J1_CC", "J2_CC"):
+            del _x["signal"]
+            _x["notConnected"] = True
+splices = [{"id": "SP_SHLD", "schematicPosition": {"x": 450, "y": 7200},
+            "layoutPosition": {"x": 450, "y": 7200}}]
+wires = [{"id": f"WD{n}", "color": "Black", "identLabel": "SYNC SHIELD DRAIN",
+          "source": {"id": "SP_SHLD", "handle": "Splice"},
+          "target": {"id": "J10", "handle": f"J10_GND_D{n}"}} for n in (1, 2)]
 cable("W15", "W15 PWR>J9", "part_cable_pwr", [
     ("+5V_1", ("PWR_SRC", "P5V_1"), ("J9", "P5V_1")),
     ("+5V_2", ("PWR_SRC", "P5V_2"), ("J9", "P5V_2")),
     ("GND_1", ("PWR_SRC", "GND_1"), ("J9", "GND_1")),
     ("GND_2", ("PWR_SRC", "GND_2"), ("J9", "GND_2")),
-], 1.0)
-cable("W16", "W16 ORIN GPIO>J17", "part_cable_trunk", [
-    (s, ("ORIN_GPIO", s), ("J17", s)) for s in J17_SIGNALS
-], 1.0)
+], 1.0, shield=None)
+cable("W16", "W16 ORIN J30>J11", "part_cable_trunk", [
+    (f"{s} (J30 pin {p})", ("ORIN_GPIO", s), ("J11", s)) for s, p in zip(J11_SIGNALS, J30_PINS)
+], 1.0, shield=("SP_SHLD", "Splice"))
 
 for i, text in enumerate([
     "T1004625 harness v1.3 per-cable model. NOT fab/flight release. Verify import in harness.design.",
-    "J9 reselected Mega-Fit 4-pos (2x+5V,2xGND), design limit 5A/circuit. Old Binder M5 1A/contact deleted.",
-    "J10 Datamate 20-pos carries 18 sync conductors (6x TRIG/STROBE/GND) + shield drain + spare. Old 12P deleted.",
+    "J9 Micro-Fit 43045-0412 (pins 1,2 +5V; 3,4 GND). Load 2.11A max, 2.95A at 1.4x. The 7A figure is unsubstantiated.",
+    "J10 Micro-Fit 2x10 carries 18 sync conductors (6x GND/TRIG/STROBE) + 2 GND; J11 Micro-Fit 2x7 goes to Orin J30.",
     "Downstream W03-W08 locking C-to-C both ends. Upstream Type-A ends have no lock: P-clamp mandatory.",
-    "No CC Rp/Rd or orientation mux on board yet: CC core modelled, plug-flip behaviour unresolved. Label orientation.",
+    "CC Rp/Rd and orientation are inside the eight HD3SS3220 muxes on the board; no discrete resistors.",
     "Temperature: external -40..+125C is NOT met by frozen camera/hub/cables. See power-thermal-environment.md engineered zones.",
     "Sync pigtails keep 5.0m untrimmed equal length. Verify M5 pinout by continuity before power.",
 ]):
     notes.append({"id": f"note_{i+1}", "text": text,
                   "schematicPosition": {"x": 90, "y": 30 + i * 90},
-                  "color": "Yellow", "width": 360})
+                  "color": "Yellow", "width": 270})
 
 doc = {
-    "version": 1.3,
+    "version": 1,
     "lengthUnit": "m",
     "gaugeUnit": "AWG",
     "connectors": connectors,
+    "wires": wires,
+    "splices": splices,
     "cables": cables,
     "bundles": bundles,
     "schematicNotes": notes,
@@ -248,17 +272,7 @@ def collect(obj):
 collect(doc)
 _dup = sorted({i for i in ids if ids.count(i) > 1})
 assert len(ids) == len(set(ids)), f"duplicate ids: {_dup}"
-conn_ids = {c["id"] for c in connectors}
-cav = {c["id"]: {x["id"] for x in c["cavities"]} |
-       ({c["shell"]["id"]} if "shell" in c else set()) for c in connectors}
-for cab in cables:
-    for core in cab["cores"] + [cab["shield"]]:
-        for end in ("source", "target"):
-            pt = core[end]
-            assert pt["id"] in conn_ids, (cab["id"], pt)
-            assert pt["handle"] in cav[pt["id"]], (cab["id"], pt)
-for b in bundles:
-    assert b["sourceId"] in conn_ids and b["targetId"] in conn_ids
+# endpoint/handle resolution is checked by thermal-mech/harness-schema-fix/validate_harness.py
 assert len(cables) == 16, len(cables)
 sync_cores = sum(len(c["cores"]) for c in cables
                  if c["id"] in {f"W{i:02d}" for i in range(9, 15)})
