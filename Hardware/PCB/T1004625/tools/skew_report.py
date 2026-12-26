@@ -115,6 +115,40 @@ def channels():
             yield net[:-3] + " D+/D-", "USB2", [(net, net[:-1] + "M")]
 
 
+def usb2_row(p, n):
+    """both rows of the receptacle are one net each; measure to the row that gives the smaller, connected skew"""
+    best = None
+    for row in "AB":
+        v = []
+        for net in (p, n):
+            j = sorted(k for k in NETS[net] if k[0].startswith("J") and k[1].startswith(row))[0]
+            hub = next(k for k in NETS[net] if k[0] in ("U1", "U2"))
+            v.append(length(net, j, hub))
+        if None not in v and (best is None or abs(v[0] - v[1]) < abs(best[0] - best[1])):
+            best = v + [row]
+    return best
+
+
+def coupled(p, n):
+    """share of the P copper (sampled every 0.2 mm) with N copper on the same layer within 0.4 mm centre to centre"""
+    hit = total = 0
+    for layer, a, b in segs.get(p, ()):
+        m = max(1, int(T(math.dist(a, b)) / 0.2))
+        for i in range(m):
+            q = (a[0] + (b[0] - a[0]) * (i + 0.5) / m, a[1] + (b[1] - a[1]) * (i + 0.5) / m)
+            total += T(math.dist(a, b)) / m
+            for l2, c, d in segs.get(n, ()):
+                if l2 != layer:
+                    continue
+                dx, dy = d[0] - c[0], d[1] - c[1]
+                L2 = dx * dx + dy * dy
+                t = max(0, min(1, ((q[0] - c[0]) * dx + (q[1] - c[1]) * dy) / L2)) if L2 else 0
+                if math.dist(q, (c[0] + t * dx, c[1] + t * dy)) <= 400000:
+                    hit += T(math.dist(a, b)) / m
+                    break
+    return hit, total
+
+
 rows = []
 for name, kind, parts in channels():
     tot = [0.0, 0.0]
@@ -122,19 +156,27 @@ for name, kind, parts in channels():
         for k, net in enumerate(pair):
             v = length(net, *legs(net))
             tot[k] = None if v is None or tot[k] is None else tot[k] + v
+    if kind == "USB2":
+        best = usb2_row(*parts[0])
+        if best:
+            tot = best[:2]
     open_ = None in tot
-    rows.append((name, kind, tot[0], tot[1], None if open_ else abs(tot[0] - tot[1])))
+    c = [coupled(*pair) for pair in parts]
+    frac = sum(h for h, _ in c) / max(1e-9, sum(t for _, t in c))
+    rows.append((name, kind, tot[0], tot[1], None if open_ else abs(tot[0] - tot[1]), frac))
 out = ["# T1004625 intra-pair length per channel (measured on the board file)", "",
        f"Budget {BUDGET} mm (AN91378 p.16). Pad to pad, shortest copper path; via barrels not counted. "
        "Geometry measurement, not an electrical measurement.", "",
-       "| Channel | Class | P (mm) | N (mm) | Skew (mm) | Within budget |", "|---|---|---|---|---|---|"]
+       "Coupled = share of P copper with N copper beside it on the same layer (centres within 0.4 mm). Low values mean the "
+       "pair is not a controlled 90 ohm differential pair over that part of its length.", "",
+       "| Channel | Class | P (mm) | N (mm) | Skew (mm) | Within budget | Coupled |", "|---|---|---|---|---|---|---|"]
 f = lambda v: "open" if v is None else f"{v:.3f}"
-for name, kind, a, b, s in rows:
-    out.append(f"| {name} | {kind} | {f(a)} | {f(b)} | {f(s)} | {'no (open)' if s is None else 'yes' if s <= BUDGET + 1e-6 else 'NO'} |")
+for name, kind, a, b, s, frac in rows:
+    out.append(f"| {name} | {kind} | {f(a)} | {f(b)} | {f(s)} | {'no (open)' if s is None else 'yes' if s <= BUDGET + 1e-6 else 'NO'} | {frac:.0%} |")
 for kind in ("SuperSpeed", "USB2"):
     r = [x for x in rows if x[1] == kind]
     ok = [x for x in r if x[4] is not None]
     out += ["", f"{kind}: {len(ok)} of {len(r)} channels connected, {sum(x[4] > BUDGET + 1e-6 for x in ok)} over {BUDGET} mm, "
-            f"worst {max((x[4] for x in ok), default=0):.3f} mm"]
+            f"worst {max((x[4] for x in ok), default=0):.3f} mm; {sum(x[5] < 0.5 for x in r)} coupled over less than half their length"]
 open(f"{HERE}/skew-report.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out[-4:]))
