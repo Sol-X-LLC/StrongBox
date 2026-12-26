@@ -88,5 +88,5 @@ rec = {'kind': kind, 'mesh_um': d, 'w_um': w, 's_um': s, 'zdiff_re': round(float
        'eps_eff': round(float((abs(beta.real) * 299792458 / (2 * np.pi * f[0])) ** 2), 3),
        'cells': int(len(x) * len(y) * len(z)), 'seconds': round(time.time() - t0)}
 print('RESULT', json.dumps(rec), flush=True)
-out = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'results', f'openems_{kind}_w{w:g}_s{s:g}_{d:g}um.json')
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results', f'openems_{kind}_w{w:g}_s{s:g}_{d:g}um.json')
 json.dump(rec, open(out, 'w'))
