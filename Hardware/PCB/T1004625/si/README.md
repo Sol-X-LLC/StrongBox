@@ -7,6 +7,8 @@
 
 Three solvers per cross-section; values in `results/allayers_summary.json`. In1, In3 and In6 are ground planes and In4 is split power: no pairs are solved there. In5 is bounded on its near side (0.084 mm) by the split In4 layer; the solve assumes unbroken copper under the whole pair, so any In5 run over a split is outside this result. Core Dk 3.55, prepreg 3.52 for the stripline. Rerun: `python3 allayers.py fd2d|atlc 0.14 0.11 0.11 0.13`, `python3 openems_allayers.py ms|sl <mesh_um> <w_um> <s_um>`.
 
+**Routed board against these cross-sections:** the table above is the intended geometry. How much pair copper actually has it, and what the other widths/gaps solve to (`offgeometry.py`, fd2d only, one solver): see `../sims/verify/results/pair-geometry.txt` and `results/offgeometry_fd2d.json`. Uncoupled 0.10 / 0.14 mm outer copper is about 130 / 113 ohm differential, uncoupled 0.10 mm inner about 107 ohm (window 81-99).
+
 **Not covered (gap):** no S-parameter result (no insertion/return loss, mode conversion or eye for vias, connectors, ESD parts, AC capacitors or crosstalk) and no coupon or TDR measurement. The antmicro wrapper disagreed with the cross-section solvers and is not used (below). Closing it needs a full-channel 3D solve of the routed pairs, then a fabricated impedance coupon measured by TDR/VNA; any fabrication step is subject to export classification (EAR 9A515 / ITAR, undetermined).
 
 # 90 ohm on every routed signal layer (2026-12-26, simulated, not measured)

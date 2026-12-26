@@ -29,9 +29,25 @@ for n in range(3, 9):
         r = 1.72e-8 * t.GetLength() * 1e-9 / (t.GetWidth() * 1e-9 * th)
         ia, ic = node((a.x, a.y, l)), node((c.x, c.y, l)); res(ia, ic, r)
         ends += [(a, l, ia), (c, l, ic)]
+    keys = [(k, i) for k, i in nodes.items()]
+    for n_, ((x, y, l), i) in enumerate(keys):
+        for (x2, y2, l2), i2 in keys[n_ + 1:]:
+            if l == l2 and abs(x - x2) < 1000 and abs(y - y2) < 1000: res(i, i2, 1e-6)
+    for (x, y, l), i in list(nodes.items()):
+        for t in tracks:
+            if isinstance(t, P.PCB_VIA) or t.GetLayer() != l: continue
+            a, c = t.GetStart(), t.GetEnd()
+            if (x, y) not in ((a.x, a.y), (c.x, c.y)) and t.HitTest(P.VECTOR2I(x, y), 1000):
+                res(i, nodes[(a.x, a.y, l)], 1e-6)   # T junction (short, ignores the partial length)
     for (x, y, l), i in list(nodes.items()):
         ends.append((P.VECTOR2I(x, y), l, i))
     src, dst = node('src'), node('dst')
+    for k, fp in enumerate(b.GetFootprints()):   # any pad of the net conducts between the tracks landing on it
+        for pad in fp.Pads():
+            if pad.GetNetname() != net: continue
+            hub = node(('pad', k, pad.GetNumber(), pad.GetPosition().x, pad.GetPosition().y))
+            for p, l, i in ends:
+                if pad.IsOnLayer(l) and pad.HitTest(p): res(hub, i, 1e-6)
     for fp in b.GetFootprints():
         ref = fp.GetReference()
         if ref not in (f'UP{n}', f'J{n}'):
