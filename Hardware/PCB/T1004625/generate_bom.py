@@ -7,7 +7,14 @@ Inputs:
   *.kicad_sch   every board part (refs, value, footprint, MPN, DNP)
   *.kicad_pcb   cross-check only: same refs and values as the schematic
   harness.json  off-board cables and mating connectors
+  bom-mpn.csv   MPNs for parts the schematic gives only a value (keyed by value
+                and footprint), with the page each ordering code was read from
   OFF_BOARD     below: items that are in neither (cameras, thermal, hardware)
+Series evidence for bom-mpn.csv (read 2026-12-26): value, voltage and tolerance
+of each code from the Findchips or jlcsearch (LCSC data) page in its row; Murata
+GCM/GRT are the makers' automotive AEC-Q200 ranges; Panasonic ERJ-2RK/3EK/6EN/2GE
+are AEC-Q200 per na.industrial.panasonic.com series page 57490; ERJ-PA2D per
+DigiKey. Stock and lifecycle are not checked.
 Ratings come from RATINGS below, keyed by MPN; an MPN without an entry is
 written as UNVERIFIED, never guessed. Standard library only.
 """
@@ -174,7 +181,13 @@ def rating(mpn):
     return RATINGS.get(mpn, ("", "UNVERIFIED", "UNVERIFIED", ""))
 
 
+def mapping():
+    with open(HERE / "bom-mpn.csv", newline="") as f:
+        return {(r["value"], r["footprint"]): r for r in csv.DictReader(f)}
+
+
 def board_rows(parts):
+    table, used = mapping(), set()
     groups = {}
     for ref, p in parts.items():
         # Connector values are functional labels (one MPN, different labels).
@@ -191,8 +204,19 @@ def board_rows(parts):
         else:
             mfr, temp, grade, note = "", "UNVERIFIED", "UNVERIFIED", ""
             status = NO_MPN
+            key = (value, fp.split(":")[-1])
+            m = table.get(key)
+            if m:
+                used.add(key)
+                note = m["note"]
+                if m["mpn"]:
+                    mpn, mfr, temp, grade = m["mpn"], m["manufacturer"], m["temp_c"], m["grade"]
+                    status = "MPN from bom-mpn.csv"
+                    note = "; ".join(x for x in (m["rating"], note) if x)
         rows.append(["board", len(refs), " ".join(refs), value, mfr, mpn, fp,
                      "DNP" if dnp else "", status, temp, grade, note])
+    if set(table) - used:
+        sys.exit(f"bom-mpn.csv rows that match no board part: {sorted(set(table) - used)}")
     return sorted(rows, key=lambda r: natural(r[2]))
 
 
@@ -249,7 +273,7 @@ def main():
         out.write_text(buf.getvalue())
     board = [r for r in rows if r[0] == "board"]
     no_mpn = sum(r[1] for r in board if r[8] == NO_MPN)
-    unrated = sorted({r[5] for r in board if r[5] and r[5] not in RATINGS})
+    unrated = sorted({r[5] for r in board if r[5] and r[9] == "UNVERIFIED"})
     print(f"bom.csv: {len(rows)} lines; board {len(board)} lines / {len(parts)} parts, "
           f"{no_mpn} parts without MPN, {len(unrated)} MPNs without rating {unrated}")
     for r in rows:
