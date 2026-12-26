@@ -1,7 +1,7 @@
 # T1004625 electronics: 40 g static, modal and 100 mph impact screen
 
 Status: **preliminary simulation. Nothing is measured, tested or qualified.** Run 2026-12-26 in a Daytona sandbox (CalculiX 2.20, Python 3.12, CadQuery); sandbox deleted afterwards.
-**For the real routed board (150x140 mm, commit bc3d4b9) use section 9; sections 1 to 6 cover the earlier 60x45 / 120x90 assumptions.**
+**For the real routed board (150x140 mm, commit bc3d4b9) use section 10 (final board); section 9 is the previous routed revision; sections 1 to 6 cover the earlier 60x45 / 120x90 assumptions.**
 Tags: **[S]** sourced, **[C]** computed here, **[A]** assumed.
 
 ## 0. What can be claimed
@@ -217,3 +217,27 @@ The section 5 conclusion is unchanged: **no 100 mph survival claim**, with any m
 - Inertial load at 40 g [A masses]: USB-C with plug and cable stub 11.5 g, 4.5 N; J10 mated 18 g, 7.1 N; 1 m loose cable about 24 N (section 4). Clamp every cable near its plug.
 
 Files: `parse_150x140.py` -> `board_150x140.json`; `run_150x140.py`, `greedy_150x140.py`, `post_150x140.py`; `fea_results_150x140.json`, `greedy_150x140.json`, `clearance_150x140.json`, `post_150x140.json`, `steinberg_150x140.csv`, `run_150x140.log`. No new STEP for this board.
+
+## 10. Final board (commit 55e3753): 40 g, modal, Steinberg
+
+Real outline 150x140 mm, 11 M3 holes and footprint positions from the `.kicad_pcb`, read only. Method, materials and masses as in section 9 (FEA mass 216 g, mated plugs included). Simulation only.
+Holes [S]: (4,4), (75,4), (126,4), (121.5,46.8), (4,70), (75,70), (127,70), (121.5,113.2), (4,136), (83,136), (146,136).
+
+| 40 g z, h = 1.5 mm [C] | washer (clamped disc) | point |
+|---|---|---|
+| f1 | 303 Hz | 214 Hz |
+| max deflection (at J4, right edge) | 0.163 mm | 0.311 mm |
+| under-BGA strain U1 / U2 | 50 / 50 ue | 47 / 40 ue |
+| peak footprint strain (C5013, next to hole (127,70)) | 438 ue | 476 ue |
+| max screw reaction | 12 N | 16 N |
+| 3-sigma random deflection (assumed spectrum, section 3) | 0.34 mm | 0.54 mm |
+
+- **Steinberg (BGA):** 0.575 mm allowable with B = 140 mm: passes at 40 g and random, both supports. With B = median mount spacing 44.7 mm (0.184 mm): 40 g passes clamped (0.163) and **fails point support** (0.311); random fails both. The truth depends on the real boss and screw stiffness.
+- Strain is under the 500 ue screen [A], by a small margin at C5013.
+- Convergence, f1 at h = 3 / 2 / 1.5 / 1.25 mm: washer 296 / 301 / 303 / 305 Hz; point 219 / 215 / 214 / 213 Hz. Deflection changes 5 % or less (washer), 7 % or less (point).
+- Sensitivity (washer): E 14 to 24 GPa gives 257 to 336 Hz and 0.228 to 0.133 mm. +10 g heatsink per hub: 303 Hz, BGA up to 141 ue.
+- Clearance: every hole centre is 6.7 mm or more from footprint courtyards and 3.45 mm or more from track and via edges (zones not checked). No same-side courtyard bounding-box overlaps. Connectors are 6.9 mm or more from a hole.
+- Compared with the section 9.3 suggestion (395 / 278 Hz, 0.090 / 0.173 mm), the three right-hand holes sit further inboard, leaving the connector edge less supported. Moving support toward x = 131 to 133 near y = 37 and 93 to 104 would likely cut deflection; not rerun for this board.
+- Unchanged: J1 to J8 (Molex 105450-0101) have no screw lock, and there is no 100 mph survival claim. Impact pulses were not rerun.
+
+Files: `parse_final.py` -> `board_final.json`; `run_final.py`; `fea_results_final.json`, `clearance_final.json`, `run_final.log`.
