@@ -1,19 +1,19 @@
-typical 25 input 1.671 open [] {'GND': (np.float64(1.24), np.float64(1.75))} Vport min 5.034
-typical 100 input 1.671 open [] {'GND': (np.float64(1.6), np.float64(2.25))} Vport min 5.021
-design 25 input 2.027 open [] {'GND': (np.float64(1.47), np.float64(2.49))} Vport min 5.011
-design 100 input 2.027 open [] {'GND': (np.float64(1.89), np.float64(3.21))} Vport min 4.993
-bound 25 input 4.113 open [] {'GND': (np.float64(3.05), np.float64(10.57))} Vport min 4.862
-bound 100 input 4.113 open [] {'GND': (np.float64(3.93), np.float64(13.63))} Vport min 4.828
-{'case': 'typical', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 1.985, 'copper_joule_W': 0.065, 'hub_rise_K': 14.71, 'hub_mean_rise_K': 14.03, 'TJ_rise_K': 15.76, 'theta_JC': 1.62, 'board_max_rise_K': 14.71, 'board_max_at_mm': [70.125, 36.875]}
-{'case': 'typical', 'kscale': 1.0, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 1.985, 'copper_joule_W': 0.065, 'hub_rise_K': 8.31, 'hub_mean_rise_K': 7.95, 'TJ_rise_K': 9.35, 'theta_JC': 1.62, 'board_max_rise_K': 8.31, 'board_max_at_mm': [70.125, 36.875]}
-{'case': 'design', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 3.288, 'copper_joule_W': 0.0805, 'hub_rise_K': 22.87, 'hub_mean_rise_K': 21.8, 'TJ_rise_K': 24.49, 'theta_JC': 1.62, 'board_max_rise_K': 22.87, 'board_max_at_mm': [70.125, 36.875]}
-{'case': 'design', 'kscale': 1.0, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 3.288, 'copper_joule_W': 0.0805, 'hub_rise_K': 12.94, 'hub_mean_rise_K': 12.38, 'TJ_rise_K': 14.56, 'theta_JC': 1.62, 'board_max_rise_K': 12.94, 'board_max_at_mm': [70.125, 36.875]}
-{'case': 'bound', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 5.611, 'copper_joule_W': 0.3769, 'hub_rise_K': 36.5, 'hub_mean_rise_K': 34.82, 'TJ_rise_K': 39.06, 'theta_JC': 1.62, 'board_max_rise_K': 36.5, 'board_max_at_mm': [70.125, 36.875]}
-{'case': 'bound', 'kscale': 1.0, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 5.611, 'copper_joule_W': 0.3769, 'hub_rise_K': 20.77, 'hub_mean_rise_K': 19.89, 'TJ_rise_K': 23.33, 'theta_JC': 1.62, 'board_max_rise_K': 20.77, 'board_max_at_mm': [70.125, 36.875]}
-{'case': 'design', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 3.0, 'heat_W': 3.288, 'copper_joule_W': 0.0805, 'hub_rise_K': 30.04, 'hub_mean_rise_K': 26.71, 'TJ_rise_K': 31.66, 'theta_JC': 1.62, 'board_max_rise_K': 30.04, 'board_max_at_mm': [70.125, 36.875]}
-{'case': 'design', 'kscale': 0.5, 'dx': 0.5, 'hub_source_mm': 5.3, 'heat_W': 3.288, 'copper_joule_W': 0.0805, 'hub_rise_K': 20.17, 'hub_mean_rise_K': 18.36, 'TJ_rise_K': 21.79, 'theta_JC': 1.62, 'board_max_rise_K': 20.17, 'board_max_at_mm': [70.25, 37.25]}
-{'case': 'design', 'kscale': 0.5, 'dx': 0.2, 'hub_source_mm': 5.3, 'heat_W': 3.288, 'copper_joule_W': 0.0805, 'hub_rise_K': 22.74, 'hub_mean_rise_K': 21.84, 'TJ_rise_K': 24.36, 'theta_JC': 1.62, 'board_max_rise_K': 22.74, 'board_max_at_mm': [70.1, 37.1]}
-{'case': 'design', 'kscale': 0.5, 'dx': 0.15, 'hub_source_mm': 5.3, 'heat_W': 3.288, 'copper_joule_W': 0.0805, 'hub_rise_K': 26.81, 'hub_mean_rise_K': 25.6, 'TJ_rise_K': 28.43, 'theta_JC': 1.62, 'board_max_rise_K': 26.81, 'board_max_at_mm': [70.07446808510639, 36.92553191489362]}
+typical 25 input 1.671 open [] {'GND': (np.float64(1.18), np.float64(1.64))} Vport min 5.034
+typical 100 input 1.671 open [] {'GND': (np.float64(1.51), np.float64(2.11))} Vport min 5.021
+design 25 input 2.027 open [] {'GND': (np.float64(1.39), np.float64(2.33))} Vport min 5.011
+design 100 input 2.027 open [] {'GND': (np.float64(1.79), np.float64(3.0))} Vport min 4.994
+bound 25 input 4.113 open [] {'GND': (np.float64(2.89), np.float64(9.91))} Vport min 4.863
+bound 100 input 4.113 open [] {'GND': (np.float64(3.72), np.float64(12.78))} Vport min 4.829
+{'case': 'typical', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 1.984, 'copper_joule_W': 0.0643, 'hub_rise_K': 14.71, 'hub_mean_rise_K': 14.02, 'TJ_rise_K': 15.75, 'theta_JC': 1.62, 'board_max_rise_K': 14.71, 'board_max_at_mm': [70.125, 36.875]}
+{'case': 'typical', 'kscale': 1.0, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 1.984, 'copper_joule_W': 0.0643, 'hub_rise_K': 8.31, 'hub_mean_rise_K': 7.95, 'TJ_rise_K': 9.35, 'theta_JC': 1.62, 'board_max_rise_K': 8.31, 'board_max_at_mm': [70.125, 36.875]}
+{'case': 'design', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 3.287, 'copper_joule_W': 0.0795, 'hub_rise_K': 22.86, 'hub_mean_rise_K': 21.79, 'TJ_rise_K': 24.48, 'theta_JC': 1.62, 'board_max_rise_K': 22.86, 'board_max_at_mm': [70.125, 36.875]}
+{'case': 'design', 'kscale': 1.0, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 3.287, 'copper_joule_W': 0.0795, 'hub_rise_K': 12.93, 'hub_mean_rise_K': 12.37, 'TJ_rise_K': 14.55, 'theta_JC': 1.62, 'board_max_rise_K': 12.93, 'board_max_at_mm': [70.125, 36.875]}
+{'case': 'bound', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 5.607, 'copper_joule_W': 0.3727, 'hub_rise_K': 36.48, 'hub_mean_rise_K': 34.81, 'TJ_rise_K': 39.04, 'theta_JC': 1.62, 'board_max_rise_K': 36.48, 'board_max_at_mm': [70.125, 36.875]}
+{'case': 'bound', 'kscale': 1.0, 'dx': 0.25, 'hub_source_mm': 5.3, 'heat_W': 5.607, 'copper_joule_W': 0.3727, 'hub_rise_K': 20.76, 'hub_mean_rise_K': 19.88, 'TJ_rise_K': 23.31, 'theta_JC': 1.62, 'board_max_rise_K': 20.76, 'board_max_at_mm': [70.125, 36.875]}
+{'case': 'design', 'kscale': 0.5, 'dx': 0.25, 'hub_source_mm': 3.0, 'heat_W': 3.287, 'copper_joule_W': 0.0795, 'hub_rise_K': 30.03, 'hub_mean_rise_K': 26.7, 'TJ_rise_K': 31.65, 'theta_JC': 1.62, 'board_max_rise_K': 30.03, 'board_max_at_mm': [70.125, 36.875]}
+{'case': 'design', 'kscale': 0.5, 'dx': 0.5, 'hub_source_mm': 5.3, 'heat_W': 3.287, 'copper_joule_W': 0.0795, 'hub_rise_K': 20.15, 'hub_mean_rise_K': 18.34, 'TJ_rise_K': 21.77, 'theta_JC': 1.62, 'board_max_rise_K': 20.15, 'board_max_at_mm': [70.25, 37.25]}
+{'case': 'design', 'kscale': 0.5, 'dx': 0.2, 'hub_source_mm': 5.3, 'heat_W': 3.287, 'copper_joule_W': 0.0795, 'hub_rise_K': 22.73, 'hub_mean_rise_K': 21.83, 'TJ_rise_K': 24.35, 'theta_JC': 1.62, 'board_max_rise_K': 22.73, 'board_max_at_mm': [70.1, 37.1]}
+{'case': 'design', 'kscale': 0.5, 'dx': 0.15, 'hub_source_mm': 5.3, 'heat_W': 3.287, 'copper_joule_W': 0.0795, 'hub_rise_K': 26.8, 'hub_mean_rise_K': 25.59, 'TJ_rise_K': 28.42, 'theta_JC': 1.62, 'board_max_rise_K': 26.8, 'board_max_at_mm': [70.07446808510639, 36.92553191489362]}
 {
  "G_strap_W_K": 0.35,
  "G_parasitic_W_K": 0.0841,
@@ -30,44 +30,44 @@ bound 100 input 4.113 open [] {'GND': (np.float64(3.93), np.float64(13.63))} Vpo
   "definition": "board powered; external -40..+125; plate held inside a conditioned zone -20..plate_max by strap to sink",
   "cases": {
    "typical k x0.5": {
-    "heat_W": 1.985,
+    "heat_W": 1.984,
     "plate_max_C": 60.3,
     "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 14.71 K",
     "sink_max_C_external_125": 39.1,
     "sink_min_C_no_heater_external_m40": -20.9
    },
    "typical k x1.0": {
-    "heat_W": 1.985,
+    "heat_W": 1.984,
     "plate_max_C": 66.7,
     "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 8.31 K",
     "sink_max_C_external_125": 47.0,
     "sink_min_C_no_heater_external_m40": -20.9
    },
    "design k x0.5": {
-    "heat_W": 3.288,
+    "heat_W": 3.287,
     "plate_max_C": 52.1,
-    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 22.87 K",
+    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 22.86 K",
     "sink_max_C_external_125": 25.2,
     "sink_min_C_no_heater_external_m40": -24.6
    },
    "design k x1.0": {
-    "heat_W": 3.288,
+    "heat_W": 3.287,
     "plate_max_C": 62.1,
-    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 12.94 K",
-    "sink_max_C_external_125": 37.5,
+    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 12.93 K",
+    "sink_max_C_external_125": 37.6,
     "sink_min_C_no_heater_external_m40": -24.6
    },
    "bound k x0.5": {
-    "heat_W": 5.611,
+    "heat_W": 5.607,
     "plate_max_C": 38.5,
-    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 36.5 K",
+    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 36.48 K",
     "sink_max_C_external_125": 1.7,
     "sink_min_C_no_heater_external_m40": -31.2
    },
    "bound k x1.0": {
-    "heat_W": 5.611,
+    "heat_W": 5.607,
     "plate_max_C": 54.2,
-    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 20.77 K",
+    "plate_limit_by": "part U1 (CYUSB3314-88LTXI Hub A) rated 85 C, local rise 20.76 K",
     "sink_max_C_external_125": 21.2,
     "sink_min_C_no_heater_external_m40": -31.2
    }
@@ -91,7 +91,6 @@ bound 100 input 4.113 open [] {'GND': (np.float64(3.93), np.float64(13.63))} Vpo
  },
  "parts_below_125C_unpowered": [
   "150uF 10V polymer: operating (no storage figure) max 105 C",
-  "26MHz CL8pF: operating (no storage figure) max 85 C",
   "PWR 5.2V IN: operating (no storage figure) max 105 C",
   "SYNC 6x camera: operating (no storage figure) max 105 C",
   "SYNC to Orin J30: operating (no storage figure) max 105 C",
@@ -140,23 +139,23 @@ bound 100 input 4.113 open [] {'GND': (np.float64(3.93), np.float64(13.63))} Vpo
  },
  "mesh_study_design_k0.5": {
   "0.5 mm": {
-   "hub_max_rise_K": 20.17,
-   "hub_mean_rise_K": 18.36,
+   "hub_max_rise_K": 20.15,
+   "hub_mean_rise_K": 18.34,
    "plate_max_C": 54.8
   },
   "0.25 mm": {
-   "hub_max_rise_K": 22.87,
-   "hub_mean_rise_K": 21.8,
+   "hub_max_rise_K": 22.86,
+   "hub_mean_rise_K": 21.79,
    "plate_max_C": 52.1
   },
   "0.2 mm": {
-   "hub_max_rise_K": 22.74,
-   "hub_mean_rise_K": 21.84,
+   "hub_max_rise_K": 22.73,
+   "hub_mean_rise_K": 21.83,
    "plate_max_C": 52.3
   },
   "0.15 mm": {
-   "hub_max_rise_K": 26.81,
-   "hub_mean_rise_K": 25.6,
+   "hub_max_rise_K": 26.8,
+   "hub_mean_rise_K": 25.59,
    "plate_max_C": 48.2
   }
  }

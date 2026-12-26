@@ -19,6 +19,7 @@ TABLE = (  # substring of value (or footprint), family, operating, storage, sour
     ("T520", "polymer cap", (-55, 105), None, "recalled KEMET T520"),
     ("150uF 10V", "polymer cap (MPN in BOM)", (-55, 105), None, "T520 assumed (lower of T520/T598)"),
     ("XRCGE", "crystal Q200", (-40, 125), None, "parts-decisions"),
+    ("Crystal_SMD_2016", "crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv)", (-40, 125), None, "bom.csv / parts-decisions"),
     ("26MHz CL8pF", "crystal", (-40, 85), None, "parts-decisions (NX3225GA)"),
     ("XAL4", "inductor", (-40, 125), None, "repo design-decisions"),
     ("XEL4", "inductor", (-40, 125), None, "recalled Coilcraft"),

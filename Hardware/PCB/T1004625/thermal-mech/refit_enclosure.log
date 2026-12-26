@@ -5,7 +5,7 @@
   150.0,
   31.1
  ],
- "base_mass_g": 575.2,
+ "base_mass_g": 575.5,
  "lid_mass_g": 91.4,
  "envelope_area_m2": 0.0808,
  "interference_mm3": [],
@@ -19,31 +19,31 @@
   76
  ],
  "gap_pad_note": "B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
- "board_sha256": "22b46569c2bd74fade3d2eea6236a52bec967e4b4e4906992a1cdef549415ff4",
+ "board_sha256": "39d696cdb2eb0630716a68e88889edd2b1ea4b859608935612f6aa98be5583f2",
  "board_mm": [
   150.0,
   140.0,
   1.6
  ],
- "mounts": 13,
+ "mounts": 14,
  "hubs_cad": [
   [
    70.0,
-   103.0
+   47.0
   ],
   [
    70.0,
-   47.0
+   103.0
   ]
  ],
  "regs_cad": [
   [
    46.0,
-   30.0
+   120.0
   ],
   [
    46.0,
-   120.0
+   30.0
   ],
   [
    46.0,
@@ -55,7 +55,19 @@
   ]
  ],
  "usb_port_side_and_edge_gap_mm": {
-  "J3": [
+  "J1": [
+   "-x",
+   -0.07
+  ],
+  "J4": [
+   "+x",
+   -0.06
+  ],
+  "J7": [
+   "+x",
+   -0.06
+  ],
+  "J8": [
    "+x",
    -0.06
   ],
@@ -63,72 +75,60 @@
    "+x",
    -0.06
   ],
-  "J4": [
-   "+x",
-   -0.06
-  ],
   "J6": [
    "+x",
    -0.06
   ],
-  "J1": [
-   "-x",
-   -0.07
-  ],
-  "J7": [
+  "J3": [
    "+x",
    -0.06
   ],
   "J2": [
    "-x",
    -0.07
-  ],
-  "J8": [
-   "+x",
-   -0.06
   ]
  },
  "port_pitch_mm": {
+  "-x": [
+   56.0
+  ],
   "+x": [
    20.6,
    20.6,
    25.1,
    20.6,
    20.6
-  ],
-  "-x": [
-   56.0
   ]
  },
  "overmold_gap_mm": {
+  "-x": [
+   36.6
+  ],
   "+x": [
    1.2,
    1.2,
    5.7,
    1.2,
    1.2
-  ],
-  "-x": [
-   36.6
   ]
  },
  "under_pedestals": {
-  "pedestal(70,103)": {
-   "B_side_parts": 44,
-   "max_height_mm": 0.9,
-   "tht_tails": 0
-  },
   "pedestal(70,47)": {
    "B_side_parts": 44,
    "max_height_mm": 0.9,
    "tht_tails": 0
   },
-  "pedestal(46,30)": {
+  "pedestal(70,103)": {
+   "B_side_parts": 44,
+   "max_height_mm": 0.9,
+   "tht_tails": 0
+  },
+  "pedestal(46,120)": {
    "B_side_parts": 0,
    "max_height_mm": 0,
    "tht_tails": 0
   },
-  "pedestal(46,120)": {
+  "pedestal(46,30)": {
    "B_side_parts": 0,
    "max_height_mm": 0,
    "tht_tails": 0

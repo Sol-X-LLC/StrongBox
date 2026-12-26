@@ -5,7 +5,7 @@ Tags: [S] sourced, [C] computed by a script here, [A] ASSUMED.
 
 ## 1. Verdict
 
-**Current board: section 9 (commit 7d549ee, 88-QFN hubs, 13 mounts). It supersedes every board-specific number in sections 1-5 and 8.** The bullets below describe the earlier assumed and BGA boards.
+**Current board: section 9 (commit d72f88a, 88-QFN hubs, 14 mounts). It supersedes every board-specific number in sections 1-5 and 8.** The bullets below describe the earlier assumed and BGA boards.
 
 - Operating works only inside a controlled sink band. **Worst design case: sink -20..+15 C with no heater, -38..+15 C with the heater on a 24 V feed** (hubs off at -40 C sink falls 0.6 W short at 24 V; 28 V covers it). [C]
 - External +125 C operating is not met. No heatsink can take a part below its sink or ambient.
@@ -148,12 +148,12 @@ Supersedes the ASSUMED positions above for this board. Still a model; nothing me
 
 Note: the board uses Micro-Fit J9/J10/J11, not the Datamate/Mega-Fit set of `harness.json` in this folder; section 6 was not redone for it.
 
-## 9. Refit to the final board (commit 7d549ee): enclosure, electro-thermal, operating vs survival
+## 9. Refit to the final board (commit d72f88a): enclosure, electro-thermal, operating vs survival
 
-Simulation and calculation only; nothing built or measured. Everything here is derived from the `.kicad_pcb` (SHA-256 22b46569...; same placement, outline and mounts as 59a26d8, rerouted; rerun gave the same figures) and reruns with `thermal-mech/run_refit.sh [board]`. Results: `refit_enclosure.json`, `refit_electrothermal.json`, `../impact-electronics/refit40g.json`.
+Simulation and calculation only; nothing built or measured. Everything here is derived from the `.kicad_pcb` (SHA-256 39d696cd...; 7d549ee plus an M3 hole at (60,136), wider +5V_IN necks and a crystal guard pour; thermal figures unchanged) and reruns with `thermal-mech/run_refit.sh [board]`. Results: `refit_enclosure.json`, `refit_electrothermal.json`, `../impact-electronics/refit40g.json`.
 
 ### 9.1 Enclosure, cold plate, heater, STEP
-- `T1004625-hub-enclosure-150x140.step`: 208 x 150 x 31.1 mm, 6061 base 575 g, lid 91 g, a boss at each of the 13 M3 holes, pedestals under U1/U2 and U5-U8, 8 port apertures, lid windows over J9-J11, envelopes of parts 2 mm and taller (heights ASSUMED). Heater and thermostats as in section 4; plate sensor moved to CAD (69, 76) to clear the centre boss.
+- `T1004625-hub-enclosure-150x140.step`: 208 x 150 x 31.1 mm, 6061 base 576 g, lid 91 g, a boss at each of the 14 M3 holes, pedestals under U1/U2 and U5-U8, 8 port apertures, lid windows over J9-J11, envelopes of parts 2 mm and taller (heights ASSUMED). Heater and thermostats as in section 4; plate sensor moved to CAD (69, 76) to clear the centre boss.
 - No solid interference between enclosure parts and component envelopes (B-side parts under the two hub gap pads excluded: 44 per hub, up to 0.9 mm by the ASSUMED heights, the 1.6 mm compressed pad must conform). No B-side part or THT lead under a boss. 1.7 mm from 3.3 mm THT tails to the floor; 8 mm from the tallest part (J9, 10 mm assumed) to the lid.
 - The 16 plated thermal holes under each hub are exposed on the back side: the gap pad must be electrically insulating.
 - **Locking connectors are NOT fitted** (J1-J8 are Molex 105450-0101). The Amphenol MUSBRM1CBQ0 change needs about 150 x 182 mm and was not applied by the layout lane. `enclosure.py` has its panel cutout (19.05 x 5.55, 2 x 2.60 on 23.50, 2 mm panel) and `refit_enclosure.py` selects it from an MUSBR footprint, but **that path has never run on a board and is untested**. Locking overmold gap on the right edge is 1.2 mm (5.7 between J5 and J6).
@@ -172,7 +172,7 @@ Method: DC network of every power net and ground (tracks, vias, zone fills), the
 - A 3 x 3 mm heat source instead of the 5.3 mm EPAD gives 30 K.
 - The fall from the BGA board (section 8, 38.9 K at its design case) comes from the QFN's 16 barrels per hub and EPAD copper (unfilled barrels, 20 um plating ASSUMED).
 - Copper at 100 C, 5.15 V at J9: lowest receptacle voltage 4.99 V (design), 4.83 V (bound). This model has 30 mohm per contact and no cable.
-- **Finding for layout/verification:** a 0.1 mm +5V_IN track segment at about KiCad (35.6, 16.3), next to eFuse U3, carries the highest current density on the 5 V nets (0.22 A design, 0.46 A bound). That is about the IPC-2221 10 K external-rise figure for 0.1 mm x 35 um (0.45 A, in air; recalled formula). Widen it.
+- The 0.1 mm +5V_IN neck by eFuse U3 reported on 7d549ee is now 0.25 mm (0.22 A design, 0.46 A bound).
 
 ### 9.3 Operating (powered, plate held by the strap to a sink)
 - External -40..+125 C is handled only inside the conditioned envelope: sink at or below the table above, 0.35 W/K strap, 0.084 W/K parasitic. **External +125 C with no colder sink is not met**, and no passive part can fix it.
@@ -182,7 +182,7 @@ Method: DC network of every power net and ground (tracks, vias, zone fills), the
 ### 9.4 Survival (unpowered, sink and external anywhere in -40..+125 C)
 - **Not met.** With sink and external at +125 C everything reaches 125 C: from 25 C it passes 70 C in 0.32 h and 85 C in 0.48 h.
 - With the strap to a sink: at external +125 C the sink must be at or below 69 C to keep the plate at 80 C, 75 C for 85 C.
-- Parts whose only published figure is below +125 C: USB-C receptacles and crystals (85 C), polymer caps and Micro-Fit headers (105 C). These are operating figures; storage is unverified. Hubs, muxes, ICs and ESD arrays pass on storage figures (+150 C, several recalled, not re-fetched).
+- Parts whose only published figure is below +125 C: USB-C receptacles (85 C), polymer caps and Micro-Fit headers (105 C). The fitted crystals (Murata XRCGE26M000FXA2AR0, `bom.csv`) are rated -40..+125 C. These are operating figures; storage is unverified. Hubs, muxes, ICs and ESD arrays pass on storage figures (+150 C, several recalled, not re-fetched).
 - Ratings UNVERIFIED: all MLCCs (dielectric not on the board). Harness and camera rows of `ratings.csv` still fail (same cable part numbers; camera storage -25..+70 C).
 - At -40 C external and sink, unpowered parts sit at -40 C; no published part rating here starts above that, but the camera and cables do.
 

@@ -1,7 +1,7 @@
 # T1004625 electronics: 40 g static, modal and 100 mph impact screen
 
 Status: **preliminary simulation. Nothing is measured, tested or qualified.** Run 2026-12-26 in a Daytona sandbox (CalculiX 2.20, Python 3.12, CadQuery); sandbox deleted afterwards.
-**Current board: section 11 (commit 7d549ee, 13 mounts).** Sections 9 and 10 are earlier routed revisions; sections 1 to 6 cover the 60x45 / 120x90 assumptions.
+**Current board: section 11 (commit d72f88a, 14 mounts).** Sections 9 and 10 are earlier routed revisions; sections 1 to 6 cover the 60x45 / 120x90 assumptions.
 Tags: **[S]** sourced, **[C]** computed here, **[A]** assumed.
 
 ## 0. What can be claimed
@@ -242,24 +242,23 @@ Holes [S]: (4,4), (75,4), (126,4), (121.5,46.8), (4,70), (75,70), (127,70), (121
 
 Files: `parse_final.py` -> `board_final.json`; `run_final.py`; `fea_results_final.json`, `clearance_final.json`, `run_final.log`.
 
-## 11. Final board (commit 7d549ee): 40 g on the 13 mounts, pulses rerun
+## 11. Final board (commit d72f88a): 40 g on the 14 mounts, pulses rerun
 
-Positions, outline and holes read from the `.kicad_pcb` (SHA-256 22b46569...; placement as in 59a26d8) by `refit40g.py`; rerun with `thermal-mech/run_refit.sh`. FEA mass 218 g with mated plugs. Masses ASSUMED by footprint family. Simulation only.
-Holes [S], mm: (4,4), (75,4), (132,4), (132,26.6), (132,47.2), (4,70), (75,70), (132,70), (132,92.8), (132,113.4), (4,136), (83,136), (146,136).
+Positions, outline and holes read from the `.kicad_pcb` (SHA-256 39d696cd...) by `refit40g.py`; rerun with `thermal-mech/run_refit.sh`. FEA mass 218 g with mated plugs. Masses ASSUMED by footprint family. Simulation only.
+Holes [S], mm: (4,4), (75,4), (132,4), (132,26.6), (132,47.2), (4,70), (75,70), (132,70), (132,92.8), (132,113.4), (4,136), (60,136), (83,136), (146,136).
 
 | 40 g z, h = 1.5 mm [C] | washer (clamped disc) | point |
 |---|---|---|
-| f1 | 338 Hz | 262 Hz |
-| max deflection (at J10) | 0.118 mm | 0.184 mm |
-| under-hub strain U1 / U2 | 57 / 63 ue | 63 / 63 ue |
-| peak footprint strain (J10) | 274 ue | 341 ue |
+| f1 | 443 Hz | 327 Hz |
+| max deflection | 0.057 mm (J1) | 0.101 mm (C167) |
+| under-hub strain U1 / U2 | 59 / 44 ue | 67 / 54 ue |
+| peak footprint strain (J1) | 245 ue | 287 ue |
 | max screw reaction | 10 N | 10 N |
-| 3-sigma random deflection (assumed spectrum, section 3) | 0.26 mm | 0.35 mm |
+| 3-sigma random deflection (assumed spectrum, section 3) | 0.14 mm | 0.22 mm |
 
-- **Steinberg screen:** with B = 140 mm (allowable 0.616 mm) 40 g and random pass on both supports. With B = median mount spacing 26.6 mm (0.109 mm) both fail, 40 g by 8 % (washer) and 70 % (point). Strain is under the 500 ue screen [A] everywhere, including E = 14 GPa (382 ue).
-- The largest deflection is now the bottom edge at J10 (Micro-Fit 2x10); a hole near KiCad (40, 136) would likely cut it (not run).
-- Convergence: f1 within 3 % (washer) and 2 % (point) from h = 3 to 1.25 mm; deflection within 5 %.
-- Clearance: no hole has a footprint, track or via within the 3.2 mm boss radius. The layout report notes a 3.86 mm courtyard-to-hole-edge gap, below the project's 5 mm rule.
-- Half-sine pulses at 44.7 m/s on f1 (linear, Q = 10): 100 mm total stroke about 2300-2500 g (far outside linear range), 300 mm about 550-590 g with 860-930 ue under the hubs (over the 500 ue screen), 2.5 m about 63 g with under 100 ue under the hubs. **No 100 mph survival claim.**
+- **Steinberg screen:** with B = 140 mm (allowable 0.616 mm) 40 g and random pass on both supports. With B = median mount spacing 23.0 mm (0.094 mm): 40 g passes clamped (0.057) and fails point support by 7 % (0.101); random fails both. Strain is under the 500 ue screen [A], including E = 14 GPa (342 ue).
+- The hole at (60,136) moved f1 from 338/262 to 443/327 Hz and 40 g deflection from 0.118/0.184 to 0.057/0.101 mm (7d549ee to d72f88a).
+- Convergence: f1 within 2 % (washer) and 5 % (point) from h = 3 to 1.25 mm; deflection within 7 %.
+- Clearance: no hole has a footprint, track or via within the 3.2 mm boss radius. The new hole is 6.9 mm from the nearest footprint (J10).
+- Half-sine pulses at 44.7 m/s on f1 (linear, Q = 10): 100 mm total stroke about 1900-2300 g (far outside linear range), 300 mm about 550 g with 820-930 ue under the hubs (over the 500 ue screen), 2.5 m about 63 g with about 100 ue under the hubs. **No 100 mph survival claim.**
 - J1-J8 still have no screw lock. The enclosure was not analysed structurally or modally.
-
