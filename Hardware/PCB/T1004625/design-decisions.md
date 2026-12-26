@@ -153,4 +153,4 @@ Shield: 1M || 100 nF || 10 nF to GND (AN Fig. 6, p8). AN also puts a BLM21PG221S
 | Thermal vias | ground vias within 6 x 6 mm / 18 x 18 mm of centre: U1 8 / 40, U2 10 / 42 (`tools/verify_netlist.py`) | fewer than the 6 % copper fraction over 3 x 3 mm assumed by `thermal-mech/`; thermal result not recomputed; vias in pads must be filled and capped |
 | AC capacitors | 100 nF 0201 (was 0402) | smaller pads, room for the pair between them; MPN not selected |
 | Parts swap to Grade 1 (TPS25940-Q1, TPS62813-Q1, TPS2553-Q1) | **not done** in this pass | routing came first |
-| Crystals | **not acceptable as placed**: load capacitors 8-18 mm from Y1/Y2, 33-40 mm of trace with vias per crystal net | the hub keep-out used by the placer pushed the capacitors away; move them next to the crystal and re-route before any build |
+| Crystals | **not acceptable as placed**: load capacitors 8-18 mm from Y1/Y2, about 26-47 mm of trace with vias per crystal net | the hub keep-out used by the placer pushed the capacitors away; move them next to the crystal and re-route before any build |
