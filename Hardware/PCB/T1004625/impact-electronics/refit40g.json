@@ -1,5 +1,5 @@
 {
- "board_sha256": "580b34dcff8009272dff3891d58ba9f0be142d50825ed16f7e8aa8861ca8b66a",
+ "board_sha256": "22b46569c2bd74fade3d2eea6236a52bec967e4b4e4906992a1cdef549415ff4",
  "status": "SIMULATION; nothing built or measured",
  "board_mm": [
   150.0,
@@ -280,8 +280,8 @@
     "vm_max_away_from_clamp_MPa": 7.976522833719875,
     "ue_max_away_from_clamp": 407.79254650696186,
     "reaction_sum_N": [
-     2.00936414e-11,
-     -8.94807127e-11,
+     2.0086595e-11,
+     -8.948026789999999e-11,
      85.60961499999999
     ],
     "reaction_max_per_hole_N": 10.37537,
@@ -342,8 +342,8 @@
     "vm_max_away_from_clamp_MPa": 10.260286918424258,
     "ue_max_away_from_clamp": 543.2297385974307,
     "reaction_sum_N": [
-     1.8695342099999997e-11,
-     -2.9136298887e-11,
+     1.87129618e-11,
+     -2.9015048196e-11,
      85.274055
     ],
     "reaction_max_per_hole_N": 9.986522,
@@ -404,8 +404,8 @@
     "vm_max_away_from_clamp_MPa": 10.57089532416441,
     "ue_max_away_from_clamp": 550.1981487535033,
     "reaction_sum_N": [
-     -7.385783159999998e-12,
-     -3.291587560000001e-11,
+     -7.385212880000001e-12,
+     -3.2902318400000005e-11,
      85.037735
     ],
     "reaction_max_per_hole_N": 9.988836,
@@ -466,8 +466,8 @@
     "vm_max_away_from_clamp_MPa": 10.378575492141408,
     "ue_max_away_from_clamp": 538.375392780103,
     "reaction_sum_N": [
-     3.713277619999999e-11,
-     1.6437919999999808e-13,
+     3.7159570599999995e-11,
+     1.6217310000000008e-13,
      85.08179100000001
     ],
     "reaction_max_per_hole_N": 9.957878,
@@ -528,8 +528,8 @@
     "vm_max_away_from_clamp_MPa": 7.903560411019082,
     "ue_max_away_from_clamp": 405.23768163169,
     "reaction_sum_N": [
-     5.40670886e-11,
-     -5.4139982699999987e-11,
+     5.4182125199999987e-11,
+     -5.41089661e-11,
      85.64562000000001
     ],
     "reaction_max_per_hole_N": 10.30742,
@@ -590,8 +590,8 @@
     "vm_max_away_from_clamp_MPa": 8.43454950583802,
     "ue_max_away_from_clamp": 416.77890320275884,
     "reaction_sum_N": [
-     -1.4007117499999999e-11,
-     -5.392210059e-11,
+     -1.4078535699999996e-11,
+     -5.390700431e-11,
      85.622603
     ],
     "reaction_max_per_hole_N": 10.34924,
@@ -652,8 +652,8 @@
     "vm_max_away_from_clamp_MPa": 7.921710689204396,
     "ue_max_away_from_clamp": 405.48125826203255,
     "reaction_sum_N": [
-     3.2553381500000004e-11,
-     -3.266413599999999e-12,
+     3.25097688e-11,
+     -3.2585731000000005e-12,
      85.607583
     ],
     "reaction_max_per_hole_N": 10.39536,
@@ -776,8 +776,8 @@
     "vm_max_away_from_clamp_MPa": 10.326617290858504,
     "ue_max_away_from_clamp": 431.2194343873824,
     "reaction_sum_N": [
-     3.8881261560000005e-11,
-     1.7208560400000007e-12,
+     3.8896087050000004e-11,
+     1.7119947499999998e-12,
      85.017573
     ],
     "reaction_max_per_hole_N": 9.95255,

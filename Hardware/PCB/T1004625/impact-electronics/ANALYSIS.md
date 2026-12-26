@@ -1,7 +1,7 @@
 # T1004625 electronics: 40 g static, modal and 100 mph impact screen
 
 Status: **preliminary simulation. Nothing is measured, tested or qualified.** Run 2026-12-26 in a Daytona sandbox (CalculiX 2.20, Python 3.12, CadQuery); sandbox deleted afterwards.
-**Current board: section 11 (commit 59a26d8, 13 mounts).** Sections 9 and 10 are earlier routed revisions; sections 1 to 6 cover the 60x45 / 120x90 assumptions.
+**Current board: section 11 (commit 7d549ee, 13 mounts).** Sections 9 and 10 are earlier routed revisions; sections 1 to 6 cover the 60x45 / 120x90 assumptions.
 Tags: **[S]** sourced, **[C]** computed here, **[A]** assumed.
 
 ## 0. What can be claimed
@@ -242,9 +242,9 @@ Holes [S]: (4,4), (75,4), (126,4), (121.5,46.8), (4,70), (75,70), (127,70), (121
 
 Files: `parse_final.py` -> `board_final.json`; `run_final.py`; `fea_results_final.json`, `clearance_final.json`, `run_final.log`.
 
-## 11. Final board (commit 59a26d8): 40 g on the 13 mounts, pulses rerun
+## 11. Final board (commit 7d549ee): 40 g on the 13 mounts, pulses rerun
 
-Positions, outline and holes read from the `.kicad_pcb` (SHA-256 580b34dc...) by `refit40g.py`; rerun with `thermal-mech/run_refit.sh`. FEA mass 218 g with mated plugs. Masses ASSUMED by footprint family. Simulation only.
+Positions, outline and holes read from the `.kicad_pcb` (SHA-256 22b46569...; placement as in 59a26d8) by `refit40g.py`; rerun with `thermal-mech/run_refit.sh`. FEA mass 218 g with mated plugs. Masses ASSUMED by footprint family. Simulation only.
 Holes [S], mm: (4,4), (75,4), (132,4), (132,26.6), (132,47.2), (4,70), (75,70), (132,70), (132,92.8), (132,113.4), (4,136), (83,136), (146,136).
 
 | 40 g z, h = 1.5 mm [C] | washer (clamped disc) | point |

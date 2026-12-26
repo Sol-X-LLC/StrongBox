@@ -5,7 +5,7 @@ Tags: [S] sourced, [C] computed by a script here, [A] ASSUMED.
 
 ## 1. Verdict
 
-**Current board: section 9 (commit 59a26d8, 88-QFN hubs, 13 mounts). It supersedes every board-specific number in sections 1-5 and 8.** The bullets below describe the earlier assumed and BGA boards.
+**Current board: section 9 (commit 7d549ee, 88-QFN hubs, 13 mounts). It supersedes every board-specific number in sections 1-5 and 8.** The bullets below describe the earlier assumed and BGA boards.
 
 - Operating works only inside a controlled sink band. **Worst design case: sink -20..+15 C with no heater, -38..+15 C with the heater on a 24 V feed** (hubs off at -40 C sink falls 0.6 W short at 24 V; 28 V covers it). [C]
 - External +125 C operating is not met. No heatsink can take a part below its sink or ambient.
@@ -148,9 +148,9 @@ Supersedes the ASSUMED positions above for this board. Still a model; nothing me
 
 Note: the board uses Micro-Fit J9/J10/J11, not the Datamate/Mega-Fit set of `harness.json` in this folder; section 6 was not redone for it.
 
-## 9. Refit to the final board (commit 59a26d8): enclosure, electro-thermal, operating vs survival
+## 9. Refit to the final board (commit 7d549ee): enclosure, electro-thermal, operating vs survival
 
-Simulation and calculation only; nothing built or measured. Everything here is derived from the `.kicad_pcb` (SHA-256 580b34dc...) and reruns with `thermal-mech/run_refit.sh [board]`. Results: `refit_enclosure.json`, `refit_electrothermal.json`, `../impact-electronics/refit40g.json`.
+Simulation and calculation only; nothing built or measured. Everything here is derived from the `.kicad_pcb` (SHA-256 22b46569...; same placement, outline and mounts as 59a26d8, rerouted; rerun gave the same figures) and reruns with `thermal-mech/run_refit.sh [board]`. Results: `refit_enclosure.json`, `refit_electrothermal.json`, `../impact-electronics/refit40g.json`.
 
 ### 9.1 Enclosure, cold plate, heater, STEP
 - `T1004625-hub-enclosure-150x140.step`: 208 x 150 x 31.1 mm, 6061 base 575 g, lid 91 g, a boss at each of the 13 M3 holes, pedestals under U1/U2 and U5-U8, 8 port apertures, lid windows over J9-J11, envelopes of parts 2 mm and taller (heights ASSUMED). Heater and thermostats as in section 4; plate sensor moved to CAD (69, 76) to clear the centre boss.

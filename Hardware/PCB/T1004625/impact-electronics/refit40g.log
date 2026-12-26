@@ -24,3 +24,9 @@ Z board/span 0.616 0.109 span 26.58495815306091
 {'x': 132.0, 'y': 70.0, 'nearest_fp': 'C5013', 'fp_gap_mm': 7.22, 'track_edge_mm': 6.98, 'via_edge_mm': 6.9}
 {'x': 4.0, 'y': 136.0, 'nearest_fp': 'TP29', 'fp_gap_mm': 10.05, 'track_edge_mm': 10.82, 'via_edge_mm': 10.86}
 unknown masses []
+{'support': 'washer', 'total_stroke_mm': 100.0, 'equiv_g': 2264, 'defl_mm': 6.671, 'hub_ue': 3565, 'peak_part_ue': 15506}
+{'support': 'washer', 'total_stroke_mm': 300.0, 'equiv_g': 545, 'defl_mm': 1.606, 'hub_ue': 858, 'peak_part_ue': 3734}
+{'support': 'washer', 'total_stroke_mm': 2547.0, 'equiv_g': 63, 'defl_mm': 0.185, 'hub_ue': 99, 'peak_part_ue': 431}
+{'support': 'point', 'total_stroke_mm': 100.0, 'equiv_g': 2499, 'defl_mm': 11.494, 'hub_ue': 3936, 'peak_part_ue': 21303}
+{'support': 'point', 'total_stroke_mm': 300.0, 'equiv_g': 589, 'defl_mm': 2.709, 'hub_ue': 928, 'peak_part_ue': 5021}
+{'support': 'point', 'total_stroke_mm': 2547.0, 'equiv_g': 63, 'defl_mm': 0.289, 'hub_ue': 99, 'peak_part_ue': 536}
