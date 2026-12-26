@@ -59,7 +59,7 @@ Budget 0.12 mm (AN91378 p.16). Pad to pad, shortest copper path; via barrels not
 | DS7 D+/D- | USB2 | 82.210 | 82.240 | 0.030 | yes |
 | DS8 D+/D- | USB2 | open | 109.818 | open | no (open) |
 | USA D+/D- | USB2 | 70.472 | 70.442 | 0.030 | yes |
-| USB D+/D- | USB2 | open | open | open | no (open) |
+| USB D+/D- | USB2 | 70.922 | open | open | no (open) |
 
 SuperSpeed: 48 of 48 channels connected, 2 over 0.12 mm, worst 0.810 mm
 

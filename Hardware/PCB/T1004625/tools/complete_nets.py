@@ -201,7 +201,8 @@ def main():
     open_nets = []
     for u in rep["unconnected_items"]:
         hit = [by_uuid[i["uuid"]] for i in u["items"] if i["uuid"] in by_uuid]
-        if len(hit) == 2 and hit[0][0] not in PAIRED and not re.match(r"(US[AB]|DS\d)_D[PM]$", hit[0][0]):
+        if len(hit) == 2 and (os.environ.get("CLOSE_PAIRS") or
+                              hit[0][0] not in PAIRED and not re.match(r"(US[AB]|DS\d)_D[PM]$", hit[0][0])):
             open_nets.append((math.dist(hit[0][1], hit[1][1]), hit[0][0], hit[0][1], hit[1][1]))
     for dist, net, pa, pb in sorted(open_nets):
         items, find = clusters(net, r, stub.pads, stub.plane)
@@ -213,6 +214,9 @@ def main():
                 return R.seg_pt(it[2][0], it[2][1], q)
             return find(min(range(len(items)), key=lambda i: d(items[i])))
         ca, cb = near(pa), near(pb)
+        if ca == cb:              # joined only through a plane KiCad finds no fill for: ignore planes and route copper
+            items, find = clusters(net, r, stub.pads, [])
+            ca, cb = near(pa), near(pb)
         if ca == cb:
             print("skip (already joined)", net)
             continue
