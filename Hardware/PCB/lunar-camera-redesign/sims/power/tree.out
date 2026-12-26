@@ -1,0 +1,18 @@
+Tree: 12 V in -> LM74800 ideal diode -> TPS25940 eFuse -> {2x MAX20089 -> 6x PoC; LM61460 -> 1.8 V (3x UB954 1.69 W max) ; 3.3 V/misc 1.0 W [assumed]}; Orin powered by its carrier, not from CIB
+  12 V input: nominal 1.48 A (17.7 W), peak 1.63 A (19.6 W)
+  eFuse TPS25940 current (5.3 A part)                    1.632 /  5.300 A  =   31% (derate <= 60%) PASS
+  eFuse trip set 3.0 A: peak load / trip                 1.632 /  3.000 A  =   54% (derate <= 80%) PASS
+  MAX20089 channel, peak camera vs 600 mA                0.228 /  0.600 A  =   38% (derate <= 70%) PASS
+  ILIM 400 mA -8% = 368 mA: peak / min trip              0.228 /  0.368 A  =   62% (derate <= 80%) PASS
+  ILIM +8% = 432 mA vs ferrite bead 500 mA (fault)       0.432 /  0.500 A  =   86% (derate <= 90%) PASS
+  Ferrite bead steady current vs 500 mA (85 C)           0.228 /  0.500 A  =   46% (derate <= 70%) PASS
+  L1 10 uH steady vs 450 mA                              0.228 /  0.450 A  =   51% (derate <= 70%) PASS
+  PoC rail vs MAX20089 15 V max                         12.600 / 15.000 V  =   84% (derate <= 90%) PASS
+  eFuse/protector: 12 V +5% vs TPS25940 18 V            12.600 / 18.000 V  =   70% (derate <= 80%) PASS
+  LM61460 1.8 V output current (6 A)                     1.140 /  6.000 A  =   19% (derate <= 70%) PASS
+  LM61460 input vs 36 V                                 12.600 / 36.000 V  =   35% (derate <= 80%) PASS
+  fault: 1 channel shorted -> 1.84 A input (< 3.0 A, other 5 cameras stay up); all 6 shorted 2.86 A (< 3.0 A)
+  protector dissipation per shorted channel until shutdown: 5.2 W
+  eFuse inrush, 200 uF bulk, dVdT ramp 1 ms: 2.40 A (trip 3.0 A) PASS
+  eFuse inrush, 200 uF bulk, dVdT ramp 5 ms: 0.48 A (trip 3.0 A) PASS
+  channel enable: 6 x 432 mA + logic = 2.86 A if simultaneous; sequence channels >= 3 ms apart
