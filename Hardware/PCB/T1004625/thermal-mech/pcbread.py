@@ -98,8 +98,12 @@ def read(path):
             mat = one(b, "material")
             stack.append([name, sum(th), mat[1] if mat else ""])
     holes = [(f["x"], f["y"]) for f in fps if "MountingHole" in f["lib"]]
+    guides = []          # edge-grip contact areas: rectangles on Cmts.User (generate_kicad.py GUIDES)
+    for g in pcb:
+        if isinstance(g, list) and g and g[0] == "gr_rect" and one(g, "layer") and one(g, "layer")[1] == "Cmts.User":
+            guides.append([round(v, 4) for v in _bb([O(p) for p in _pts(g)])])
     return dict(sha256=hashlib.sha256(raw).hexdigest(), W=round(ex1 - ex0, 3), H=round(ey1 - ey0, 3),
-                thickness=round(sum(s[1] for s in stack), 3), stack=stack, holes=holes, footprints=fps,
+                thickness=round(sum(s[1] for s in stack), 3), stack=stack, holes=holes, guides=guides, footprints=fps,
                 segments=segs, vias=vias, zones=zones)
 
 

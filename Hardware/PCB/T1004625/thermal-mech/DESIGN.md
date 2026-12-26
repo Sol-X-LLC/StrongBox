@@ -188,3 +188,9 @@ Method: DC network of every power net and ground (tracks, vias, zone fills), the
 - Ratings UNVERIFIED: all MLCCs (dielectric not on the board). Harness and camera rows of `ratings.csv` still fail (same cable part numbers; camera storage -25..+70 C).
 - At -40 C external and sink, unpowered parts sit at -40 C; no published part rating here starts above that, but the camera and cables do.
 
+
+## 10. Mount redesign: 25 screws + 15 edge grips (commit 658ba76; simulation only)
+- STEP rebuilt (`refit_enclosure.py`): a boss at each of the 25 M3 holes and, at each of the 15 grips, a ledge post from the floor under the board edge plus a clamp finger above it, reaching the solid wall band over the port apertures. No solid interference. 208 x 150 x 31.1 mm, base 579 g, lid 91 g. This replaces the boss count in section 9.1.
+- The clamp fingers are separate brackets; their fixing screws, the insulating pad and the engagement tolerance are NOT designed. Assembly order: board onto ledges and bosses, screws, then clamps. Twenty-five screw bosses and fifteen grips also set the machining and assembly cost.
+- Electro-thermal rerun: design-case hub rise 22.7 K (26.6 K at 0.15 mm mesh), sink max 25 C at external +125 C: unchanged in substance. Grips are not credited as heat paths.
+- 40 g and Steinberg results: `../impact-electronics/ANALYSIS.md` section 12. Vacuum outgassing of the grip pad material must be screened. Export classification (EAR 9A515 / ITAR) must be named before any fab or vendor step; none taken.

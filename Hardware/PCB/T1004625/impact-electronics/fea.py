@@ -41,7 +41,7 @@ def parse_frd(path):
             elif l.startswith(" -3"): cur=None
     return blocks
 
-def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs_g=0.0,loads=("z",),comps=None,hl=None,t=T,nu=NU,keep=False):
+def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs_g=0.0,loads=("z",),comps=None,hl=None,t=T,nu=NU,keep=False,point_only=()):
     comps=layout(W,H) if comps is None else comps
     hl=holes(W,H,extra) if hl is None else hl
     xs=grid(W,h,[p[0] for p in hl]); ys=grid(H,h,[p[1] for p in hl])
@@ -62,7 +62,7 @@ def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs
     hsets=[]
     for (hx,hy) in hl:
         r=np.hypot(x-hx,y-hy)
-        if bc=="washer": s=np.where(r<=R_WASHER+1e-6)[0]+1
+        if bc=="washer" and (hx,hy) not in point_only: s=np.where(r<=R_WASHER+1e-6)[0]+1
         else: s=np.where(r<1e-6)[0]+1
         hsets.append(s)
     with open(name+".inp","w") as f:

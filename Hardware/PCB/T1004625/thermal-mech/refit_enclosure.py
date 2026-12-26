@@ -46,6 +46,23 @@ for f in F:
     zz = z0 + P["board_t"] if f["side"] == "F.Cu" else z0 - h
     envs[f"env_{f['ref']}"] = e.box(x0, y0, zz, x1 - x0, y1 - y0, h)
 
+# edge grips: a ledge post from the floor under the board edge and a clamp finger on top. The finger is a separate
+# bracket fixed to the wall (its fixing screws are not modelled); both take load axially. Insulating pad ASSUMED.
+grips = []
+for n, (x0, y0, x1, y1) in enumerate(B["guides"], 1):
+    y0, y1 = W - y1, W - y0
+    c_, wl = P["clear"], 12.0     # tall enough to reach the solid wall band above the port apertures
+    if x0 <= 0.01:       a, b, cy, dy = -c_, x1, y0, y1 - y0
+    elif x1 >= L - 0.01: a, b, cy, dy = x0, L + c_, y0, y1 - y0
+    else: a = None
+    if a is not None: rx, ry, rdx, rdy = a, cy, b - a, dy
+    elif y0 <= 0.01: rx, ry, rdx, rdy = x0, -c_, x1 - x0, y1 + c_
+    else: rx, ry, rdx, rdy = x0, y0, x1 - x0, W + c_ - y0
+    ledge = e.box(rx, ry, 0, rdx, rdy, z0)
+    finger = e.box(rx, ry, z0 + P["board_t"], rdx, rdy, wl)
+    envs[f"grip{n}_ledge"] = ledge; envs[f"grip{n}_clamp"] = finger
+    grips.append([round(v_, 2) for v_ in (rx, ry, rx + rdx, ry + rdy)])
+
 hubs_ = [cad(f["x"], f["y"]) for f in F if pr.is_hub(f)]
 def free(p):
     return (all(math.dist(p, cad(*h)) > 8 for h in B["holes"]) and
@@ -82,7 +99,7 @@ corner = {s: [round(min(abs(p - h[1 if "x" in s else 0]) for h in v["holes"]
           for s, q in ports.items()
           if any((abs(h[0] - (0 if s == "-x" else L)) < 8 if "x" in s else abs(h[1] - (0 if s == "-y" else W)) < 8) for h in v["holes"])}
 top = max((pr.height(f), f["ref"]) for f in F if f["side"] == "F.Cu")
-res.update(screwlock_fitted=bool(screw), wall_offset_from_board_mm={k: round(x, 3) for k, x in gap.items()},
+res.update(edge_grips=len(grips), grip_footprints_cad=grips, screwlock_fitted=bool(screw), wall_offset_from_board_mm={k: round(x, 3) for k, x in gap.items()},
            flange_front_beyond_edge_mm=flange_gap, temp_sensor_cad=sensor,
            gap_pad_note="B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
            board_sha256=B["sha256"], board_mm=[L, W, B["thickness"]], mounts=len(v["holes"]), holes_cad=v["holes"],

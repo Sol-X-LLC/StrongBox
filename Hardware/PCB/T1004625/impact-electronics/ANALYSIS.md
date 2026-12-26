@@ -1,7 +1,7 @@
 # T1004625 electronics: 40 g static, modal and 100 mph impact screen
 
 Status: **preliminary simulation. Nothing is measured, tested or qualified.** Run 2026-12-26 in a Daytona sandbox (CalculiX 2.20, Python 3.12, CadQuery); sandbox deleted afterwards.
-**Current board: section 11 (commit d72f88a, 14 mounts).** Sections 9 and 10 are earlier routed revisions; sections 1 to 6 cover the 60x45 / 120x90 assumptions.
+**Current board: section 12 (commit 658ba76, 25 M3 screws + 15 edge grips).** Section 11 (d72f88a, 14 mounts) is the previous pattern. Sections 9 and 10 are earlier routed revisions; sections 1 to 6 cover the 60x45 / 120x90 assumptions.
 Tags: **[S]** sourced, **[C]** computed here, **[A]** assumed.
 
 ## 0. What can be claimed
@@ -262,3 +262,37 @@ Holes [S], mm: (4,4), (75,4), (132,4), (132,26.6), (132,47.2), (4,70), (75,70), 
 - Clearance: no hole has a footprint, track or via within the 3.2 mm boss radius. The new hole is 6.9 mm from the nearest footprint (J10).
 - Half-sine pulses at 44.7 m/s on f1 (linear, Q = 10): 100 mm total stroke about 1900-2300 g (far outside linear range), 300 mm about 550 g with 820-930 ue under the hubs (over the 500 ue screen), 2.5 m about 63 g with about 100 ue under the hubs. **No 100 mph survival claim.**
 - J1-J8 still have no screw lock. The enclosure was not analysed structurally or modally.
+
+## 12. Mount redesign (commit 658ba76; as of 2026-12-26; simulation only)
+
+**Change.** 25 M3 screws and 15 enclosure edge grips (5 mm long, 1.2 mm engagement), positions in `generate_kicad.py` (`HOLES`, `GUIDES`). No part moved and no copper changed. Smallest courtyard-to-hole-edge gap 5.09 mm (rule 5 mm; was 3.86 mm). Smallest courtyard-to-grip gap 0.195 mm (C8011). No outer-layer track or via under a grip.
+
+**Why grips.** The camera-port edge has no legal screw position between most ports (10 mm between receptacle courtyards; a screw needs 13.2 mm). Without grips the 25 screws alone give f1 132 Hz, 1.04 mm at 40 g and 1.42 mm random: fails by 17x. **The pass depends entirely on the grips being engaged.**
+
+**Model assumptions.** As section 11 (masses by footprint family including mated plugs and stubs, E = 19.5 GPa, 40 g z, 0.16 g^2/Hz, Q = 10, Miles). Screws: point, or 3 mm radius clamped disc ("washer"). Grips: rigid point support in both directions, 0.6 mm in from the edge, in both cases. Grip and bracket compliance, rattle gap and lid or wall flexibility are NOT modelled.
+
+**Screen.** Z = 0.00022 B/(c h r sqrt(L)), B = median nearest-neighbour support spacing 19.9 mm (was 23.0), c = 1.75, L = 6 mm, r = 1: allowable 0.082 mm (was 0.094; denser supports make the allowable stricter).
+
+| h = 1.5 mm | 14 mounts, point | new, point | new, washer |
+|---|---|---|---|
+| f1 | 327 Hz | 807 Hz | 910 Hz |
+| 40 g static max deflection | 0.101 mm | 0.022 mm | 0.018 mm |
+| 3-sigma random deflection | 0.217 mm | 0.074 mm | 0.058 mm |
+| random / allowable | 2.3 (FAIL) | **0.91 (pass)** | 0.71 (pass) |
+| peak footprint strain at 40 g | 287 ue | 175 ue | 171 ue |
+| max support reaction | 10.4 N | 5.4 N | 5.2 N |
+
+40 g static passes every case and every allowable choice below. Random, point supports: 0.91 at h = 1.5, 0.89 at h = 1.25, 0.85 at h = 3 (converged within 7 %).
+
+**Where the random screen does NOT pass (random / allowable, point | washer):**
+
+| Sensitivity | point | washer |
+|---|---|---|
+| E = 14 GPa | 1.18 | 1.03 |
+| +10 g heatsink on each hub | 1.16 | 0.97 |
+| L = 10 mm (88-QFN body), c = 1.75 | 1.17 | 0.91 |
+| L = 10 mm, c = 2.25 (leadless-part constant) | 1.51 | 1.17 |
+
+The margin at nominal is 9 %. The constants c and L are recalled from Steinberg, not checked against the text. J10 (bottom-edge 20-pin power header, 18 g with plug and wires, assumed) is the worst point; clamping its wires to the chassis would add margin but is not credited here. Shock: the 44.7 m/s pulses in `refit40g.json` still far exceed the 500 ue screen at 100 mm stroke; no 100 mph claim.
+
+**Owed:** a vibration test; grip design detail (bracket screws, insulating pad, engagement tolerance); measured masses and board modulus. Rerun: `thermal-mech/run_refit.sh`.
