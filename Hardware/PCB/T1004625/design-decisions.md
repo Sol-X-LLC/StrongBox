@@ -123,6 +123,8 @@ Shield: 1M || 100 nF || 10 nF to GND (AN Fig. 6, p8). AN also puts a BLM21PG221S
 
 ## g) Where the board differs from the Lane 2 paper selections
 
+(Update 2026-12-26: `bom.csv` is now the single BOM, generated from the schematic by `generate_bom.py`; `bom-board.csv` no longer exists. The table below is history.)
+
 `bom.csv`, `power-thermal-environment.md`, `bringup/` and `fab-rfq/` were written against the Lane 2 selections. The schematic, PCB, `harness.json` and `bom-board.csv` follow the column "Board". **The owner has to pick one set**; the two have not been merged.
 
 | Item | Board (this file) | Lane 2 (`bom.csv`) | Trade |

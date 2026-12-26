@@ -8,13 +8,16 @@ Inputs:
   *.kicad_pcb   cross-check only: same refs and values as the schematic
   harness.json  off-board cables and mating connectors
   bom-mpn.csv   MPNs for parts the schematic gives only a value (keyed by value
-                and footprint), with the page each ordering code was read from
+                and footprint), with the page each ordering code was read from.
+                A row whose note names PCB-REQUEST may match no board part.
+  bom-stock.csv dated distributor stock, lifecycle and lead time, keyed by MPN
+                (DigiKey unless its source column says otherwise)
   OFF_BOARD     below: items that are in neither (cameras, thermal, hardware)
 Series evidence for bom-mpn.csv (read 2026-12-26): value, voltage and tolerance
 of each code from the Findchips or jlcsearch (LCSC data) page in its row; Murata
 GCM/GRT are the makers' automotive AEC-Q200 ranges; Panasonic ERJ-2RK/3EK/6EN/2GE
 are AEC-Q200 per na.industrial.panasonic.com series page 57490; ERJ-PA2D per
-DigiKey. Stock and lifecycle are not checked.
+DigiKey.
 Ratings come from RATINGS below, keyed by MPN; an MPN without an entry is
 written as UNVERIFIED, never guessed. Standard library only.
 """
@@ -30,7 +33,8 @@ HERE = Path(__file__).resolve().parent
 NAME = "T1004625-Orin-Camera-Connection"
 NO_MPN = "value only: MPN not selected"
 COLUMNS = ["section", "qty", "refs", "value", "manufacturer", "mpn", "footprint",
-           "dnp", "status", "temp_c", "grade", "notes"]
+           "dnp", "status", "temp_c", "grade", "notes",
+           "stock", "lifecycle", "lead_weeks", "stock_as_of", "grade1_coverage"]
 # Footprint libraries that are copper or holes, not purchased parts.
 NOT_PURCHASED = ("TestPoint:", "MountingHole:", "Fiducial:")
 
@@ -50,6 +54,9 @@ RATINGS = {
     "TPD1E10B06QDPYRQ1": (TI, "-40..+125", "AEC-Q101", ""),
     "KEMET T598D157M010ATE045": ("KEMET", "-55..+125", "AEC-Q200", ""),
     "Murata XRCGE26M000FXA2AR0": ("Murata", "-40..+125", "AEC-Q200", ""),
+    "Coilcraft XEL4030-471MEB": ("Coilcraft", "-40..+125", "AEC-Q200 grade 1", "Datasheet 1321-1; land matches the fitted footprint"),
+    "Murata BLM21PG221SN1D": ("Murata", "-55..+125", "none", "2 A at 85C, 1.25 A at 125C (Murata product page)"),
+    "SMBJ6.0A": ("Bourns", "-55..+150", "AEC-Q101", "Rating is for Bourns SMBJ6.0A-Q; order that code"),
     "MUSBRM1CBQ0": ("Amphenol", "-40..+105", "none", "Screw lock; no g rating published; fails +125C"),
     "Molex 105450-0101": (MOLEX, "-30..+85", "none", "No screw lock"),
     "Molex 43045-0412": (MOLEX, "-40..+105", "none", "Fails +125C"),
@@ -65,11 +72,11 @@ MAKERS = ("Molex", "KEMET", "Murata", "Coilcraft", "NDK", "Amphenol")
 # (qty, refs, value, manufacturer, mpn, temp_c, grade, status, notes)
 TBD = "SPEC-TBD"
 OFF_BOARD = [
-    (1, "J9-MATE", "Micro-Fit receptacle 2x2 for J9 (W15 board end)", "Molex", "43025-0400", "UNVERIFIED", "none",
+    (1, "J9-MATE", "Micro-Fit receptacle 2x2 for J9 (W15 board end)", "Molex", "43025-0400", "-40..+105", "none",
      "verify mate", "Plus 43030 terminals"),
-    (1, "J10-MATE", "Micro-Fit receptacle 2x10 for J10 (sync pigtails)", "Molex", "43025-2000", "UNVERIFIED", "none",
+    (1, "J10-MATE", "Micro-Fit receptacle 2x10 for J10 (sync pigtails)", "Molex", "43025-2000", "-40..+105", "none",
      "verify mate", "Plus 43030 terminals, 26 AWG"),
-    (1, "J11-MATE", "Micro-Fit receptacle 2x7 for J11 (W16 board end)", "Molex", "43025-1400", "UNVERIFIED", "none",
+    (1, "J11-MATE", "Micro-Fit receptacle 2x7 for J11 (W16 board end)", "Molex", "43025-1400", "-40..+105", "none",
      "verify mate", "Plus 43030 terminals, 26 AWG"),
     (6, "CAM1-CAM6", "5 MP USB3 camera", "Ximea", "MU051CG-SY", "0..50 operating; -25..+70 storage", "none",
      "SELECTED (task prompt)", "Fails -40 and +125"),
@@ -215,8 +222,9 @@ def board_rows(parts):
                     note = "; ".join(x for x in (m["rating"], note) if x)
         rows.append(["board", len(refs), " ".join(refs), value, mfr, mpn, fp,
                      "DNP" if dnp else "", status, temp, grade, note])
-    if set(table) - used:
-        sys.exit(f"bom-mpn.csv rows that match no board part: {sorted(set(table) - used)}")
+    stray = sorted(k for k in set(table) - used if "PCB-REQUEST" not in table[k]["note"])
+    if stray:
+        sys.exit(f"bom-mpn.csv rows that match no board part: {stray}")
     return sorted(rows, key=lambda r: natural(r[2]))
 
 
@@ -241,6 +249,29 @@ def harness_rows(doc, parts):
     return rows
 
 
+def coverage(temp, grade):
+    """Grade 1 = -40..+125 C. Only the range and AEC claim already in the row are used."""
+    if "required" in temp:  # a requirement for an unselected part, not a rating
+        return "UNVERIFIED"
+    m = re.match(r"(-?\d+)\.\.\+?(\d+)", temp)
+    if not m:
+        return "n/a" if temp == "n/a" else "UNVERIFIED"
+    if int(m[1]) > -40 or int(m[2]) < 125:
+        return "NO"
+    return "range+AEC" if grade.startswith("AEC") else "range only (no AEC)"
+
+
+def add_stock(rows):
+    with open(HERE / "bom-stock.csv", newline="") as f:
+        stock = {r["mpn"]: r for r in csv.DictReader(f)}
+    for r in rows:
+        key = re.sub(r"^(Murata|Coilcraft|KEMET|Molex) ", "", r[5])
+        s = stock.get(key)
+        r += [s["stock"], s["lifecycle"], s["lead_weeks"], s["as_of"]] if s else ["not checked" if r[5] else "", "", "", ""]
+        r.append("" if r[0] == "not-applied" else coverage(r[9], r[10]))
+    return rows
+
+
 def build():
     parts = schematic_parts(HERE / f"{NAME}.kicad_sch")
     board = pcb_values(HERE / f"{NAME}.kicad_pcb")
@@ -256,7 +287,7 @@ def build():
     rows += [["off-board", q, refs, value, mfr, mpn, "", "", status, temp, grade, notes]
              for q, refs, value, mfr, mpn, temp, grade, status, notes in OFF_BOARD]
     rows += not_applied(parts)
-    return rows, parts
+    return add_stock(rows), parts
 
 
 def main():

@@ -89,4 +89,67 @@ Decision: keep 5 V, state the requirement as **open / not met as written**, and 
 - **Port limit about 0.36 A minimum** (TPS2553-Q1 with 64.9k). The camera draws 0.196 A maximum. This is below the 900 mA that the advertised Default USB current allows, so the ports are **not USB-compliant power sources**; they are dedicated camera ports. 24.9k restores about 0.96 A and then six faulted ports can exceed the input budget.
 - eFuse 2.0 A (44.2k), so three ports in limit plus the hub (about 1.74 A) do not trip it. The alternate's 59.0k would.
 - Micro-Fit stays for J9-J11: Harwin Datamate (-55..+125) would not raise the board limit, which the USB receptacle already holds at 105, and was out of stock on 2026-12-25 (`fab-rfq/bom-sourcing.md`).
-- Passive MPNs are still not selected (BOM owner): require X7R/C0G and AEC-Q200.
+- Passive MPNs are selected in `bom-mpn.csv` (X7R/X7S/X7T/C0G, AEC-Q200); C101/C201 see section 7.
+
+## 7. Reset capacitor, DC bias, unrated parts (2026-12-26, calculation only, nothing measured)
+
+### 7.1 C101/C201 (hub RESETN)
+No 1.5 uF 0402 part rated -40..+125 C was found. Change the reset RC instead of the footprint: **C101/C201 = 1 uF**
+(GCM155C71A105KE38D, -55..+125, AEC-Q200) and **R120/R220 = 22k 1%** (ERJ2RKF2202X). Datasheet minimum: 5 ms time
+constant (001-73643 s6.7). Nominal 22 ms. Worst case 21.78 k x (1 uF x 0.90 x 0.78 x 0.80 bias x 0.95 aging; the last
+two assumed) = 11.6 ms. RESETN leakage +-1 uA x 22 k = 22 mV. Value-only change; the board lane applies it
+(until then `bom.csv` shows C101/C201 without MPN).
+
+### 7.2 DC bias of the capacitors
+Murata DC-bias curves were **not obtained** (product pages refuse automated requests; SimSurfing needs a licence
+agreement that was not accepted). So this states the **largest bias loss each node can take** and still meet its limit.
+Worst case before bias: tolerance x temperature characteristic (X7T 22 uF: 0.80 x 0.67; X7R 10 uF: 0.90 x 0.85);
+aging not included.
+
+| Node (per hub) | Caps (nominal) | Before bias | Needed | Bias loss allowed | Judgement |
+|---|---|---|---|---|---|
+| +3V3 buck output, 3.3 V | 3x22 + 2x10 uF | 50.7 uF | 27 uF effective (TPS62813-Q1) | 47 % | expected to pass; confirm on curve |
+| +1V2 buck output, 1.2 V | 4x22 + 1x10 uF | 54.8 uF | 27 uF | 51 % | expected to pass (low bias) |
+| Buck input, 5 V | 1x22 uF each | 11.8 uF | 5 uF effective | 58 % | expected to pass; confirm |
+| VCONN bulk on +5V_x, 3 ports, 5 V | 6x22 uF shared net | 70.8 uF | 30 uF (10 per port, HD3SS3220) | 58 % | passes only counted as a shared net; one local 22 uF alone allows 15 % |
+| USB upstream VBUS C102/C202, 5 V | 1x1 uF | 0.70 uF | 1 uF minimum (USB 2.0 CRPB, from memory of the spec) | none | **shortfall in worst case**; option 2.2 uF or 0603, owner decides |
+| 150 uF polymer VBUS_J3..J8 | 150 uF -20 % | 120 uF | 120 uF (USB downstream port) | polymer: no bias loss | meets with no margin |
+| 100 nF / 10 nF / 1 nF, C0G, 50 V shield caps, 10 uF 25 V on +5V_IN | - | - | decoupling | low bias ratio or C0G | not a limit found |
+
+An unnamed Murata 22 uF 10 V part is reported at about 50 % loss at 5 V (secondary source), so the 5 V rows have
+little margin over that figure. Next step: read the curves for GRT21BD71A226ME13 and GCM155C71A105KE38 in SimSurfing
+(owner accepts its licence) or measure on the first boards.
+
+### 7.3 Previously unrated parts
+| Part | Rating found | Source | Note |
+|---|---|---|---|
+| Coilcraft XEL4030-471MEB | -40..+125 ambient, AEC-Q200 grade 1, Isat 15.5 A | datasheet 1321-1 (farnell.com/datasheets/2573450.pdf) | land 0.98 x 3.4 at 2.37 pitch = fitted footprint, so the earlier land assumption is confirmed |
+| Murata BLM21PG221SN1D | -55..+125, 2 A to 85 C, 1.25 A at 125 C, no AEC | Murata product page (via search) | AEC variant not evaluated |
+| SMBJ6.0A (D9) | -55..+150, AEC-Q101 **as Bourns SMBJ6.0A-Q** | bourns.com/docs/Product-Datasheets/SMBJ-Q.pdf | schematic MPN names no maker: order the -Q code |
+| ERJ-6EN (R3007..R8007) | Active; not on Panasonic's "not for new design" list | datasheet AOA0000C304 (lists ERJ8E/14/12/1T only) | closed |
+
+## 8. Stock, lifecycle, lead time (distributor pages read 2026-12-26; per part in `bom-stock.csv` and `bom.csv`)
+No part was found obsolete. Nothing was ordered or quoted. Figures are DigiKey unless noted and change daily.
+- **No DigiKey stock, other source seen (LCSC, not an authorised flight-hardware source):** GCM155C71A105KE38D,
+  GCM033C71A104KE02D, GCM155R71H103KA55D, GCM21BR71A106KE22L (the K reel code has 91582), GRT21BC71E106KE13L,
+  GRT21BD71A226ME13L, ERJ2RKF1002X, TPS62813QWRWYRQ1, TPS2553QDBVRQ1, CYUSB3314-88LTXI (DigiKey 168 due 2027-03-09),
+  XEL4030-471 (DigiKey dropped the listing; Mouser 40 weeks).
+- **No stock found anywhere checked:** T598D157M010ATE045 (39 weeks), SN74LVC1G02BDBVRQ1 (12 weeks),
+  ERJ-PA2D8873X (15 weeks).
+- **Thin:** GCM033R71A103KA03D 1071, GCM155R71C104KA55D 1868, 43045-2012 467, MUSBRM1CBQ0 571 (not fitted).
+- **22 uF part changed:** GCM21BD71A226ME36L returned no listing at DigiKey, Findchips or LCSC, so it is replaced in
+  `bom-mpn.csv` by GRT21BD71A226ME13L (same value, size, X7T, 10 V, AEC-Q200).
+- Not checkable from distributors: Ximea camera and sync cable, Newnex cables, custom W15/W16, Orin-side and M5
+  connectors, heaters, sensors and mechanical items.
+- Export: classification (EAR 9A515 / ITAR) is undetermined; settle it before any vendor, fab or order step.
+
+## 9. Grade 1 (-40..+125 C) coverage (from `bom.csv` column `grade1_coverage`, 2026-12-26)
+| Coverage | Board lines / parts | What |
+|---|---|---|
+| Range and an AEC claim | 52 / 462 | includes XEL4030; SN74LVC244AQPWRQ1 AEC grade not stated by the source |
+| Range only, no AEC | 1 / 4 | BLM21PG221SN1D ferrites (current derates above 85 C) |
+| **Fails** | 7 / 21 | CYUSB3314 x2 (+85), HD3SS3220 x8 (+85), Molex 105450-0101 x8 (-30..+85), Micro-Fit J9-J11 (+105) |
+| Unverified | 1 / 2 | C101/C201 until the section 7.1 change is applied; then 53 / 464 range and AEC |
+
+Off board, none of the cables, camera (0..50 C) or mates is shown to cover -40..+125 C. **The board does not meet
+-40..+125 C**: hubs and port muxes have no Grade 1 part.
