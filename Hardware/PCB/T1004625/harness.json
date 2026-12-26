@@ -565,7 +565,7 @@
     },
     {
       "id": "CAM1_USB",
-      "label": "CAM1 USB-C",
+      "label": "CAM1 USB-C (ADPT-MU-17x17-CX3-TC-V, NO screw holes)",
       "schematicPosition": {
         "x": 1710,
         "y": 6000
@@ -621,7 +621,7 @@
     },
     {
       "id": "CAM2_USB",
-      "label": "CAM2 USB-C",
+      "label": "CAM2 USB-C (ADPT-MU-17x17-CX3-TC-V, NO screw holes)",
       "schematicPosition": {
         "x": 1710,
         "y": 6600
@@ -677,7 +677,7 @@
     },
     {
       "id": "CAM3_USB",
-      "label": "CAM3 USB-C",
+      "label": "CAM3 USB-C (ADPT-MU-17x17-CX3-TC-V, NO screw holes)",
       "schematicPosition": {
         "x": 1710,
         "y": 7200
@@ -733,7 +733,7 @@
     },
     {
       "id": "CAM4_USB",
-      "label": "CAM4 USB-C",
+      "label": "CAM4 USB-C (ADPT-MU-17x17-CX3-TC-V, NO screw holes)",
       "schematicPosition": {
         "x": 1710,
         "y": 7800
@@ -789,7 +789,7 @@
     },
     {
       "id": "CAM5_USB",
-      "label": "CAM5 USB-C",
+      "label": "CAM5 USB-C (ADPT-MU-17x17-CX3-TC-V, NO screw holes)",
       "schematicPosition": {
         "x": 1710,
         "y": 8400
@@ -845,7 +845,7 @@
     },
     {
       "id": "CAM6_USB",
-      "label": "CAM6 USB-C",
+      "label": "CAM6 USB-C (ADPT-MU-17x17-CX3-TC-V, NO screw holes)",
       "schematicPosition": {
         "x": 1710,
         "y": 9000
@@ -901,7 +901,7 @@
     },
     {
       "id": "CAM1_M5",
-      "label": "CAM1 M5 SYNC",
+      "label": "CAM1 M5 I/O (Binder 09 3105 81 03, screw lock)",
       "schematicPosition": {
         "x": 1710,
         "y": 9600
@@ -913,15 +913,18 @@
       "cavities": [
         {
           "id": "CAM1_M5_GPIO_GND",
-          "signal": "GPIO_GND"
+          "signal": "GPIO_GND",
+          "designation": "1"
         },
         {
           "id": "CAM1_M5_IN",
-          "signal": "IN"
+          "signal": "IN",
+          "designation": "3"
         },
         {
           "id": "CAM1_M5_OUT",
-          "signal": "OUT"
+          "signal": "OUT",
+          "designation": "4"
         }
       ],
       "width": 150,
@@ -933,7 +936,7 @@
     },
     {
       "id": "CAM2_M5",
-      "label": "CAM2 M5 SYNC",
+      "label": "CAM2 M5 I/O (Binder 09 3105 81 03, screw lock)",
       "schematicPosition": {
         "x": 1710,
         "y": 10200
@@ -945,15 +948,18 @@
       "cavities": [
         {
           "id": "CAM2_M5_GPIO_GND",
-          "signal": "GPIO_GND"
+          "signal": "GPIO_GND",
+          "designation": "1"
         },
         {
           "id": "CAM2_M5_IN",
-          "signal": "IN"
+          "signal": "IN",
+          "designation": "3"
         },
         {
           "id": "CAM2_M5_OUT",
-          "signal": "OUT"
+          "signal": "OUT",
+          "designation": "4"
         }
       ],
       "width": 150,
@@ -965,7 +971,7 @@
     },
     {
       "id": "CAM3_M5",
-      "label": "CAM3 M5 SYNC",
+      "label": "CAM3 M5 I/O (Binder 09 3105 81 03, screw lock)",
       "schematicPosition": {
         "x": 1710,
         "y": 10800
@@ -977,15 +983,18 @@
       "cavities": [
         {
           "id": "CAM3_M5_GPIO_GND",
-          "signal": "GPIO_GND"
+          "signal": "GPIO_GND",
+          "designation": "1"
         },
         {
           "id": "CAM3_M5_IN",
-          "signal": "IN"
+          "signal": "IN",
+          "designation": "3"
         },
         {
           "id": "CAM3_M5_OUT",
-          "signal": "OUT"
+          "signal": "OUT",
+          "designation": "4"
         }
       ],
       "width": 150,
@@ -997,7 +1006,7 @@
     },
     {
       "id": "CAM4_M5",
-      "label": "CAM4 M5 SYNC",
+      "label": "CAM4 M5 I/O (Binder 09 3105 81 03, screw lock)",
       "schematicPosition": {
         "x": 1710,
         "y": 11400
@@ -1009,15 +1018,18 @@
       "cavities": [
         {
           "id": "CAM4_M5_GPIO_GND",
-          "signal": "GPIO_GND"
+          "signal": "GPIO_GND",
+          "designation": "1"
         },
         {
           "id": "CAM4_M5_IN",
-          "signal": "IN"
+          "signal": "IN",
+          "designation": "3"
         },
         {
           "id": "CAM4_M5_OUT",
-          "signal": "OUT"
+          "signal": "OUT",
+          "designation": "4"
         }
       ],
       "width": 150,
@@ -1029,7 +1041,7 @@
     },
     {
       "id": "CAM5_M5",
-      "label": "CAM5 M5 SYNC",
+      "label": "CAM5 M5 I/O (Binder 09 3105 81 03, screw lock)",
       "schematicPosition": {
         "x": 1710,
         "y": 12000
@@ -1041,15 +1053,18 @@
       "cavities": [
         {
           "id": "CAM5_M5_GPIO_GND",
-          "signal": "GPIO_GND"
+          "signal": "GPIO_GND",
+          "designation": "1"
         },
         {
           "id": "CAM5_M5_IN",
-          "signal": "IN"
+          "signal": "IN",
+          "designation": "3"
         },
         {
           "id": "CAM5_M5_OUT",
-          "signal": "OUT"
+          "signal": "OUT",
+          "designation": "4"
         }
       ],
       "width": 150,
@@ -1061,7 +1076,7 @@
     },
     {
       "id": "CAM6_M5",
-      "label": "CAM6 M5 SYNC",
+      "label": "CAM6 M5 I/O (Binder 09 3105 81 03, screw lock)",
       "schematicPosition": {
         "x": 1710,
         "y": 12600
@@ -1073,15 +1088,18 @@
       "cavities": [
         {
           "id": "CAM6_M5_GPIO_GND",
-          "signal": "GPIO_GND"
+          "signal": "GPIO_GND",
+          "designation": "1"
         },
         {
           "id": "CAM6_M5_IN",
-          "signal": "IN"
+          "signal": "IN",
+          "designation": "3"
         },
         {
           "id": "CAM6_M5_OUT",
-          "signal": "OUT"
+          "signal": "OUT",
+          "designation": "4"
         }
       ],
       "width": 150,
@@ -1093,7 +1111,7 @@
     },
     {
       "id": "J10",
-      "label": "J10 SYNC DIST 2x10",
+      "label": "J10 SYNC 2x10 (cable end 43025-2000, latch)",
       "schematicPosition": {
         "x": 90,
         "y": 13200
@@ -1189,7 +1207,7 @@
     },
     {
       "id": "J11",
-      "label": "J11 SYNC IN 2x7",
+      "label": "J11 SYNC 2x7 (cable end 43025-1400, latch)",
       "schematicPosition": {
         "x": 1710,
         "y": 13800
@@ -1273,59 +1291,73 @@
       "cavities": [
         {
           "id": "ORIN_GPIO_TRIG_IN",
-          "signal": "TRIG_IN"
+          "signal": "TRIG_IN",
+          "designation": "15"
         },
         {
           "id": "ORIN_GPIO_STROBE1",
-          "signal": "STROBE1"
+          "signal": "STROBE1",
+          "designation": "16"
         },
         {
           "id": "ORIN_GPIO_STROBE2",
-          "signal": "STROBE2"
+          "signal": "STROBE2",
+          "designation": "22"
         },
         {
           "id": "ORIN_GPIO_STROBE3",
-          "signal": "STROBE3"
+          "signal": "STROBE3",
+          "designation": "29"
         },
         {
           "id": "ORIN_GPIO_STROBE4",
-          "signal": "STROBE4"
+          "signal": "STROBE4",
+          "designation": "32"
         },
         {
           "id": "ORIN_GPIO_STROBE5",
-          "signal": "STROBE5"
+          "signal": "STROBE5",
+          "designation": "37"
         },
         {
           "id": "ORIN_GPIO_STROBE6",
-          "signal": "STROBE6"
+          "signal": "STROBE6",
+          "designation": "36"
         },
         {
           "id": "ORIN_GPIO_GND_1",
-          "signal": "GND_1"
+          "signal": "GND_1",
+          "designation": "6"
         },
         {
           "id": "ORIN_GPIO_GND_2",
-          "signal": "GND_2"
+          "signal": "GND_2",
+          "designation": "9"
         },
         {
           "id": "ORIN_GPIO_GND_3",
-          "signal": "GND_3"
+          "signal": "GND_3",
+          "designation": "14"
         },
         {
           "id": "ORIN_GPIO_GND_4",
-          "signal": "GND_4"
+          "signal": "GND_4",
+          "designation": "20"
         },
         {
           "id": "ORIN_GPIO_GND_5",
-          "signal": "GND_5"
+          "signal": "GND_5",
+          "designation": "25"
         },
         {
           "id": "ORIN_GPIO_GND_6",
-          "signal": "GND_6"
+          "signal": "GND_6",
+          "designation": "30"
         },
         {
           "id": "ORIN_GPIO_GND_7",
-          "signal": "GND_7"
+          "signal": "GND_7",
+          "designation": "34"
         }
       ],
       "width": 150,
@@ -1333,7 +1365,7 @@
     },
     {
       "id": "J9",
-      "label": "J9 PWR IN 5V",
+      "label": "J9 PWR IN 5V (cable end 43025-0400, latch)",
       "schematicPosition": {
         "x": 1710,
         "y": 15000
@@ -3335,7 +3367,7 @@
   "schematicNotes": [
     {
       "id": "note_1",
-      "text": "T1004625 harness v1.3 per-cable model. NOT fab/flight release. Verify import in harness.design.",
+      "text": "T1004625 harness per-cable model. NOT fab/flight release. Schema-checked; not imported into the harness.design app.",
       "schematicPosition": {
         "x": 90,
         "y": 30
@@ -3355,7 +3387,7 @@
     },
     {
       "id": "note_3",
-      "text": "J10 Micro-Fit 2x10 carries 18 sync conductors (6x GND/TRIG/STROBE) + 2 GND; J11 Micro-Fit 2x7 goes to Orin J30.",
+      "text": "Camera sync: M5 3-contact, numbered 1 GND, 3 INOUT (trigger, set as GPI index 2), 4 OUT (strobe, GPO index 1, TTL >4.5V). No 4th contact. Pigtail colours unverified: continuity-check before power.",
       "schematicPosition": {
         "x": 90,
         "y": 210
@@ -3365,7 +3397,7 @@
     },
     {
       "id": "note_4",
-      "text": "W01-W08 have screw-lock C plugs, but J1-J8 as fitted have no threads, so no USB link is locked at the board. Type-A ends have no lock. P-clamp every end.",
+      "text": "Locked both ends: W09-W14, W15 board end only, W16 board end only. No USB link is locked: J1-J8 and the camera adapter have no screw holes; Orin Type-A and J30 have no latch. P-clamp every end.",
       "schematicPosition": {
         "x": 90,
         "y": 300
@@ -3395,7 +3427,7 @@
     },
     {
       "id": "note_7",
-      "text": "Sync pigtails keep 5.0m untrimmed equal length. Verify M5 pinout by continuity before power.",
+      "text": "Sync pigtails keep 5.0m untrimmed equal length.",
       "schematicPosition": {
         "x": 90,
         "y": 570

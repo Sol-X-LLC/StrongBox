@@ -10,6 +10,10 @@ This models functional conductors; the second SuperSpeed lane and SBU are
 not modelled (a C-to-C cable carries one lane set; the board's HD3SS3220
 muxes select it by CC). Import into harness.design and verify
 before release -- this generator validates structure, not the app.
+See HARNESS.md for the locking table, camera GPIO pinout and import status.
+harness.json is the full model (read by generate_bom.py); harness-usb.json and
+harness-sync-power.json are the same data split to stay under the free plan's
+100 connections per harness.
 """
 import json
 from pathlib import Path
@@ -155,6 +159,21 @@ PWR_SIGNALS = ["P5V_1", "P5V_2", "GND_1", "GND_2"]
 connector("J9", "J9 PWR IN 5V", "part_j9", PWR_SIGNALS, 1710, shell=False)
 connector("PWR_SRC", "PWR SOURCE 5V", "part_pwrsrc", PWR_SIGNALS, 90, shell=False)
 
+# ---- connector-shell designations and exact ends (labels are not read by generate_bom.py)
+_by_id = {c["id"]: c for c in connectors}
+for i in range(1, 7):
+    _by_id[f"CAM{i}_USB"]["label"] = f"CAM{i} USB-C (ADPT-MU-17x17-CX3-TC-V, NO screw holes)"
+    _m5 = _by_id[f"CAM{i}_M5"]
+    _m5["label"] = f"CAM{i} M5 I/O (Binder 09 3105 81 03, screw lock)"
+    # Ximea xiMU manual v260909 p.50: 1 GPIO_GND, 3 INOUT (trigger), 4 OUT (strobe)
+    for cav, pin in zip(_m5["cavities"], ("1", "3", "4")):
+        cav["designation"] = pin
+for cav, pin in zip(_by_id["ORIN_GPIO"]["cavities"], J30_PINS):
+    cav["designation"] = str(pin)
+_by_id["J9"]["label"] = "J9 PWR IN 5V (cable end 43025-0400, latch)"
+_by_id["J10"]["label"] = "J10 SYNC 2x10 (cable end 43025-2000, latch)"
+_by_id["J11"]["label"] = "J11 SYNC 2x7 (cable end 43025-1400, latch)"
+
 # ---- cable parts
 cable_part("part_cable_ac", "U3HLA01C12-010", "Newnex",
            "1.0m USB-A to USB-C dual screw-lock (C end), OD 6.3mm, min bend 12xOD (drawing rev A), Rp 56k in C plug, 10Gbps@1m, 5V/3A, -30..+80C (reseller figure, not on drawing); P-clamp A end; VBUS/GND gauge verify with vendor, spec >=22AWG",
@@ -228,13 +247,13 @@ cable("W16", "W16 ORIN J30>J11", "part_cable_trunk", [
 ], 1.0, shield=("SP_SHLD", "Splice"))
 
 for i, text in enumerate([
-    "T1004625 harness v1.3 per-cable model. NOT fab/flight release. Verify import in harness.design.",
+    "T1004625 harness per-cable model. NOT fab/flight release. Schema-checked; not imported into the harness.design app.",
     "J9 Micro-Fit 43045-0412 (pins 1,2 +5V; 3,4 GND). Load 2.11A max, 2.95A at 1.4x (calculated before the 88-QFN and regulator swaps). The 7A figure is unsubstantiated.",
-    "J10 Micro-Fit 2x10 carries 18 sync conductors (6x GND/TRIG/STROBE) + 2 GND; J11 Micro-Fit 2x7 goes to Orin J30.",
-    "W01-W08 have screw-lock C plugs, but J1-J8 as fitted have no threads, so no USB link is locked at the board. Type-A ends have no lock. P-clamp every end.",
+    "Camera sync: M5 3-contact, numbered 1 GND, 3 INOUT (trigger, set as GPI index 2), 4 OUT (strobe, GPO index 1, TTL >4.5V). No 4th contact. Pigtail colours unverified: continuity-check before power.",
+    "Locked both ends: W09-W14, W15 board end only, W16 board end only. No USB link is locked: J1-J8 and the camera adapter have no screw holes; Orin Type-A and J30 have no latch. P-clamp every end.",
     "CC Rp/Rd and orientation are inside the eight HD3SS3220 muxes on the board; no discrete resistors.",
     "Temperature: external -40..+125C is NOT met by frozen camera/hub/cables. See power-thermal-environment.md engineered zones.",
-    "Sync pigtails keep 5.0m untrimmed equal length. Verify M5 pinout by continuity before power.",
+    "Sync pigtails keep 5.0m untrimmed equal length.",
 ]):
     notes.append({"id": f"note_{i+1}", "text": text,
                   "schematicPosition": {"x": 90, "y": 30 + i * 90},
@@ -311,3 +330,35 @@ out.write_text(json.dumps(doc, indent=2) + "\n")
 print(f"wrote {out}: {len(connectors)} connectors, {len(cables)} cables, "
       f"{len(bundles)} bundles, {sync_cores} sync conductors, "
       f"{len(ids)} unique ids")
+
+
+def conductors(d):
+    return len(d["wires"]) + sum(len(c["cores"]) + ("shield" in c) for c in d["cables"])
+
+
+def subset(cable_ids, with_splice):
+    """Self-contained view of doc holding only these cables and what they touch."""
+    cabs = [c for c in cables if c["id"] in cable_ids]
+    ends = {w[e]["id"] for c in cabs for w in c["cores"] for e in ("source", "target")}
+    conns = [c for c in connectors if c["id"] in ends]
+    cpids = {c["partId"] for c in conns}
+    kpids = {c["partId"] for c in cabs}
+    return dict(doc, connectors=conns, cables=cabs,
+                wires=wires if with_splice else [],
+                splices=splices if with_splice else [],
+                bundles=[b for b in bundles if b["id"][len("bundle_"):] in cable_ids],
+                connectorParts=[p for p in connector_parts if p["id"] in cpids],
+                cableParts=[p for p in cable_parts if p["id"] in kpids])
+
+
+usb_ids = {f"W{i:02d}" for i in range(1, 9)}
+parts_out = {
+    "harness-usb.json": subset(usb_ids, False),
+    "harness-sync-power.json": subset({c["id"] for c in cables} - usb_ids, True),
+}
+assert sum(conductors(d) for d in parts_out.values()) == conductors(doc)
+for name, d in parts_out.items():
+    assert conductors(d) <= 100, (name, conductors(d))
+    Path(__file__).with_name(name).write_text(json.dumps(d, indent=2) + "\n")
+    print(f"wrote {name}: {len(d['connectors'])} connectors, {conductors(d)} connections")
+print(f"harness.json: {conductors(doc)} connections")
