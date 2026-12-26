@@ -63,7 +63,7 @@ This is **not** Blaze's PRD. The referenced PRD repository is not accessible to 
 | P-3 | Parts rated at least 1.4x nominal | PROMPT | MET-ON-PAPER for actual camera loads only |
 | P-4 | External 5.0 V supply, 4.75-5.25 V at the board | ASSUMED | |
 | P-5 | One eFuse per hub (2.0 A typ, 1.85-2.17 A) and one current-limited switch per camera port (about 0.36 / 0.41 / 0.46 A) | DERIVED | Captured: TPS25940-Q1 with 44.2k, TPS2553-Q1 with 64.9k; UNMEASURED |
-| P-6 | Supply 5.15-5.25 V at J9 with low source resistance (about 50 mohm or less), so ports stay at 4.75 V or more | DERIVED (simulation with assumed parasitics) | UNMEASURED; re-run for the new eFuse, switch and buck parts is recorded in `COMPLETION-RESULT.md` |
+| P-6 | Supply 5.15-5.25 V at J9 with low source resistance (about 50 mohm or less), so ports stay at 4.75 V or more | DERIVED (simulation with assumed parasitics) | UNMEASURED; for the state of the re-run with the new eFuse, switch and buck parts see `COMPLETION-RESULT.md` |
 | P-7 | Grade 1 power parts (TPS25940-Q1, TPS62813-Q1, TPS2553-Q1) | DERIVED from E-1 | Fitted |
 
 ### 2.5 Mechanical and fabrication
@@ -74,7 +74,7 @@ This is **not** Blaze's PRD. The referenced PRD repository is not accessible to 
 | F-3 | Trace tolerance ±0.005 mm | PROMPT | BLOCKED-EXTERNAL: much tighter than usual etch capability; needs fab quote. Impedance coupon acceptance (D-10) is our working control |
 | F-4 | Locking connectors rated 40 g | PROMPT | **NOT MET:** the fitted USB-C receptacle (Molex 105450-0101) has no screw lock. No g rating found for any connector |
 | F-6 | Screw-lock USB-C receptacle (Amphenol MUSBRM1CBQ0); port pitch at least 29 mm; cables clamped near each plug | DERIVED | **Selected, not fitted:** needs a board of about 150 x 182 mm (D5) |
-| F-7 | Mounting holes placed to pass the 40 g screen with clamped or point support | DERIVED from simulation | Board carries 13 holes; the 40 g result for this placement is recorded in `impact-electronics/` (simulation) |
+| F-7 | Mounting holes placed to pass the 40 g screen with clamped or point support | DERIVED from simulation | Board carries 13 holes; a 40 g result counts only if `impact-electronics/` names this board commit (simulation) |
 | F-5 | Board starts at 30x30 mm and grows as parts require | ASSUMED | Board is 150x140 mm (D5) |
 
 ## 3. Decisions
