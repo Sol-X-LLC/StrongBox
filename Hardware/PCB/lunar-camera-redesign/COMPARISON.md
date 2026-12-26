@@ -1,6 +1,6 @@
 # Unconstrained redesign vs the T1004625 design
 
-Compared: this directory vs `Hardware/PCB/T1004625/` on branch `Xmas-Token-Maxxing` (PR #4) at commit **bc3d4b9** (2026-12-26 03:02 UTC).
+Compared: this directory vs `Hardware/PCB/T1004625/` on branch `Xmas-Token-Maxxing` (PR #4) at commit **a589ae1** (2026-12-26 04:51 UTC). That branch is moving; re-check before relying on a figure. Figures below are for its parent-directory 150 x 140 board; a589ae1 also adds an alternate board in `lane1-revb-qfn/` (88-QFN hub, datasheet Rev *W) that does not yet pass DRC (1693 violations, 182 unconnected).
 Both are **paper designs. Neither is fabrication-ready and neither has been built or measured.** Nothing in T1004625 was deleted, renamed or edited.
 
 ## Short verdict
@@ -23,7 +23,7 @@ Both are **paper designs. Neither is fabrication-ready and neither has been buil
 | ERC / DRC | ERC 0 errors, 0 warnings; DRC 0 violations, **141 unconnected** (32 of 64 SuperSpeed pairs unrouted), KiCad 10.0.9 | ERC 0, DRC 0 violations, 0 unconnected, parity 0 on both boards; coax traces partly off 50 ohm width (KiCad 9.0.9) | each project's reports |
 | Controlled impedance | 90 ohm geometry solved 89.3-90.5 ohm; over length budget on 18 pairs | 50/100 ohm widths solved and applied; **CSI legs not routed as coupled pairs**, so 100 ohm differential is not achieved | sims |
 | Thermal | Conditioned enclosure + heaters; camera and cables miss -40/+125 | Board passes (Tj about 90 C worst, chassis 70 C). Camera head passes only at a polar site with radiator and heater; 134 C at equator noon | models, assumed conductances |
-| Vibration / shock | 60x45 screen passes; its notes say the 150x140 board has not been checked | Margin 1.19-1.57 at GEVS as built; **fails** with x2 chassis amplification (0.59-0.79), a lost mount (0.61), and the camera head is marginal (0.99) | sims/asbuilt.out |
+| Vibration / shock | 150x140 screened (commit 7434b2a): its 4 holes fail the deflection screen, 11 recommended, not yet on the board | Margin 1.19-1.57 at GEVS as built; **fails** with x2 chassis amplification (0.59-0.79), a lost mount (0.61), and the camera head is marginal (0.99) | sims/asbuilt.out |
 | 100 mph | No survival claim | No survival claim (2.55 m stopping distance at 40 g) | physics |
 | Fault containment | Shared board, power input, sync connector; a hub loss takes 3 of 6 | A deserializer loss takes 2 of 6, camera or cable loss 1 of 6; shared board and input remain | design |
 | Radiation data | None for hub or camera | None for SerDes or sensor | open |
@@ -57,4 +57,4 @@ Sensor unselected; custom camera head (optics, housing, outgassing all open); no
 1. Required resolution and frame rate (PRD). If 5 MP is mandatory and soon, stay with USB or qualify an OX05C-class sensor.
 2. A SerDes and sensor radiation test.
 3. Whether camera-side temperature must really reach -40/+125 C.
-4. Ideas worth back-porting to T1004625 now: J24/J33 split, mount count and chassis transmissibility check for the 150x140 board, per-camera fault containment review.
+4. Ideas worth back-porting to T1004625 now: J24/J33 split, adding the 11 mounts its own screen recommends, a chassis transmissibility check, per-camera fault containment review.
