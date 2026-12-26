@@ -1370,7 +1370,7 @@ def pair_len(tracks, u, net):
     ends = u.endpts[net]
 
     def nodes(c, rect):
-        return [n for n in g if rect[0] - 1e-3 <= T(n[1]) <= rect[2] + 1e-3 and rect[1] - 1e-3 <= T(n[2]) <= rect[3] + 1e-3]
+        return [n for n in g if n[0] == "F.Cu" and rect[0] - 1e-3 <= T(n[1]) <= rect[2] + 1e-3 and rect[1] - 1e-3 <= T(n[2]) <= rect[3] + 1e-3]
     src, dst = nodes(*ends[0]), set(nodes(*ends[1]))
     heap = [(math.dist((T(n[1]), T(n[2])), ends[0][0]), n) for n in src]
     heapq.heapify(heap)
