@@ -1,7 +1,7 @@
 {
  "status": "SIMULATION / CALCULATION ONLY; nothing built or measured",
- "board_sha256": "39d696cdb2eb0630716a68e88889edd2b1ea4b859608935612f6aa98be5583f2",
- "heat_capacity_J_per_K": 721,
+ "board_sha256": "2f537728adab99adea2c6e625658e6757c3a45a755021024eb28ad157a86c228",
+ "heat_capacity_J_per_K": 724,
  "environment": "unpowered; external and sink anywhere in -40..+125 C",
  "hot_soak": {
   "strap_fixed": {
@@ -13,33 +13,33 @@
     "70": 0.28,
     "80": 0.37,
     "85": 0.42,
-    "105": 0.74,
+    "105": 0.75,
     "125": null
    }
   },
   "heat_switch_open": {
    "G_W_per_K": 0.0875,
-   "tau_h": 2.29,
+   "tau_h": 2.3,
    "hours_from_25C_to": {
     "50": 0.66,
     "65": 1.17,
-    "70": 1.37,
-    "80": 1.83,
-    "85": 2.1,
-    "105": 3.68,
+    "70": 1.38,
+    "80": 1.84,
+    "85": 2.11,
+    "105": 3.7,
     "125": null
    }
   },
   "switch_open_improved_isolation": {
    "G_W_per_K": 0.0335,
-   "tau_h": 5.98,
+   "tau_h": 6.01,
    "hours_from_25C_to": {
-    "50": 1.72,
-    "65": 3.05,
-    "70": 3.57,
-    "80": 4.77,
-    "85": 5.48,
-    "105": 9.62,
+    "50": 1.73,
+    "65": 3.07,
+    "70": 3.59,
+    "80": 4.8,
+    "85": 5.5,
+    "105": 9.67,
     "125": null
    }
   }
@@ -84,9 +84,9 @@
  "cold_side": {
   "strap_fixed": {
    "hours_from_25C_to": {
-    "0": 0.22,
+    "0": 0.23,
     "-25": 0.68,
-    "-30": 0.86
+    "-30": 0.87
    },
    "steady_C": -40.0,
    "keepalive_W_to_hold": {
@@ -97,9 +97,9 @@
   },
   "heat_switch_open": {
    "hours_from_25C_to": {
-    "0": 1.11,
-    "-25": 3.36,
-    "-30": 4.28
+    "0": 1.12,
+    "-25": 3.37,
+    "-30": 4.31
    },
    "steady_C": -40.0,
    "keepalive_W_to_hold": {
@@ -110,9 +110,9 @@
   },
   "switch_open_improved_isolation": {
    "hours_from_25C_to": {
-    "0": 2.9,
-    "-25": 8.77,
-    "-30": 11.19
+    "0": 2.92,
+    "-25": 8.81,
+    "-30": 11.24
    },
    "steady_C": -40.0,
    "keepalive_W_to_hold": {
@@ -138,8 +138,8 @@
    "basis": "no MPN (BOM gap)",
    "qty": 2,
    "refs": [
-    "C201",
-    "C101"
+    "C101",
+    "C201"
    ],
    "hot_margin_K": null,
    "cold_margin_K": null
@@ -153,12 +153,12 @@
    "basis": "operating (no storage figure)",
    "qty": 8,
    "refs": [
+    "J2",
+    "J6",
     "J1",
-    "J4",
-    "J7",
     "J8",
-    "J5",
-    "J6"
+    "J4",
+    "J3"
    ],
    "hot_margin_K": -40.0,
    "cold_margin_K": -10.0
@@ -172,9 +172,9 @@
    "basis": "operating (no storage figure)",
    "qty": 3,
    "refs": [
-    "J10",
     "J9",
-    "J11"
+    "J11",
+    "J10"
    ],
    "hot_margin_K": -20.0,
    "cold_margin_K": 0.0
@@ -188,31 +188,12 @@
    "basis": "operating per bom.csv MPN",
    "qty": 248,
    "refs": [
-    "C270",
-    "C102",
-    "C4010",
-    "C6008",
-    "C8013",
-    "C250"
-   ],
-   "hot_margin_K": 0.0,
-   "cold_margin_K": 15.0
-  },
-  {
-   "family": "polymer cap (KEMET T598D157M010ATE045 per bom.csv)",
-   "band_C": [
-    -55,
-    125
-   ],
-   "basis": "operating (no storage figure)",
-   "qty": 6,
-   "refs": [
-    "C4011",
-    "C3011",
-    "C6011",
-    "C8011",
-    "C7011",
-    "C5011"
+    "C6004",
+    "C2008",
+    "C8004",
+    "C3010",
+    "C1005",
+    "C271"
    ],
    "hot_margin_K": 0.0,
    "cold_margin_K": 15.0
@@ -226,10 +207,46 @@
    "basis": "operating (no storage figure)",
    "qty": 4,
    "refs": [
-    "FB102",
     "FB101",
-    "FB202",
-    "FB201"
+    "FB102",
+    "FB201",
+    "FB202"
+   ],
+   "hot_margin_K": 0.0,
+   "cold_margin_K": 15.0
+  },
+  {
+   "family": "inductor",
+   "band_C": [
+    -40,
+    125
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 4,
+   "refs": [
+    "L201",
+    "L202",
+    "L101",
+    "L102"
+   ],
+   "hot_margin_K": 0.0,
+   "cold_margin_K": 0.0
+  },
+  {
+   "family": "polymer cap (KEMET T598D157M010ATE045 per bom.csv)",
+   "band_C": [
+    -55,
+    125
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 6,
+   "refs": [
+    "C6011",
+    "C7011",
+    "C8011",
+    "C4011",
+    "C5011",
+    "C3011"
    ],
    "hot_margin_K": 0.0,
    "cold_margin_K": 15.0
@@ -243,47 +260,11 @@
    "basis": "operating (no storage figure)",
    "qty": 2,
    "refs": [
-    "Y1",
-    "Y2"
+    "Y2",
+    "Y1"
    ],
    "hot_margin_K": 0.0,
    "cold_margin_K": 0.0
-  },
-  {
-   "family": "inductor",
-   "band_C": [
-    -40,
-    125
-   ],
-   "basis": "operating (no storage figure)",
-   "qty": 4,
-   "refs": [
-    "L201",
-    "L202",
-    "L102",
-    "L101"
-   ],
-   "hot_margin_K": 0.0,
-   "cold_margin_K": 0.0
-  },
-  {
-   "family": "USB mux",
-   "band_C": [
-    -65,
-    150
-   ],
-   "basis": "storage",
-   "qty": 8,
-   "refs": [
-    "UM3",
-    "UM2",
-    "UM1",
-    "UM7",
-    "UM4",
-    "UM6"
-   ],
-   "hot_margin_K": 25.0,
-   "cold_margin_K": 25.0
   },
   {
    "family": "port switch",
@@ -294,48 +275,12 @@
    "basis": "storage",
    "qty": 6,
    "refs": [
-    "UP4",
     "UP6",
-    "UP3",
-    "UP5",
     "UP8",
-    "UP7"
-   ],
-   "hot_margin_K": 25.0,
-   "cold_margin_K": 25.0
-  },
-  {
-   "family": "logic",
-   "band_C": [
-    -65,
-    150
-   ],
-   "basis": "storage",
-   "qty": 8,
-   "refs": [
-    "UG4",
-    "UG6",
-    "UG3",
-    "UG5",
-    "US2",
-    "US1"
-   ],
-   "hot_margin_K": 25.0,
-   "cold_margin_K": 25.0
-  },
-  {
-   "family": "buck Q1",
-   "band_C": [
-    -65,
-    150
-   ],
-   "basis": "storage",
-   "qty": 4,
-   "refs": [
-    "U5",
-    "U6",
-    "U7",
-    "U8"
+    "UP3",
+    "UP7",
+    "UP5",
+    "UP4"
    ],
    "hot_margin_K": 25.0,
    "cold_margin_K": 25.0
@@ -356,16 +301,39 @@
    "cold_margin_K": 25.0
   },
   {
-   "family": "eFuse Q1",
+   "family": "logic",
    "band_C": [
     -65,
     150
    ],
    "basis": "storage",
-   "qty": 2,
+   "qty": 8,
    "refs": [
-    "U3",
-    "U4"
+    "UG5",
+    "UG3",
+    "UG8",
+    "UG6",
+    "US2",
+    "US1"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "USB mux",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 8,
+   "refs": [
+    "UM7",
+    "UM8",
+    "UM6",
+    "UM3",
+    "UM1",
+    "UM4"
    ],
    "hot_margin_K": 25.0,
    "cold_margin_K": 25.0
@@ -385,6 +353,38 @@
    "cold_margin_K": 15.0
   },
   {
+   "family": "buck Q1",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 4,
+   "refs": [
+    "U7",
+    "U8",
+    "U5",
+    "U6"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "eFuse Q1",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 2,
+   "refs": [
+    "U4",
+    "U3"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
    "family": "chip resistor",
    "band_C": [
     -55,
@@ -393,12 +393,12 @@
    "basis": "operating (no storage figure)",
    "qty": 149,
    "refs": [
-    "R227",
-    "R6006",
-    "R4006",
-    "R1002",
-    "R7007",
-    "R220"
+    "R101",
+    "R5004",
+    "R208",
+    "R8001",
+    "R904",
+    "R207"
    ],
    "hot_margin_K": 30.0,
    "cold_margin_K": 15.0
@@ -412,12 +412,12 @@
    "basis": "storage",
    "qty": 32,
    "refs": [
+    "D704",
+    "D801",
     "D503",
-    "D303",
     "D403",
-    "D803",
-    "D504",
-    "D103"
+    "D304",
+    "D604"
    ],
    "hot_margin_K": 30.0,
    "cold_margin_K": 25.0
@@ -430,10 +430,10 @@
    "qfn_eff": 1e-05,
    "ceramic": 7e-06
   },
-  "bolt_pattern_max_radius_mm": 110.4,
-  "max_hole_spacing_mm": 193.9,
-  "hot_boss_to_hole_radial_mm": 0.106,
-  "cold_boss_to_hole_radial_mm": -0.069,
+  "bolt_pattern_max_radius_mm": 89.1,
+  "max_hole_spacing_mm": 176.8,
+  "hot_boss_to_hole_radial_mm": 0.086,
+  "cold_boss_to_hole_radial_mm": -0.056,
   "M3_clearance_radial_mm": 0.1,
   "solder_joints": {
    "hub QFN-88 10x10, corner": {

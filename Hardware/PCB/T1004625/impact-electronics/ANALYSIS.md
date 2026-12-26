@@ -296,3 +296,9 @@ Holes [S], mm: (4,4), (75,4), (132,4), (132,26.6), (132,47.2), (4,70), (75,70), 
 The margin at nominal is 9 %. The constants c and L are recalled from Steinberg, not checked against the text. J10 (bottom-edge 20-pin power header, 18 g with plug and wires, assumed) is the worst point; clamping its wires to the chassis would add margin but is not credited here. Shock: the 44.7 m/s pulses in `refit40g.json` still far exceed the 500 ue screen at 100 mm stroke; no 100 mph claim.
 
 **Owed:** a vibration test; grip design detail (bracket screws, insulating pad, engagement tolerance); measured masses and board modulus. Rerun: `thermal-mech/run_refit.sh`.
+
+### Rerun on the current board (SHA-256 2f537728..., after the USB2 reroute; simulation only)
+40 g quasi-static, 25 screws + 15 grips modelled as rigid points: first mode 807 / 910 Hz (point / clamped), deflection
+0.022 / 0.018 mm against a 0.082 mm screen at the 20 mm support spacing (8 mm part). The **random** screen is above the
+allowable in several sensitivity cases (ratio up to 1.95: softer board, 10 g hub heatsinks, 10 mm parts). Screws alone:
+1.04 mm, fails. The result therefore depends on grips that are not designed.

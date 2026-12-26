@@ -194,3 +194,10 @@ Method: DC network of every power net and ground (tracks, vias, zone fills), the
 - The clamp fingers are separate brackets; their fixing screws, the insulating pad and the engagement tolerance are NOT designed. Assembly order: board onto ledges and bosses, screws, then clamps. Twenty-five screw bosses and fifteen grips also set the machining and assembly cost.
 - Electro-thermal rerun: design-case hub rise 22.7 K (26.6 K at 0.15 mm mesh), sink max 25 C at external +125 C: unchanged in substance. Grips are not credited as heat paths.
 - 40 g and Steinberg results: `../impact-electronics/ANALYSIS.md` section 12. Vacuum outgassing of the grip pad material must be screened. Export classification (EAR 9A515 / ITAR) must be named before any fab or vendor step; none taken.
+
+## 11. Enclosure lane check after the USB2 reroute (board SHA-256 2f537728...)
+`run_refit.sh` (now including `survival.py`) rerun on the current board; simulation only. 25 bosses, 15 grips, no solid
+interference reported, base 579 g. Design-case plate maximum 52.3 C, sink maximum 25.4 C at external +125 C (k x0.5):
+the operating verdict of section 9.3 is unchanged. Unpowered survival: `SURVIVAL.md`. Edge grips are envelopes only
+(bracket, screws, pad not designed). The clamp fingers stand inside the span of the 21 mm port apertures; mated plug
+envelopes are not in the CAD, so clearance to the 19.4 mm screw-lock overmold is **not checked**.

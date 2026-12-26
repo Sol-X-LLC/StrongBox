@@ -1,5 +1,7 @@
 # T1004625 unpowered survival, -40..+125 C (2026-12-26)
 
+Computed on the board with 25 M3 screws and 15 edge grips, file SHA-256 2f537728...
+
 Simulation and calculation only; nothing built or measured. This is the **unpowered** case. The powered
 (operating) case is `DESIGN.md` s9 and `refit_electrothermal.json`; it is not repeated here.
 Script: `survival.py` (run by `run_refit.sh`), results `survival.json`. Tags: [C] computed here,
@@ -23,7 +25,7 @@ At the cold end the fitted receptacles, cameras and cables are rated above -40 C
 | Micro-Fit J9-J11 | 3 | -40..+105 | 20 K | 0 | operating [S4]; some Micro-Fit variants list +125, these part numbers not confirmed |
 | C101, C201 (no part number) | 2 | unknown | unknown | unknown | BOM gap |
 | MLCCs, ferrites, inductors, polymer caps, crystals | 264 | -55/-40..+125 | 0 K (no margin) | 0 K or better | bom.csv; series figures partly [R] |
-| Hubs, muxes, ICs, TVS, ESD arrays | 65 | -65..+150 (TVS -55) | none | none | storage; HD3SS3220 [S5], others [R] |
+| Hubs, muxes, ICs, TVS, ESD arrays | 63 | -65..+150 (TVS -55) | none | none | storage; HD3SS3220 [S5], others [R] |
 | Chip resistors | 149 | -55..+155 | none | none | [R] |
 
 So on published figures, with no margin:
@@ -33,15 +35,15 @@ So on published figures, with no margin:
 
 ## 3. Time the insulation buys (transient, board enclosure only) [C on A]
 
-Heat capacity 721 J/K (6061 base and lid from the STEP, board, parts). Start 25 C, surroundings and sink at
+Heat capacity 724 J/K (6061 base and lid from the STEP, board, parts). Start 25 C, surroundings and sink at
 +125 C. Cameras and cables are outside this enclosure and are **not** covered: they have little mass and
 no modelled insulation, so assume they follow the environment.
 
 | Configuration | G W/K | tau h | h to 70 C | h to 85 C | h to 105 C | Cold: h to -25 C at -40 |
 |---|---|---|---|---|---|---|
-| Strap fixed to sink (current design) | 0.434 | 0.46 | 0.28 | 0.42 | 0.74 | 0.68 |
-| Heat switch open (ON/OFF 100:1) | 0.0875 | 2.29 | 1.37 | 2.10 | 3.68 | 3.36 |
-| Switch open and isolation improved to 0.03 W/K | 0.034 | 5.98 | 3.57 | 5.48 | 9.62 | 8.77 |
+| Strap fixed to sink (current design) | 0.434 | 0.46 | 0.28 | 0.42 | 0.75 | 0.68 |
+| Heat switch open (ON/OFF 100:1) | 0.0875 | 2.30 | 1.38 | 2.11 | 3.70 | 3.38 |
+| Switch open and isolation improved to 0.03 W/K | 0.034 | 6.00 | 3.59 | 5.50 | 9.67 | 8.83 |
 
 The third row needs thinner or longer camera cables, which dominate the leak; no design for that exists.
 
@@ -82,10 +84,11 @@ heaters are not sized here (no camera thermal model or housing data).
 
 ## 6. Material CTE, -40..+125 C (assembled at 25 C) [C on A]
 
-- **Bolt pattern:** 6061 grows more than the RO4003C/RO4450F board (23.6 vs about 14 ppm/K). Over the 110 mm
-  bolt-pattern radius the difference is 0.106 mm hot, -0.069 mm cold, against 0.1 mm radial clearance for M3
-  in the board's 3.2 mm holes. **Hot case uses all the clearance.** Request to the layout owner: 3.4 mm holes
-  (0.2 mm radial), or slotted outer holes; keep shoulder washers so screws can slide.
+- **Bolt pattern:** 6061 grows more than the RO4003C/RO4450F board (23.6 vs about 14 ppm/K). Over the 89 mm
+  bolt-pattern radius the difference is 0.086 mm hot, -0.056 mm cold, against 0.1 mm radial clearance for M3
+  in the board's 3.2 mm holes: **inside the clearance with only 0.014 mm left**, before hole position tolerance.
+  Recommended to the layout owner: 3.4 mm holes (0.2 mm radial). The 15 edge grips clamp the outline, where the
+  differential is larger (about 0.1 mm at the board corners): the grip pads must slide or be compliant.
 - **Solder joints** (Engelmaier leadless estimate, SnPb constants, indicative only; cycles to 50 % failure):
   hub QFN-88 corner about 52 cycles over the full -40..+125 C (range 10-305 for CTE mismatch 3-7 ppm/K and
   joint height 50-100 um), about 230 over -20..+70 C; 0805 MLCC about 760; crystal about 440. A lunar site

@@ -112,7 +112,7 @@
   76
  ],
  "gap_pad_note": "B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
- "board_sha256": "e48f7124ce4d0ddb1fc78101f076a667686c7844bce07863d2686e754d134312",
+ "board_sha256": "2f537728adab99adea2c6e625658e6757c3a45a755021024eb28ad157a86c228",
  "board_mm": [
   150.0,
   140.0,
