@@ -135,7 +135,21 @@ Shield: 1M || 100 nF || 10 nF to GND (AN Fig. 6, p8). AN also puts a BLM21PG221S
 
 ## h) Regenerating
 
-- Byte-identical rebuild of the committed files: run `python3 generate_kicad.py` with KiCad 10.0.9's Python. `routes.json` holds the copper; UUIDs are uuid5 / seeded KIID (two consecutive builds compared identical).
-- Re-routing from scratch (not deterministic, Freerouting varies): `PAIR_PASSES=2 python3 route.py freerouting-2.6.0.jar 3` (Java 25), then `python3 tools/prune_drc.py $PWD`, `python3 tools/add_return_vias.py $PWD`, `python3 tools/prune_drc.py $PWD`, `python3 generate_kicad.py`.
-- Netlist and ball check: `python3 tools/verify_netlist.py $PWD`.
-- DRC rules are in the generated `.kicad_pro`: clearance and track 0.09 mm, via 0.4 / 0.2 mm. The fabricator must confirm them.
+- Byte-identical rebuild of the committed files: run `python3 generate_kicad.py` with KiCad 10.0.9's Python. `routes.json` holds the copper; UUIDs are uuid5 / seeded KIID.
+- Re-routing from scratch (hours of CPU are not needed, about 40 minutes on one core; needs g++, numpy, KiCad 10): `python3 route.py`, then `python3 tools/finalize_routes.py`, then `python3 generate_kicad.py`. `finalize_routes.py` only removes copper that DRC rejects.
+- Netlist, ball map, placement rules and pad-to-pad skew: `python3 tools/verify_netlist.py $PWD`.
+- DRC rules are in the generated `.kicad_pro`: clearance and track 0.09 mm, via 0.4 / 0.2 mm (unchanged). The fabricator must confirm them.
+
+## i) Layout decisions (2026-12-26 route pass)
+
+| Item | Decision | Basis / limit |
+|---|---|---|
+| Router | own negotiated-congestion grid router (`route.py`, `router_core.cpp`) on F.Cu, In2, In5, B.Cu; Freerouting dropped | replaces a flow that left 141 connections open |
+| SuperSpeed on In2 | 0.11 mm trace / 0.13 mm gap, offset stripline (0.305 mm core to In1, about 0.084 mm RO4450F to In3), 90.4 ohm | own 2D finite-difference solver only (mesh-extrapolated); **no full-wave cross-check for this layer**. Sensitivity: width -0.02 mm gives 97.8, +0.02 mm with gap -0.02 gives 81.5 ohm, so a controlled-impedance coupon is required |
+| Inner hub balls | the two legs of a pair leave the BGA as single traces and couple on In2 outside the via field | uncoupled length is a few mm; no channel simulation |
+| Port pitch | J3-J8 at 20.6 mm | the locking plug overmold is 19.4 mm wide |
+| Mounting | 11 x M3 with a 3.45 mm radius copper keep-out on every layer; courtyards at least 5 mm from hole edges | pattern adapted from the 150 x 140 40 g screen in `impact-electronics/`; **the screen was not rerun on these positions** |
+| Hub pedestal | 18 x 18 mm on the back under each hub (outline on B.Fab): only the 43 0201 decoupling capacitors (0.33 mm) inside, nothing above 0.5 mm, no test pads | the gap pad must conform over the capacitors |
+| Thermal vias | ground vias within 6 x 6 mm / 18 x 18 mm of centre: U1 8 / 40, U2 10 / 42 (`tools/verify_netlist.py`) | fewer than the 6 % copper fraction over 3 x 3 mm assumed by `thermal-mech/`; thermal result not recomputed; vias in pads must be filled and capped |
+| AC capacitors | 100 nF 0201 (was 0402) | smaller pads, room for the pair between them; MPN not selected |
+| Parts swap to Grade 1 (TPS25940-Q1, TPS62813-Q1, TPS2553-Q1) | **not done** in this pass | routing came first |

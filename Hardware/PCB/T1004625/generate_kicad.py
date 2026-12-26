@@ -172,49 +172,57 @@ def write_footprints():
 
 
 # ====================================================== placement
-HUB_XY = {"U1": (70.0, 37.0), "U2": (70.0, 93.0)}
-PORT_Y = {3: 17.0, 4: 37.0, 5: 57.0, 6: 73.0, 7: 93.0, 8: 113.0}
+HUB_XY = {"U1": (70.05, 37.05), "U2": (70.05, 93.05)}   # puts every BGA ball on the 0.1 mm routing grid
+PORT_Y = {3: 16.25, 4: 36.85, 5: 57.45, 6: 82.55, 7: 103.15, 8: 123.75}   # >= 20.4 mm pitch: locking plug overmold is 19.4 mm
 FIXED = {}  # ref -> (x, y, rot)
 FIXED.update({k: (x, y, 0) for k, (x, y) in HUB_XY.items()})
-for j, y in ((1, 37.0), (2, 93.0)):
-    FIXED[f"J{j}"] = (5.0, y, 270)
-    FIXED[f"UM{j}"] = (18.0, y, 180)
+# connector x and y are chosen so the corridor between the two SMT pad rows, and every B-row pad, is on the routing grid
+for j, y in ((1, 37.05), (2, 93.05)):
+    FIXED[f"J{j}"] = (4.935, y, 270)
+    FIXED[f"UM{j}"] = (18.0, round(y - 0.05, 2), 180)
 for p, y in PORT_Y.items():
-    FIXED[f"J{p}"] = (BW - 5.0, y, 90)
-    FIXED[f"UM{p}"] = (BW - 18.0, y, 0)
-FIXED.update({"J9": (40.0, 6.5, 0), "J10": (48.0, BH - 7.0, 0), "J11": (105.0, BH - 7.0, 0),
-              "US1": (45.0, BH - 17.0, 90), "US2": (68.0, BH - 17.0, 90), "D9": (52.0, 6.0, 0),
+    FIXED[f"J{p}"] = (BW - 4.935, y, 90)
+    FIXED[f"UM{p}"] = (BW - 18.0, round(y - 0.05, 2), 0)
+FIXED.update({"J9": (40.0, 6.5, 0), "J10": (22.0, BH - 7.0, 0), "J11": (105.0, BH - 7.0, 0),
+              "US1": (45.0, BH - 17.0, 90), "US2": (64.0, BH - 17.0, 90), "D9": (52.0, 6.0, 0),
               "U3": (34.0, 16.0, 0), "U4": (34.0, 114.0, 0),
               "U5": (46.0, 20.0, 0), "U7": (46.0, 56.0, 0), "U6": (46.0, 110.0, 0), "U8": (46.0, 76.0, 0),
               "Y1": (70.0, 46.0, 0), "Y2": (70.0, 102.0, 0)})
-HOLES = [(4, 4), (BW - 24, 4), (4, BH - 4), (BW - 4, BH - 4)]
+# eleven M3 mounts, adapted from the 40 g screen's recommended pattern to this placement; no footprint
+# courtyard closer than HOLE_CLEAR to a hole edge, and a copper keep-out of WASHER_R on every layer
+HOLES = [(4.0, 4.0), (75.0, 4.0), (126.0, 4.0), (121.5, 46.8), (4.0, 70.0), (75.0, 70.0), (127.0, 70.0),
+         (121.5, 113.2), (4.0, BH - 4.0), (83.0, BH - 4.0), (BW - 4.0, BH - 4.0)]
+HOLE_CLEAR = 5.0
+WASHER_R = 3.45                    # no signal copper inside this radius
+PEDESTAL = 18.0                    # square cold-plate pedestal under each hub, B side (thermal-mech/DESIGN.md)
 
 
 def ac_caps():
-    """Series caps sit between the mux and its connector, in pin order."""
+    """Series caps sit between the mux and its connector, in pin order; mux decoupling beside it."""
     for ref, p in D.PARTS.items():
         a, b = p["pins"].get("1"), p["pins"].get("2")
         if a and a.endswith("_M"):
             j, lane, pol = re.match(r"J(\d)_(TX\d)_([PN])_M", a).groups()
             x, y, rot = FIXED[f"UM{j}"]
-            off = {("TX1", "P"): 1.3, ("TX1", "N"): 2.3, ("TX2", "P"): -1.1, ("TX2", "N"): -0.1}[(lane, pol)]
-            if rot == 0:
-                FIXED[ref] = (x + 4.0, y + off, 0)
-            else:
-                FIXED[ref] = (x - 4.0, y - off, 180)
+            off = {("TX1", "N"): 1.25, ("TX1", "P"): 1.95, ("TX2", "P"): -0.6, ("TX2", "N"): 0.1}[(lane, pol)]
+            FIXED[ref] = (x + 4.0, y + off, 0) if rot == 0 else (x - 4.0, y - off, 180)
+    for ref, (j, kind) in D.MUX_CAP.items():
+        x, y, rot = FIXED[f"UM{j}"]
+        dx, dy = {"33": (-2.6, 3.8), "5": (-1.6, -3.8), "bulk": (-4.4, -4.4)}[kind]
+        FIXED[ref] = (x + dx, y + dy, 0) if rot == 0 else (x - dx, y - dy, 180)
 
 
-# strips kept free of passives so the SuperSpeed pairs have a way through
+# areas kept free of searched passives on F so the SuperSpeed pairs have a way through
 def keepouts():
     out = []
     for j in range(1, 9):
         x, y, rot = FIXED[f"UM{j}"]
         if rot == 0:
-            out += [(x - 9, y - 2.5, x - 2.2, y + 2.5), (x + 5.0, y - 3.2, x + 14, y + 3.2), (x - 1.5, y + 2.5, x + 5.5, y + 5.5)]
+            out += [(x - 6, y - 3.0, x - 1.8, y + 3.2), (x - 2.5, y - 3.0, x + 10, y + 3.6), (x - 1.5, y + 2.5, x + 5.5, y + 5.5)]
         else:
-            out += [(x + 2.2, y - 2.5, x + 9, y + 2.5), (x - 14, y - 3.2, x - 5.0, y + 3.2), (x - 5.5, y - 5.5, x + 1.5, y - 2.5)]
+            out += [(x + 1.8, y - 3.2, x + 6, y + 3.0), (x - 10, y - 3.6, x + 2.5, y + 3.0), (x - 5.5, y - 5.5, x + 1.5, y - 2.5)]
     for x, y in HUB_XY.values():
-        out += [(x - 9, y - 2.5, x - 2.6, y + 2.5), (x + 2.6, y - 4, x + 9, y + 4)]
+        out.append((x - 7.5, y - 7.5, x + 7.5, y + 7.5))
     return out
 
 
@@ -240,6 +248,34 @@ def bbox(fp, margin=0.1):
 
 def overlap(a, b):
     return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+
+
+class Boxes:
+    """rectangles in 6 mm buckets"""
+
+    def __init__(self, items=()):
+        self.b = {}
+        for x in items:
+            self.append(x)
+
+    def cells(self, r):
+        return ((i, j) for i in range(int(r[0] // 6), int(r[2] // 6) + 1) for j in range(int(r[1] // 6), int(r[3] // 6) + 1))
+
+    def append(self, r):
+        for c in self.cells(r):
+            self.b.setdefault(c, []).append(r)
+
+    def __iadd__(self, items):
+        for x in items:
+            self.append(x)
+        return self
+
+    def hits(self, r):
+        for c in self.cells(r):
+            for o in self.b.get(c, ()):
+                if overlap(r, o):
+                    return True
+        return False
 
 
 def anchor_of(ref, placed, netmap):
@@ -273,11 +309,13 @@ def anchor_of(ref, placed, netmap):
 def place_all(board):
     netmap = D.nets()
     ac_caps()
-    placed, boxes = {}, {False: [], True: []}
+    placed, boxes = {}, {False: Boxes(), True: Boxes()}
+    hk = 1.6 + HOLE_CLEAR + 0.05
     for x, y in HOLES:
-        boxes[False].append((x - 3.4, y - 3.4, x + 3.4, y + 3.4))
-        boxes[True].append((x - 3.4, y - 3.4, x + 3.4, y + 3.4))
+        boxes[False].append((x - hk, y - hk, x + hk, y + hk))
+        boxes[True].append((x - hk, y - hk, x + hk, y + hk))
     keep = keepouts()
+    keepb = Boxes(keep)
 
     def put(ref, x, y, rot, back):
         p = D.PARTS[ref]
@@ -301,7 +339,9 @@ def place_all(board):
     def commit(ref, f, back):
         board.Add(f)
         placed[ref] = f
-        boxes[back].append(bbox(f, 0.05))
+        last = {}
+        last[back] = bbox(f, 0.05 if ref in FIXED else 0.12 if ref in D.CAP_BALL else 0.2)
+        boxes[back].append(last[back])
         for pad in f.Pads():
             net = D.PARTS[ref]["pins"].get(pad.GetNumber())
             if net:
@@ -315,18 +355,19 @@ def place_all(board):
                     board.Add(item)
                     pad.SetNet(item)
         if any(pad.GetAttribute() in (pcbnew.PAD_ATTRIB_PTH, pcbnew.PAD_ATTRIB_NPTH) for pad in f.Pads()):
-            boxes[not back].append(boxes[back][-1])
+            boxes[not back].append(last[back])
 
     for ref in sorted(FIXED, key=lambda r: (r not in D.PARTS, r)):
         x, y, rot = FIXED[ref]
         commit(ref, put(ref, x, y, rot, False), False)
 
-    def search(ref, ax, ay, back, rmax=40.0):
+    def search(ref, ax, ay, back, rmax=40.0, margin=0.2, avoid=None):
+        avoid = keepb if avoid is None else avoid
         f0 = put(ref, ax, ay, 0, back)
         dims = {}
         for rot in (0, 90):
             f0.SetOrientationDegrees(rot)
-            b = bbox(f0, 0.05)
+            b = bbox(f0, margin)
             dims[rot] = (b[0] - ax, b[1] - ay, b[2] - ax, b[3] - ay)
         step = 0.25
         for k in range(0, int(rmax / step)):
@@ -339,22 +380,22 @@ def place_all(board):
                     box = (x + d[0], y + d[1], x + d[2], y + d[3])
                     if box[0] < 0.5 or box[1] < 0.5 or box[2] > BW - 0.5 or box[3] > BH - 0.5:
                         continue
-                    if any(overlap(box, o) for o in boxes[back]):
+                    if boxes[back].hits(box):
                         continue
-                    if not back and any(overlap(box, o) for o in keep):
+                    if not back and avoid.hits(box):
                         continue
                     commit(ref, put(ref, x, y, rot, back), back)
                     return
         raise RuntimeError(f"no room for {ref} near {ax},{ay}")
 
-    # 1. per-ball decoupling goes on the back, around the BGA via field
+    # 1. per-ball decoupling goes on the back, around the BGA via field. These 0201s (0.33 mm) are the only
+    #    parts allowed inside the 18 x 18 mm cold-plate pedestal area (nothing above 0.5 mm; see verify_netlist.py)
     for x, y in HUB_XY.values():
         boxes[True].append((x - 2.6, y - 2.6, x + 2.6, y + 2.6))
-    boxes[True] += keep
     for ref in sorted(D.CAP_BALL, key=lambda r: int(r[1:])):
         hub, ball = D.CAP_BALL[ref]
         pos = placed[hub].FindPadByNumber(ball).GetPosition()
-        search(ref, pcbnew.ToMM(pos.x), pcbnew.ToMM(pos.y), True)
+        search(ref, pcbnew.ToMM(pos.x), pcbnew.ToMM(pos.y), True, margin=0.1, avoid=Boxes())
     # 2. everything else: large parts first, then by anchor
     rest = [r for r in D.PARTS if r not in placed]
     area = {}
@@ -388,6 +429,29 @@ def outline(board):
         f.Reference().SetVisible(False)
         f.SetAttributes(f.GetAttributes() | pcbnew.FP_BOARD_ONLY | pcbnew.FP_EXCLUDE_FROM_BOM)
         board.Add(f)
+        keepout(board, x, y, WASHER_R, f"mount_H{i}")
+
+
+def keepout(board, x, y, r, name):
+    """rule area on every copper layer: no tracks, vias or plane copper under a screw head"""
+    z = pcbnew.ZONE(board)
+    z.SetIsRuleArea(True)
+    ls = pcbnew.LSET()
+    for n in LAYER:
+        ls.AddLayer(getattr(pcbnew, n.replace(".", "_")))
+    z.SetLayerSet(ls)
+    z.SetZoneName(name)
+    z.SetDoNotAllowTracks(True)
+    z.SetDoNotAllowVias(True)
+    z.SetDoNotAllowZoneFills(True)
+    z.SetDoNotAllowPads(False)
+    z.SetDoNotAllowFootprints(False)
+    ol = z.Outline()
+    ol.NewOutline()
+    for k in range(32):
+        a = 2 * math.pi * k / 32
+        ol.Append(mm(x + r * math.cos(a)), mm(y + r * math.sin(a)))
+    board.Add(z)
 
 
 LAYER = {n: getattr(pcbnew, n.replace(".", "_")) for n in
@@ -417,16 +481,35 @@ def rect(x0, y0, x1, y1):
     return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
 
 
-def planes(board):
-    full = rect(0.5, 0.5, BW - 0.5, BH - 0.5)
-    for i, layer in enumerate(("In1.Cu", "In3.Cu", "In6.Cu")):
-        zone(board, "GND", layer, full, f"GND_{layer}")
-    zone(board, "+5V_A", "In4.Cu", rect(0.5, 0.5, BW - 0.5, 64.8), "5V_A")
-    zone(board, "+5V_B", "In4.Cu", rect(0.5, 65.2, BW - 0.5, BH - 0.5), "5V_B")
+def plane_rects():
+    """(net, layer, rectangle, priority). route.py uses the same list to place plane vias."""
+    out = [("GND", layer, (0.5, 0.5, BW - 0.5, BH - 0.5), 0) for layer in ("In1.Cu", "In3.Cu", "In6.Cu")]
+    out += [("+5V_A", "In4.Cu", (0.5, 0.5, BW - 0.5, 69.8), 0), ("+5V_B", "In4.Cu", (0.5, 70.2, BW - 0.5, BH - 0.5), 0)]
     for hub, h in (("U1", "A"), ("U2", "B")):
         x, y = HUB_XY[hub]
-        zone(board, f"+1V2_{h}", "In4.Cu", rect(x - 26, y - 17, x + 3.5, y + 17), f"1V2_{h}", 2)
-        zone(board, f"+3V3_{h}", "In4.Cu", rect(x + 3.9, y - 26, BW - 22, y + 26), f"3V3_{h}", 1)
+        out += [(f"+1V2_{h}", "In4.Cu", (x - 26, y - 17, x + 3.5, y + 17), 2),
+                (f"+3V3_{h}", "In4.Cu", (x + 3.9, 6.0 if h == "A" else 71.0, BW - 22, 69.0 if h == "A" else 128.0), 1)]
+    out.append(("+5V_IN", "In5.Cu", (27.0, 1.0, 43.0, 118.0), 0))
+    return out
+
+
+def pedestal_outlines(board):
+    """B side: the cold-plate pedestal footprint under each hub (documentation only; no parts inside)."""
+    h = PEDESTAL / 2
+    for x, y in HUB_XY.values():
+        r = pcbnew.PCB_SHAPE(board)
+        r.SetShape(pcbnew.SHAPE_T_RECT)
+        r.SetStart(V(x - h, y - h))
+        r.SetEnd(V(x + h, y + h))
+        r.SetLayer(pcbnew.B_Fab)
+        r.SetWidth(mm(0.1))
+        board.Add(r)
+
+
+def planes(board):
+    pedestal_outlines(board)
+    for net, layer, (x0, y0, x1, y1), prio in plane_rects():
+        zone(board, net, layer, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], f"{net}_{layer}", prio)
 
 
 def apply_routes(board, path):

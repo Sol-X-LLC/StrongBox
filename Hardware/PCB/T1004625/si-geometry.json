@@ -108,5 +108,15 @@
    "type": "copper",
    "t_mm": 0.035
   }
- ]
+ ],
+ "inner": {
+  "width_mm": 0.11,
+  "gap_mm": 0.13,
+  "layer": "In2.Cu",
+  "type": "offset stripline, 0.305 core to In1 above, 0.084 RO4450F to In3 below",
+  "zdiff_ohm": {
+   "fd2d_extrapolated": 90.4
+  },
+  "solvers_note": "own 2D FD only; no full-wave cross-check for this layer"
+ }
 }

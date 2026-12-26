@@ -128,6 +128,7 @@ DECOUPLE = {  # balls -> per-ball cap values (REPORT 5.2)
     "3V3IO": (["B4", "E7", "G6"], ["100nF"]),
 }
 CAP_BALL = {}  # cap ref -> (hub ref, ball), used for placement
+MUX_CAP = {}   # cap ref -> (port, "33" | "5" | "bulk"), used for placement
 
 
 # ---------------------------------------------------------------- USB ports
@@ -150,7 +151,7 @@ def mux(j, s, hub, rail5, rail33, vbus, ssnets, dfp, blk):
     tx = {}
     for lane in ("TX1_P", "TX1_N", "TX2_P", "TX2_N"):
         tx[lane] = f"{n}_{lane}_M"
-        cap(s, "100nF", tx[lane], f"{n}_{lane}", C0402, blk)
+        cap(s, "100nF", tx[lane], f"{n}_{lane}", C0201, blk)
     pins = {1: f"{n}_CC2", 2: f"{n}_CC1", 4: f"{n}_PORT" if dfp else "GND", 5: f"{n}_VBUSDET",
             6: ssnets[0], 7: ssnets[1], 8: rail33, 9: ssnets[2], 10: ssnets[3], 11: f"{n}_DIR", 12: "GND", 13: "GND",
             14: f"{n}_RX1_N", 15: f"{n}_RX1_P", 16: tx["TX1_N"], 17: tx["TX1_P"],
@@ -160,12 +161,12 @@ def mux(j, s, hub, rail5, rail33, vbus, ssnets, dfp, blk):
          "HD3SS3220IRNHR", pins, mpn="HD3SS3220IRNHR", block=blk)
     res(s, "887k 0.5%", vbus, f"{n}_VBUSDET", block=blk)
     res(s, "200k", rail33, f"{n}_DIR", block=blk)
-    cap(s, "100nF", rail33, block=blk)
-    cap(s, "100nF", rail5, block=blk)
+    MUX_CAP[cap(s, "100nF", rail33, block=blk)] = (j, "33")
+    MUX_CAP[cap(s, "100nF", rail5, block=blk)] = (j, "5")
     if dfp:
         res(s, "4.7k", rail5, f"{n}_PORT", block=blk)
         res(s, "200k", rail33, f"{n}_ID_N", block=blk)
-        cap(s, "22uF 10V", rail5, fp=C0805, block=blk)
+        MUX_CAP[cap(s, "22uF 10V", rail5, fp=C0805, block=blk)] = (j, "bulk")
 
 
 # ---------------------------------------------------------------- per hub
