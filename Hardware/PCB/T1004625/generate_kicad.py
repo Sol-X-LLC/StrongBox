@@ -185,11 +185,31 @@ for j in range(1, 9):
         FIXED.update({f"D{j}01": (BW - 10.3, y + 2.65, 180), f"D{j}03": (BW - 10.3, y, 180), f"D{j}02": (BW - 10.3, y - 2.65, 180)})
     else:
         FIXED.update({f"D{j}01": (10.3, y - 2.65, 0), f"D{j}03": (10.3, y, 0), f"D{j}02": (10.3, y + 2.65, 0)})
-# eleven M3 mounts, adapted from the 40 g screen's recommended pattern to this placement; no footprint
-# courtyard closer than HOLE_CLEAR to a hole edge, and a copper keep-out of WASHER_R on every layer
-HOLES = [(4.0, 4.0), (75.0, 4.0), (132.0, 4.0), (132.0, 26.6), (132.0, 47.2), (4.0, 70.0), (75.0, 70.0), (132.0, 70.0),
-         (132.0, 92.8), (132.0, 113.4), (4.0, BH - 4.0), (83.0, BH - 4.0), (BW - 4.0, BH - 4.0), (60.0, BH - 4.0)]
+# Supports chosen by CalculiX screening of the mated-plug load (impact-electronics/ANALYSIS.md s12, simulation
+# only). HOLES: M3 screws; no footprint courtyard closer than HOLE_CLEAR to a hole edge, and a copper keep-out
+# of WASHER_R on every layer. GUIDES: enclosure edge grips (no holes, no copper change) where connectors and
+# parts leave no legal hole, mainly the camera-port edge.
+HOLES = [(4.0, 4.0), (76.0, 4.0), (132.0, 4.0), (20.0, 16.0), (100.0, 12.0), (86.0, 22.0), (116.0, 24.0),
+         (36.0, 28.0), (14.0, 48.0), (36.0, 50.0), (116.0, 54.0), (86.0, 56.0), (48.0, 66.0), (20.0, 68.0),
+         (75.0, 70.0), (96.0, 70.0), (132.0, 70.0), (114.0, 74.0), (4.0, 76.0), (28.0, 84.0), (114.0, 98.0),
+         (8.0, 106.0), (22.0, 122.0), (4.0, 126.0), (92.0, 132.0)]
+GUIDE_LEN, GUIDE_DEEP = 5.0, 1.2   # contact length along the edge and engagement in from it
+GUIDES = ([("R", y) for y in (5.0, 26.5, 48.0, 71.0, 93.0, 114.0, 135.0)] + [("L", 26.5)] +
+          [("T", x) for x in (34.5, 54.5, 114.5)] + [("B", x) for x in (15.0, 56.0, 68.0, 130.0)])
+
+
+def guide_rect(edge, s):
+    a, b, d = s - GUIDE_LEN / 2, s + GUIDE_LEN / 2, GUIDE_DEEP
+    return {"L": (0, a, d, b), "R": (BW - d, a, BW, b), "T": (a, 0, b, d), "B": (a, BH - d, b, BH)}[edge]
+
+
 HOLE_CLEAR = 5.0
+# The automatic passive placement below was run against the earlier 14-hole pattern and routes.json is routed to
+# that result. These positions are kept as placement exclusions only (no hole is drilled there unless in HOLES),
+# so no part moves; tools/verify_netlist.py checks the real HOLES and GUIDES against the placed courtyards.
+PLACEMENT_HOLES = [(4.0, 4.0), (75.0, 4.0), (132.0, 4.0), (132.0, 26.6), (132.0, 47.2), (4.0, 70.0), (75.0, 70.0),
+                   (132.0, 70.0), (132.0, 92.8), (132.0, 113.4), (4.0, BH - 4.0), (83.0, BH - 4.0),
+                   (BW - 4.0, BH - 4.0), (60.0, BH - 4.0)]
 WASHER_R = 3.45                    # no signal copper inside this radius
 PEDESTAL = 18.0                    # square cold-plate pedestal under each hub, B side (thermal-mech/DESIGN.md)
 
@@ -308,7 +328,7 @@ def place_all(board):
     ac_caps()
     placed, boxes = {}, {False: Boxes(), True: Boxes()}
     hk = 1.6 + HOLE_CLEAR + 0.05
-    for x, y in HOLES:
+    for x, y in PLACEMENT_HOLES:
         boxes[False].append((x - hk, y - hk, x + hk, y + hk))
         boxes[True].append((x - hk, y - hk, x + hk, y + hk))
     keep = keepouts()
@@ -427,6 +447,15 @@ def outline(board):
         f.SetAttributes(f.GetAttributes() | pcbnew.FP_BOARD_ONLY | pcbnew.FP_EXCLUDE_FROM_BOM)
         board.Add(f)
         keepout(board, x, y, WASHER_R, f"mount_H{i}")
+    for edge, pos in GUIDES:        # edge-grip contact areas, documentation layer read by the enclosure scripts
+        x0, y0, x1, y1 = guide_rect(edge, pos)
+        g = pcbnew.PCB_SHAPE(board)
+        g.SetShape(pcbnew.SHAPE_T_RECT)
+        g.SetStart(V(x0, y0))
+        g.SetEnd(V(x1, y1))
+        g.SetLayer(pcbnew.Cmts_User)
+        g.SetWidth(mm(0.05))
+        board.Add(g)
 
 
 def keepout(board, x, y, r, name):
