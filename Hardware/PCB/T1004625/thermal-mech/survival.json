@@ -1,0 +1,466 @@
+{
+ "status": "SIMULATION / CALCULATION ONLY; nothing built or measured",
+ "board_sha256": "39d696cdb2eb0630716a68e88889edd2b1ea4b859608935612f6aa98be5583f2",
+ "heat_capacity_J_per_K": 721,
+ "environment": "unpowered; external and sink anywhere in -40..+125 C",
+ "hot_soak": {
+  "strap_fixed": {
+   "G_W_per_K": 0.434,
+   "tau_h": 0.46,
+   "hours_from_25C_to": {
+    "50": 0.13,
+    "65": 0.24,
+    "70": 0.28,
+    "80": 0.37,
+    "85": 0.42,
+    "105": 0.74,
+    "125": null
+   }
+  },
+  "heat_switch_open": {
+   "G_W_per_K": 0.0875,
+   "tau_h": 2.29,
+   "hours_from_25C_to": {
+    "50": 0.66,
+    "65": 1.17,
+    "70": 1.37,
+    "80": 1.83,
+    "85": 2.1,
+    "105": 3.68,
+    "125": null
+   }
+  },
+  "switch_open_improved_isolation": {
+   "G_W_per_K": 0.0335,
+   "tau_h": 5.98,
+   "hours_from_25C_to": {
+    "50": 1.72,
+    "65": 3.05,
+    "70": 3.57,
+    "80": 4.77,
+    "85": 5.48,
+    "105": 9.62,
+    "125": null
+   }
+  }
+ },
+ "pcm_octacosane_61C": {
+  "limit70_6h_kg": 0.29,
+  "limit70_24h_kg": 1.42,
+  "limit70_354.48h_kg": 22.21,
+  "limit85_6h_kg": 0.22,
+  "limit85_24h_kg": 1.22,
+  "limit85_354.48h_kg": 19.66
+ },
+ "radiator": {
+  "zenith_OSR_sunlit": {
+   "area_cm2_for_65C": 118.7,
+   "area_cm2_for_70C": 100.9,
+   "area_cm2_for_85C": 59.2,
+   "sim_3day_T_end_C": 70.0,
+   "sim_3day_T_max_C": 70.0
+  },
+  "zenith_OSR_dusty": {
+   "area_cm2_for_65C": 308.9,
+   "area_cm2_for_70C": 234.9,
+   "area_cm2_for_85C": 109.6,
+   "sim_3day_T_end_C": 70.0,
+   "sim_3day_T_max_C": 70.0
+  },
+  "vertical_sees_half_hot": {
+   "area_cm2_for_65C": null,
+   "area_cm2_for_70C": 2882.8,
+   "area_cm2_for_85C": 266.9,
+   "sim_3day_T_end_C": 70.0,
+   "sim_3day_T_max_C": 70.0
+  },
+  "all_surroundings_125C": {
+   "area_cm2_for_65C": null,
+   "area_cm2_for_70C": null,
+   "area_cm2_for_85C": null
+  },
+  "zenith_radiator_left_open_env_-40C_no_sun": -52.2
+ },
+ "cold_side": {
+  "strap_fixed": {
+   "hours_from_25C_to": {
+    "0": 0.22,
+    "-25": 0.68,
+    "-30": 0.86
+   },
+   "steady_C": -40.0,
+   "keepalive_W_to_hold": {
+    "-20": 8.68,
+    "-25": 6.51,
+    "-30": 4.34
+   }
+  },
+  "heat_switch_open": {
+   "hours_from_25C_to": {
+    "0": 1.11,
+    "-25": 3.36,
+    "-30": 4.28
+   },
+   "steady_C": -40.0,
+   "keepalive_W_to_hold": {
+    "-20": 1.75,
+    "-25": 1.31,
+    "-30": 0.88
+   }
+  },
+  "switch_open_improved_isolation": {
+   "hours_from_25C_to": {
+    "0": 2.9,
+    "-25": 8.77,
+    "-30": 11.19
+   },
+   "steady_C": -40.0,
+   "keepalive_W_to_hold": {
+    "-20": 0.67,
+    "-25": 0.5,
+    "-30": 0.34
+   }
+  }
+ },
+ "lunar_night_keepalive_Wh_at_minus20C": {
+  "strap_fixed": 3077,
+  "heat_switch_open": 620,
+  "switch_open_improved_isolation": 238
+ },
+ "heater_47ohm": {
+  "24V_W": 12.3,
+  "28V_W": 16.7
+ },
+ "ratings_screen": [
+  {
+   "family": "MLCC 1.5 uF 0402, no part number",
+   "band_C": null,
+   "basis": "no MPN (BOM gap)",
+   "qty": 2,
+   "refs": [
+    "C201",
+    "C101"
+   ],
+   "hot_margin_K": null,
+   "cold_margin_K": null
+  },
+  {
+   "family": "USB-C receptacle (Molex 105450-0101)",
+   "band_C": [
+    -30,
+    85
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 8,
+   "refs": [
+    "J1",
+    "J4",
+    "J7",
+    "J8",
+    "J5",
+    "J6"
+   ],
+   "hot_margin_K": -40.0,
+   "cold_margin_K": -10.0
+  },
+  {
+   "family": "Micro-Fit header",
+   "band_C": [
+    -40,
+    105
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 3,
+   "refs": [
+    "J10",
+    "J9",
+    "J11"
+   ],
+   "hot_margin_K": -20.0,
+   "cold_margin_K": 0.0
+  },
+  {
+   "family": "MLCC Murata GCM/GRT",
+   "band_C": [
+    -55,
+    125
+   ],
+   "basis": "operating per bom.csv MPN",
+   "qty": 248,
+   "refs": [
+    "C270",
+    "C102",
+    "C4010",
+    "C6008",
+    "C8013",
+    "C250"
+   ],
+   "hot_margin_K": 0.0,
+   "cold_margin_K": 15.0
+  },
+  {
+   "family": "polymer cap (KEMET T598D157M010ATE045 per bom.csv)",
+   "band_C": [
+    -55,
+    125
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 6,
+   "refs": [
+    "C4011",
+    "C3011",
+    "C6011",
+    "C8011",
+    "C7011",
+    "C5011"
+   ],
+   "hot_margin_K": 0.0,
+   "cold_margin_K": 15.0
+  },
+  {
+   "family": "ferrite",
+   "band_C": [
+    -55,
+    125
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 4,
+   "refs": [
+    "FB102",
+    "FB101",
+    "FB202",
+    "FB201"
+   ],
+   "hot_margin_K": 0.0,
+   "cold_margin_K": 15.0
+  },
+  {
+   "family": "crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv)",
+   "band_C": [
+    -40,
+    125
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 2,
+   "refs": [
+    "Y1",
+    "Y2"
+   ],
+   "hot_margin_K": 0.0,
+   "cold_margin_K": 0.0
+  },
+  {
+   "family": "inductor",
+   "band_C": [
+    -40,
+    125
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 4,
+   "refs": [
+    "L201",
+    "L202",
+    "L102",
+    "L101"
+   ],
+   "hot_margin_K": 0.0,
+   "cold_margin_K": 0.0
+  },
+  {
+   "family": "USB mux",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 8,
+   "refs": [
+    "UM3",
+    "UM2",
+    "UM1",
+    "UM7",
+    "UM4",
+    "UM6"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "port switch",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 6,
+   "refs": [
+    "UP4",
+    "UP6",
+    "UP3",
+    "UP5",
+    "UP8",
+    "UP7"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "logic",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 8,
+   "refs": [
+    "UG4",
+    "UG6",
+    "UG3",
+    "UG5",
+    "US2",
+    "US1"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "buck Q1",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 4,
+   "refs": [
+    "U5",
+    "U6",
+    "U7",
+    "U8"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "HX3 hub",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 2,
+   "refs": [
+    "U2",
+    "U1"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "eFuse Q1",
+   "band_C": [
+    -65,
+    150
+   ],
+   "basis": "storage",
+   "qty": 2,
+   "refs": [
+    "U3",
+    "U4"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 25.0
+  },
+  {
+   "family": "TVS",
+   "band_C": [
+    -55,
+    150
+   ],
+   "basis": "storage",
+   "qty": 1,
+   "refs": [
+    "D9"
+   ],
+   "hot_margin_K": 25.0,
+   "cold_margin_K": 15.0
+  },
+  {
+   "family": "chip resistor",
+   "band_C": [
+    -55,
+    155
+   ],
+   "basis": "operating (no storage figure)",
+   "qty": 149,
+   "refs": [
+    "R227",
+    "R6006",
+    "R4006",
+    "R1002",
+    "R7007",
+    "R220"
+   ],
+   "hot_margin_K": 30.0,
+   "cold_margin_K": 15.0
+  },
+  {
+   "family": "ESD array",
+   "band_C": [
+    -65,
+    155
+   ],
+   "basis": "storage",
+   "qty": 32,
+   "refs": [
+    "D503",
+    "D303",
+    "D403",
+    "D803",
+    "D504",
+    "D103"
+   ],
+   "hot_margin_K": 30.0,
+   "cold_margin_K": 25.0
+  }
+ ],
+ "cte": {
+  "assumed_alpha_per_K": {
+   "al6061": 2.36e-05,
+   "laminate_xy": 1.4e-05,
+   "qfn_eff": 1e-05,
+   "ceramic": 7e-06
+  },
+  "bolt_pattern_max_radius_mm": 110.4,
+  "max_hole_spacing_mm": 193.9,
+  "hot_boss_to_hole_radial_mm": 0.106,
+  "cold_boss_to_hole_radial_mm": -0.069,
+  "M3_clearance_radial_mm": 0.1,
+  "solder_joints": {
+   "hub QFN-88 10x10, corner": {
+    "shear_strain": 0.0778,
+    "N50_cycles": 52
+   },
+   "MLCC 0805": {
+    "shear_strain": 0.0231,
+    "N50_cycles": 760
+   },
+   "2016 crystal": {
+    "shear_strain": 0.0296,
+    "N50_cycles": 442
+   }
+  },
+  "hub_qfn_sensitivity": {
+   "dalpha3ppm_standoff50um": 66,
+   "dalpha3ppm_standoff75um": 162,
+   "dalpha3ppm_standoff100um": 305,
+   "dalpha4ppm_standoff50um": 35,
+   "dalpha4ppm_standoff75um": 86,
+   "dalpha4ppm_standoff100um": 162,
+   "dalpha7ppm_standoff50um": 10,
+   "dalpha7ppm_standoff75um": 25,
+   "dalpha7ppm_standoff100um": 47
+  },
+  "hub_qfn_N50_conditioned_minus20_plus70": 230,
+  "lunar_day_night_cycles_per_year": 12.4
+ }
+}

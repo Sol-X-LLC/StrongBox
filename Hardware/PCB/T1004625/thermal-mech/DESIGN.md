@@ -5,6 +5,8 @@ Tags: [S] sourced, [C] computed by a script here, [A] ASSUMED.
 
 ## 1. Verdict
 
+**Unpowered survival: see `SURVIVAL.md` (supersedes sections 5 and 9.4).**
+
 **Current board: section 9 (commit d72f88a, 88-QFN hubs, 14 mounts). It supersedes every board-specific number in sections 1-5 and 8.** The bullets below describe the earlier assumed and BGA boards.
 
 - Operating works only inside a controlled sink band. **Worst design case: sink -20..+15 C with no heater, -38..+15 C with the heater on a 24 V feed** (hubs off at -40 C sink falls 0.6 W short at 24 V; 28 V covers it). [C]

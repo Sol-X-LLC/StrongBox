@@ -5,12 +5,12 @@ W09-W14 sync,Ximea CBL-S-M5-3P-PT-5M0-S (Binder 77 3550 class assumed),-25..+80 
 Camera M5 panel,Binder 09 3105 81 03,-25..+80,operating,FAIL both ends,no,repo lane-c,lane-c-si-stackup-harness.md S29
 W15 power wire,spec (no P/N),>=105 spec only,requirement,FAIL +125 unless 150 C wire chosen,no,spec,bom.csv
 W16 trunk wire,spec (no P/N),-40..+125 spec only,requirement,meets if procured to spec,no,spec,bom.csv
-J1-J8 receptacle,Molex 205714 class (candidate),-30..+85 (a Molex multi-series sheet suggests -40),distributor/snippet,FAIL +125 (and -40 unconfirmed),no,search snippet + repo,https://www.digikey.ca/en/products/detail/molex/2057141001/10718534
-J9 header,Molex 76829-0004 (tin),-40..+105,operating,FAIL +125,no,search snippet,https://www.molex.com/en-us/products/part-detail/768290004
-J9 mate terminal,Molex 172063-0311,-40..+105,distributor snippet,FAIL +125,no,repo bom-sourcing,https://uk.farnell.com/molex/172063-0311/contact-socket-14awg-crimp/dp/2383189
-J10 header,Harwin M80-5102042,-55..+125,operating,PASS,no (test reports HT004/HT015 named; levels not read),fetched,https://www.harwin.com/products/M80-5102042
+J1-J8 receptacle,Molex 105450-0101 (fitted),-30..+85,operating,FAIL both ends,no,distributor and Molex family sheet 2026-12-26,https://www.farnell.com/datasheets/3669346.pdf
+J9-J11 headers,Molex 43045-0412/-2012/-1412 (fitted),-40..+105,operating,FAIL +125,no,distributor (0412); others from repo,https://heilind.com/mol43045-0412.html
+J9-J11 mates,Molex 43025 + 43030 (verify),not re-verified (Micro-Fit series -40..+105),series,UNVERIFIED,no,-,-
+not fitted: J10 header,Harwin M80-5102042,-55..+125,operating,PASS,no (test reports HT004/HT015 named; levels not read),fetched,https://www.harwin.com/products/M80-5102042
 J10 cable mate,not selected,unknown,-,UNVERIFIED,no,-,-
-J17 header,Harwin M80-5101042 (candidate),-55..+125,operating,PASS,no,repo bom-sourcing,https://www.harwin.com/products/M80-5101042
+not fitted: J17 header,Harwin M80-5101042 (candidate),-55..+125,operating,PASS,no,repo bom-sourcing,https://www.harwin.com/products/M80-5101042
 W16 Orin end,40-pin header (not selected),unknown,-,UNVERIFIED,no; no positive lock,-,-
 Orin USB-A receptacle,carrier,unknown,-,UNVERIFIED,no lock,-,-
 CAM1-6,Ximea MU051CG-SY,0..+50 operating; -25..+70 storage,operating/storage,FAIL both ends,no,fetched,https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras/sony-imx568-usb3-color-ximu-smallest-camera

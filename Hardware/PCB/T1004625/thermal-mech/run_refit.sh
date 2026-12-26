@@ -7,6 +7,7 @@ pcb=$(realpath "${1:-$here/../T1004625-Orin-Camera-Connection.kicad_pcb}")
 cd "$here"
 python3 refit_enclosure.py "$pcb" > refit_enclosure.log
 python3 electrothermal.py "$pcb" > refit_electrothermal.log
+python3 survival.py "$pcb" > survival.log
 cd "$here/../impact-electronics"
 PYTHONPATH=.:../thermal-mech python3 refit40g.py "$pcb" > refit40g.log
 python3 shock.py >> refit40g.log
