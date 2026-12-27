@@ -54,22 +54,22 @@ Coupled = share of P copper with N copper beside it on the same layer (centres w
 | USA_HTX | SuperSpeed | 47.730 | 47.813 | 0.083 | yes | 90% |
 | USB_HRX | SuperSpeed | 46.881 | 46.881 | 0.000 | yes | 100% |
 | USB_HTX | SuperSpeed | 46.441 | 46.471 | 0.030 | yes | 89% |
-| DS3 D+/D- (row A) | USB2 | 80.945 | 80.991 | 0.046 | yes | 78% |
-| DS3 D+/D- (row B) | USB2 | 82.805 | 82.865 | 0.060 | yes | 78% |
-| DS4 D+/D- (row A) | USB2 | 85.191 | 85.237 | 0.046 | yes | 88% |
-| DS4 D+/D- (row B) | USB2 | 87.052 | 87.112 | 0.060 | yes | 88% |
-| DS5 D+/D- (row A) | USB2 | 95.577 | 95.623 | 0.046 | yes | 84% |
-| DS5 D+/D- (row B) | USB2 | 97.437 | 97.497 | 0.060 | yes | 84% |
-| DS6 D+/D- (row A) | USB2 | 78.647 | 78.693 | 0.046 | yes | 80% |
-| DS6 D+/D- (row B) | USB2 | 80.507 | 80.567 | 0.060 | yes | 80% |
-| DS7 D+/D- (row A) | USB2 | 89.939 | 89.985 | 0.046 | yes | 88% |
-| DS7 D+/D- (row B) | USB2 | 91.799 | 91.859 | 0.060 | yes | 88% |
-| DS8 D+/D- (row A) | USB2 | 100.433 | 100.479 | 0.046 | yes | 85% |
-| DS8 D+/D- (row B) | USB2 | 102.293 | 102.353 | 0.060 | yes | 85% |
-| USA D+/D- (row A) | USB2 | 81.958 | 82.004 | 0.046 | yes | 90% |
-| USA D+/D- (row B) | USB2 | 83.819 | 83.879 | 0.060 | yes | 90% |
-| USB D+/D- (row A) | USB2 | 71.174 | 71.220 | 0.046 | yes | 80% |
-| USB D+/D- (row B) | USB2 | 73.034 | 73.094 | 0.060 | yes | 80% |
+| DS3 D+/D- (row A) | USB2 | 81.144 | 81.190 | 0.046 | yes | 77% |
+| DS3 D+/D- (row B) | USB2 | 83.004 | 83.064 | 0.060 | yes | 77% |
+| DS4 D+/D- (row A) | USB2 | 85.390 | 85.436 | 0.046 | yes | 86% |
+| DS4 D+/D- (row B) | USB2 | 87.250 | 87.310 | 0.060 | yes | 86% |
+| DS5 D+/D- (row A) | USB2 | 95.775 | 95.821 | 0.046 | yes | 82% |
+| DS5 D+/D- (row B) | USB2 | 97.636 | 97.696 | 0.060 | yes | 82% |
+| DS6 D+/D- (row A) | USB2 | 78.747 | 78.793 | 0.046 | yes | 79% |
+| DS6 D+/D- (row B) | USB2 | 80.607 | 80.667 | 0.060 | yes | 79% |
+| DS7 D+/D- (row A) | USB2 | 90.138 | 90.184 | 0.046 | yes | 87% |
+| DS7 D+/D- (row B) | USB2 | 91.998 | 92.058 | 0.060 | yes | 87% |
+| DS8 D+/D- (row A) | USB2 | 100.632 | 100.678 | 0.046 | yes | 83% |
+| DS8 D+/D- (row B) | USB2 | 102.492 | 102.552 | 0.060 | yes | 83% |
+| USA D+/D- (row A) | USB2 | 82.058 | 82.104 | 0.046 | yes | 89% |
+| USA D+/D- (row B) | USB2 | 83.918 | 83.978 | 0.060 | yes | 89% |
+| USB D+/D- (row A) | USB2 | 71.373 | 71.419 | 0.046 | yes | 78% |
+| USB D+/D- (row B) | USB2 | 73.233 | 73.293 | 0.060 | yes | 78% |
 
 SuperSpeed: 48 of 48 channels connected, 0 over 0.12 mm, worst 0.090 mm; 0 coupled over less than half their length
 
