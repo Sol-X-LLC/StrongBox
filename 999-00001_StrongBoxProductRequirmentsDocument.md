@@ -100,7 +100,16 @@ Functional requirements define observable and measurable behavior expected from 
 
 <a id="sec-3-1-electrical" name="sec-3-1-electrical"></a>
 ### 3.1	Electrical Requirements (ELEC-###)
-ELEC-001[Power]{Blaze S}: Strong Box shall draw less than TODO Watts (W) instanteously and draw less than TODO Watts on average.
+ELEC-001[Power]{Blaze S}: Strong Box shall consume less than TODO Watts (W) instanteously and consume less than TODO Watts on average.
+> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24 hours running the concept of operations (CONOPS) defined in SYSA-002.
+
+ELEC-002[Power]{Blaze S}: Strong Box shall produce at least TODO Watts instanteously and produce at least TODO Watts on average.
+> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24 hours running the concept of operations (CONOPS) defined in SYSA-002.
+
+ELEC-003[Power]{Blaze S}: Strong Box shall store at least TODO Watt-hours of energy in super capicators.
+> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurement over 2.0 hours.
+
+ELEC-004[Power]{Blaze S}: The nominal Strong Box voltage shall be 13 VDC (plus or minus 0.7V).
 > VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24 hours running the concept of operations (CONOPS) defined in SYSA-002.
 
 <br><br>
@@ -113,11 +122,27 @@ MECH-001[Strength]{Blaze S}: The structural frame of Strong Box shall deflect le
 MECH-001[Strength]{Blaze S}: The Strong Box operating range shall be TODO (Automative), and survive storage in a range of TODO
 > VERIFACTION: SolidCraft analysis using TODO
 
+MECH-002[Power]{Blaze S}: Strong Box shall use Class O solid rocket motors (largest allow for amateur rockectry).
+> VERIFACTION: Test with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) 
+
+MECH-003[Power]{Blaze S}: Strong Box shall be a cube smaller then 35 cm x 35 cm x cm cm, which extrusion ony for solid rocket motors casings.
+
+MECH-003[Power]{Blaze S}: Strong Box shall total wet mass (with all consumable rocket propu) shall be less then 75 kg, with a target dry mass of 27 kg.
+> VERIFACTION: Earth scale showing less then 735.75 Newtons (N) which is approximently TODO lbs.
+
+MECH-004[Process]{Blaze S}: Any ITAR or EAR-99 hardware shall be stored securely behind two digital locks.
+> VERIFACTION: Verify that no phyical keys are required (optional backup is ok) to unlock access to hardware.
+
 <br><br>
 
 ### 3.3	Software Requirements (SOFT-###)
 SOFT-001[Process]{Blaze S}: The majority of the Strong Box CONOPS software shall be written on Python 3.14 with key performance loops written in Assembly or C (no C++ allowed) only if 100% required.
 > VERIFACTION: TODO
+
+SOFT-002[Process]{}: The primary copy of all Strong Box mission control and embedded software shall be open source and stored in the [Software](TODO) folder, inside the [Sol-X-LLC/StrongBox](https://github.com/Sol-X-LLC/StrongBox/) GitHub.
+> VERIFACTION: Review all software licenses allow for open source release and are stored in at https://github.com/Sol-X-LLC/StrongBox
+
+SOFT-003[Process]{Blaze S}: Any ITAR software or hardware documentation shall be stored in a AWS GovCloud git repo.
 
 <br><br>
 
