@@ -1,5 +1,6 @@
 # Strong Box 
-A landing platform to enable low cost Moon, Mars, and asteroid delivery via semi-hard landings at approximately 100 miles/hr = 160 km/hr = 44.7 meter/sec.
+A landing platform to enable low cost Moon, Mars, and asteroid delivery via thrust vectored solid rocket motor semi-hard landings at approximately 100 miles/hr = 160 km/hr = 44.7 meter/sec.
+
 <br><br>
 
 ## Product Requirement Document Table of Contents:
@@ -19,6 +20,7 @@ A landing platform to enable low cost Moon, Mars, and asteroid delivery via semi
 ### 4.3	[Regulatory / Approbation Requirements (REGU-###)](#sec-4-3-regulatory)
 ### 4.4	[Certifications Requirements (CERT-###)](#sec-4-4-certifications)
 ### 5	[Reference & Support Documents](#sec-5-reference-documents)
+
 <br><br>
 
 
@@ -27,7 +29,7 @@ A landing platform to enable low cost Moon, Mars, and asteroid delivery via semi
 Table 0 – Document version history <br>
 |Version |Date       |Author(s)     |Notes                                                                              |
 |--------|-----------|--------------|-----------------------------------------------------------------------------------|
-|A	     |2026-10-13 |Blaze Sanders |Initial document with skeleton based on Table of Contents                          |
+|A	     |2026-12-27 |Blaze Sanders |Initial document with skeleton based on Table of Contents                          |
 
 <br><br>  
 
@@ -37,14 +39,17 @@ Table 0 – Document version history <br>
 Table 1 – Local document acronyms and initialisms <br>
 |Term	    |Definition                                                                                                   |
 |---------|-------------------------------------------------------------------------------------------------------------|
-|NASA     |National Aeronautics and Space Administration                                                                |
+|CONOPS   |Concept of Operations, a high-level description explaining why a system or operation is needed               |
+|LLM      |Large Language Model, technology behind Artifical Intellience (AI) as of Dec 2026                            |
+|NASA     |National Aeronautics and Space Administration, the USA government funded space agency                        |
+|SpaceXSI |SpaceX Super Intelligence (aerospace * LLM), formely known as SpaceX Space Exploration Technology            |
 
 <br><br>
 
 
 <a id="sec-1-document-purpose" name="sec-1-document-purpose"></a>
 ### 1	Document Purpose 
-This document defines both the business and engineering requirements for the Strong Box platform
+This document defines both business and engineering requirements for the Strong Box platform.
 
 <a id="sec-1-1-requirement-identifiers" name="sec-1-1-requirement-identifiers"></a>
 #### 1.1	Requirement Identifier 
@@ -63,8 +68,105 @@ In expressing requirements, the following terminology will be used:
 * will means “it is true that” and thus used in statements of fact
 * may means “is permitted to” and thus is used to allow flexibility to save time or money
 * note is used for informational context and is not required to implement the specification 
+
 <br><br>
 
 
 <a id="sec-2-introduction" name="sec-2-introduction"></a>
 ### 2	Introduction
+TODO
+
+<br><br>
+
+<a id="sec-2-1-hardware-block-diagram" name="sec-2-1-hardware-block-diagram"></a>
+### 2.1	Hardware Block Diagram
+TODO
+
+<br><br>
+
+<a id="sec-2-2-principle-functionality" name="sec-2-2-principle-functionality"></a>
+### 2.2	Principle Functionality Explained
+TODO
+
+<br><br>
+
+
+<a id="sec-3-functional-requirements" name="sec-3-functional-requirements"></a>
+### 3	Functional Requirements
+Functional requirements define observable and measurable behavior expected from Strong Box. Every functional requirement should be objectively testable and include a method of validation, acceptance criteria, and traceability to supporting test documentation when applicable. Whenever possible, requirements shall be written to support automated VERIFCATION and long-term regression testing.
+
+<br><br>
+
+
+<a id="sec-3-1-electrical" name="sec-3-1-electrical"></a>
+### 3.1	Electrical Requirements (ELEC-###)
+ELEC-001[Power]{Blaze S}: Strong Box shall draw less than TODO Watts (W) instanteously and draw less than TODO Watts on average.
+> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24 hours running the concept of operations (CONOPS) defined in SYSA-002.
+
+<br><br>
+
+<a id="sec-3-2-mechanical" name="sec-3-2-mechanical"></a>
+### 3.2	Mechanical Requirements (MECH-###)
+MECH-001[Strength]{Blaze S}: The structural frame of Strong Box shall deflect less that 10 mm during impacts with solid surfaces at speed of 45 meters/sec (~100 miles/hr = 160 km/hr)
+> VERIFACTION: SolidCraft analysis using TODO
+
+MECH-001[Strength]{Blaze S}: The Strong Box operating range shall be TODO (Automative), and survive storage in a range of TODO
+> VERIFACTION: SolidCraft analysis using TODO
+
+<br><br>
+
+### 3.3	Software Requirements (SOFT-###)
+SOFT-001[Process]{Blaze S}: The majority of the Strong Box CONOPS software shall be written on Python 3.14 with key performance loops written in Assembly or C (no C++ allowed) only if 100% required.
+> VERIFACTION: TODO
+
+<br><br>
+
+<a id="sec-3-4-interface" name="sec-3-4-interface"></a>
+### 3.4	Interface Requirements (INTE-###)
+INTE-001[UX]{Blaze S}: Strong Box shall interface with the Falcon 9 and/or Starship using their TODO interface.
+
+<br><br>
+
+<a id="sec-4-non-functional" name="sec-4-non-functional"></a>
+### 4	Non-Functional Requirements
+Non-Functional requirements are quality constraints that the system must satisfy according to the project contract. They are also called non-behavioral requirements. They deal with issues like: Portability, Security, Maintainability, Reliability, Scalability, Performance, and Reusability.
+
+<a id="sec-4-1-system-attributes" name="sec-4-1-system-attributes"></a>
+### 4.1	System Attributes Requirements (SYSA-###)
+SYSA-001[Testing]{Blaze S}: Strong Box integration and unit tests shall provide test reports demonstrating requirement validation (not verification) with strict acceptance criteria outlined 
+
+SYSA-002[]{Blaze S}: The high level Strong Box CONOPS shall be; sit 100% off on Earth for 1 month during payload intregation with remove before flight rad tag, sit dormant (99% off) while on launch and flying towards the Moon,
+power on for full system check within 60 seconds of separation from support spacecraft, start Mission Elapse Time (MET) clock now, 
+
+<br><br>
+
+<a id="sec-4-2-project-management" name="sec-4-2-project-management"></a>
+### 4.2	Project Management Requirements (PROJ-###)
+PROJ-001[Process]{Blaze S}: The Strong Box product shall use GitHub Issues and Linear to track feature development. 
+
+PROJ-002[Schedule]{Blaze S}: All hardware purchases shall have a lead time of less then 14 days and use two-day or faster shipping.
+
+PROJ-003[Process]{Blaze S}: All product communication shall be through the "Sol-X" Slack
+
+<br><br>
+
+
+<a id="sec-4-3-regulatory" name="sec-4-3-regulatory"></a>
+### 4.3	Regulatory / Approbation Requirements (REGU-###)
+REGU-001[Process]{Blaze S}: Strong Box shall be a product of Sol-X LLC sold via www.solx.space (TODO)
+
+REGU-002[Safety]{Blaze S}: Evidence of compliance may include reports, certifications, declarations, laboratory test records, safety analyses, or manufacturer documentation. **Resolved (fork, 2026-12-01):** see docs/process/REGU-002.md.
+<br><br>
+
+
+<a id="sec-4-4-certifications" name="sec-4-4-certifications"></a>
+### 4.4	Certifications Requirements (CERT-###)
+CERT-001[Process]{Blaze S}: FCC, NOAA, NASA TODO
+<br><br>
+
+
+<a id="sec-5-reference-documents" name="sec-5-reference-documents"></a>
+### 5	Reference & Support Documents 
+1. How to [create tables in Markdown](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
+2. To view SQLite database TODO.db copy of this 999-0001 document use the following SQL statements:
+* SELECT * FROM  "Requirements" WHERE "note" LIKE '%See%' ORDER BY "id" ASC LIMIT 300 OFFSET 0;
