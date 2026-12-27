@@ -35,7 +35,7 @@ fps = {f.GetReference(): f for f in board.GetFootprints()}
 is_hole = lambda r: r[0] == "H" and r[1:].isdigit()
 holes = [(T(f.GetPosition().x), T(f.GetPosition().y)) for r, f in fps.items() if is_hole(r)]
 gap = min(math.hypot(max(b[0] - x, 0, x - b[2]), max(b[1] - y, 0, y - b[3])) - 1.6
-          for r, f in fps.items() if not is_hole(r) for b in [G.bbox(f, 0)] for x, y in holes)
+          for r, f in fps.items() if not is_hole(r) for b in [G.bbox(f, 0)] for x, y in holes) - 0.1   # 3.4 mm hole
 print(f"MOUNTCHECK: holes {len(holes)}, smallest courtyard-to-hole-edge gap {gap:.2f} mm ({'ok' if gap >= 5 else 'FAIL'})")
 def gdist(b, r):
     return math.hypot(max(b[0] - r[2], 0, r[0] - b[2]), max(b[1] - r[3], 0, r[1] - b[3]))

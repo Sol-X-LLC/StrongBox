@@ -1,4 +1,57 @@
-# Routed channels: coupled length and S-parameters (2026-12-27, simulated / geometry, not measured)
+# Round 3 (pcb-coupling-r3): per-port template routing (2026-12-27, simulated / geometry, not measured)
+
+Board sha256 `ffd338fc...`. "Before" = board at commit 2bca242.
+
+| Measure | Before | Now |
+|---|---|---|
+| SuperSpeed pair copper at solved geometry (`coupled_copper.py`) | 67.4 % | 84.2 % of 2688 mm |
+| 16 long hub-mux / upstream channels (path-weighted, `sparam.py`) | 86.5 %, 0 under half | 89.0 %, 0 under half |
+| 32 short connector-mux channels | 29.1 %, 30 under half | 72.5 %, 0 under half |
+| USB2 pair copper at solved geometry | 21.8 % | 79.6 % of 1403 mm |
+| SuperSpeed / USB2 end-to-end skew over 0.12 mm | 0 / 0 | 0 / 0 (worst 0.090 / 0.060 mm) |
+| Worst SuperSpeed SDD11 to 2.5 GHz / SDD21 at 2.5 GHz | -11.4 / -1.67 dB | -15.3 / -1.61 dB |
+| M3 mounting holes | 3.2 mm | 3.4 mm (smallest courtyard gap 5.02 mm) |
+
+Still open: 24 short channels sit at 68-72 %, under the lane's assumed 80 % screen. DS3_HRX is 84.4 % (91.2 % before
+round 2), so five of the six channels round 2 lost are back within 5 points and DS3_HRX is not.
+
+**Where the copper is off the solved geometry** (`pinned.py`, `results/pinned_r3.{csv,json}`; each 0.1 mm sample is
+named after the nearest pad of its own pair within 2 mm, mean mm per channel / worst channel):
+
+| Section | SuperSpeed (48) | USB2 (16) |
+|---|---|---|
+| connector entry (receptacle pad pitch, B-row) | 0.44 / 1.05 | 2.14 / 3.16 |
+| ESD array flow-through | 1.09 / 1.76 | 4.39 / 5.43 |
+| AC capacitors | 0.24 / 0.71 | none |
+| mux pins | 0.94 / 2.04 | none |
+| hub pins | 0.56 / 2.74 | 1.55 / 1.97 |
+| open run (bends, layer changes, skew serpentines; NOT pad-pitch pinned) | 1.18 / 5.99 | 8.48 / 12.30 |
+
+The pad sections are set by part pitch. The "open run" row is not: it is what this routing left, and no claim is made
+that it is physically unavoidable. The pad classes are a distance rule, not a proof that no other placement exists.
+
+**Does it matter (same cascade, every off-geometry sample forced to the solved geometry):** worst SuperSpeed SDD21 at
+2.5 GHz moves -1.61 -> -1.55 dB (any one channel by at most 0.074 dB); USB2 -0.72 -> -0.73 dB. Worst SuperSpeed SDD11
+does not improve (-15.3 routed, -14.4 idealised): in this model the ASSUMED ESD, capacitor and via lumps set it.
+Individual channels can differ by up to 32 dB in SDD11 where idealised copper has no lumps to hide behind (long hub
+channels, -22 to -25 routed against about -54 idealised; still below -18 dB).
+
+**Limits compared against** (secondary sources, TI; the USB-IF specification itself was not obtained):
+- Insertion loss: USB 3.1 Gen 1 end to end at most 20 dB (TI SLLA432, Nov 2018, ti.com/lit/wp/slla432/slla432.pdf);
+  USB 3.2 10 Gbit/s total 23 dB = 8.5 host + 8.5 device + 6 cable (TI TUSB1002A datasheet SLLSF63C, Jul 2024). The
+  board channels (-0.23 to -1.61 dB at 2.5 GHz) use a small part of the 8.5 dB host share; connectors, packages, hub
+  and mux silicon loss are not in the number, and the hub (CYUSB3314) is Gen 1.
+- Return loss: no host-board channel limit was found in those sources. For reference only, the TUSB1002A device-pin
+  limits are -18 dB (Rx) / -20 dB (Tx) to 2.5 GHz. 25 of 48 routed SuperSpeed channels are above -18 dB (32 with
+  idealised copper), so against that reference the parts, not the coupling gaps, are what to check by VNA/TDR.
+  This is NOT a compliance result.
+
+**Rebuilding:** `routes.json` + `placement.json` are the source of truth and replay with `generate_kicad.py`.
+`tools/port_template.py` (port-local copy of one template onto the 8 identical ports), `tools/route_usb2.py` and
+`tools/close_nets.py` made most of it, followed by one-off passes (hub-side copper taken from the 5da0310 routing, single
+copper yielding to pairs, small part nudges). A from-scratch run of the tools does not reproduce `routes.json`.
+
+# Round 2 (superseded numbers): coupled length and S-parameters (2026-12-27, simulated / geometry, not measured)
 
 Board sha256 `23ebad30...`. Before = head 8dbffb3 board; after = this board.
 

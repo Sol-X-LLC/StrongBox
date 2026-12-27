@@ -61,7 +61,7 @@ def samples(net, mate, a, b):
                 continue
             cut, pad = (u, v) if pu is not None else (v, u)
             c = S.pads[pad[1]].GetPosition()
-            out.append(("line", LNAME[cut[1]], 0.14, None, T(math.dist((cut[2], cut[3]), (c.x, c.y)))))
+            out.append(("line", LNAME[cut[1]], 0.14, None, T(math.dist((cut[2], cut[3]), (c.x, c.y))), (c.x, c.y)))
             continue
         if u[1] != v[1]:
             continue
@@ -96,7 +96,7 @@ def samples(net, mate, a, b):
                 g = T(math.dist(x, (c[0] + t * dx, c[1] + t * dy)) - (T(w2) + w) / 2 * 1e6)
                 if g < 0.3 and (gap is None or g < gap):
                     gap = max(0.09, round(g, 2))
-            out.append(("line", LNAME[layer], round(w, 3), gap, T(L) / n))
+            out.append(("line", LNAME[layer], round(w, 3), gap, T(L) / n, (x[0], x[1])))
     # vias: layer changes along the path
     res, last = [], None
     for s in out:
@@ -122,7 +122,7 @@ def chain(sections, f):
     shunt = lambda Y: mul(one, zero, Y, one)
     for s in sections:
         if s[0] == "line":
-            _, layer, wd, gap, L = s
+            _, layer, wd, gap, L = s[:5]
             z, e = xsection(layer, wd, gap)
             L *= 1e-3
             rs = np.sqrt(np.pi * f * 4e-7 * np.pi * 1.72e-8)

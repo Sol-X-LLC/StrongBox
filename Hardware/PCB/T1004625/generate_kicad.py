@@ -193,7 +193,7 @@ HOLES = [(4.0, 4.0), (76.0, 4.0), (132.0, 4.0), (20.0, 16.0), (100.0, 12.0), (86
          (36.0, 28.0), (14.0, 48.0), (36.0, 50.0), (116.0, 54.0), (86.0, 56.0), (48.0, 66.0), (20.0, 68.0),
          (75.0, 70.0), (96.0, 70.0), (132.0, 70.0), (114.0, 74.0), (4.0, 76.0), (28.0, 84.0), (114.0, 98.0),
          (8.0, 106.0), (22.0, 122.0), (4.0, 126.0), (92.0, 132.0)]
-GUIDE_LEN, GUIDE_DEEP = 5.0, 1.2   # contact length along the edge and engagement in from it
+GUIDE_LEN, GUIDE_DEEP = 5.0, 1.35   # contact length along the edge and engagement in from it
 GUIDES = ([("R", y) for y in (5.0, 26.5, 48.0, 71.0, 93.0, 114.0, 135.0)] + [("L", 26.5)] +
           [("T", x) for x in (34.5, 54.5, 114.5)] + [("B", x) for x in (15.0, 56.0, 68.0, 130.0)])
 
@@ -323,6 +323,11 @@ def anchor_of(ref, placed, netmap):
     return pcbnew.ToMM(pos.x), pcbnew.ToMM(pos.y)
 
 
+# Positions of every part. Written from the searched placement, then edited by tools/port_template.py
+# (ESD arrays and TX capacitors in line with the receptacle and mux pins).
+PLACEMENT = os.path.join(HERE, "placement.json")
+
+
 def place_all(board):
     netmap = D.nets()
     ac_caps()
@@ -373,6 +378,14 @@ def place_all(board):
                     pad.SetNet(item)
         if any(pad.GetAttribute() in (pcbnew.PAD_ATTRIB_PTH, pcbnew.PAD_ATTRIB_NPTH) for pad in f.Pads()):
             boxes[not back].append(last[back])
+
+    if os.path.exists(PLACEMENT):       # every position pinned: nothing is searched
+        saved = json.load(open(PLACEMENT))
+        assert set(saved) == set(D.PARTS), set(saved) ^ set(D.PARTS)
+        for ref in sorted(saved):
+            x, y, rot, back = saved[ref]
+            commit(ref, put(ref, x, y, rot, bool(back)), bool(back))
+        return placed
 
     for ref in sorted(FIXED, key=lambda r: (r not in D.PARTS, r)):
         x, y, rot = FIXED[ref]
@@ -440,7 +453,7 @@ def outline(board):
     r.SetWidth(mm(0.1))
     board.Add(r)
     for i, (x, y) in enumerate(HOLES, 1):
-        f = load_fp("MountingHole:MountingHole_3.2mm_M3")
+        f = load_fp("T1004625:MountingHole_3.4mm_M3")
         f.SetReference(f"H{i}")
         f.SetPosition(V(x, y))
         f.Reference().SetVisible(False)
