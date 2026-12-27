@@ -41,7 +41,9 @@ def parse_frd(path):
             elif l.startswith(" -3"): cur=None
     return blocks
 
-def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs_g=0.0,loads=("z",),comps=None,hl=None,t=T,nu=NU,keep=False,point_only=()):
+def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs_g=0.0,loads=("z",),comps=None,hl=None,t=T,nu=NU,keep=False,point_only=(),spring=None):
+    # spring: {(x,y): k N/mm} supports in z only (compliant edge grips); other hl points are fixed
+    spring=spring or {}
     comps=layout(W,H) if comps is None else comps
     hl=holes(W,H,extra) if hl is None else hl
     xs=grid(W,h,[p[0] for p in hl]); ys=grid(H,h,[p[1] for p in hl])
@@ -65,6 +67,7 @@ def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs
         if bc=="washer" and (hx,hy) not in point_only: s=np.where(r<=R_WASHER+1e-6)[0]+1
         else: s=np.where(r<1e-6)[0]+1
         hsets.append(s)
+    assert all(p in hl for p in spring)
     with open(name+".inp","w") as f:
         f.write("*NODE,NSET=NALL\n"+"".join(f"{i+1},{p[0]:.6f},{p[1]:.6f},{p[2]:.6f}\n" for i,p in enumerate(N)))
         um=sorted(set(keys))
@@ -77,7 +80,14 @@ def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs
             f.write(f"*MATERIAL,NAME=M{m}\n*ELASTIC\n{E},{nu}\n*DENSITY\n{u}\n*SOLID SECTION,ELSET=E{m},MATERIAL=M{m}\n")
         def nset(nm,s): f.write(f"*NSET,NSET={nm}\n"+"".join(f"{n},\n" for n in s))
         if bc in ("washer","point"):
-            for i,s in enumerate(hsets): nset(f"H{i}",s); f.write(f"*BOUNDARY\nH{i},1,3\n")
+            for i,s in enumerate(hsets):
+                if hl[i] in spring: continue
+                nset(f"H{i}",s); f.write(f"*BOUNDARY\nH{i},1,3\n")
+            eid=ne
+            for i,s in enumerate(hsets):
+                if hl[i] not in spring: continue
+                f.write(f"*ELEMENT,TYPE=SPRING1,ELSET=K{i}\n"+"".join(f"{eid+j+1},{n}\n" for j,n in enumerate(s)))
+                f.write(f"*SPRING,ELSET=K{i}\n3\n{spring[hl[i]]/len(s):.6e}\n"); eid+=len(s)
         else:  # validation supports on mid-surface
             mid=abs(z-t/2)<1e-6
             corner=((abs(x)<1e-6)|(abs(x-W)<1e-6))&((abs(y)<1e-6)|(abs(y-H)<1e-6))&mid
@@ -92,9 +102,10 @@ def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs
             for d in loads:
                 v={"x":"1,0,0","y":"0,1,0","z":"0,0,-1"}[d]
                 f.write(f"*STEP\n*STATIC\n*DLOAD,OP=NEW\nEALL,GRAV,{40*G},{v}\n*NODE FILE\nU\n*EL FILE\nS,E\n")
-                for i in range(len(hl)): f.write(f"*NODE PRINT,NSET=H{i},TOTALS=ONLY\nRF\n")
+                for i in range(len(hl)):
+                    if hl[i] not in spring: f.write(f"*NODE PRINT,NSET=H{i},TOTALS=ONLY\nRF\n")
                 f.write("*END STEP\n")
-    env=dict(os.environ,OMP_NUM_THREADS="2")
+    env=dict(os.environ,OMP_NUM_THREADS=os.environ.get("CCX_THREADS","2"))
     p=subprocess.run(["ccx","-i",name],capture_output=True,text=True,env=env)
     dat=open(name+".dat").read()
     if "*ERROR" in p.stdout or p.returncode: raise RuntimeError(p.stdout[-3000:])
@@ -117,7 +128,9 @@ def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs
             vm=np.sqrt(0.5*((sx-sy)**2+(sy-sz)**2+(sz-sx)**2)+3*(sxy**2+syz**2+szx**2))
             M=np.array([[e[:,0],e[:,3],e[:,5]],[e[:,3],e[:,1],e[:,4]],[e[:,5],e[:,4],e[:,2]]]).transpose(2,0,1)
             ep=np.abs(np.linalg.eigvalsh(M)).max(axis=1)*1e6
-            R=np.array([[float(a) for a in r[1:]] for r in rf[i*len(hl):(i+1)*len(hl)]])
+            nfix=sum(p not in spring for p in hl)
+            R=np.array([[float(a) for a in r[1:]] for r in rf[i*nfix:(i+1)*nfix]])
+            Fs={p:float(spring[p]*np.mean(np.abs(u[hsets[j]-1,2]))) for j,p in enumerate(hl) if p in spring}
             mag=np.linalg.norm(u,axis=1)
             cr={}
             for c in comps:
@@ -126,7 +139,8 @@ def run(name,W,H,h,bc="washer",nz=1,extra=None,plugs=True,E=E_NOM,rho=RHO_NOM,hs
             res[f"g40_{d}"]=dict(max_defl_mm=float(mag.max()),vm_max_MPa=float(vm.max()),vm_p99_MPa=float(np.percentile(vm,99)),
                 vm_max_away_from_clamp_MPa=float(vm[far].max()),ue_max_away_from_clamp=float(ep[far].max()),
                 reaction_sum_N=[float(a) for a in R.sum(0)],reaction_max_per_hole_N=float(np.linalg.norm(R,axis=1).max()),
-                expected_N=float(mass.sum()*40*G),comp=cr)
+                expected_N=float(mass.sum()*40*G),comp=cr,spring_force_max_N=max(Fs.values(),default=0.0),
+                defl_at=[float(a) for a in N[int(mag.argmax()),:2]])
     if not keep:
         for ext in (".frd",".dat",".inp",".sta",".cvg",".12d",".eig"):
             if os.path.exists(name+ext): os.remove(name+ext)

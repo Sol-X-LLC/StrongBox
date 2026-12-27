@@ -1,0 +1,2223 @@
+{
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "status": "SIMULATION; nothing built or measured",
+ "runs": [
+  {
+   "tag": "before_rigid_nom",
+   "k": null,
+   "f1_Hz": 806.9,
+   "g40_defl_mm": 0.02218,
+   "random3s_mm": 0.07429,
+   "at": [
+    36.0,
+    140.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 0.0,
+   "grip_force_random3s_N": 0.0,
+   "screw_reaction_N": 5.4,
+   "peak_ue": 175,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 0.909,
+     "ratio_B_board_edge": 0.121
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.174,
+     "ratio_B_board_edge": 0.156
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 1.51,
+     "ratio_B_board_edge": 0.2
+    }
+   }
+  },
+  {
+   "tag": "before_rigid_E14",
+   "k": null,
+   "E": 14000,
+   "f1_Hz": 683.7,
+   "g40_defl_mm": 0.0309,
+   "random3s_mm": 0.09607,
+   "at": [
+    36.0,
+    140.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 0.0,
+   "grip_force_random3s_N": 0.0,
+   "screw_reaction_N": 5.4,
+   "peak_ue": 243,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.176,
+     "ratio_B_board_edge": 0.156
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.518,
+     "ratio_B_board_edge": 0.201
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 1.952,
+     "ratio_B_board_edge": 0.259
+    }
+   }
+  },
+  {
+   "tag": "before_rigid_E24",
+   "k": null,
+   "E": 24000,
+   "f1_Hz": 895.2,
+   "g40_defl_mm": 0.01803,
+   "random3s_mm": 0.05731,
+   "at": [
+    36.0,
+    140.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 0.0,
+   "grip_force_random3s_N": 0.0,
+   "screw_reaction_N": 5.4,
+   "peak_ue": 142,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 0.702,
+     "ratio_B_board_edge": 0.093
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 0.906,
+     "ratio_B_board_edge": 0.12
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 1.164,
+     "ratio_B_board_edge": 0.154
+    }
+   }
+  },
+  {
+   "tag": "before_rigid_hs10",
+   "k": null,
+   "hs_g": 10.0,
+   "f1_Hz": 605.5,
+   "g40_defl_mm": 0.03243,
+   "random3s_mm": 0.09488,
+   "at": [
+    66.5,
+    100.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 0.0,
+   "grip_force_random3s_N": 0.0,
+   "screw_reaction_N": 5.3,
+   "peak_ue": 173,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.162,
+     "ratio_B_board_edge": 0.154
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.5,
+     "ratio_B_board_edge": 0.199
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 1.928,
+     "ratio_B_board_edge": 0.256
+    }
+   }
+  },
+  {
+   "tag": "before_rigid_E14_hs10",
+   "k": null,
+   "E": 14000,
+   "hs_g": 10.0,
+   "f1_Hz": 513.0,
+   "g40_defl_mm": 0.04517,
+   "random3s_mm": 0.12165,
+   "at": [
+    66.5,
+    100.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 0.0,
+   "grip_force_random3s_N": 0.0,
+   "screw_reaction_N": 5.3,
+   "peak_ue": 241,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.489,
+     "ratio_B_board_edge": 0.198
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.923,
+     "ratio_B_board_edge": 0.255
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 2.472,
+     "ratio_B_board_edge": 0.328
+    }
+   }
+  },
+  {
+   "tag": "before_k10000_nom",
+   "k": 10000,
+   "f1_Hz": 737.9,
+   "g40_defl_mm": 0.026,
+   "random3s_mm": 0.08398,
+   "at": [
+    36.75,
+    140.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 5.46,
+   "grip_force_random3s_N": 17.63,
+   "screw_reaction_N": 5.5,
+   "peak_ue": 193,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.028,
+     "ratio_B_board_edge": 0.136
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.327,
+     "ratio_B_board_edge": 0.176
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 1.706,
+     "ratio_B_board_edge": 0.226
+    }
+   }
+  },
+  {
+   "tag": "before_k10000_E14",
+   "k": 10000,
+   "E": 14000,
+   "f1_Hz": 626.4,
+   "g40_defl_mm": 0.03604,
+   "random3s_mm": 0.10724,
+   "at": [
+    36.0,
+    140.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 5.47,
+   "grip_force_random3s_N": 16.26,
+   "screw_reaction_N": 5.5,
+   "peak_ue": 270,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.313,
+     "ratio_B_board_edge": 0.174
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.695,
+     "ratio_B_board_edge": 0.225
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 2.179,
+     "ratio_B_board_edge": 0.289
+    }
+   }
+  },
+  {
+   "tag": "before_k10000_E24",
+   "k": 10000,
+   "E": 24000,
+   "f1_Hz": 817.4,
+   "g40_defl_mm": 0.02121,
+   "random3s_mm": 0.07057,
+   "at": [
+    36.75,
+    140.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 5.45,
+   "grip_force_random3s_N": 18.13,
+   "screw_reaction_N": 5.5,
+   "peak_ue": 156,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 0.864,
+     "ratio_B_board_edge": 0.115
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.115,
+     "ratio_B_board_edge": 0.148
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 1.434,
+     "ratio_B_board_edge": 0.19
+    }
+   }
+  },
+  {
+   "tag": "before_k10000_hs10",
+   "k": 10000,
+   "hs_g": 10.0,
+   "f1_Hz": 584.5,
+   "g40_defl_mm": 0.03486,
+   "random3s_mm": 0.10021,
+   "at": [
+    66.5,
+    102.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 5.41,
+   "grip_force_random3s_N": 15.56,
+   "screw_reaction_N": 6.0,
+   "peak_ue": 191,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.227,
+     "ratio_B_board_edge": 0.163
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.584,
+     "ratio_B_board_edge": 0.21
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 2.036,
+     "ratio_B_board_edge": 0.27
+    }
+   }
+  },
+  {
+   "tag": "before_k10000_E14_hs10",
+   "k": 10000,
+   "E": 14000,
+   "hs_g": 10.0,
+   "f1_Hz": 495.3,
+   "g40_defl_mm": 0.04856,
+   "random3s_mm": 0.1285,
+   "at": [
+    66.5,
+    102.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 5.42,
+   "grip_force_random3s_N": 14.34,
+   "screw_reaction_N": 6.0,
+   "peak_ue": 267,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.573,
+     "ratio_B_board_edge": 0.209
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 2.031,
+     "ratio_B_board_edge": 0.269
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 2.611,
+     "ratio_B_board_edge": 0.346
+    }
+   }
+  },
+  {
+   "tag": "design_nom",
+   "k": 10000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1139.2,
+   "g40_defl_mm": 0.01042,
+   "random3s_mm": 0.02937,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.35,
+   "grip_force_random3s_N": 15.09,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 159,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.388,
+     "ratio_B_board_edge": 0.048
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.501,
+     "ratio_B_board_edge": 0.062
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.644,
+     "ratio_B_board_edge": 0.079
+    }
+   }
+  },
+  {
+   "tag": "design_E14",
+   "k": 10000,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 966.5,
+   "g40_defl_mm": 0.01433,
+   "random3s_mm": 0.04384,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.5,
+   "grip_force_random3s_N": 16.82,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 222,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.579,
+     "ratio_B_board_edge": 0.071
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.747,
+     "ratio_B_board_edge": 0.092
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.961,
+     "ratio_B_board_edge": 0.118
+    }
+   }
+  },
+  {
+   "tag": "design_E24",
+   "k": 10000,
+   "E": 24000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1262.5,
+   "g40_defl_mm": 0.00855,
+   "random3s_mm": 0.02289,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.24,
+   "grip_force_random3s_N": 14.04,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 129,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.302,
+     "ratio_B_board_edge": 0.037
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.39,
+     "ratio_B_board_edge": 0.048
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.502,
+     "ratio_B_board_edge": 0.062
+    }
+   }
+  },
+  {
+   "tag": "design_hs10",
+   "k": 10000,
+   "hs_g": 10.0,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1087.2,
+   "g40_defl_mm": 0.01045,
+   "random3s_mm": 0.03015,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.31,
+   "grip_force_random3s_N": 15.32,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 159,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.398,
+     "ratio_B_board_edge": 0.049
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.514,
+     "ratio_B_board_edge": 0.063
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.661,
+     "ratio_B_board_edge": 0.081
+    }
+   }
+  },
+  {
+   "tag": "design_E14_hs10",
+   "k": 10000,
+   "E": 14000,
+   "hs_g": 10.0,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 929.1,
+   "g40_defl_mm": 0.01437,
+   "random3s_mm": 0.04484,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.45,
+   "grip_force_random3s_N": 17.0,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 221,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.592,
+     "ratio_B_board_edge": 0.073
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.764,
+     "ratio_B_board_edge": 0.094
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.983,
+     "ratio_B_board_edge": 0.121
+    }
+   }
+  },
+  {
+   "tag": "design_washer_nom",
+   "k": 10000,
+   "bc": "washer",
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1173.0,
+   "g40_defl_mm": 0.00891,
+   "random3s_mm": 0.02473,
+   "at": [
+    36.75,
+    140.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.0,
+   "grip_force_random3s_N": 13.88,
+   "screw_reaction_N": 3.8,
+   "peak_ue": 159,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.327,
+     "ratio_B_board_edge": 0.04
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.422,
+     "ratio_B_board_edge": 0.052
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.542,
+     "ratio_B_board_edge": 0.067
+    }
+   }
+  },
+  {
+   "tag": "design_washer_E14",
+   "k": 10000,
+   "bc": "washer",
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 997.1,
+   "g40_defl_mm": 0.01172,
+   "random3s_mm": 0.03531,
+   "at": [
+    36.75,
+    140.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.18,
+   "grip_force_random3s_N": 15.61,
+   "screw_reaction_N": 3.7,
+   "peak_ue": 220,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.466,
+     "ratio_B_board_edge": 0.057
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.602,
+     "ratio_B_board_edge": 0.074
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.774,
+     "ratio_B_board_edge": 0.095
+    }
+   }
+  },
+  {
+   "tag": "design_washer_hs10",
+   "k": 10000,
+   "bc": "washer",
+   "hs_g": 10.0,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1173.0,
+   "g40_defl_mm": 0.00886,
+   "random3s_mm": 0.02461,
+   "at": [
+    36.75,
+    140.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 4.97,
+   "grip_force_random3s_N": 13.8,
+   "screw_reaction_N": 3.8,
+   "peak_ue": 159,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.325,
+     "ratio_B_board_edge": 0.04
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.42,
+     "ratio_B_board_edge": 0.052
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.539,
+     "ratio_B_board_edge": 0.066
+    }
+   }
+  },
+  {
+   "tag": "design_h3_E14",
+   "k": 10000,
+   "h": 3.0,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 974.8,
+   "g40_defl_mm": 0.0134,
+   "random3s_mm": 0.04082,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.38,
+   "grip_force_random3s_N": 16.4,
+   "screw_reaction_N": 3.4,
+   "peak_ue": 229,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.539,
+     "ratio_B_board_edge": 0.066
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.696,
+     "ratio_B_board_edge": 0.086
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.895,
+     "ratio_B_board_edge": 0.11
+    }
+   }
+  },
+  {
+   "tag": "design_h1.25_E14",
+   "k": 10000,
+   "h": 1.25,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 968.4,
+   "g40_defl_mm": 0.01493,
+   "random3s_mm": 0.04563,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.47,
+   "grip_force_random3s_N": 16.73,
+   "screw_reaction_N": 3.2,
+   "peak_ue": 245,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.603,
+     "ratio_B_board_edge": 0.074
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.778,
+     "ratio_B_board_edge": 0.096
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 1.0,
+     "ratio_B_board_edge": 0.123
+    }
+   }
+  },
+  {
+   "tag": "design_h1.25_nom",
+   "k": 10000,
+   "h": 1.25,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1141.4,
+   "g40_defl_mm": 0.01085,
+   "random3s_mm": 0.03055,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.33,
+   "grip_force_random3s_N": 15.02,
+   "screw_reaction_N": 3.2,
+   "peak_ue": 176,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.403,
+     "ratio_B_board_edge": 0.05
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.521,
+     "ratio_B_board_edge": 0.064
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.67,
+     "ratio_B_board_edge": 0.082
+    }
+   }
+  },
+  {
+   "tag": "grip_k3000_nom",
+   "k": 3000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1125.1,
+   "g40_defl_mm": 0.01043,
+   "random3s_mm": 0.02958,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.43,
+   "grip_force_random3s_N": 15.39,
+   "screw_reaction_N": 3.4,
+   "peak_ue": 158,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.391,
+     "ratio_B_board_edge": 0.048
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.504,
+     "ratio_B_board_edge": 0.062
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.648,
+     "ratio_B_board_edge": 0.08
+    }
+   }
+  },
+  {
+   "tag": "grip_k3000_E14",
+   "k": 3000,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 958.7,
+   "g40_defl_mm": 0.01434,
+   "random3s_mm": 0.04404,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.55,
+   "grip_force_random3s_N": 17.05,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 225,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.582,
+     "ratio_B_board_edge": 0.072
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.751,
+     "ratio_B_board_edge": 0.092
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.966,
+     "ratio_B_board_edge": 0.119
+    }
+   }
+  },
+  {
+   "tag": "grip_k1000_nom",
+   "k": 1000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1057.6,
+   "g40_defl_mm": 0.01045,
+   "random3s_mm": 0.03058,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.61,
+   "grip_force_random3s_N": 16.4,
+   "screw_reaction_N": 3.6,
+   "peak_ue": 164,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.404,
+     "ratio_B_board_edge": 0.05
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.521,
+     "ratio_B_board_edge": 0.064
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.67,
+     "ratio_B_board_edge": 0.082
+    }
+   }
+  },
+  {
+   "tag": "grip_k1000_E14",
+   "k": 1000,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 922.3,
+   "g40_defl_mm": 0.01436,
+   "random3s_mm": 0.04498,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.69,
+   "grip_force_random3s_N": 17.81,
+   "screw_reaction_N": 3.5,
+   "peak_ue": 231,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.594,
+     "ratio_B_board_edge": 0.073
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.767,
+     "ratio_B_board_edge": 0.094
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.986,
+     "ratio_B_board_edge": 0.121
+    }
+   }
+  },
+  {
+   "tag": "grip_k35000_nom",
+   "k": 35000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 1142.7,
+   "g40_defl_mm": 0.01042,
+   "random3s_mm": 0.02932,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.33,
+   "grip_force_random3s_N": 15.0,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 160,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.387,
+     "ratio_B_board_edge": 0.048
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.5,
+     "ratio_B_board_edge": 0.061
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.643,
+     "ratio_B_board_edge": 0.079
+    }
+   }
+  },
+  {
+   "tag": "grip_k35000_E14",
+   "k": 35000,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 968.6,
+   "g40_defl_mm": 0.01432,
+   "random3s_mm": 0.04378,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.48,
+   "grip_force_random3s_N": 16.75,
+   "screw_reaction_N": 3.2,
+   "peak_ue": 222,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.578,
+     "ratio_B_board_edge": 0.071
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.746,
+     "ratio_B_board_edge": 0.092
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.96,
+     "ratio_B_board_edge": 0.118
+    }
+   }
+  },
+  {
+   "tag": "post_k1000_E14",
+   "k": 10000,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     1000
+    ],
+    [
+     114.0,
+     126.0,
+     1000
+    ],
+    [
+     36.0,
+     130.0,
+     1000
+    ],
+    [
+     66.0,
+     24.0,
+     1000
+    ],
+    [
+     12.0,
+     87.0,
+     1000
+    ],
+    [
+     132.0,
+     105.0,
+     1000
+    ],
+    [
+     84.0,
+     90.0,
+     1000
+    ],
+    [
+     102.0,
+     135.0,
+     1000
+    ],
+    [
+     6.0,
+     45.0,
+     1000
+    ],
+    [
+     132.0,
+     36.0,
+     1000
+    ]
+   ],
+   "f1_Hz": 966.2,
+   "g40_defl_mm": 0.01511,
+   "random3s_mm": 0.04623,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 4.81,
+   "grip_force_random3s_N": 14.71,
+   "screw_reaction_N": 3.3,
+   "peak_ue": 225,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.611,
+     "ratio_B_board_edge": 0.075
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.788,
+     "ratio_B_board_edge": 0.097
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 1.013,
+     "ratio_B_board_edge": 0.125
+    }
+   }
+  },
+  {
+   "tag": "post_k5000_E14",
+   "k": 10000,
+   "E": 14000,
+   "add": [
+    [
+     54.0,
+     99.0,
+     5000
+    ],
+    [
+     114.0,
+     126.0,
+     5000
+    ],
+    [
+     36.0,
+     130.0,
+     5000
+    ],
+    [
+     66.0,
+     24.0,
+     5000
+    ],
+    [
+     12.0,
+     87.0,
+     5000
+    ],
+    [
+     132.0,
+     105.0,
+     5000
+    ],
+    [
+     84.0,
+     90.0,
+     5000
+    ],
+    [
+     102.0,
+     135.0,
+     5000
+    ],
+    [
+     6.0,
+     45.0,
+     5000
+    ],
+    [
+     132.0,
+     36.0,
+     5000
+    ]
+   ],
+   "f1_Hz": 966.6,
+   "g40_defl_mm": 0.01411,
+   "random3s_mm": 0.04318,
+   "at": [
+    0.0,
+    93.0
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 5.66,
+   "grip_force_random3s_N": 17.32,
+   "screw_reaction_N": 3.2,
+   "peak_ue": 229,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 0.57,
+     "ratio_B_board_edge": 0.07
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 0.736,
+     "ratio_B_board_edge": 0.091
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": true,
+     "ratio": 0.947,
+     "ratio_B_board_edge": 0.116
+    }
+   }
+  },
+  {
+   "tag": "degraded_grip_preload_lost_nom",
+   "k": 48,
+   "add": [
+    [
+     54.0,
+     99.0,
+     3000
+    ],
+    [
+     114.0,
+     126.0,
+     3000
+    ],
+    [
+     36.0,
+     130.0,
+     3000
+    ],
+    [
+     66.0,
+     24.0,
+     3000
+    ],
+    [
+     12.0,
+     87.0,
+     3000
+    ],
+    [
+     132.0,
+     105.0,
+     3000
+    ],
+    [
+     84.0,
+     90.0,
+     3000
+    ],
+    [
+     102.0,
+     135.0,
+     3000
+    ],
+    [
+     6.0,
+     45.0,
+     3000
+    ],
+    [
+     132.0,
+     36.0,
+     3000
+    ]
+   ],
+   "f1_Hz": 512.1,
+   "g40_defl_mm": 0.05207,
+   "random3s_mm": 0.14011,
+   "at": [
+    150.0,
+    122.66666666666666
+   ],
+   "span_mm": 18.44,
+   "supports": 50,
+   "grip_force_40g_N": 9.07,
+   "grip_force_random3s_N": 24.41,
+   "screw_reaction_N": 8.3,
+   "peak_ue": 393,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0757,
+     "g40_pass": true,
+     "ratio": 1.851,
+     "ratio_B_board_edge": 0.227
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0586,
+     "g40_pass": true,
+     "ratio": 2.389,
+     "ratio_B_board_edge": 0.294
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0456,
+     "g40_pass": false,
+     "ratio": 3.072,
+     "ratio_B_board_edge": 0.378
+    }
+   }
+  },
+  {
+   "tag": "degraded_posts_debonded_nom",
+   "k": 10000,
+   "f1_Hz": 737.9,
+   "g40_defl_mm": 0.026,
+   "random3s_mm": 0.08398,
+   "at": [
+    36.75,
+    140.0
+   ],
+   "span_mm": 19.89,
+   "supports": 40,
+   "grip_force_40g_N": 5.46,
+   "grip_force_random3s_N": 17.63,
+   "screw_reaction_N": 5.5,
+   "peak_ue": 193,
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "ratio": 1.028,
+     "ratio_B_board_edge": 0.136
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "ratio": 1.327,
+     "ratio_B_board_edge": 0.176
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "ratio": 1.706,
+     "ratio_B_board_edge": 0.226
+    }
+   }
+  }
+ ]
+}

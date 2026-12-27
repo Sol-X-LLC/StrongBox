@@ -302,3 +302,16 @@ The margin at nominal is 9 %. The constants c and L are recalled from Steinberg,
 0.022 / 0.018 mm against a 0.082 mm screen at the 20 mm support spacing (8 mm part). The **random** screen is above the
 allowable in several sensitivity cases (ratio up to 1.95: softer board, 10 g hub heatsinks, 10 mm parts). Screws alone:
 1.04 mm, fails. The result therefore depends on grips that are not designed.
+
+## 13. Compliant edge grips and 10 support posts (board SHA-256 23ebad30...; simulation only)
+
+Supersedes the "rigid grips" assumption of section 12. Method as section 12, with grips as z springs (10,000 N/mm,
+swept 1,000 to 35,000) and posts as z springs (3,000 N/mm). Grip design, tables and limits: `../thermal-mech/GRIPS.md`;
+runs: `grips_study.json` from `grips_study.py` and `grips_study_spec.json`.
+
+- Compliant grips alone make the screen worse: nominal random/allowable 1.03 (rigid: 0.91).
+- With 10 posts: every stiffness, mass, length and constant case is at or below 1.00 (worst 0.98, E = 14 GPa with +10 g per
+  hub, L = 10, C = 2.25; E = 14 alone 0.96, h = 1.25 mesh 1.00).
+- Fails: posts 1,000 N/mm 1.013; posts debonded 1.71; grip preload lost 3.07.
+- C and the formula were checked against Irvine's reproduction of Steinberg (secondary source). In the source B is the
+  board edge length, not the support spacing used here; C = 2.25 is for ceramic LCCC, used here as a proxy for the QFN.

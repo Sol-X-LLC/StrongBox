@@ -1,5 +1,5 @@
 {
- "board_sha256": "2f537728adab99adea2c6e625658e6757c3a45a755021024eb28ad157a86c228",
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
  "status": "SIMULATION; nothing built or measured",
  "board_mm": [
   150.0,
@@ -230,16 +230,16 @@
    "y": 126.0,
    "nearest_fp": "TP29",
    "fp_gap_mm": 12.21,
-   "track_edge_mm": 12.77,
-   "via_edge_mm": 12.7
+   "track_edge_mm": 12.85,
+   "via_edge_mm": 12.78
   },
   {
    "x": 116.0,
    "y": 24.0,
    "nearest_fp": "R3003",
    "fp_gap_mm": 8.44,
-   "track_edge_mm": 4.11,
-   "via_edge_mm": 8.65
+   "track_edge_mm": 6.02,
+   "via_edge_mm": 8.56
   },
   {
    "x": 22.0,
@@ -262,7 +262,7 @@
    "y": 56.0,
    "nearest_fp": "TP17",
    "fp_gap_mm": 7.26,
-   "track_edge_mm": 3.69,
+   "track_edge_mm": 8.61,
    "via_edge_mm": 9.64
   },
   {
@@ -270,23 +270,23 @@
    "y": 12.0,
    "nearest_fp": "TP28",
    "fp_gap_mm": 7.0,
-   "track_edge_mm": 6.63,
-   "via_edge_mm": 6.77
+   "track_edge_mm": 4.41,
+   "via_edge_mm": 7.57
   },
   {
    "x": 4.0,
    "y": 4.0,
    "nearest_fp": "TP27",
    "fp_gap_mm": 15.0,
-   "track_edge_mm": 15.58,
-   "via_edge_mm": 15.52
+   "track_edge_mm": 15.68,
+   "via_edge_mm": 15.62
   },
   {
    "x": 114.0,
    "y": 98.0,
    "nearest_fp": "R7004",
    "fp_gap_mm": 10.09,
-   "track_edge_mm": 3.82,
+   "track_edge_mm": 4.15,
    "via_edge_mm": 10.3
   },
   {
@@ -302,8 +302,8 @@
    "y": 22.0,
    "nearest_fp": "R5008",
    "fp_gap_mm": 9.35,
-   "track_edge_mm": 9.42,
-   "via_edge_mm": 9.65
+   "track_edge_mm": 4.49,
+   "via_edge_mm": 9.68
   },
   {
    "x": 20.0,
@@ -343,7 +343,7 @@
    "nearest_fp": "UG8",
    "fp_gap_mm": 21.17,
    "track_edge_mm": 9.85,
-   "via_edge_mm": 16.41
+   "via_edge_mm": 12.11
   },
   {
    "x": 48.0,
@@ -366,15 +366,15 @@
    "y": 132.0,
    "nearest_fp": "J11",
    "fp_gap_mm": 8.92,
-   "track_edge_mm": 3.55,
-   "via_edge_mm": 12.94
+   "track_edge_mm": 3.45,
+   "via_edge_mm": 14.61
   },
   {
    "x": 116.0,
    "y": 54.0,
    "nearest_fp": "R5004",
    "fp_gap_mm": 7.84,
-   "track_edge_mm": 3.6,
+   "track_edge_mm": 3.84,
    "via_edge_mm": 7.7
   }
  ],
@@ -426,12 +426,17 @@
     "vm_max_away_from_clamp_MPa": 2.5750846091504487,
     "ue_max_away_from_clamp": 127.35400506231416,
     "reaction_sum_N": [
-     -1.941182747e-12,
-     9.32128856e-13,
+     -1.927834998e-12,
+     9.321179260000003e-13,
      84.57028591999999
     ],
     "reaction_max_per_hole_N": 5.246309,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.75,
+     140.0
+    ]
    },
    "tag": "nominal",
    "random3s_defl_mm": 0.057585773923462646,
@@ -505,12 +510,17 @@
     "vm_max_away_from_clamp_MPa": 2.8140535380560143,
     "ue_max_away_from_clamp": 141.50440372836482,
     "reaction_sum_N": [
-     -1.763435849999999e-13,
-     -3.367746986e-12,
+     -1.73565281e-13,
+     -3.384202671e-12,
      85.62631982999997
     ],
     "reaction_max_per_hole_N": 5.36335,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
    },
    "tag": "nominal",
    "random3s_defl_mm": 0.07428745631421173,
@@ -589,7 +599,12 @@
      84.62158944000001
     ],
     "reaction_max_per_hole_N": 5.322975,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     37.5,
+     140.0
+    ]
    },
    "tag": "conv",
    "random3s_defl_mm": 0.05349261671873793,
@@ -663,12 +678,17 @@
     "vm_max_away_from_clamp_MPa": 2.590932522351224,
     "ue_max_away_from_clamp": 129.45841061955642,
     "reaction_sum_N": [
-     -2.5409142099999987e-13,
-     -5.726907857999999e-12,
+     -2.4629496600000033e-13,
+     -5.722841958000001e-12,
      84.54787928
     ],
     "reaction_max_per_hole_N": 5.232156,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     37.0,
+     140.0
+    ]
    },
    "tag": "conv",
    "random3s_defl_mm": 0.057501168131532276,
@@ -742,12 +762,17 @@
     "vm_max_away_from_clamp_MPa": 2.7096164785364074,
     "ue_max_away_from_clamp": 141.92912351679422,
     "reaction_sum_N": [
-     1.3790908189999996e-12,
-     3.5174006799999994e-13,
+     1.3759752519999998e-12,
+     3.3629284799999997e-13,
      84.55663139
     ],
     "reaction_max_per_hole_N": 5.231433,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     37.2,
+     140.0
+    ]
    },
    "tag": "conv",
    "random3s_defl_mm": 0.05461941180201137,
@@ -826,7 +851,12 @@
      85.68106365
     ],
     "reaction_max_per_hole_N": 5.277214,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
    },
    "tag": "conv",
    "random3s_defl_mm": 0.06921609219013049,
@@ -900,12 +930,17 @@
     "vm_max_away_from_clamp_MPa": 2.8378396308941234,
     "ue_max_away_from_clamp": 142.5426588126114,
     "reaction_sum_N": [
-     -2.930376766e-12,
-     -8.987719166999999e-12,
+     -2.9414055299999998e-12,
+     -8.990650433999999e-12,
      85.65132272000001
     ],
     "reaction_max_per_hole_N": 5.133019,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
    },
    "tag": "conv",
    "random3s_defl_mm": 0.07412764456817628,
@@ -979,12 +1014,17 @@
     "vm_max_away_from_clamp_MPa": 2.7872247430594936,
     "ue_max_away_from_clamp": 139.90362348538005,
     "reaction_sum_N": [
-     3.1797273480000004e-12,
-     -9.186726798999999e-12,
+     3.1902552860000003e-12,
+     -9.167839812999999e-12,
      85.61914852000001
     ],
     "reaction_max_per_hole_N": 5.216294,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
    },
    "tag": "conv",
    "random3s_defl_mm": 0.07243220276864216,
@@ -1058,12 +1098,17 @@
     "vm_max_away_from_clamp_MPa": 2.5750846091504487,
     "ue_max_away_from_clamp": 177.3860754562358,
     "reaction_sum_N": [
-     5.307872087000002e-12,
-     3.1715102149999997e-12,
+     5.3253414169999995e-12,
+     3.1700627635000015e-12,
      84.57028591999999
     ],
     "reaction_max_per_hole_N": 5.246309,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.75,
+     140.0
+    ]
    },
    "tag": "E14",
    "random3s_defl_mm": 0.08396276818700346,
@@ -1137,12 +1182,17 @@
     "vm_max_away_from_clamp_MPa": 2.8140535380560143,
     "ue_max_away_from_clamp": 197.0957256121152,
     "reaction_sum_N": [
-     4.1388134799999993e-13,
-     -4.1552889100000005e-13,
+     4.1267327800000003e-13,
+     -4.1680650399999994e-13,
      85.62631982999997
     ],
     "reaction_max_per_hole_N": 5.36335,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
    },
    "tag": "E14",
    "random3s_defl_mm": 0.09606899283660046,
@@ -1216,12 +1266,17 @@
     "vm_max_away_from_clamp_MPa": 2.5750846091504487,
     "ue_max_away_from_clamp": 103.47507332832055,
     "reaction_sum_N": [
-     -1.0225084930000002e-12,
-     -2.352231761e-12,
+     -1.0222098930000001e-12,
+     -2.351078221e-12,
      84.57028591999999
     ],
     "reaction_max_per_hole_N": 5.246309,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.75,
+     140.0
+    ]
    },
    "tag": "E24",
    "random3s_defl_mm": 0.044421594558415115,
@@ -1295,12 +1350,17 @@
     "vm_max_away_from_clamp_MPa": 2.8140535380560143,
     "ue_max_away_from_clamp": 114.97245704231932,
     "reaction_sum_N": [
-     6.860817049999997e-13,
-     -5.632757010000002e-13,
+     6.749684399999989e-13,
+     -5.60567616e-13,
      85.62631982999997
     ],
     "reaction_max_per_hole_N": 5.36335,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
    },
    "tag": "E24",
    "random3s_defl_mm": 0.05730550733772484,
@@ -1374,12 +1434,17 @@
     "vm_max_away_from_clamp_MPa": 2.6691156120447785,
     "ue_max_away_from_clamp": 145.0302932508589,
     "reaction_sum_N": [
-     -2.3825486750000002e-12,
-     2.3740975449999993e-12,
+     -2.392569528e-12,
+     2.3668046850000007e-12,
      92.41592485000001
     ],
     "reaction_max_per_hole_N": 5.363302,
-    "expected_N": 93.437957333
+    "expected_N": 93.437957333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     66.5,
+     100.66666666666667
+    ]
    },
    "tag": "heatsink10g",
    "random3s_defl_mm": 0.0789166888404394,
@@ -1453,12 +1518,17 @@
     "vm_max_away_from_clamp_MPa": 2.940847600978099,
     "ue_max_away_from_clamp": 145.47648724937778,
     "reaction_sum_N": [
-     2.776578699999998e-13,
-     -2.4978277170000002e-12,
+     2.725990949999999e-13,
+     -2.5003169069999996e-12,
      93.47195593
     ],
     "reaction_max_per_hole_N": 5.320765,
-    "expected_N": 93.437957333
+    "expected_N": 93.437957333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     66.5,
+     100.0
+    ]
    },
    "tag": "heatsink10g",
    "random3s_defl_mm": 0.09488181446810404,
@@ -1537,7 +1607,12 @@
      85.61994707999999
     ],
     "reaction_max_per_hole_N": 29.577,
-    "expected_N": 85.592637333
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     150.0,
+     140.0
+    ]
    },
    "tag": "screws_only",
    "random3s_defl_mm": 1.4157755840552535,

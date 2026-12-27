@@ -1,7 +1,7 @@
 {
  "status": "SIMULATION / CALCULATION ONLY; nothing built or measured",
- "board_sha256": "2f537728adab99adea2c6e625658e6757c3a45a755021024eb28ad157a86c228",
- "heat_capacity_J_per_K": 724,
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "heat_capacity_J_per_K": 719,
  "environment": "unpowered; external and sink anywhere in -40..+125 C",
  "hot_soak": {
   "strap_fixed": {
@@ -13,33 +13,33 @@
     "70": 0.28,
     "80": 0.37,
     "85": 0.42,
-    "105": 0.75,
+    "105": 0.74,
     "125": null
    }
   },
   "heat_switch_open": {
    "G_W_per_K": 0.0875,
-   "tau_h": 2.3,
+   "tau_h": 2.28,
    "hours_from_25C_to": {
     "50": 0.66,
     "65": 1.17,
-    "70": 1.38,
-    "80": 1.84,
-    "85": 2.11,
-    "105": 3.7,
+    "70": 1.37,
+    "80": 1.82,
+    "85": 2.09,
+    "105": 3.68,
     "125": null
    }
   },
   "switch_open_improved_isolation": {
    "G_W_per_K": 0.0335,
-   "tau_h": 6.01,
+   "tau_h": 5.96,
    "hours_from_25C_to": {
-    "50": 1.73,
-    "65": 3.07,
-    "70": 3.59,
-    "80": 4.8,
-    "85": 5.5,
-    "105": 9.67,
+    "50": 1.72,
+    "65": 3.05,
+    "70": 3.57,
+    "80": 4.76,
+    "85": 5.47,
+    "105": 9.6,
     "125": null
    }
   }
@@ -84,9 +84,9 @@
  "cold_side": {
   "strap_fixed": {
    "hours_from_25C_to": {
-    "0": 0.23,
+    "0": 0.22,
     "-25": 0.68,
-    "-30": 0.87
+    "-30": 0.86
    },
    "steady_C": -40.0,
    "keepalive_W_to_hold": {
@@ -97,9 +97,9 @@
   },
   "heat_switch_open": {
    "hours_from_25C_to": {
-    "0": 1.12,
-    "-25": 3.37,
-    "-30": 4.31
+    "0": 1.11,
+    "-25": 3.35,
+    "-30": 4.27
    },
    "steady_C": -40.0,
    "keepalive_W_to_hold": {
@@ -110,9 +110,9 @@
   },
   "switch_open_improved_isolation": {
    "hours_from_25C_to": {
-    "0": 2.92,
-    "-25": 8.81,
-    "-30": 11.24
+    "0": 2.9,
+    "-25": 8.75,
+    "-30": 11.16
    },
    "steady_C": -40.0,
    "keepalive_W_to_hold": {

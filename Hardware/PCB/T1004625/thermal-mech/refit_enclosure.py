@@ -3,7 +3,7 @@
 usage: refit_enclosure.py board.kicad_pcb     -> refit_enclosure.json + T1004625-hub-enclosure-<WxH>.step
 CAD y = H - KiCad y. Component heights (pcbread.HEIGHTS) and port aperture are ASSUMED."""
 import json, math, sys
-import enclosure as e, pcbread as pr
+import enclosure as e, pcbread as pr, grips as gk
 
 B = pr.read(sys.argv[1]); L, W, F = B["W"], B["H"], B["footprints"]
 P = e.P; P["board_t"] = B["thickness"]
@@ -46,34 +46,75 @@ for f in F:
     zz = z0 + P["board_t"] if f["side"] == "F.Cu" else z0 - h
     envs[f"env_{f['ref']}"] = e.box(x0, y0, zz, x1 - x0, y1 - y0, h)
 
-# edge grips: a ledge post from the floor under the board edge and a clamp finger on top. The finger is a separate
-# bracket fixed to the wall (its fixing screws are not modelled); both take load axially. Insulating pad ASSUMED.
-grips = []
-for n, (x0, y0, x1, y1) in enumerate(B["guides"], 1):
-    y0, y1 = W - y1, W - y0
-    c_, wl = P["clear"], 12.0     # tall enough to reach the solid wall band above the port apertures
-    if x0 <= 0.01:       a, b, cy, dy = -c_, x1, y0, y1 - y0
-    elif x1 >= L - 0.01: a, b, cy, dy = x0, L + c_, y0, y1 - y0
-    else: a = None
-    if a is not None: rx, ry, rdx, rdy = a, cy, b - a, dy
-    elif y0 <= 0.01: rx, ry, rdx, rdy = x0, -c_, x1 - x0, y1 + c_
-    else: rx, ry, rdx, rdy = x0, y0, x1 - x0, W + c_ - y0
-    ledge = e.box(rx, ry, 0, rdx, rdy, z0)
-    finger = e.box(rx, ry, z0 + P["board_t"], rdx, rdy, wl)
-    envs[f"grip{n}_ledge"] = ledge; envs[f"grip{n}_clamp"] = finger
-    grips.append([round(v_, 2) for v_ in (rx, ry, rx + rdx, ry + rdy)])
-
+# edge grips (grips.py): ledge post integral with the base, PEEK pads, 17-7PH leaf clamp, one screw into a wall seat
+grips, gsolids, gcut, gspec = [], {}, [], json.load(open("supports.json"))
+zt = z0 + P["board_t"]
+loc = [gk.locate(r, L, W) for r in B["guides"]]
+yokes = [tuple(y) for y in gspec["yokes"]]                      # [edge, pos1, pos2] in KiCad board mm
+paired = {(y[0], p) for y in yokes for p in y[1:]}
+jobs = [(edge, s, gspec["direction"][f"{edge}{s:g}"], None) for edge, s in loc if (edge, s) not in paired] + [(e_, a_, 1, b_) for e_, a_, b_ in yokes]
+assert all(tuple(p) in {(e_, round(s_, 2)) for e_, s_ in loc} for p in paired), "yoke position is not a board guide"
+for n, (edge, s, dd, s2) in enumerate(jobs, 1):
+    pp = gk.parts(edge, s, dd, L, W, z0, P["board_t"], gap.get({"L": "-x", "R": "+x", "T": "+y", "B": "-y"}[edge], P["clear"]), s2)
+    gsolids[n] = (edge, s, dd, pp)
+    gcut.append(pp["cut"])
+    envs[f"grip{n}_clamp"] = pp["clamp"]; envs[f"grip{n}_screw"] = pp["screw"]
+    envs[f"grip{n}_ledge_pad"] = pp["ledge_pad"]; envs[f"grip{n}_toe_pad"] = pp["toe_pad"]
+    grips.append([edge, s, s2 if s2 is not None else dd])
+# floor support posts under the board (B side): PEEK-tipped, co-machined with the screw bosses
+pins = [cad(*p) for p in gspec["posts"]]
+for n, (x, y) in enumerate(pins, 1):
+    envs[f"post{n}"] = e.cyl(x, y, 0, gspec["post_d"], z0 - gk.G["pad"]); envs[f"post{n}_pad"] = e.cyl(x, y, z0 - gk.G["pad"], gspec["post_d"], gk.G["pad"])
 hubs_ = [cad(f["x"], f["y"]) for f in F if pr.is_hub(f)]
 def free(p):
     return (all(math.dist(p, cad(*h)) > 8 for h in B["holes"]) and
             all(max(abs(p[0] - c[0]), abs(p[1] - c[1])) > 13 for c in [cad(f["x"], f["y"]) for f in F if pr.is_hub(f) or pr.is_reg(f)]))
 mid = (sum(h[0] for h in hubs_) / len(hubs_), sum(h[1] for h in hubs_) / len(hubs_))
 sensor = min(((x, y) for x in range(10, int(L) - 9) for y in range(10, int(W) - 9) if free((x, y))), key=lambda p: math.dist(p, mid))
-v = dict(L=L, W=W, gap=gap, screwlock=screw, sensor=sensor, holes=[cad(*h) for h in B["holes"]], hubs=[cad(f["x"], f["y"]) for f in F if pr.is_hub(f)],
+v = dict(L=L, W=W, base_add=[p[3][k] for p in gsolids.values() for k in ("ledge", "boss")], base_cut=gcut, gap=gap, screwlock=screw, sensor=sensor, holes=[cad(*h) for h in B["holes"]], hubs=[cad(f["x"], f["y"]) for f in F if pr.is_hub(f)],
          regs=[cad(f["x"], f["y"]) for f in F if pr.is_reg(f)], ports=ports, lid=lid, extra=envs)
 name = f"{L:g}x{W:g}"
-res = e.build(name, v); res.pop("port_to_corner_pad_mm")
 
+name = f"{L:g}x{W:g}"
+res = e.build(name, v); res.pop("port_to_corner_pad_mm")
+# ---- clearances: grips against the 19.4 mm screw-lock overmold, port openings, parts and each other
+def mind(a, b): return a.val().distance(b.val())
+over, apert = {}, {}
+for f in filter(pr.is_usb, F):
+    s_, _ = sides[f["ref"]]
+    bx = cbox(f); zc = zt + 1.65                  # receptacle axis, ASSUMED 1.65 above the board
+    body = [(-4.6, -3.965), (4.6, 4.505)]         # Molex 105450-0101 Fab outline; +y local is the mouth
+    ox_, oy_ = cad(f["x"], f["y"]); dx_, dy_ = pr.outward(f); dy_ = -dy_
+    mouth = 4.505
+    mx, my = ox_ + dx_ * mouth, oy_ + dy_ * mouth
+    if "x" in s_: over[f["ref"]] = e.box(min(mx, mx + dx_ * 25), my - 9.7, zc - 4.25, 25, 19.4, 8.5)
+    else: over[f["ref"]] = e.box(mx - 9.7, min(my, my + dy_ * 25), zc - 4.25, 19.4, 25, 8.5)
+mouth_inside = {f["ref"]: round(min(f["x"], L - f["x"]) - 4.505, 3) for f in filter(pr.is_usb, F)}
+gparts = lambda pp: dict(clamp=pp["clamp"], screw=pp["screw"], toe_pad=pp["toe_pad"], ledge=pp["ledge"], ledge_pad=pp["ledge_pad"])
+tall = {k: v_ for k, v_ in envs.items() if k.startswith("env_")}
+clear_rows = []
+for n, (edge, s_, dd, pp) in gsolids.items():
+    row = dict(grip=n, edge=edge, pos=s_)
+    row["overmold_mm"] = round(min(mind(a, o) for a in gparts(pp).values() for o in over.values()), 3)
+    def near(a, o):
+        ba, bo = a.val().BoundingBox(), o.val().BoundingBox()
+        return not (ba.xmax + 3 < bo.xmin or bo.xmax + 3 < ba.xmin or ba.ymax + 3 < bo.ymin or bo.ymax + 3 < ba.ymin)
+    d_ = [(mind(a, o), k) for a in gparts(pp).values() for k, o in tall.items() if near(a, o)]
+    row["part_envelope_mm"], row["part"] = (round(min(d_)[0], 3), min(d_)[1]) if d_ else (">3", "-")
+    ov = []
+    for m, (_, _, _, q) in gsolids.items():
+        if m > n:
+            v3 = pp["clamp"].val().intersect(q["clamp"].val()); vol = 0 if v3.isNull() else v3.Volume()
+            if vol > 0.01: ov.append((m, round(vol, 2)))
+    row["clamp_overlaps"] = ov
+    clear_rows.append(row)
+pin_clear = []
+bbx = [(p["x"] - p["ex"], p["y"] - p["ey"], p["x"] + p["ex"], p["y"] + p["ey"], f["ref"]) for f in F for p in f["pads"]
+       if (f["side"] == "B.Cu" or p["type"] == "thru_hole") and "MountingHole" not in f["lib"]]
+for p in gspec["posts"]:
+    d_, ref = min((math.hypot(max(b[0] - p[0], 0, p[0] - b[2]), max(b[1] - p[1], 0, p[1] - b[3])), b[4]) for b in bbx)
+    v_ = sum(1 for x in B["vias"] if math.dist(p, x[:2]) < gspec["post_d"] / 2)
+    pin_clear.append(dict(post=p, nearest_Bside_pad_mm=round(d_ - gspec["post_d"] / 2, 2), ref=ref, vias_under=v_))
 # ---- what sits under the board: B-side parts and THT tails vs bosses, pads and pedestals
 TAIL = 3.3   # ASSUMED THT tail below the board (Micro-Fit 43045 class)
 peds = [(c, P["hub_ped"]) for c in v["hubs"]] + [(c, P["reg_ped"]) for c in v["regs"]]
@@ -99,7 +140,7 @@ corner = {s: [round(min(abs(p - h[1 if "x" in s else 0]) for h in v["holes"]
           for s, q in ports.items()
           if any((abs(h[0] - (0 if s == "-x" else L)) < 8 if "x" in s else abs(h[1] - (0 if s == "-y" else W)) < 8) for h in v["holes"])}
 top = max((pr.height(f), f["ref"]) for f in F if f["side"] == "F.Cu")
-res.update(edge_grips=len(grips), grip_footprints_cad=grips, screwlock_fitted=bool(screw), wall_offset_from_board_mm={k: round(x, 3) for k, x in gap.items()},
+res.update(edge_grips=len(loc), clamps=len(grips), clamps_edge_pos_dir_or_pos2=grips, support_posts_kicad=gspec["posts"], grip_sheet=gk.sheet(), screwlock_fitted=bool(screw), wall_offset_from_board_mm={k: round(x, 3) for k, x in gap.items()},
            flange_front_beyond_edge_mm=flange_gap, temp_sensor_cad=sensor,
            gap_pad_note="B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
            board_sha256=B["sha256"], board_mm=[L, W, B["thickness"]], mounts=len(v["holes"]), holes_cad=v["holes"],
@@ -109,6 +150,6 @@ res.update(edge_grips=len(grips), grip_footprints_cad=grips, screwlock_fitted=bo
            boss_bside_clash=boss_clash, boss_tht_near=boss_tht,
            tht_tail_floor_clearance_mm=round(z0 - TAIL, 2), bside_parts=len(bside),
            tallest_top_part=[top[1], top[0]], lid_clearance_over_tallest_mm=round(P["top_clear"] - top[0], 2),
-           envelopes_in_step=len(envs), envelope_heights="ASSUMED (pcbread.HEIGHTS)")
+           grip_clearance=clear_rows, post_clearance=pin_clear, receptacle_mouth_inside_edge_mm=mouth_inside, envelopes_in_step=len(envs), envelope_heights="ASSUMED (pcbread.HEIGHTS)")
 json.dump(res, open("refit_enclosure.json", "w"), indent=1)
 print(json.dumps({k: v_ for k, v_ in res.items() if k not in ("holes_cad", "lid_windows_cad")}, indent=1))

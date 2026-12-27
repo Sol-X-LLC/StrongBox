@@ -201,3 +201,10 @@ interference reported, base 579 g. Design-case plate maximum 52.3 C, sink maximu
 the operating verdict of section 9.3 is unchanged. Unpowered survival: `SURVIVAL.md`. Edge grips are envelopes only
 (bracket, screws, pad not designed). The clamp fingers stand inside the span of the 21 mm port apertures; mated plug
 envelopes are not in the CAD, so clearance to the 19.4 mm screw-lock overmold is **not checked**.
+
+## 11. Edge grips designed; 10 support posts added (concept; simulation and calculation only)
+
+The grip envelopes of section 10 are replaced by parts: integral 6061 ledge, PEEK pads, 17-7PH leaf clamp with one M2
+screw into a wall seat, and 10 bonded PEEK floor posts. STEP rebuilt with no solid interference, 208 x 152 x 31.1 mm
+(1 mm boss at each clamp seat). Details, clearances, preload and tolerance stack, outgassing: `GRIPS.md`. The clamp
+toes no longer stand in the port apertures; clearance to the 19.4 mm screw-lock overmold is 0.32 mm and is now checked.

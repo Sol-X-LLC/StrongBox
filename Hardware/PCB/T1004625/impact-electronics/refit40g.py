@@ -52,11 +52,16 @@ conn = {f["ref"]: round(min(dbox(h, f["box"]) for h in HOLES), 2) for f in F if 
 d = sorted(min(math.dist(a, b) for b in HOLES if b != a) for a in HOLES); span = d[len(d) // 2]
 def Z(Bm, Lc=8.0, c=1.75):   # Steinberg allowable, mm; Lc = largest part length (8 mm BGA courtyard class)
     return 0.00022 * (Bm / 25.4) / (c * (B["thickness"] / 25.4) * math.sqrt(Lc / 25.4)) * 25.4
+CASES = ((6, 1.75), (10, 1.75), (10, 2.25))     # (part length mm, Steinberg constant C)
+def psd_rand(g40_defl, f1):    # 3-sigma estimate from the first mode (Miles, Q = 10), static 40 g shape
+    psd = 0.16 if f1 <= 800 else 0.16 * (800 / f1) ** 2
+    return g40_defl * 3 * math.sqrt(math.pi / 2 * f1 * 10 * psd) / 40
 out = dict(board_sha256=B["sha256"], status="SIMULATION; nothing built or measured", board_mm=[W, H, B["thickness"]],
            mounts=len(HOLES), screws=len(SCREWS), edge_grips=len(GRIPS), holes=SCREWS, grips=GRIPS, median_mount_spacing_mm=round(span, 1), Z_board_mm=round(Z(max(W, H), 6), 3),
            Z_span_mm=round(Z(span, 6), 3), hole_clearance=clr,
            holes_inside_boss_radius=[c for c in clr if c["fp_gap_mm"] < BOSS_R or c["track_edge_mm"] < 0.3 or c["via_edge_mm"] < 0.3],
            connector_gap_to_nearest_hole_mm=conn, masses_estimated_from_area=unknown, runs=[])
+if __name__ != '__main__': raise SystemExit
 here = os.getcwd(); os.makedirs("work40g", exist_ok=True); os.chdir("work40g")
 def run(tag, h, bc, **kw):
     kw.setdefault("point_only", set(GRIPS))

@@ -125,6 +125,8 @@ def build(name, v):
     spacers = [cyl(x, y, -bt - P["spacer_h"], P["spacer_od"], P["spacer_h"])
                .cut(cyl(x, y, -bt - P["spacer_h"], P["mount_d"], P["spacer_h"])) for x, y in mounts]
 
+    for s_ in v.get("base_add", []): base = base.union(s_)
+    for s_ in v.get("base_cut", []): base = base.cut(s_)
     parts = {"coldplate_base_6061": base, "lid_6061": lid, "board_dummy": board,
              "heater_film": heater, "temp_sensor": sensor}
     parts.update({f"gap_pad_{i+1}": s for i, s in enumerate(pads)})

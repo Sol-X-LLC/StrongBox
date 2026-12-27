@@ -2,108 +2,160 @@
  "step": "T1004625-hub-enclosure-150x140.step",
  "outer_mm": [
   208.0,
-  150.0,
+  152.0,
   31.1
  ],
- "base_mass_g": 579.3,
+ "base_mass_g": 573.5,
  "lid_mass_g": 91.4,
  "envelope_area_m2": 0.0808,
  "interference_mm3": [],
  "ports_cut": 8,
- "reimported_solids": 69,
+ "reimported_solids": 117,
  "edge_grips": 15,
- "grip_footprints_cad": [
+ "clamps": 14,
+ "clamps_edge_pos_dir_or_pos2": [
   [
-   -1.0,
-   111.0,
-   1.2,
-   116.0
+   "L",
+   26.5,
+   1
   ],
   [
-   12.5,
-   -1.0,
-   17.5,
-   1.2
+   "B",
+   15.0,
+   1
   ],
   [
-   32.0,
-   138.8,
-   37.0,
-   141.0
+   "T",
+   34.5,
+   -1
   ],
   [
-   52.0,
-   138.8,
-   57.0,
-   141.0
+   "T",
+   54.5,
+   1
   ],
   [
-   53.5,
-   -1.0,
-   58.5,
-   1.2
+   "B",
+   56.0,
+   -1
   ],
   [
-   65.5,
-   -1.0,
-   70.5,
-   1.2
+   "B",
+   68.0,
+   1
   ],
   [
-   112.0,
-   138.8,
-   117.0,
-   141.0
+   "T",
+   114.5,
+   1
   ],
   [
-   127.5,
-   -1.0,
-   132.5,
-   1.2
+   "B",
+   130.0,
+   -1
   ],
   [
-   148.8,
-   132.5,
-   151.0,
-   137.5
+   "R",
+   5.0,
+   1
   ],
   [
-   148.8,
-   111.0,
-   151.0,
-   116.0
+   "R",
+   26.5,
+   1
   ],
   [
-   148.8,
-   89.5,
-   151.0,
-   94.5
+   "R",
+   48.0,
+   1
   ],
   [
-   148.8,
-   66.5,
-   151.0,
-   71.5
+   "R",
+   71.0,
+   1
   ],
   [
-   148.8,
-   44.5,
-   151.0,
-   49.5
+   "R",
+   93.0,
+   1
   ],
   [
-   148.8,
-   23.5,
-   151.0,
-   28.5
-  ],
-  [
-   148.8,
-   2.5,
-   151.0,
-   7.5
+   "R",
+   114,
+   135
   ]
  ],
+ "support_posts_kicad": [
+  [
+   54.0,
+   99.0
+  ],
+  [
+   114.0,
+   126.0
+  ],
+  [
+   36.0,
+   130.0
+  ],
+  [
+   66.0,
+   24.0
+  ],
+  [
+   12.0,
+   87.0
+  ],
+  [
+   132.0,
+   105.0
+  ],
+  [
+   84.0,
+   90.0
+  ],
+  [
+   102.0,
+   135.0
+  ],
+  [
+   6.0,
+   45.0
+  ],
+  [
+   132.0,
+   36.0
+  ]
+ ],
+ "grip_sheet": {
+  "k_yoke_toe_N_mm": 161.2,
+  "yoke_preload_deflection_mm": 0.155,
+  "contact_area_mm2": 3.0,
+  "contact_stress_MPa": 8.3,
+  "k_leaf_N_mm": 48.2,
+  "k_ledge_path_N_mm": 34829,
+  "k_toe_axial_N_mm": 52532,
+  "preload_N": 25.0,
+  "preload_deflection_mm": 0.518,
+  "leaf_stress_MPa": 732,
+  "toe_buckling_N": 334,
+  "thermal_gap_change_um_per_K": 0.099,
+  "preload_change_cold_minus62K_N": -0.3,
+  "preload_change_hot_plus103K_N": 0.49,
+  "tolerance_mm": {
+   "board_thickness": 0.16,
+   "pads": 0.05,
+   "seat_height": 0.05,
+   "clamp_toe": 0.05,
+   "ledge_height": 0.03
+  },
+  "preload_spread_unshimmed_worst_N": 16.4,
+  "preload_spread_shimmed_0p05_N": 3.9,
+  "wall_vs_board_x_75mm_cold_mm": -0.035,
+  "wall_vs_board_x_75mm_hot_mm": 0.059,
+  "wall_vs_board_y_70mm_cold_mm": -0.033,
+  "wall_vs_board_y_70mm_hot_mm": 0.055
+ },
  "screwlock_fitted": false,
  "wall_offset_from_board_mm": {},
  "flange_front_beyond_edge_mm": {},
@@ -112,7 +164,7 @@
   76
  ],
  "gap_pad_note": "B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
- "board_sha256": "2f537728adab99adea2c6e625658e6757c3a45a755021024eb28ad157a86c228",
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
  "board_mm": [
   150.0,
   140.0,
@@ -246,6 +298,236 @@
   10.0
  ],
  "lid_clearance_over_tallest_mm": 8.0,
- "envelopes_in_step": 519,
+ "grip_clearance": [
+  {
+   "grip": 1,
+   "edge": "L",
+   "pos": 26.5,
+   "overmold_mm": 0.32,
+   "part_envelope_mm": 2.236,
+   "part": "env_C102",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 2,
+   "edge": "B",
+   "pos": 15.0,
+   "overmold_mm": 37.875,
+   "part_envelope_mm": 0.42,
+   "part": "env_J10",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 3,
+   "edge": "T",
+   "pos": 34.5,
+   "overmold_mm": 32.452,
+   "part_envelope_mm": 2.18,
+   "part": "env_J9",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 4,
+   "edge": "T",
+   "pos": 54.5,
+   "overmold_mm": 57.753,
+   "part_envelope_mm": 2.4,
+   "part": "env_D9",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 5,
+   "edge": "B",
+   "pos": 56.0,
+   "overmold_mm": 53.53,
+   "part_envelope_mm": 0.42,
+   "part": "env_J10",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 6,
+   "edge": "B",
+   "pos": 68.0,
+   "overmold_mm": 64.673,
+   "part_envelope_mm": ">3",
+   "part": "-",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 7,
+   "edge": "T",
+   "pos": 114.5,
+   "overmold_mm": 19.655,
+   "part_envelope_mm": ">3",
+   "part": "-",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 8,
+   "edge": "B",
+   "pos": 130.0,
+   "overmold_mm": 17.844,
+   "part_envelope_mm": 0.09,
+   "part": "env_C8011",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 9,
+   "edge": "R",
+   "pos": 5.0,
+   "overmold_mm": 0.32,
+   "part_envelope_mm": 3.45,
+   "part": "env_J3",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 10,
+   "edge": "R",
+   "pos": 26.5,
+   "overmold_mm": 0.32,
+   "part_envelope_mm": 0.208,
+   "part": "env_R3001",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 11,
+   "edge": "R",
+   "pos": 48.0,
+   "overmold_mm": 0.32,
+   "part_envelope_mm": 0.22,
+   "part": "env_C4002",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 12,
+   "edge": "R",
+   "pos": 71.0,
+   "overmold_mm": 0.32,
+   "part_envelope_mm": 0.22,
+   "part": "env_R5001",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 13,
+   "edge": "R",
+   "pos": 93.0,
+   "overmold_mm": 0.32,
+   "part_envelope_mm": 0.22,
+   "part": "env_C6002",
+   "clamp_overlaps": []
+  },
+  {
+   "grip": 14,
+   "edge": "R",
+   "pos": 114,
+   "overmold_mm": 0.32,
+   "part_envelope_mm": 0.22,
+   "part": "env_C7002",
+   "clamp_overlaps": []
+  }
+ ],
+ "post_clearance": [
+  {
+   "post": [
+    54.0,
+    99.0
+   ],
+   "nearest_Bside_pad_mm": 7.15,
+   "ref": "C218",
+   "vias_under": 0
+  },
+  {
+   "post": [
+    114.0,
+    126.0
+   ],
+   "nearest_Bside_pad_mm": 4.75,
+   "ref": "J11",
+   "vias_under": 0
+  },
+  {
+   "post": [
+    36.0,
+    130.0
+   ],
+   "nearest_Bside_pad_mm": 0.76,
+   "ref": "J10",
+   "vias_under": 0
+  },
+  {
+   "post": [
+    66.0,
+    24.0
+   ],
+   "nearest_Bside_pad_mm": 4.07,
+   "ref": "C148",
+   "vias_under": 0
+  },
+  {
+   "post": [
+    12.0,
+    87.0
+   ],
+   "nearest_Bside_pad_mm": 1.92,
+   "ref": "J2",
+   "vias_under": 2
+  },
+  {
+   "post": [
+    132.0,
+    105.0
+   ],
+   "nearest_Bside_pad_mm": 7.91,
+   "ref": "J7",
+   "vias_under": 1
+  },
+  {
+   "post": [
+    84.0,
+    90.0
+   ],
+   "nearest_Bside_pad_mm": 4.24,
+   "ref": "C224",
+   "vias_under": 2
+  },
+  {
+   "post": [
+    102.0,
+    135.0
+   ],
+   "nearest_Bside_pad_mm": 0.76,
+   "ref": "J11",
+   "vias_under": 0
+  },
+  {
+   "post": [
+    6.0,
+    45.0
+   ],
+   "nearest_Bside_pad_mm": 1.66,
+   "ref": "J1",
+   "vias_under": 0
+  },
+  {
+   "post": [
+    132.0,
+    36.0
+   ],
+   "nearest_Bside_pad_mm": 8.16,
+   "ref": "J4",
+   "vias_under": 4
+  }
+ ],
+ "receptacle_mouth_inside_edge_mm": {
+  "J2": 0.43,
+  "J6": 0.43,
+  "J1": 0.43,
+  "J8": 0.43,
+  "J4": 0.43,
+  "J3": 0.43,
+  "J7": 0.43,
+  "J5": 0.43
+ },
+ "envelopes_in_step": 565,
  "envelope_heights": "ASSUMED (pcbread.HEIGHTS)"
 }
