@@ -809,6 +809,17 @@ class Router:
                     return False
                 if any(math.dist(v, q) < VIA + CLR - 3e-3 for q in ov):
                     return False
+        # the other half of the same channel (connector side / far side of the ESD array) is a separate unit that
+        # conflicted() does not test against this one: keep each leg clear of the sibling's partner-net copper
+        for net, mine, myvias in ((nx_, allX, vias[0]), (ny_, allY, vias[1])):
+            for o in self.siblings(u):
+                st = [(l, a, b, ow) for l, n, a, b, ow in o.tracks if n != net]
+                sv = [q for n, q in o.vias if n != net]
+                if any(l == l2 and seg_seg(a, b, c, d) < (w + ow) / 2 + CLR - 3e-3 for l, a, b in mine for l2, c, d, ow in st) \
+                        or any(seg_pt(c, d, v) < VIA / 2 + ow / 2 + CLR - 3e-3 for v in myvias for _, c, d, ow in st) \
+                        or any(seg_pt(a, b, q) < VIA / 2 + w / 2 + CLR - 3e-3 for q in sv for _, a, b in mine) \
+                        or any(math.dist(v, q) < VIA + CLR - 3e-3 for v in myvias for q in sv):
+                    return False
         for net, segs, s_, v_ in ((nx_, segX, stubs[0], vias[0]), (ny_, segY, stubs[1], vias[1])):
             u.tracks += [(layer, net, a, b, w) for a, b in segs]
             u.tracks += [(0, net, a, b, WID[0]) for s in s_ for a, b in zip(s, s[1:]) if math.dist(a, b) > 1e-3]
@@ -875,6 +886,17 @@ class Router:
                         near.add(id(u))
                 todo = bad + [u for u in units if id(u) in near and u not in bad]
         return todo
+
+
+def freeze(R, u):
+    """make a routed unit part of the static obstacle map"""
+    for net, st in u.stamps.items():
+        nid = R.nid[net]
+        for k, idx in st.items():
+            R.own(R.static[k], idx, nid)
+        R.own(R.vstatic, np.unique(st["V"] % N), nid)
+    R.apply(u, -1)
+    u.direct, u.stamps, u.probe = True, {}, []
 
 
 def unroute(R, u):
@@ -1464,6 +1486,27 @@ def main():
     pcb = G.build(None, quiet=True)
     R = Router(pcbnew.LoadBoard(pcb))
     units = order_units(make_units(R))
+    # SEED=<routes.json> KEEP=<regex of nets>: those nets keep their copper from that file, as fixed obstacles
+    seeds = []
+    if os.environ.get("SEED"):
+        old = json.load(open(os.environ["SEED"]))
+        keep = re.compile(os.environ["KEEP"])
+        nets = sorted({t[1] for t in old["tracks"] if keep.fullmatch(t[1])})
+        units = [u for u in units if not set(u.nets) <= set(nets)]
+        for net in nets:
+            u = Unit(f"{net}@seed", (net,))
+            u.kind, u.pads, u.direct, u.frozen, u.swap, u.info = "seed", [], True, True, None, {}
+            u.tracks = [(LNAME.index(l), n, (T(a), T(b)), (T(c), T(d)), T(w)) for l, n, a, b, c, d, w in old["tracks"] if n == net]
+            u.vias = [(n, (T(x), T(y))) for n, x, y, dia, drill in old["vias"] if n == net]
+            R.net_units[net] = [u]
+            R.make_stamps(u)
+            freeze(R, u)
+            for l, n, a, b, w in u.tracks:
+                R.world.add(Item(n, (l,), seg=(a, b), r=w / 2))
+            for n, q in u.vias:
+                R.world.add(Item(n, (0, 1, 2, 3), seg=(q, q), r=VIA / 2))
+            seeds.append(u)
+        print("seeded nets", len(seeds), flush=True)
     for u in units:
         if u.kind == "pair":
             R.prepare_pair(u)
@@ -1481,9 +1524,56 @@ def main():
         print("resumed", sum(u.name in state for u in units), "of", len(units), flush=True)
         settle(R, units, int(os.environ.get("BUDGET", "1500")))
     else:
-        R.negotiate(units, units, max_iter=int(os.environ.get("ITERS", "14")))
-        settle(R, units, int(os.environ.get("BUDGET", "6000")))
+        # differential pairs first, on a board with no other copper, then frozen: every pair that found a legal
+        # coupled path becomes a fixed obstacle, so single nets and plane vias detour round it, never the reverse
+        first = [u for u in units if u.kind in ("pair", "thru", "leg")]
+        R.negotiate(first, first, max_iter=int(os.environ.get("PAIR_ITERS", "30")))
+        settle(R, first, int(os.environ.get("BUDGET", "6000")))
+        for rnd in range(6):              # KiCad judges the pair-only board before anything is frozen
+            save(first)
+            rep, board = drc()
+            cu = {t.m_Uuid.AsString(): t for t in board.GetTracks()}
+            hit = {}
+            for v in rep["violations"]:
+                for i in v["items"]:
+                    t = cu.get(i["uuid"])
+                    if t is None:
+                        continue
+                    a = (T(t.GetStart().x), T(t.GetStart().y))
+                    for u in R.net_units.get(t.GetNetname(), ()):
+                        if u in first and u.kind == "pair" and (
+                                any(seg_pt(x, y, a) < 2e-3 for l, n, x, y, w in u.tracks if n == t.GetNetname())):
+                            hit[id(u)] = u
+                            R.hist[[l * N + j for l in range(NL) for j in R.disc_nodes(a, 0.3)]] += 1.0
+                            break
+            print(f"pair drc round {rnd}: violations {len(rep['violations'])} pair units hit {len(hit)}", flush=True)
+            if not hit:
+                break
+            for u in hit.values():
+                unroute(R, u)
+                u.failed = "drc"
+            settle(R, first, 1500, seed=rnd)
+        frozen = [u for u in first if not u.failed and not R.conflicted(u) and not (rnd == 5 and id(u) in hit)]
+        for u in frozen:
+            u.frozen = True
+            freeze(R, u)
+        for u in [u for u in first if u.kind == "pair" and u not in frozen]:
+            unroute(R, u)
+            units.remove(u)
+            u.failed, u.uncoupled, u.swap = None, True, None
+            for k, n in enumerate(u.nets):
+                R.net_units[n].remove(u)
+                leg = Unit(f"{u.name}.leg{'PN'[k]}", (n,))
+                leg.kind, leg.pads, leg.info, leg.swap = "net", [u.pads[k], u.pads[k + 2]], {}, None
+                R.net_units[n].append(leg)
+                units.insert(0, leg)
+            print("UNCOUPLED", u.name, flush=True)
+        rest = [u for u in units if u not in frozen]
+        print("frozen", len(frozen), "of", len(first), "pair units; open:", [u.name for u in first if u not in frozen], flush=True)
+        R.negotiate(rest, rest, max_iter=int(os.environ.get("ITERS", "14")))
+        settle(R, rest, int(os.environ.get("BUDGET", "6000")))
     pickle.dump({u.name: (u.tracks, u.vias, u.probe, u.swap, u.info, u.failed) for u in units}, open(ck, "wb"))
+    units += seeds
     pairs = [u for u in units if u.kind == "pair"]
     # a pair with no legal coupled path is routed as two single traces (length-matched afterwards, reported as uncoupled)
     legs = []
@@ -1528,6 +1618,7 @@ def main():
                             any(math.dist(p, a) < 2e-3 for n, p in u.vias if n == net):
                         found.append((u, a))
                         break
+            found = [f for f in found if not getattr(f[0], "frozen", False)]      # frozen pairs never move
             if not found or any(id(u) in hit for u, _ in found):
                 continue
             u, a = min(found, key=lambda t: (t[0].kind == "pair", len(t[0].tracks)))
@@ -1543,7 +1634,7 @@ def main():
         for u in hit.values():
             unroute(R, u)
             u.failed = "drc"
-        settle(R, units, 1500, seed=rnd)
+        settle(R, [u for u in units if not getattr(u, "frozen", False)], 1500, seed=rnd)
         set_endpoints(pairs)
     tracks, vias = routes_dict(units)
     tracks, report = tune(R, pairs, tracks, vias)

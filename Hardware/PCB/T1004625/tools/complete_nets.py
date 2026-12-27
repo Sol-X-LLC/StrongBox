@@ -97,7 +97,7 @@ def points(it):
     return out
 
 
-def astar(world, net, src, dst, width, vias, margin, limit=250000):
+def astar(world, net, src, dst, width, vias, margin, limit=int(os.environ.get("ASTAR_LIMIT", "250000"))):
     xs = [p[1] for p in src] + [p[1] for p in dst]
     ys = [p[2] for p in src] + [p[2] for p in dst]
     m = int(margin / STEP)

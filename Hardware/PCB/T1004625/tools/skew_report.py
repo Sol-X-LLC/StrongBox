@@ -27,8 +27,8 @@ def load(board):
             segs.setdefault(t.GetNetname(), []).append((t.GetLayer(), (a.x, a.y), (b.x, b.y), t.GetWidth()))
 
 
-def length(net, a, b):
-    """shortest copper path from pad a to pad b of a net, mm (None = open)"""
+def length(net, a, b, path=None):
+    """shortest copper path from pad a to pad b of a net, mm (None = open). path: list that receives its edges"""
     mine = segs.get(net, ())
     g = {}
 
@@ -72,17 +72,21 @@ def length(net, a, b):
                     edge(node, ("cut",) + other, T(math.dist(other[1:], at(t))))
         for s, t in zip(order, order[1:]):
             edge(("cut", layer) + at(s), ("cut", layer) + at(t), T(math.dist(at(s), at(t))))
-    heap, seen, n = [(0.0, 0, ("pad", a))], set(), 0
+    heap, seen, n, prev = [(0.0, 0, ("pad", a), None)], set(), 0, {}
     while heap:
-        d, _, u = heapq.heappop(heap)
-        if u == ("pad", b):
-            return d
+        d, _, u, par = heapq.heappop(heap)
         if u in seen:
             continue
         seen.add(u)
+        prev[u] = par
+        if u == ("pad", b):
+            while path is not None and prev[u] is not None:
+                path.insert(0, (prev[u], u))
+                u = prev[u]
+            return d
         for v, w in g.get(u, ()):
             n += 1
-            heapq.heappush(heap, (d + w, n, v))
+            heapq.heappush(heap, (d + w, n, v, u))
     return None
 
 

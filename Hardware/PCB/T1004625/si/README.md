@@ -1,3 +1,35 @@
+# Routed channels: coupled length and S-parameters (2026-12-27, simulated / geometry, not measured)
+
+Board sha256 `23ebad30...`. Before = head 8dbffb3 board; after = this board.
+
+| Measure | Before | After |
+|---|---|---|
+| SuperSpeed pair copper at solved geometry (`coupled_copper.py`, all copper) | 55.4 % of 2747 mm | 67.4 % of 2802 mm |
+| SuperSpeed pad-to-pad path at solved geometry (`sparam.py`) | 55.7 % | 67.9 % |
+| 16 long hub-mux / upstream SuperSpeed channels | 70.9 %, 3 under half | 86.5 %, 0 under half |
+| 32 short connector-mux SuperSpeed channels | 19.7 %, 31 under half | 29.1 %, 30 under half |
+| SuperSpeed channels under half coupled, any spacing (`skew-report.md`, of 48) | 18 | 14 |
+| USB2 copper at solved geometry | 21.8 % | 21.8 % (copper kept from the USB2 skew fix) |
+| Worst SuperSpeed SDD11 to 2.5 GHz / SDD21 at 2.5 GHz | -10.9 / -1.67 dB | -11.4 / -1.67 dB |
+
+Six channels lost more than 5 points (DS3_HRX, DS4_HRX, DS6_HTX, DS7_HTX, J6_RX1, USA_HRX). Per channel:
+`results/channels_{before,after}.csv`; Touchstone (90 ohm differential) in `results/sparams_{before,after}/`.
+
+**S-parameter method, solver count 3:** (1) `fd2d.py`, own 2D solver, gives Zdiff and eps_eff for every cross-section
+on the board; (2) `sparam.py`, own cascade of those 0.1 mm sections with ASSUMED lumped via (1.42 nH, 0.62 pF), ESD
+(0.5 pF) and AC-capacitor (0.5 nH) models, over all 64 channels; (3) openEMS v0.37.0 3D FDTD of one routed F.Cu leg
+(`openems_channel.py`, J1_TX1, 35 um mesh): SDD11 -18.8 dB against -19.4 dB cascade, SDD21 -0.06 against -0.14 dB at
+2.5 GHz. That check covers one short leg without vias; it does not validate the via, ESD or capacitor models.
+Not modelled: connectors, cables, crosstalk, mode conversion, splits in reference planes, eye diagrams.
+
+Coupon design and test spec: `coupon/COUPON-SPEC.md` (not ordered or built).
+
+**Rebuilding the routing:** `routes.json` is the source of truth and replays to the board with `generate_kicad.py`.
+It was made with `route.py` (pairs first, then frozen) with `SEED=<previous routes.json>
+KEEP='J[0-9]_RX2_[PN]|(US[AB]|DS[0-9])_D[PM]'`, then `tools/complete_nets.py` (`ASTAR_LIMIT=6000000`), then these
+one-off edits: copper of J2_{CC,RX,TX}*, VBUS_US_B, J5_CC* and J5_TX2* taken from the previous routes.json, a few
+optional GND vias dropped, and one J5_CC2 via moved 0.04 mm. A from-scratch `route.py` run does not reproduce it.
+
 # 90 ohm on every routed signal layer (2026-12-26, simulated, not measured)
 
 | Layers (same cross-section) | w / gap mm | fd2d.py (own 2D) | openEMS v0.37.0 full-wave, 16 / 10 / 6 um | atlc 4.6.1, 2 / 1 um |
