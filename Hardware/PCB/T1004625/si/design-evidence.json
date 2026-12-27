@@ -1,9 +1,17 @@
 {
  "board": {
   "file": "../T1004625-Orin-Camera-Connection.kicad_pcb",
-  "sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+  "sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+  "stackup_sha256": "0f3e77e66f8e28c1a1b2d1e6300b3f9d3a8d29c9562727ebef3827d3bea50e81",
   "kicad_version": "10.0.9",
-  "previous_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c"
+  "previous_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+  "upstream": {
+   "remote": "https://github.com/barkleesanders/StrongBox",
+   "branch": "Xmas-Token-Maxxing",
+   "bound_sha": "ef2b370ccc65d9a71eb2ce835b0edb6abbc69fa7",
+   "reread_sha": "ef2b370ccc65d9a71eb2ce835b0edb6abbc69fa7",
+   "reread_at": "2026-12-27T04:19Z"
+  }
  },
  "build": {
   "built": false,
@@ -26,7 +34,7 @@
  "rule_runs": [
   {
    "kicad_version": "10.0.9",
-   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
    "zones_refilled": true,
    "drc": 0,
    "unconnected": 0,
@@ -38,14 +46,14 @@
   },
   {
    "kicad_version": "10.0.9",
-   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
    "zones_refilled": true,
    "drc": 0,
    "unconnected": 0,
    "erc": 0,
    "parity": 0,
    "rules_sha256": "bf4ef59c7db7884d9363bdaf7af35ef7b80101ae9e77f40e73a5cb819a02f0e3",
-   "by": "fresh clone of a26c121",
+   "by": "fresh clone of ef2b370ccc65d9a71eb2ce835b0edb6abbc69fa7",
    "independent": true
   }
  ],
@@ -54,6 +62,7 @@
   "channels": [
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -77,6 +86,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -100,6 +110,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -123,6 +134,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -146,6 +158,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -169,6 +182,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -192,6 +206,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -215,6 +230,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -238,6 +254,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -261,6 +278,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -284,6 +302,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -307,6 +326,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -330,6 +350,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -353,6 +374,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -376,6 +398,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -399,6 +422,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -422,6 +446,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -445,6 +470,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -468,6 +494,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -491,6 +518,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -514,6 +542,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -537,6 +566,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -560,6 +590,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -583,6 +614,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -606,6 +638,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -629,6 +662,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -652,6 +686,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -675,6 +710,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -698,6 +734,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -721,6 +758,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -744,6 +782,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -767,6 +806,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -790,6 +830,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -813,6 +854,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -836,6 +878,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -859,6 +902,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -882,6 +926,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -905,6 +950,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -928,6 +974,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -951,6 +998,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -974,6 +1022,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -997,6 +1046,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1020,6 +1070,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1043,6 +1094,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1066,6 +1118,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1089,6 +1142,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1112,6 +1166,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1135,6 +1190,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1158,6 +1214,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1181,6 +1238,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1204,6 +1262,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1227,6 +1286,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1250,6 +1310,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1273,6 +1334,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1296,6 +1358,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1319,6 +1382,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1342,6 +1406,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1365,6 +1430,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1388,6 +1454,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1411,6 +1478,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1434,6 +1502,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1457,6 +1526,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1480,6 +1550,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1503,6 +1574,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1526,6 +1598,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1560,6 +1633,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1594,6 +1668,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1628,6 +1703,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1662,6 +1738,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1696,6 +1773,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1730,6 +1808,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1764,6 +1843,7 @@
    },
    {
     "budget_mm": 0.12,
+    "budget_ps": 0.66,
     "pitch_max_mm": 0.26,
     "coupled_min_pct": 80,
     "req": "R1",
@@ -1796,7 +1876,15 @@
      }
     ]
    }
-  ]
+  ],
+  "delay_ps_per_mm": {
+   "F.Cu": 5.53,
+   "B.Cu": 5.53,
+   "In2.Cu": 6.27,
+   "In5.Cu": 6.27
+  },
+  "via_ps_per_mm": 6.27,
+  "delay_stackup_sha256": "0f3e77e66f8e28c1a1b2d1e6300b3f9d3a8d29c9562727ebef3827d3bea50e81"
  },
  "claims": [
   {
@@ -1804,7 +1892,7 @@
    "text": "Rule check clean: DRC, unconnected, ERC and parity 0",
    "class": "TOOL",
    "artifact": "results/rulecheck-drc.json",
-   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
    "depends_on": [
     "G2"
    ]
@@ -1814,7 +1902,7 @@
    "text": "Board geometry shows the share of pair copper at the solved width and gap",
    "class": "TOOL",
    "artifact": "coupled_copper.py",
-   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
    "depends_on": [
     "G0"
    ]
@@ -1823,47 +1911,53 @@
    "id": "C4",
    "text": "Simulated cross-section and cascade values per channel; coupon designed, not built",
    "class": "SIMULATED",
-   "artifact": "results/channels_r3.csv",
-   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "artifact": "results/channels_r4.csv",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
    "depends_on": [
     "G0"
    ]
   },
   {
-   "id": "C5",
-   "text": "Simulated effect of off-geometry sections on each channel",
-   "class": "SIMULATED",
-   "artifact": "results/pinned_r3.csv",
-   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "id": "C6",
+   "text": "Calculated delay skew per channel from layer velocity and via barrels",
+   "class": "CALCULATED",
+   "artifact": "results/gates_r4.csv",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
    "depends_on": [
     "G0"
    ]
   }
  ],
  "change": {
-  "old_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
-  "new_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+  "old_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+  "new_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
   "image": "results/board-old-vs-new.png",
   "same_scale": true,
   "same_orientation": true,
   "annotated": true,
   "counts": [
    {
-    "what": "SuperSpeed channels under half coupled (of 48)",
-    "before": 14,
+    "what": "USB2 channel-orientations with delay skew over 0.66 ps (of 16)",
+    "before": 16,
     "after": 0,
-    "source": "skew-report.md at 2bca242 and now"
+    "source": "si/results/gates_r3.json, gates_r4.json"
    },
    {
-    "what": "SuperSpeed pair copper at solved geometry, percent",
-    "before": 67.4,
-    "after": 84.2,
-    "source": "si/coupled_copper.py"
+    "what": "pair copper, mm per leg, within 0.28 mm of a power track",
+    "before": 188.0,
+    "after": 101.2,
+    "source": "si/results/gates_r*.json neighbours_mm"
+   },
+   {
+    "what": "pair copper, mm per leg, TX within 0.42 mm of RX",
+    "before": 222.7,
+    "after": 70.2,
+    "source": "si/results/gates_r*.json neighbours_mm"
    },
    {
     "what": "USB2 pair copper at solved geometry, percent",
-    "before": 21.8,
-    "after": 79.6,
+    "before": 79.6,
+    "after": 76.9,
     "source": "si/coupled_copper.py"
    }
   ]

@@ -1,3 +1,50 @@
+# Round 4 (si-r4): delay-matched USB2, hub-side spacing, new acceptance measures (2026-12-27, simulated / geometry, not measured)
+
+Board sha256 `79742424...` (commit ef2b370). "Before" = board `ffd338fc...` (commit 40423fd). Routing only: no footprint,
+placement, stackup or rule-file change; board size 150 x 140 mm unchanged.
+
+**Acceptance measures** (`si_gates.py`, results `results/gates_r3.*` before, `gates_r4.*` after):
+
+| Measure | Before | After |
+|---|---|---|
+| Delay skew with via barrels and layer velocity, SuperSpeed worst (48) | 0.50 ps | 0.50 ps |
+| Delay skew, USB2 worst / channel-orientations over 0.66 ps (16) | 19.95 ps / 16 | 0.34 ps / 0 |
+| Impedance-weighted test (every off-geometry stretch <= 0.10, root-sum-square <= 0.20), channels failing (64) [C4] | 0 | 0 |
+| SDD11 worst, SuperSpeed to 2.5 GHz / USB2 to 720 MHz (limit -14 dB is ASSUMED) | -15.3 / -22.9 dB | -15.3 / -22.5 dB |
+| SuperSpeed channels above the -18 dB device-pin reference (reference only) | 25 | 25 |
+
+**Older figures, same boards:** flat-length skew 48/48 and 16/16 within 0.12 mm before and after (worst 0.090 / 0.060 mm);
+pair copper at solved geometry SuperSpeed 84.2 % -> 84.2 %, USB2 79.6 % -> 76.9 %. The percent screen (80 %, assumed)
+fails 27 channels before and 29 after: the two added are DS5 and DS8 USB2 (78.1 / 78.5 %), from the new vias.
+
+**What changed**
+- USB2: D- crosses D+ at each receptacle through an F-B-F dive (3.13 mm of barrel D+ did not have). D+ got the same
+  barrel on its open trunk (two shallow dives; one F.Cu dive where the trunk is on B.Cu), a ground via beside each dive,
+  and D- small length bulges so the flat lengths still match. Cost: 4 more vias on most D+ nets.
+- DS5 and DS8: hub-side TX pair and RX pair moved apart (0.105 / 0.110 mm -> about 0.7 mm on the long runs).
+- VBUS_J4, VBUS_J7, VBUS_J8 (via), J4/J5/J8_ID_N and two +3V3 taps moved away from pairs.
+- In5: no pair copper on In5 (already true before this round), so no pair crosses the split power layer's islands.
+  `pcb_measure.py refplane` shows no USB2 pair copper over another net (only via antipads); SuperSpeed copper was not
+  re-routed beyond DS5 / DS8.
+
+**Pairs still close to power copper or the opposite direction** (mm per leg summed; 253 mm within 0.42 mm of a power
+track, 101 mm within 0.28 mm, down from 374 / 188; TX within 0.42 mm of RX 70 mm, down from 223). Dispositions, none
+claimed unavoidable:
+- DS8_HTX beside VBUS_J7, 0.141 mm, about 11 mm under 0.28: the corridor between DS8_HTX and DS7_HRX is about 1 mm and
+  VBUS_J7 is 0.6 mm; it was kept toward the transmit pair. Fix needs a narrower track or another layer (power decision).
+- DS4_HTX beside VBUS_J4, 0.105 mm, about 7 mm (x 82..88.5): the start is pinned by the J5_ID_N via at (87.2, 37.8).
+- J5_RX1 beside VBUS_J5 (about 5 mm) and the other rows under 6 mm: connector, ESD and hub-pin escapes, not reworked.
+- The 12 capacitor-side TX2 segments were deprioritised as the brief directed; not re-measured in this round.
+
+**Limits of the numbers.** Via delay is priced at 6.27 ps/mm of barrel with no capacitance or stub: treat delays as good
+to about 30 %. Matching equal barrel length is insensitive to that price only where both legs change between the same
+layers; the D+ dives (In2-B, In2-F) and the D- dive (F-B) are different transitions, so the true residual can be a few
+ps, not 0.34. Every via is a through via, so the shallow dives leave stubs. The SDD11 cascade uses ASSUMED via, ESD and
+capacitor lumps; crosstalk, connectors and mode conversion are not modelled. The thermal and mechanical runs bound to
+`ffd338fc` are now on a superseded board (no part or hole moved).
+
+`r4/` holds the one-off transform that made the copper edits (`edit.py`); `routes.json` is the source of truth.
+
 # Round 3 (pcb-coupling-r3): per-port template routing (2026-12-27, simulated / geometry, not measured)
 
 Board sha256 `ffd338fc...`. "Before" = board at commit 2bca242.
