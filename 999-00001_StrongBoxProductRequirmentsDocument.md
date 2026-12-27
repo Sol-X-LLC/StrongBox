@@ -3,6 +3,7 @@ A landing platform to enable low cost Moon, Mars, and asteroid delivery via thru
 
 <br><br>
 
+
 ## Product Requirement Document Table of Contents:
 ### 1	[Document Purpose](#sec-1-document-purpose)
 ### 1.1	[Requirement Identifiers](#sec-1-1-requirement-identifiers)
@@ -78,15 +79,20 @@ TODO
 
 <br><br>
 
+
 <a id="sec-2-1-hardware-block-diagram" name="sec-2-1-hardware-block-diagram"></a>
 ### 2.1	Hardware Block Diagram
 TODO
+'''mermaid
+TODO
+'''
 
 <br><br>
 
+
 <a id="sec-2-2-principle-functionality" name="sec-2-2-principle-functionality"></a>
 ### 2.2	Principle Functionality Explained
-TODO
+Using a fwew moving parts as possible with a Hollow Structural (Stainless) Steel (HSsS) frame filled with [Central American Air Plants](https://airplantshop.com/products/5-tillandsia-of-central-america/), [Antarctica McMurdo Dry Valley lichen](https://explorersweb.com/lichen-survives-space/#:~:text=Lichen%20from%20Antarctica%27s%20McMurdo%20Dry,conditions%2C”%20many%20still%20survived.), four [2.5 lbs carbon dioxide (CO2) bottles](https://www.thehomebrewstorefl.com/products/co2-gas-2-5lb), two [NVIDIA® Jetson AGX ORIN](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), and twelve [5 MP (2560 x 1920) Sony IMX568 cameras](https://www.e-consystems.com/nvidia-cameras/jetson-agx-orin-cameras/5mp-imx568-global-shutter-mipi-camera.asp) inside [Ultem 1010](https://www.3dxtech.com/product/thermax-pei-using-ultem-1010) 3D printed enclosures with [M12x0.5 Lens Holders](https://www.edmundoptics.com/p/M12-mu-Video-Lens-Holder-for-Camera-Boards/20897?gad_source=1&gclid=CjwKCAjwnv-vBhBdEiwABCYQA6OeLSs9n51DloSTny7YeWQfSaP5r_7EBKPH8qJWXD1H1KISg5-zVhoClVcQAvD_BwE), and two [Class O](https://en.wikipedia.org/wiki/Model_rocket_motor_classification) solid rocket engines called [Aerotech O6000W-P](https://aerotech-rocketry.com/products/aerotech-o6000w-p-152mm-x-1120mm-single-use-dms-1-motor-kit-15600p) that extend out from frame acting as a crumble zone.
 
 <br><br>
 
@@ -100,19 +106,21 @@ Functional requirements define observable and measurable behavior expected from 
 
 <a id="sec-3-1-electrical" name="sec-3-1-electrical"></a>
 ### 3.1	Electrical Requirements (ELEC-###)
-ELEC-001[Power]{Blaze S}: Strong Box shall consume less than TODO Watts (W) instanteously and consume less than TODO Watts on average.
-> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24 hours running the concept of operations (CONOPS) defined in SYSA-002.
+ELEC-001[Power]{Blaze S}: Strong Box shall consume less than 60.0 Watts (W) instanteously and consume less than 30.0 Watts on average.
+> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24.0 hours running the concept of operations (CONOPS) defined in SYSA-002.
 
-ELEC-002[Power]{Blaze S}: Strong Box shall produce at least TODO Watts instanteously and produce at least TODO Watts on average.
-> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24 hours running the concept of operations (CONOPS) defined in SYSA-002.
+ELEC-002[Power]{Blaze S}: Strong Box shall produce at least 35.0 Watts instanteously and produce at least 30.0 Watts on average.
+> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24.0 hours running the concept of operations (CONOPS) defined in SYSA-002.
+> NOTE: Average solar panel is ~0.020 Watts per square centimeter
 
-ELEC-003[Power]{Blaze S}: Strong Box shall store at least TODO Watt-hours of energy in super capicators.
-> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurement over 2.0 hours.
+ELEC-003[Power]{Blaze S}: Strong Box shall store at least 60.0 Watt-hours of energy in super capicators.
+> VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurement over 2.00 hours.
 
-ELEC-004[Power]{Blaze S}: The nominal Strong Box voltage shall be 13 VDC (plus or minus 0.7V).
+ELEC-004[Power]{Blaze S}: The nominal Strong Box voltage shall be 13.0 VDC (±0.700 V).
 > VERIFACTION: [PyVISA](https://www.pyvisa.com/) measurements over 24 hours running the concept of operations (CONOPS) defined in SYSA-002.
 
 <br><br>
+
 
 <a id="sec-3-2-mechanical" name="sec-3-2-mechanical"></a>
 ### 3.2	Mechanical Requirements (MECH-###)
@@ -127,30 +135,38 @@ MECH-002[Power]{Blaze S}: Strong Box shall use Class O solid rocket motors (larg
 
 MECH-003[Power]{Blaze S}: Strong Box shall be a cube smaller then 35 cm x 35 cm x cm cm, which extrusion ony for solid rocket motors casings.
 
-MECH-003[Power]{Blaze S}: Strong Box shall total wet mass (with all consumable rocket propu) shall be less then 75 kg, with a target dry mass of 27 kg.
+MECH-004[Power]{Blaze S}: Strong Box shall total wet mass (with all consumable rocket propu) shall be less then 75 kg, with a target dry mass of 27 kg.
 > VERIFACTION: Earth scale showing less then 735.75 Newtons (N) which is approximently TODO lbs.
 
-MECH-004[Process]{Blaze S}: Any ITAR or EAR-99 hardware shall be stored securely behind two digital locks.
+MECH-005[Process]{Blaze S}: Any ITAR or EAR-99 hardware shall be stored securely behind two digital locks.
 > VERIFACTION: Verify that no phyical keys are required (optional backup is ok) to unlock access to hardware.
+
+
+MECH-005[Process]{Blaze S}: Strong Box shall have not straight path into electronics enclosures and expoy coatings to keep dust from senetive areas (e.g. optics, electronics, and moving parts) 
 
 <br><br>
 
+
 ### 3.3	Software Requirements (SOFT-###)
-SOFT-001[Process]{Blaze S}: The majority of the Strong Box CONOPS software shall be written on Python 3.14 with key performance loops written in Assembly or C (no C++ allowed) only if 100% required.
+SOFT-001[UX]{Blaze S}: The majority of the Strong Box CONOPS software shall be written on Python 3.14 with key performance loops written in Assembly or C (no C++ allowed) only if 100% required.
 > VERIFACTION: TODO
 
 SOFT-002[Process]{}: The primary copy of all Strong Box mission control and embedded software shall be open source and stored in the [Software](TODO) folder, inside the [Sol-X-LLC/StrongBox](https://github.com/Sol-X-LLC/StrongBox/) GitHub.
 > VERIFACTION: Review all software licenses allow for open source release and are stored in at https://github.com/Sol-X-LLC/StrongBox
 
 SOFT-003[Process]{Blaze S}: Any ITAR software or hardware documentation shall be stored in a AWS GovCloud git repo.
+> VERIFACTION: TODO
 
 <br><br>
+
 
 <a id="sec-3-4-interface" name="sec-3-4-interface"></a>
 ### 3.4	Interface Requirements (INTE-###)
-INTE-001[UX]{Blaze S}: Strong Box shall interface with the Falcon 9 and/or Starship using their TODO interface.
+INTE-001[Strength]{Blaze S}: Strong Box shall interface with the Falcon 9 and/or Starship using their TODO interface.
+> VERIFACTION: TODO
 
 <br><br>
+
 
 <a id="sec-4-non-functional" name="sec-4-non-functional"></a>
 ### 4	Non-Functional Requirements
@@ -158,20 +174,29 @@ Non-Functional requirements are quality constraints that the system must satisfy
 
 <a id="sec-4-1-system-attributes" name="sec-4-1-system-attributes"></a>
 ### 4.1	System Attributes Requirements (SYSA-###)
-SYSA-001[Testing]{Blaze S}: Strong Box integration and unit tests shall provide test reports demonstrating requirement validation (not verification) with strict acceptance criteria outlined 
+SYSA-001[Testing]{Blaze S}: Strong Box integration and unit tests shall provide test reports demonstrating requirement validation (not verification) with the following strict acceptance criteria outlined: TODO
+> VERIFACTION: TODO
 
-SYSA-002[]{Blaze S}: The high level Strong Box CONOPS shall be; sit 100% off on Earth for 1 month during payload intregation with remove before flight rad tag, sit dormant (99% off) while on launch and flying towards the Moon,
-power on for full system check within 60 seconds of separation from support spacecraft, start Mission Elapse Time (MET) clock now, 
+SYSA-002[Schedule]{Blaze S}: The high level Strong Box CONOPS shall be; sit 100% off on Earth for 1 month during payload intregation with remove before flight rad tag, sit dormant (99% off) while on launch and flying towards the Moon,
+power on for full system check within 60 seconds of separation from support spacecraft, start Mission Elapse Time (MET) clock now, TODO
+> VERIFACTION: TODO
+
+SYSA-003[UX]{Blaze S}: All values shall be designed to three significant digits (e.g. 3.14), displayed with six significant digits (e.g. 14758 m/s), and never rounded mid calculation.
+> VERIFICATION: Check Python & C code for the round() function, and verify  that all design documents use three significant digits.
 
 <br><br>
+
 
 <a id="sec-4-2-project-management" name="sec-4-2-project-management"></a>
 ### 4.2	Project Management Requirements (PROJ-###)
 PROJ-001[Process]{Blaze S}: The Strong Box product shall use GitHub Issues and Linear to track feature development. 
+> VERIFACTION: TODO
 
 PROJ-002[Schedule]{Blaze S}: All hardware purchases shall have a lead time of less then 14 days and use two-day or faster shipping.
+> VERIFACTION: TODO
 
 PROJ-003[Process]{Blaze S}: All product communication shall be through the "Sol-X" Slack
+> VERIFACTION: TODO
 
 <br><br>
 
@@ -179,14 +204,22 @@ PROJ-003[Process]{Blaze S}: All product communication shall be through the "Sol-
 <a id="sec-4-3-regulatory" name="sec-4-3-regulatory"></a>
 ### 4.3	Regulatory / Approbation Requirements (REGU-###)
 REGU-001[Process]{Blaze S}: Strong Box shall be a product of Sol-X LLC sold via www.solx.space (TODO)
+> VERIFACTION: TODO
 
 REGU-002[Safety]{Blaze S}: Evidence of compliance may include reports, certifications, declarations, laboratory test records, safety analyses, or manufacturer documentation. **Resolved (fork, 2026-12-01):** see docs/process/REGU-002.md.
+> VERIFACTION: TODO
+
+REGU-002[Safety]{Blaze S}: Strong Box shall land no closer then TODO meters from any Apollo heritage site.
+> VERIFACTION: TODO
+
 <br><br>
 
 
 <a id="sec-4-4-certifications" name="sec-4-4-certifications"></a>
 ### 4.4	Certifications Requirements (CERT-###)
 CERT-001[Process]{Blaze S}: FCC, NOAA, NASA TODO
+> VERIFACTION: TODO
+
 <br><br>
 
 
