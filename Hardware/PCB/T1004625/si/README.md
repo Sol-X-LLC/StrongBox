@@ -22,6 +22,11 @@ on the board; (2) `sparam.py`, own cascade of those 0.1 mm sections with ASSUMED
 2.5 GHz. That check covers one short leg without vias; it does not validate the via, ESD or capacitor models.
 Not modelled: connectors, cables, crosstalk, mode conversion, splits in reference planes, eye diagrams.
 
+**Skew, two ways:** end to end through the series capacitor all 48 SuperSpeed channels are within 0.12 mm (`skew-report.md`).
+Each side of the capacitor measured on its own, 12 short TX2 segments are over (worst 0.265 mm, J1_TX2; previous board 11,
+worst 0.173 mm); the two sides offset each other. Evidence ledger for the gate script: `design-evidence.json`; the image
+`results/board-old-vs-new.png` shows removed pair copper blue, new red.
+
 Coupon design and test spec: `coupon/COUPON-SPEC.md` (not ordered or built).
 
 **Rebuilding the routing:** `routes.json` is the source of truth and replays to the board with `generate_kicad.py`.
