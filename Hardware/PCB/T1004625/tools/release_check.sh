@@ -8,3 +8,4 @@ kicad-cli pcb drc --severity-all --schematic-parity --format json -o /tmp/rel-dr
 kicad-cli sch erc --severity-all --format json -o /tmp/rel-erc.json $P.kicad_sch
 python3 tools/unrouted_report.py /tmp/rel-drc.json /tmp/rel-erc.json
 python3 tools/verify_netlist.py "$PWD"
+python3 tools/tree_tools.py format-check "$PWD"

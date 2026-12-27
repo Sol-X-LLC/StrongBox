@@ -1,11 +1,23 @@
 #!/usr/bin/env python3
 """Generate the T1004625 KiCad 10 schematic, libraries, project and PCB.
 
-Run with KiCad 10's Python (pcbnew). Inputs: design.py (netlist),
+Run with KiCad 10's Python (pcbnew) and kicad-cli 10.0.x on PATH. Inputs: design.py (netlist),
 si-geometry.json (field-solver result) and routes.json (copper saved by
 route.py). Output is deterministic: UUIDs come from uuid5 / a seeded KIID.
+
+FILE FORMAT (changed 2026-12-27). Every KiCad file this script leaves behind is in the format of the
+running KiCad 10:
+  - board: written by pcbnew itself.
+  - schematic and symbol library: this script composes them as plain text in the KiCad 9.0 s-expression
+    syntax (file tokens 20250114 / 20241209, labelled honestly as generator_version "9.0") in a scratch
+    directory, then kicad10_resave() loads and saves them with kicad-cli 10.0.x and checks the tokens. The
+    hand-written text never reaches the output directory. Before this change the KiCad 9 text was written
+    straight into the tree with a "10.0" label.
+  - footprints (T1004625.pretty): checked in, KiCad 10 format, with pinned ids. load_fp() reads an id-free
+    copy in creation order so that the seeded ids of the board do not move (tools/tree_tools.py).
+Check that the tree has not regressed: tools/tree_tools.py format-check . (also run by tools/release_check.sh).
 """
-import json, math, os, re, shutil, sys, uuid
+import json, math, os, re, shutil, subprocess, sys, tempfile, uuid
 import pcbnew
 import design as D
 
@@ -16,6 +28,37 @@ STOCK = "/usr/share/kicad/footprints/"
 GEO = json.load(open(os.path.join(HERE, "si-geometry.json")))
 BW, BH = 150.0, 140.0
 NS = uuid.UUID("b6b8c6a2-1004-4625-9e4b-000000000001")
+sys.path.insert(0, os.path.join(HERE, "tools"))
+import tree_tools as TT                                  # pinned footprint ids: fp-replay copy
+KICAD_CLI = os.environ.get("KICAD_CLI", "kicad-cli")
+RAW_TOKEN = {"kicad_sch": "20250114", "kicad_sym": "20241209"}   # KiCad 9.0 syntax of the composed text
+
+
+def kicad10_resave(raw):
+    """raw: {file name: composed KiCad 9 syntax text}. Load + save each with kicad-cli 10.0.x in a scratch
+    directory, check that the saved file carries the running KiCad's token, then move it to OUT."""
+    ver = subprocess.run([KICAD_CLI, "version"], capture_output=True, text=True).stdout.strip()
+    if not ver.startswith("10.0."):
+        raise SystemExit(f"generate_kicad.py needs kicad-cli 10.0.x to save the schematic in KiCad 10 format; found '{ver or 'none'}'")
+    with tempfile.TemporaryDirectory() as t:
+        for name, text in raw.items():
+            open(os.path.join(t, name), "w").write(text)
+        # a project file beside the schematic gives KiCad the project name it stores in every symbol instance
+        json.dump({"meta": {"filename": f"{NAME}.kicad_pro", "version": 3}}, open(os.path.join(t, f"{NAME}.kicad_pro"), "w"))
+        for name in raw:
+            kind = name.rsplit(".", 1)[-1]
+            if kind not in RAW_TOKEN:
+                continue
+            cmd = [KICAD_CLI, "sch" if kind == "kicad_sch" else "sym", "upgrade", "--force", name]
+            r = subprocess.run(cmd, cwd=t, capture_output=True, text=True)
+            if r.returncode:
+                raise SystemExit(f"{' '.join(cmd)} failed: {r.stderr[-400:]}")
+            head = open(os.path.join(t, name)).read(400)
+            tok = re.search(r"\(version (\d+)\)", head)
+            if not tok or tok.group(1) <= RAW_TOKEN[kind] or '(generator_version "10.0")' not in head:
+                raise SystemExit(f"{name}: not saved in KiCad 10 format (header: {head[:120]!r})")
+        for name in raw:
+            shutil.copyfile(os.path.join(t, name), os.path.join(OUT, name))
 
 
 def U(key):
@@ -88,10 +131,11 @@ def glabel(net, x, y, ang, key):
 def write_schematic():
     root = U("sheet")
     names = sorted(D.SYMS)
-    with open(f"{OUT}/T1004625.kicad_sym", "w") as f:
-        f.write('(kicad_symbol_lib (version 20241209) (generator "t1004625_gen") (generator_version "10.0")\n')
-        f.write("\n".join(symbol_text(n, n) for n in names))
-        f.write("\n" + FLAG_SYM.replace("{libid}", '"PWR_FLAG"') + "\n)\n")
+    raw = {}
+    raw["T1004625.kicad_sym"] = (
+        '(kicad_symbol_lib (version 20241209) (generator "t1004625_gen") (generator_version "9.0")\n'
+        + "\n".join(symbol_text(n, n) for n in names)
+        + "\n" + FLAG_SYM.replace("{libid}", '"PWR_FLAG"') + "\n)\n")
     body = []
     # place symbols column-wise, grouped by block, on a 2.54 mm grid
     order = sorted(D.PARTS, key=lambda r: (D.PARTS[r]["block"], -len(D.PARTS[r]["pins"]),
@@ -135,21 +179,20 @@ def write_schematic():
                     f'  (instances (project "{NAME}" (path "/{root}" (reference "{ref}") (unit 1)))))')
         body.append(glabel(net, x, yy, 0, "flaglbl" + net))
     libs = [symbol_text(n, "T1004625:" + n) for n in names] + [FLAG_SYM.replace("{libid}", '"T1004625:PWR_FLAG"')]
-    head = [f'(kicad_sch (version 20250114) (generator "t1004625_gen") (generator_version "10.0")',
+    head = [f'(kicad_sch (version 20250114) (generator "t1004625_gen") (generator_version "9.0")',
             f'(uuid "{root}")',
             f'(paper "User" {pagew:.0f} 850)',
             '(title_block (title "T1004625 Orin Camera Connection - dual CYUSB3314-88LTXI USB 3 hub") (date "2026-12-25") (rev "B-PRELIM") '
             '(company "StrongBox / Lunar Lander GNC") (comment 1 "NOT fabrication-ready. See Notes.md."))',
             "(lib_symbols"] + libs + [")"]
-    with open(f"{OUT}/{NAME}.kicad_sch", "w") as f:
-        f.write("\n".join(head + body + ['(sheet_instances (path "/" (page "1")))', "(embedded_fonts no)", ")"]) + "\n")
-    with open(f"{OUT}/sym-lib-table", "w") as f:
-        f.write('(sym_lib_table (version 7)\n  (lib (name "T1004625") (type "KiCad") (uri "${KIPRJMOD}/T1004625.kicad_sym") (options "") (descr "")))\n')
+    raw[f"{NAME}.kicad_sch"] = "\n".join(head + body + ['(sheet_instances (path "/" (page "1")))', "(embedded_fonts no)", ")"]) + "\n"
+    raw["sym-lib-table"] = '(sym_lib_table (version 7)\n  (lib (name "T1004625") (type "KiCad") (uri "${KIPRJMOD}/T1004625.kicad_sym") (options "") (descr "")))\n'
+    kicad10_resave(raw)
 
 
 # ====================================================== footprints
 def write_footprints():
-    """The hub footprint (T1004625.pretty) is checked in; only the library table is written."""
+    """The project footprints (T1004625.pretty, KiCad 10 format) are checked in; only the library table is written."""
     if OUT != HERE:                  # scratch builds need the checked-in library beside the board
         shutil.copytree(f"{HERE}/T1004625.pretty", f"{OUT}/T1004625.pretty", dirs_exist_ok=True)
     with open(f"{OUT}/fp-lib-table", "w") as f:
@@ -243,9 +286,22 @@ def keepouts():
     return out
 
 
+_REPLAY = []
+
+
+def replay_pretty():
+    """Id-free copy of the checked-in KiCad 10 footprints, items in pinned creation order (see the header)."""
+    if not _REPLAY:
+        d = os.path.join(tempfile.mkdtemp(prefix="t1004625-fp-"), "T1004625.pretty")
+        for m in TT.make_replay(f"{HERE}/T1004625.pretty", d):
+            print("WARNING " + m, file=sys.stderr)
+        _REPLAY.append(d)
+    return _REPLAY[0]
+
+
 def load_fp(libid):
     lib, name = libid.split(":")
-    path = f"{HERE}/T1004625.pretty" if lib == "T1004625" else STOCK + lib + ".pretty"
+    path = replay_pretty() if lib == "T1004625" else STOCK + lib + ".pretty"
     f = pcbnew.FootprintLoad(path, name)
     assert f, libid
     f.SetFPID(pcbnew.LIB_ID(lib, name))
