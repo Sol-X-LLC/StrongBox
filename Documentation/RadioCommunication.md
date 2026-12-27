@@ -65,7 +65,6 @@ This gives two flight radios, but three antenna functions:
 ## 1. Assumptions and open decisions
 
 This analysis assumes:
-
 1. StrongBox lands on the Earth-facing side of the Moon with a usable view of
    Earth for scheduled passes. A far-side landing has no direct-to-Earth link
    and requires a lunar relay regardless of radio choice.
@@ -82,11 +81,11 @@ This analysis assumes:
    fixed. Do not purchase the UHF radio until the host frequency, protocol,
    polarization, data rate, and relay responsibility are in an ICD.
 
-Decisions needed before detailed design:
+Table 0 - Open decisions before detailed design starts
 
-| Decision | Why it changes the design |
-|---|---|
-| Landing site and Earth visibility | Sets pass duration, elevation, terrain masking, and whether DTE is possible at all |
+|Decision                                 |Effects on the design                                                            |
+|-----------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
+|Landing site and Earth visibility        |Near Apollo 11 Sets pass duration, elevation, terrain masking, and whether DTE is possible at all |
 | Host/relay provider | Determines UHF frequency/protocol and whether the host already provides Earth relay |
 | Required image volume per day | Sets downlink rate, ground-station hours, power, and storage |
 | Landed orientation / self-righting | Determines number and placement of patch panels |
