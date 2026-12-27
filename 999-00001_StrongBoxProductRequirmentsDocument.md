@@ -1,0 +1,70 @@
+# Strong Box 
+A landing platform to enable low cost Moon, Mars, and asteroid delivery via semi-hard landings at approximately 100 miles/hr = 160 km/hr = 44.7 meter/sec.
+<br><br>
+
+## Product Requirement Document Table of Contents:
+### 1	[Document Purpose](#sec-1-document-purpose)
+### 1.1	[Requirement Identifiers](#sec-1-1-requirement-identifiers)
+### 2	[Introduction](#sec-2-introduction)
+### 2.1	[Hardware Block Diagram](#sec-2-1-hardware-block-diagram)
+### 2.2	[Principle Functionality Explained](#sec-2-2-principle-functionality)
+### 3	[Functional Requirements](#sec-3-functional-requirements)
+### 3.1	[Electrical Requirements (ELEC-###)](#sec-3-1-electrical)
+### 3.2	[Mechanical Requirements (MECH-###)](#sec-3-2-mechanical)
+### 3.3	[Software Requirements (SOFT-###)](#sec-3-3-software)
+### 3.4	[Interface Requirements (INTE-###)](#sec-3-4-interface)
+### 4	[Non-Functional Requirements](#sec-4-non-functional)
+### 4.1	[System Attributes Requirements (SYSA-###)](#sec-4-1-system-attributes)
+### 4.2	[Project Management Requirements (PROJ-###)](#sec-4-2-project-management)
+### 4.3	[Regulatory / Approbation Requirements (REGU-###)](#sec-4-3-regulatory)
+### 4.4	[Certifications Requirements (CERT-###)](#sec-4-4-certifications)
+### 5	[Reference & Support Documents](#sec-5-reference-documents)
+<br><br>
+
+
+## Revision History
+
+Table 0 – Document version history <br>
+|Version |Date       |Author(s)     |Notes                                                                              |
+|--------|-----------|--------------|-----------------------------------------------------------------------------------|
+|A	     |2026-10-13 |Blaze Sanders |Initial document with skeleton based on Table of Contents                          |
+
+<br><br>  
+
+
+## Abbreviations & Terminology
+
+Table 1 – Local document acronyms and initialisms <br>
+|Term	    |Definition                                                                                                   |
+|---------|-------------------------------------------------------------------------------------------------------------|
+|NASA     |National Aeronautics and Space Administration                                                                |
+
+<br><br>
+
+
+<a id="sec-1-document-purpose" name="sec-1-document-purpose"></a>
+### 1	Document Purpose 
+This document defines both the business and engineering requirements for the Strong Box platform
+
+<a id="sec-1-1-requirement-identifiers" name="sec-1-1-requirement-identifiers"></a>
+#### 1.1	Requirement Identifier 
+Each requirement has a unique identifier according to the following structure: Domain-\<Number>\[Tag]{Author} (e.g. SYSA-001[QC]{Blaze S} = System Attribute #1 regarding Quality Control authored by Blaze Sanders). Missing / out of order \<Number> metadata is ok, and is to be expected as [dumb requirements](https://www.youtube.com/watch?v=Njard7GDNXM) are added or subtracted.
+
+Where Domain will be one of the following: CERT (certification), ELEC (electrical), MECH (mechanical), INTE (external interface), PROJ (project management), REGU (regulatory), SOFT (software), SYSA (system attribute). <br>
+
+Where Tag may be one of the following short (< 10 characters preferred) tags to make database searching and filtering easier: Power, Interface, Strength, Bandwidth, Quantity, Cost, Location, Schedule, UX (User Experience), UI (User Interface), Color, Material, Sourcing, Safety, Security, API (Application Programing Interface), Testing, Logs, QC (Quality Control), QA (Quality Assurance), OS (Operating System), OTA (Over The Air updates), Process, Performance, ADD_NEW_TAGS_HERE. <br>
+
+Where Author is a first name and first letter of the last name of the human that wrote the requirement. This will not be used to blame the author, but instead be used to ask the author what their thinking and base assumptions where when writing the requirement. [SOURCE](https://www.goodreads.com/quotes/11819361-1-question-every-requirement-each-should-come-with-the-name)
+
+All units shall be metric International System of Units (SI), with imperial units added only for convenience for weight. If a numerical value is not labeled, assume SI units are being used. <br>
+
+In expressing requirements, the following terminology will be used:
+* shall means “is required to” and thus used to define exact must have requirements
+* will means “it is true that” and thus used in statements of fact
+* may means “is permitted to” and thus is used to allow flexibility to save time or money
+* note is used for informational context and is not required to implement the specification 
+<br><br>
+
+
+<a id="sec-2-introduction" name="sec-2-introduction"></a>
+### 2	Introduction
