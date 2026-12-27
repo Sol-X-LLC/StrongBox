@@ -2,7 +2,8 @@
  "board": {
   "file": "../T1004625-Orin-Camera-Connection.kicad_pcb",
   "sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
-  "kicad_version": "10.0.9"
+  "kicad_version": "10.0.9",
+  "previous_sha256": "2f537728adab99adea2c6e625658e6757c3a45a755021024eb28ad157a86c228"
  },
  "build": {
   "built": false,
