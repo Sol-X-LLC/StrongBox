@@ -1,5 +1,6 @@
 # T1004625 part decisions (2026-12-26): hub package, Grade 1, locking, frame rate, input voltage
 
+> 2026-12-27: the temperature baseline is now 0..+125 C. Sections 2, 2.1 and 9 use the earlier -40 C floor; see `thermal-mech/TEMPERATURE.md`.
 Supply facts are as of 2026-12-26 and must be re-checked before any order. Thermal and bandwidth numbers are calculations. Nothing was built, measured, quoted or ordered. This file records the decisions; `unrouted-nets.md` and `COMPLETION-RESULT.md` say what the committed board actually carries, and until the layout applies these the board still has the old parts. Export classification (EAR 9A515 / ITAR) is undetermined and must be settled before any fabrication or vendor step.
 
 ## 1. Hub package: CYUSB3314-88LTXI (88-QFN)

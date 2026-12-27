@@ -110,7 +110,7 @@ conn_part("part_orin_a", "ORIN-USB-A (carrier TBD)", "NVIDIA / carrier",
           "Jetson AGX Orin USB 3.2 Type-A receptacle; no lock, P-clamp required; carrier temp rating UNVERIFIED", 9)
 conn_part("part_usbc_rec", "105450-0101", "Molex",
           "Board J1-J8 USB-C receptacle as fitted: NO screw lock, -30..+85C. Selected screw-lock part MUSBRM1CBQ0 is not on this board; cable screws have nothing to engage", 9)
-conn_part("part_cam_usbc", "MU051CG-SY USB-C adapter (verify)",
+conn_part("part_cam_usbc", "ADPT-MU-17x17-CX3-TC-V",
           "Ximea", "Camera USB-C port via adapter; camera operating 0..50C, housing <=65C, storage -25..+70C", 9)
 conn_part("part_cam_m5", "Binder M5 3-pole panel (09 3105 81 03 class)",
           "Binder", "Camera sync M5 male panel, IP67 screw lock, -25..+80C (lane-c S29); pin numbering verify by continuity", 3)

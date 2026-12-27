@@ -64,3 +64,10 @@ MU051CG-SY,not published,Listed by maker,,Quote only,https://www.ximea.com/produ
 U3HLA01C12-010,not found,not found,,No listing for the 1 m code; confirm with maker,https://newnex.com/,2026-12-26
 U4S5C02C02-010,not found,Drawing published; status not stated,,,https://newnex.com/documents/drawings/U4S5C02C02-010.PDF,2026-12-26
 "2x20 2.54mm housing (Harwin M20-1072000, UNVERIFIED P/N)",not found,not found,,DigiKey has no M20-1072000,https://www.digikey.com/en/products/result?keywords=M20-1072000,2026-12-26
+ADPT-MU-17x17-CX3-TC-V,not listed,unknown (maker page shows no status),,Camera USB-C adapter; DigiKey has no listing; no temperature rating read,https://www.digikey.com/en/products/result?keywords=ADPT-MU-17x17-CX3-TC-V,2026-12-27
+CYUSB3314-88LTXS,0,Active,,Substitute for CYUSB3314-88LTXI: AEC-Q100 Automotive-S -40..+105 QFN-88 (orderables CYUSB331488LTXSTXUMA1 / ...XQLA1); Infineon datasheet 002-11899,https://www.digikey.com/en/products/result?keywords=CYUSB3314-88LTXS,2026-12-27
+HD3SS3212RKSRQ1,1101,Active,26,Substitute candidate for HD3SS3220: -40..+105 AEC-Q100 grade 2; not drop-in (no CC controller),https://www.digikey.com/en/products/result?keywords=HD3SS3212RKSRQ1,2026-12-27
+632723300011,17164,Active,13,Wuerth USB-C; DigiKey says -40..+105 (a +120 search claim was not confirmed),https://www.digikey.com/en/products/result?keywords=632723300011,2026-12-27
+M80-5102042,0,Active,20,"Harwin 2x10, -55..+125, substitute for J10; 8 expected 2027-02-02; not drop-in",https://www.digikey.com/en/products/result?keywords=M80-5102042,2026-12-27
+M80-5101042,1597,Active,22,"Harwin 2x5, -55..+125, candidate for J11 (10 of 14 ways: pinout must be checked); not drop-in",https://www.digikey.com/en/products/result?keywords=M80-5101042,2026-12-27
+TUSB8041IPAPRQ1,418,Active,,"Checked as hub alternative: -40..+85, no improvement",https://www.digikey.com/en/products/result?keywords=TUSB8041IPAPRQ1,2026-12-27

@@ -152,9 +152,16 @@ Shield: 1M || 100 nF || 10 nF to GND (AN Fig. 6, p8). AN also puts a BLM21PG221S
 | SuperSpeed on In2 | 0.11 mm trace / 0.13 mm gap, offset stripline (0.305 mm core to In1, about 0.084 mm RO4450F to In3), 90.4 ohm | own 2D finite-difference solver only (mesh-extrapolated); **no full-wave cross-check for this layer**. Sensitivity: width -0.02 mm gives 97.8, +0.02 mm with gap -0.02 gives 81.5 ohm, so a controlled-impedance coupon is required |
 | Inner hub balls | the two legs of a pair leave the BGA as single traces and couple on In2 outside the via field | uncoupled length is a few mm; no channel simulation |
 | Port pitch | J3-J8 at 20.6 mm | the locking plug overmold is 19.4 mm wide |
-| Mounting | 11 x M3 with a 3.45 mm radius copper keep-out on every layer; courtyards at least 5 mm from hole edges | pattern adapted from the 150 x 140 40 g screen in `impact-electronics/`; **the screen was not rerun on these positions** |
+| Mounting | 25 x M3 in 3.4 mm clearance holes plus 15 enclosure edge grips (and 10 bonded support posts, `thermal-mech/GRIPS.md`) | counted on board ffd338fc 2026-12-27; 40 g and random screen is simulation only (`thermal-mech/GRIPS.md`), nothing tested |
 | Hub pedestal | 18 x 18 mm on the back under each hub (outline on B.Fab): only the 43 0201 decoupling capacitors (0.33 mm) inside, nothing above 0.5 mm, no test pads | the gap pad must conform over the capacitors |
 | Thermal vias | ground vias within 6 x 6 mm / 18 x 18 mm of centre: U1 8 / 40, U2 10 / 42 (`tools/verify_netlist.py`) | fewer than the 6 % copper fraction over 3 x 3 mm assumed by `thermal-mech/`; thermal result not recomputed; vias in pads must be filled and capped |
 | AC capacitors | 100 nF 0201 (was 0402) | smaller pads, room for the pair between them; MPN not selected |
 | Parts swap to Grade 1 (TPS25940-Q1, TPS62813-Q1, TPS2553-Q1) | **not done** in this pass | routing came first |
 | Crystals | **not acceptable as placed**: load capacitors 8-18 mm from Y1/Y2, about 26-47 mm of trace with vias per crystal net | the hub keep-out used by the placer pushed the capacitors away; move them next to the crystal and re-route before any build |
+
+## j) Temperature baseline (2026-12-27, replaces -40..+125 C)
+
+Floor 0 C (the board never goes below it); as many parts as possible to +125 C; heatsinks for the rest
+(Blaze, relayed 2026-12-26). Verdict and per-part table: `thermal-mech/TEMPERATURE.md`; unpowered:
+`thermal-mech/SURVIVAL.md`. With surroundings at +125 C no heatsink saves a part rated below its surroundings.
+The "Temperature summary" table above describes the earlier part choices.

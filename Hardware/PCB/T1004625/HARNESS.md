@@ -54,7 +54,7 @@ The pin assignment is closed. Two things are not:
 | Newnex U4S5C02C02-010 | W03–W08 | not found | drawing published, status not stated | – |
 | Ximea CBL-S-M5-3P-PT-5M0-S | W09–W14 | not published | Active (maker page) | – |
 | Ximea MU051CG-SY | cameras | not published | listed by maker | – |
-| Ximea ADPT-MU-17x17-CX3-TC-V | camera adapter | **not in the file** | not checked | – |
+| Ximea ADPT-MU-17x17-CX3-TC-V | camera adapter | in harness.json and bom.csv | no DigiKey listing (2026-12-27) | – |
 | Molex 105450-0101 | J1–J8 | 37863 (aggregator, undated) | Active (aggregator) | 8–37 |
 | Molex 43045-0412 / 43025-0400 | J9 header / plug | 65396 / 164662 | Active | 15 / 6 |
 | Molex 43045-2012 / 43025-2000 | J10 header / plug | 467 / 36381 | Active | 15 / 10 |

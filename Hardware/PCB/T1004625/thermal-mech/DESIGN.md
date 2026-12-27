@@ -5,7 +5,7 @@ Tags: [S] sourced, [C] computed by a script here, [A] ASSUMED.
 
 ## 1. Verdict
 
-**Unpowered survival: see `SURVIVAL.md` (supersedes sections 5 and 9.4).**
+**Temperature baseline 2026-12-27 is 0..+125 C: see `TEMPERATURE.md` (operating) and `SURVIVAL.md` (unpowered). They supersede every -40 C statement and sections 5 and 9.4.**
 
 **Current board: section 9 (commit d72f88a, 88-QFN hubs, 14 mounts). It supersedes every board-specific number in sections 1-5 and 8.** The bullets below describe the earlier assumed and BGA boards.
 

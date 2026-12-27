@@ -164,7 +164,7 @@
   76
  ],
  "gap_pad_note": "B-side envelopes embed in the gap pads by design; 1.6 mm compressed pad vs listed max part height",
- "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
  "board_mm": [
   150.0,
   140.0,
@@ -177,36 +177,20 @@
    92.0
   ],
   [
-   28.0,
-   56.0
-  ],
-  [
-   8.0,
-   34.0
-  ],
-  [
-   76.0,
+   4.0,
    136.0
   ],
   [
-   36.0,
-   90.0
+   92.0,
+   8.0
   ],
   [
-   4.0,
-   64.0
+   114.0,
+   42.0
   ],
   [
-   4.0,
-   14.0
-  ],
-  [
-   116.0,
-   116.0
-  ],
-  [
-   22.0,
-   18.0
+   20.0,
+   124.0
   ],
   [
    20.0,
@@ -214,149 +198,165 @@
   ],
   [
    86.0,
-   84.0
-  ],
-  [
-   100.0,
-   128.0
-  ],
-  [
-   4.0,
-   136.0
-  ],
-  [
-   114.0,
-   42.0
-  ],
-  [
-   114.0,
-   66.0
-  ],
-  [
-   86.0,
    118.0
   ],
   [
-   20.0,
-   124.0
+   36.0,
+   90.0
   ],
   [
    132.0,
    136.0
+  ],
+  [
+   4.0,
+   14.0
+  ],
+  [
+   4.0,
+   64.0
+  ],
+  [
+   86.0,
+   84.0
+  ],
+  [
+   76.0,
+   136.0
+  ],
+  [
+   28.0,
+   56.0
   ],
   [
    75.0,
    70.0
   ],
   [
-   132.0,
-   70.0
-  ],
-  [
-   96.0,
-   70.0
+   100.0,
+   128.0
   ],
   [
    48.0,
    74.0
   ],
   [
+   116.0,
+   86.0
+  ],
+  [
    36.0,
    112.0
   ],
   [
-   92.0,
-   8.0
+   22.0,
+   18.0
+  ],
+  [
+   114.0,
+   66.0
+  ],
+  [
+   96.0,
+   70.0
+  ],
+  [
+   132.0,
+   70.0
+  ],
+  [
+   8.0,
+   34.0
   ],
   [
    116.0,
-   86.0
+   116.0
   ]
  ],
  "hubs_cad": [
   [
    70.0,
-   47.0
+   103.0
   ],
   [
    70.0,
-   103.0
+   47.0
   ]
  ],
  "regs_cad": [
-  [
-   46.0,
-   84.0
-  ],
-  [
-   46.0,
-   64.0
-  ],
   [
    46.0,
    120.0
   ],
   [
    46.0,
+   84.0
+  ],
+  [
+   46.0,
    30.0
+  ],
+  [
+   46.0,
+   64.0
   ]
  ],
  "usb_port_side_and_edge_gap_mm": {
-  "J2": [
-   "-x",
-   -0.07
-  ],
   "J6": [
    "+x",
-   -0.06
-  ],
-  "J1": [
-   "-x",
-   -0.07
-  ],
-  "J8": [
-   "+x",
-   -0.06
-  ],
-  "J4": [
-   "+x",
-   -0.06
-  ],
-  "J3": [
-   "+x",
-   -0.06
-  ],
-  "J7": [
-   "+x",
-   -0.06
+   -0.66
   ],
   "J5": [
    "+x",
-   -0.06
+   -0.66
+  ],
+  "J7": [
+   "+x",
+   -0.66
+  ],
+  "J2": [
+   "-x",
+   -0.67
+  ],
+  "J4": [
+   "+x",
+   -0.66
+  ],
+  "J1": [
+   "-x",
+   -0.67
+  ],
+  "J8": [
+   "+x",
+   -0.66
+  ],
+  "J3": [
+   "+x",
+   -0.66
   ]
  },
  "port_pitch_mm": {
-  "-x": [
-   56.0
-  ],
   "+x": [
    20.6,
    20.6,
    25.1,
    20.6,
    20.6
+  ],
+  "-x": [
+   56.0
   ]
  },
  "overmold_gap_mm": {
-  "-x": [
-   36.6
-  ],
   "+x": [
    1.2,
    1.2,
    5.7,
    1.2,
    1.2
+  ],
+  "-x": [
+   36.6
   ]
  },
  "lid_windows_cad": [
@@ -380,24 +380,14 @@
   ]
  ],
  "under_pedestals": {
-  "pedestal(70,47)": {
-   "B_side_parts": 44,
-   "max_height_mm": 0.9,
-   "tht_tails": 0
-  },
   "pedestal(70,103)": {
    "B_side_parts": 44,
    "max_height_mm": 0.9,
    "tht_tails": 0
   },
-  "pedestal(46,84)": {
-   "B_side_parts": 0,
-   "max_height_mm": 0,
-   "tht_tails": 0
-  },
-  "pedestal(46,64)": {
-   "B_side_parts": 0,
-   "max_height_mm": 0,
+  "pedestal(70,47)": {
+   "B_side_parts": 44,
+   "max_height_mm": 0.9,
    "tht_tails": 0
   },
   "pedestal(46,120)": {
@@ -405,7 +395,17 @@
    "max_height_mm": 0,
    "tht_tails": 0
   },
+  "pedestal(46,84)": {
+   "B_side_parts": 0,
+   "max_height_mm": 0,
+   "tht_tails": 0
+  },
   "pedestal(46,30)": {
+   "B_side_parts": 0,
+   "max_height_mm": 0,
+   "tht_tails": 0
+  },
+  "pedestal(46,64)": {
    "B_side_parts": 0,
    "max_height_mm": 0,
    "tht_tails": 0
@@ -425,7 +425,7 @@
    "grip": 1,
    "edge": "L",
    "pos": 26.5,
-   "overmold_mm": 0.32,
+   "overmold_mm": 0.4,
    "part_envelope_mm": 2.236,
    "part": "env_C102",
    "clamp_overlaps": []
@@ -434,7 +434,7 @@
    "grip": 2,
    "edge": "B",
    "pos": 15.0,
-   "overmold_mm": 37.875,
+   "overmold_mm": 38.07,
    "part_envelope_mm": 0.42,
    "part": "env_J10",
    "clamp_overlaps": []
@@ -443,7 +443,7 @@
    "grip": 3,
    "edge": "T",
    "pos": 34.5,
-   "overmold_mm": 32.452,
+   "overmold_mm": 32.762,
    "part_envelope_mm": 2.18,
    "part": "env_J9",
    "clamp_overlaps": []
@@ -452,7 +452,7 @@
    "grip": 4,
    "edge": "T",
    "pos": 54.5,
-   "overmold_mm": 57.753,
+   "overmold_mm": 58.29,
    "part_envelope_mm": 2.4,
    "part": "env_D9",
    "clamp_overlaps": []
@@ -461,7 +461,7 @@
    "grip": 5,
    "edge": "B",
    "pos": 56.0,
-   "overmold_mm": 53.53,
+   "overmold_mm": 53.958,
    "part_envelope_mm": 0.42,
    "part": "env_J10",
    "clamp_overlaps": []
@@ -470,7 +470,7 @@
    "grip": 6,
    "edge": "B",
    "pos": 68.0,
-   "overmold_mm": 64.673,
+   "overmold_mm": 65.267,
    "part_envelope_mm": ">3",
    "part": "-",
    "clamp_overlaps": []
@@ -479,7 +479,7 @@
    "grip": 7,
    "edge": "T",
    "pos": 114.5,
-   "overmold_mm": 19.655,
+   "overmold_mm": 20.193,
    "part_envelope_mm": ">3",
    "part": "-",
    "clamp_overlaps": []
@@ -488,8 +488,8 @@
    "grip": 8,
    "edge": "B",
    "pos": 130.0,
-   "overmold_mm": 17.844,
-   "part_envelope_mm": 0.09,
+   "overmold_mm": 18.419,
+   "part_envelope_mm": 0.39,
    "part": "env_C8011",
    "clamp_overlaps": []
   },
@@ -497,7 +497,7 @@
    "grip": 9,
    "edge": "R",
    "pos": 5.0,
-   "overmold_mm": 0.32,
+   "overmold_mm": 0.4,
    "part_envelope_mm": 3.45,
    "part": "env_J3",
    "clamp_overlaps": []
@@ -506,17 +506,17 @@
    "grip": 10,
    "edge": "R",
    "pos": 26.5,
-   "overmold_mm": 0.32,
-   "part_envelope_mm": 0.208,
-   "part": "env_R3001",
+   "overmold_mm": 0.4,
+   "part_envelope_mm": 0.25,
+   "part": "env_C3002",
    "clamp_overlaps": []
   },
   {
    "grip": 11,
    "edge": "R",
    "pos": 48.0,
-   "overmold_mm": 0.32,
-   "part_envelope_mm": 0.22,
+   "overmold_mm": 0.4,
+   "part_envelope_mm": 0.25,
    "part": "env_C4002",
    "clamp_overlaps": []
   },
@@ -524,8 +524,8 @@
    "grip": 12,
    "edge": "R",
    "pos": 71.0,
-   "overmold_mm": 0.32,
-   "part_envelope_mm": 0.22,
+   "overmold_mm": 0.4,
+   "part_envelope_mm": 0.25,
    "part": "env_R5001",
    "clamp_overlaps": []
   },
@@ -533,8 +533,8 @@
    "grip": 13,
    "edge": "R",
    "pos": 93.0,
-   "overmold_mm": 0.32,
-   "part_envelope_mm": 0.22,
+   "overmold_mm": 0.4,
+   "part_envelope_mm": 0.25,
    "part": "env_C6002",
    "clamp_overlaps": []
   },
@@ -542,8 +542,8 @@
    "grip": 14,
    "edge": "R",
    "pos": 114,
-   "overmold_mm": 0.32,
-   "part_envelope_mm": 0.22,
+   "overmold_mm": 0.4,
+   "part_envelope_mm": 0.25,
    "part": "env_C7002",
    "clamp_overlaps": []
   }
@@ -590,7 +590,7 @@
     12.0,
     87.0
    ],
-   "nearest_Bside_pad_mm": 1.92,
+   "nearest_Bside_pad_mm": 2.49,
    "ref": "J2",
    "vias_under": 2
   },
@@ -599,9 +599,9 @@
     132.0,
     105.0
    ],
-   "nearest_Bside_pad_mm": 7.91,
+   "nearest_Bside_pad_mm": 8.5,
    "ref": "J7",
-   "vias_under": 1
+   "vias_under": 2
   },
   {
    "post": [
@@ -626,7 +626,7 @@
     6.0,
     45.0
    ],
-   "nearest_Bside_pad_mm": 1.66,
+   "nearest_Bside_pad_mm": 1.58,
    "ref": "J1",
    "vias_under": 0
   },
@@ -635,20 +635,20 @@
     132.0,
     36.0
    ],
-   "nearest_Bside_pad_mm": 8.16,
+   "nearest_Bside_pad_mm": 8.74,
    "ref": "J4",
-   "vias_under": 4
+   "vias_under": 0
   }
  ],
  "receptacle_mouth_inside_edge_mm": {
-  "J2": 0.43,
-  "J6": 0.43,
-  "J1": 0.43,
-  "J8": 0.43,
-  "J4": 0.43,
-  "J3": 0.43,
-  "J7": 0.43,
-  "J5": 0.43
+  "J6": -0.17,
+  "J5": -0.17,
+  "J7": -0.17,
+  "J2": -0.17,
+  "J4": -0.17,
+  "J1": -0.17,
+  "J8": -0.17,
+  "J3": -0.17
  },
  "envelopes_in_step": 565,
  "envelope_heights": "ASSUMED (pcbread.HEIGHTS)"

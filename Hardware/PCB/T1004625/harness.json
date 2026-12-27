@@ -3461,7 +3461,7 @@
     },
     {
       "id": "part_cam_usbc",
-      "partNumber": "MU051CG-SY USB-C adapter (verify)",
+      "partNumber": "ADPT-MU-17x17-CX3-TC-V",
       "manufacturer": "Ximea",
       "description": "Camera USB-C port via adapter; camera operating 0..50C, housing <=65C, storage -25..+70C",
       "numberOfCavities": 9,

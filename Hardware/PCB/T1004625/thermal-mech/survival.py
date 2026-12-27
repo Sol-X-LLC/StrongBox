@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unpowered -40..+125 C survival: transient lumped model, ratings screen, CTE strain. SIMULATION ONLY.
+"""Unpowered 0..+125 C survival (baseline 2026-12-26: the board never goes below 0 C): transient lumped model, ratings screen, CTE strain. SIMULATION ONLY.
 usage: survival.py board.kicad_pcb   (needs refit_enclosure.json) -> survival.json
 Kept separate from the operating case (electrothermal.py): no board power here.
 Tags: [A] assumed, [C] computed, [S] sourced (see SURVIVAL.md)."""
@@ -12,7 +12,7 @@ B = pr.read(sys.argv[1])
 ENC = json.load(open("refit_enclosure.json")); assert ENC["board_sha256"] == B["sha256"]
 SIGMA = 5.670e-8
 T0 = 25.0                       # start / assembly temperature
-HOT, COLD = 125.0, -40.0
+HOT, COLD = 125.0, 0.0
 DAY = 3600.0 * 24
 
 # ---- heat capacity [J/K]
@@ -104,18 +104,11 @@ for name, (eps, q, F, Ts) in CASES.items():
         T_end, T_max = integrate(G, 3 * DAY, A_rad=out["area_cm2_for_70C"] * 1e-4, eps=eps, q_abs=q, F_hot=F, T_surf=Ts)
         out["sim_3day_T_end_C"], out["sim_3day_T_max_C"] = round(T_end, 1), round(T_max, 1)
     rad[name] = out
-# the same radiator left open in the cold case (no louvre): where does it settle?
+# the same radiator left open at the 0 C floor (no louvre): where does it settle?
 a = rad["zenith_OSR_sunlit"]["area_cm2_for_70C"] * 1e-4
-rad["zenith_radiator_left_open_env_-40C_no_sun"] = round(integrate(G, 10 * DAY, T_env=COLD, A_rad=a, q_abs=0.0)[0], 1)
+rad["zenith_radiator_left_open_env_0C_no_sun"] = round(integrate(G, 10 * DAY, T_env=COLD, A_rad=a, q_abs=0.0)[0], 1)
 
-# ---- 4. cold side
-cold = {}
-for name, G in STRAPS.items():
-    cold[name] = dict(hours_from_25C_to={str(L_): round(time_to(L_, G, T_env=COLD) / 3600, 2) for L_ in (0, -25, -30)},
-                      steady_C=COLD,
-                      keepalive_W_to_hold={str(s): round(G * (s - COLD), 2) for s in (-20, -25, -30)})
-NIGHT_H = 14.77 * 24
-night_Wh = {k: round(v["keepalive_W_to_hold"]["-20"] * NIGHT_H) for k, v in cold.items()}
+# ---- 4. cold side: not a concern at a 0 C floor; every lower limit is checked in the ratings screen below
 heater = {"24V_W": round(24 ** 2 / 47, 1), "28V_W": round(28 ** 2 / 47, 1)}
 
 # ---- 5. ratings screen of every footprint on the board (storage figure, else operating)
@@ -129,7 +122,6 @@ for f in B["footprints"]:
     if fam.startswith("MLCC"):                  # bom.csv: GCM/GRT automotive MLCC -55..+125
         band, basis, fam = (-55, 125), "operating per bom.csv MPN", "MLCC Murata GCM/GRT"
     if r["family"] == "unknown": band, basis = None, "UNVERIFIED"
-    if f["ref"] in ("C101", "C201"): band, basis, fam = None, "no MPN (BOM gap)", "MLCC 1.5 uF 0402, no part number"
     k = (fam, tuple(band) if band else None, basis)
     screen.setdefault(k, []).append(f["ref"])
 rows = [dict(family=k[0], band_C=k[1], basis=k[2], qty=len(v), refs=v[:6],
@@ -144,10 +136,10 @@ cx, cy = np.mean(holes, axis=0)
 r_max = max(math.hypot(x - cx, y - cy) for x, y in holes)
 span = max(math.dist(a_, b_) for a_ in holes for b_ in holes)
 cte = dict(assumed_alpha_per_K=ALPHA, bolt_pattern_max_radius_mm=round(r_max, 1), max_hole_spacing_mm=round(span, 1))
-for label, T in (("hot", HOT), ("cold", COLD)):
+for label, T in (("hot", HOT), ("cold", COLD)):   # relative to 25 C assembly
     d = (ALPHA["al6061"] - ALPHA["laminate_xy"]) * (T - T0) * r_max
     cte[f"{label}_boss_to_hole_radial_mm"] = round(d, 3)
-cte["M3_clearance_radial_mm"] = 0.1            # [A] 3.2 mm hole, 3.0 mm screw
+cte["M3_clearance_radial_mm"] = 0.2            # 3.4 mm hole, 3.0 mm screw
 
 
 def coffin_manson(dalpha, dT, dnp_mm, h_mm, t_dwell_min=360.0, Tmean=(HOT + COLD) / 2):
@@ -166,12 +158,12 @@ for name, da, dnp, h in (("hub QFN-88 10x10, corner", ALPHA["laminate_xy"] - ALP
 cte["solder_joints"] = joints
 cte["hub_qfn_sensitivity"] = {f"dalpha{int(d*1e6)}ppm_standoff{int(h*1000)}um": int(coffin_manson(d, HOT - COLD, 7.07, h)[1])
                               for d in (3e-6, 4e-6, 7e-6) for h in (0.05, 0.075, 0.10)}
-cte["hub_qfn_N50_conditioned_minus20_plus70"] = int(coffin_manson(4e-6, 90.0, 7.07, 0.06, Tmean=25.0)[1])
+cte["hub_qfn_N50_conditioned_0_plus70"] = int(coffin_manson(4e-6, 70.0, 7.07, 0.06, Tmean=35.0)[1])
 cte["lunar_day_night_cycles_per_year"] = round(365.25 / 29.53, 1)
 
 res = dict(status="SIMULATION / CALCULATION ONLY; nothing built or measured", board_sha256=B["sha256"],
-           heat_capacity_J_per_K=round(C), environment="unpowered; external and sink anywhere in -40..+125 C",
-           hot_soak=soak, pcm_octacosane_61C=pcm, radiator=rad, cold_side=cold, lunar_night_keepalive_Wh_at_minus20C=night_Wh,
+           heat_capacity_J_per_K=round(C), environment="unpowered; external and sink anywhere in 0..+125 C",
+           hot_soak=soak, pcm_octacosane_61C=pcm, radiator=rad, cold_side="floor 0 C: no keep-alive heater needed for survival",
            heater_47ohm=heater, ratings_screen=rows, cte=cte)
 json.dump(res, open("survival.json", "w"), indent=1)
 print(json.dumps({k: v for k, v in res.items() if k != "ratings_screen"}, indent=1))
