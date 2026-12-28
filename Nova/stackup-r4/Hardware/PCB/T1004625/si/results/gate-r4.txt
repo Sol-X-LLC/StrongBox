@@ -1,0 +1,324 @@
+G0 HEAD PASS
+    board 7974242461b9
+    branch Xmas-Token-Maxxing head ef2b370c, re-read 2026-12-27T04:19Z
+    stackup block 0f3e77e66f8e (impedance, loss, delay and thermal results are bound to this hash as well as to the board hash)
+G1 PROVENANCE PASS
+    tags: PROMPT 0 DERIVED 0 ASSUMED 1 BLOCKED 0
+    OPEN R1 [ASSUMED] SS/USB2 intra-pair skew <= 0.12 mm; pair copper coupled toward full le
+G2 RULECHECK PASS
+    necessary, not sufficient: a clean rule check says nothing about coupling, skew, temperature or mounts
+G3 DIFFPAIR FAIL
+    J1_RX1 coupled over 72.9% of its length, below 80%: not a controlled pair there
+    J1_TX1 coupled over 69.8% of its length, below 80%: not a controlled pair there
+    J1_TX2 coupled over 79.9% of its length, below 80%: not a controlled pair there
+    J2_RX1 coupled over 72.9% of its length, below 80%: not a controlled pair there
+    J2_TX1 coupled over 69.8% of its length, below 80%: not a controlled pair there
+    J2_TX2 coupled over 79.9% of its length, below 80%: not a controlled pair there
+    J3_RX1 coupled over 73.1% of its length, below 80%: not a controlled pair there
+    J3_TX1 coupled over 70.0% of its length, below 80%: not a controlled pair there
+    J3_TX2 coupled over 79.7% of its length, below 80%: not a controlled pair there
+    J4_RX1 coupled over 73.1% of its length, below 80%: not a controlled pair there
+    J4_TX1 coupled over 70.0% of its length, below 80%: not a controlled pair there
+    J4_TX2 coupled over 79.7% of its length, below 80%: not a controlled pair there
+    J5_RX1 coupled over 73.1% of its length, below 80%: not a controlled pair there
+    J5_TX1 coupled over 70.0% of its length, below 80%: not a controlled pair there
+    J5_TX2 coupled over 79.7% of its length, below 80%: not a controlled pair there
+    J6_RX1 coupled over 73.1% of its length, below 80%: not a controlled pair there
+    J6_TX1 coupled over 70.0% of its length, below 80%: not a controlled pair there
+    J6_TX2 coupled over 79.7% of its length, below 80%: not a controlled pair there
+    J7_RX1 coupled over 73.1% of its length, below 80%: not a controlled pair there
+    J7_TX1 coupled over 70.0% of its length, below 80%: not a controlled pair there
+    J7_TX2 coupled over 79.7% of its length, below 80%: not a controlled pair there
+    J8_RX1 coupled over 73.1% of its length, below 80%: not a controlled pair there
+    J8_TX1 coupled over 70.0% of its length, below 80%: not a controlled pair there
+    J8_TX2 coupled over 79.7% of its length, below 80%: not a controlled pair there
+    DS3 coupled over 72.7% of its length, below 80%: not a controlled pair there
+    DS5 coupled over 78.1% of its length, below 80%: not a controlled pair there
+    DS6 coupled over 72.5% of its length, below 80%: not a controlled pair there
+    DS8 coupled over 78.5% of its length, below 80%: not a controlled pair there
+    USB coupled over 72.9% of its length, below 80%: not a controlled pair there
+    board has 72 name-suffix pair candidates; ledger declares 72 channels
+    DS3_HRX/A P 63.099 N 63.099 skew 0.000 mm (budget 0.12)
+    DS3_HRX/A delay P 400.0 ps N 400.0 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS3_HRX coupled 84.6% of 63.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS3_HTX/A P 64.767 N 64.767 skew 0.000 mm (budget 0.12)
+    DS3_HTX/A delay P 358.2 ps N 358.2 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS3_HTX coupled 89.4% of 64.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS4_HRX/A P 58.554 N 58.584 skew 0.030 mm (budget 0.12)
+    DS4_HRX/A delay P 370.8 ps N 370.9 ps skew 0.1 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS4_HRX coupled 89.8% of 58.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS4_HTX/A P 57.461 N 57.461 skew 0.000 mm (budget 0.12)
+    DS4_HTX/A delay P 317.8 ps N 317.8 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS4_HTX coupled 90.1% of 57.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS5_HRX/A P 65.497 N 65.497 skew 0.000 mm (budget 0.12)
+    DS5_HRX/A delay P 362.2 ps N 362.2 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS5_HRX coupled 94.1% of 65.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS5_HTX/A P 64.586 N 64.586 skew 0.000 mm (budget 0.12)
+    DS5_HTX/A delay P 357.2 ps N 357.2 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS5_HTX coupled 94.6% of 64.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS6_HRX/A P 59.656 N 59.656 skew 0.000 mm (budget 0.12)
+    DS6_HRX/A delay P 329.9 ps N 329.9 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS6_HRX coupled 91.2% of 59.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS6_HTX/A P 61.168 N 61.168 skew 0.000 mm (budget 0.12)
+    DS6_HTX/A delay P 387.2 ps N 387.2 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS6_HTX coupled 87.3% of 61.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS7_HRX/A P 60.568 N 60.568 skew 0.000 mm (budget 0.12)
+    DS7_HRX/A delay P 334.9 ps N 334.9 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS7_HRX coupled 89.6% of 60.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS7_HTX/A P 62.850 N 62.863 skew 0.012 mm (budget 0.12)
+    DS7_HTX/A delay P 398.0 ps N 398.1 ps skew 0.1 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS7_HTX coupled 92.3% of 62.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS8_HRX/A P 69.132 N 69.132 skew 0.000 mm (budget 0.12)
+    DS8_HRX/A delay P 382.3 ps N 382.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS8_HRX coupled 94.4% of 69.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS8_HTX/A P 67.609 N 67.609 skew 0.000 mm (budget 0.12)
+    DS8_HTX/A delay P 373.9 ps N 373.9 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS8_HTX coupled 94.0% of 67.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_RX1/A P 13.996 N 14.100 skew 0.103 mm (budget 0.12)
+    J1_RX1/A delay P 77.4 ps N 78.0 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J1_RX1 coupled 72.9% of 14.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_RX2/A P 11.906 N 11.906 skew 0.000 mm (budget 0.12)
+    J1_RX2/A delay P 65.8 ps N 65.8 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J1_RX2 coupled 84.0% of 11.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX1/A P 6.546 N 6.546 skew 0.000 mm (budget 0.12)
+    J1_TX1/A delay P 36.2 ps N 36.2 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J1_TX1 coupled 69.8% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX2/A P 12.083 N 12.173 skew 0.090 mm (budget 0.12)
+    J1_TX2/A delay P 66.8 ps N 67.3 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J1_TX2 coupled 79.9% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_RX1/A P 13.996 N 14.100 skew 0.103 mm (budget 0.12)
+    J2_RX1/A delay P 77.4 ps N 78.0 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J2_RX1 coupled 72.9% of 14.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_RX2/A P 11.906 N 11.906 skew 0.000 mm (budget 0.12)
+    J2_RX2/A delay P 65.8 ps N 65.8 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J2_RX2 coupled 84.0% of 11.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX1/A P 6.546 N 6.546 skew 0.000 mm (budget 0.12)
+    J2_TX1/A delay P 36.2 ps N 36.2 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J2_TX1 coupled 69.8% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX2/A P 12.083 N 12.173 skew 0.090 mm (budget 0.12)
+    J2_TX2/A delay P 66.8 ps N 67.3 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J2_TX2 coupled 79.9% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_RX1/A P 14.096 N 14.200 skew 0.103 mm (budget 0.12)
+    J3_RX1/A delay P 78.0 ps N 78.5 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J3_RX1 coupled 73.1% of 14.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_RX2/A P 11.806 N 11.806 skew 0.000 mm (budget 0.12)
+    J3_RX2/A delay P 65.3 ps N 65.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J3_RX2 coupled 83.9% of 11.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX1/A P 6.587 N 6.587 skew 0.000 mm (budget 0.12)
+    J3_TX1/A delay P 36.4 ps N 36.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J3_TX1 coupled 70.0% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX2/A P 11.983 N 12.073 skew 0.090 mm (budget 0.12)
+    J3_TX2/A delay P 66.3 ps N 66.8 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J3_TX2 coupled 79.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_RX1/A P 14.096 N 14.200 skew 0.103 mm (budget 0.12)
+    J4_RX1/A delay P 78.0 ps N 78.5 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J4_RX1 coupled 73.1% of 14.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_RX2/A P 11.806 N 11.806 skew 0.000 mm (budget 0.12)
+    J4_RX2/A delay P 65.3 ps N 65.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J4_RX2 coupled 83.9% of 11.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX1/A P 6.587 N 6.587 skew 0.000 mm (budget 0.12)
+    J4_TX1/A delay P 36.4 ps N 36.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J4_TX1 coupled 70.0% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX2/A P 11.983 N 12.073 skew 0.090 mm (budget 0.12)
+    J4_TX2/A delay P 66.3 ps N 66.8 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J4_TX2 coupled 79.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_RX1/A P 14.096 N 14.200 skew 0.103 mm (budget 0.12)
+    J5_RX1/A delay P 78.0 ps N 78.5 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J5_RX1 coupled 73.1% of 14.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_RX2/A P 11.806 N 11.806 skew 0.000 mm (budget 0.12)
+    J5_RX2/A delay P 65.3 ps N 65.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J5_RX2 coupled 83.9% of 11.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX1/A P 6.587 N 6.587 skew 0.000 mm (budget 0.12)
+    J5_TX1/A delay P 36.4 ps N 36.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J5_TX1 coupled 70.0% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX2/A P 11.983 N 12.073 skew 0.090 mm (budget 0.12)
+    J5_TX2/A delay P 66.3 ps N 66.8 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J5_TX2 coupled 79.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_RX1/A P 14.096 N 14.200 skew 0.103 mm (budget 0.12)
+    J6_RX1/A delay P 78.0 ps N 78.5 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J6_RX1 coupled 73.1% of 14.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_RX2/A P 11.806 N 11.806 skew 0.000 mm (budget 0.12)
+    J6_RX2/A delay P 65.3 ps N 65.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J6_RX2 coupled 83.9% of 11.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX1/A P 6.587 N 6.587 skew 0.000 mm (budget 0.12)
+    J6_TX1/A delay P 36.4 ps N 36.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J6_TX1 coupled 70.0% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX2/A P 11.983 N 12.073 skew 0.090 mm (budget 0.12)
+    J6_TX2/A delay P 66.3 ps N 66.8 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J6_TX2 coupled 79.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_RX1/A P 14.096 N 14.200 skew 0.103 mm (budget 0.12)
+    J7_RX1/A delay P 78.0 ps N 78.5 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J7_RX1 coupled 73.1% of 14.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_RX2/A P 11.806 N 11.806 skew 0.000 mm (budget 0.12)
+    J7_RX2/A delay P 65.3 ps N 65.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J7_RX2 coupled 83.9% of 11.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX1/A P 6.587 N 6.587 skew 0.000 mm (budget 0.12)
+    J7_TX1/A delay P 36.4 ps N 36.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J7_TX1 coupled 70.0% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX2/A P 11.983 N 12.073 skew 0.090 mm (budget 0.12)
+    J7_TX2/A delay P 66.3 ps N 66.8 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J7_TX2 coupled 79.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_RX1/A P 14.096 N 14.200 skew 0.103 mm (budget 0.12)
+    J8_RX1/A delay P 78.0 ps N 78.5 ps skew 0.6 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J8_RX1 coupled 73.1% of 14.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_RX2/A P 11.806 N 11.806 skew 0.000 mm (budget 0.12)
+    J8_RX2/A delay P 65.3 ps N 65.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J8_RX2 coupled 83.9% of 11.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX1/A P 6.587 N 6.587 skew 0.000 mm (budget 0.12)
+    J8_TX1/A delay P 36.4 ps N 36.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J8_TX1 coupled 70.0% of 6.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX2/A P 11.983 N 12.073 skew 0.090 mm (budget 0.12)
+    J8_TX2/A delay P 66.3 ps N 66.8 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J8_TX2 coupled 79.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USA_HRX/A P 49.080 N 49.080 skew 0.000 mm (budget 0.12)
+    USA_HRX/A delay P 271.4 ps N 271.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USA_HRX coupled 87.8% of 49.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USA_HTX/A P 47.730 N 47.813 skew 0.083 mm (budget 0.12)
+    USA_HTX/A delay P 303.0 ps N 303.4 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USA_HTX coupled 83.9% of 47.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USB_HRX/A P 46.881 N 46.881 skew 0.000 mm (budget 0.12)
+    USB_HRX/A delay P 259.3 ps N 259.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USB_HRX coupled 85.7% of 46.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USB_HTX/A P 46.441 N 46.471 skew 0.030 mm (budget 0.12)
+    USB_HTX/A delay P 295.1 ps N 295.2 ps skew 0.1 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USB_HTX coupled 82.9% of 46.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J1_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J1_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J1_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J1_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J2_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J2_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J2_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J2_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J3_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J3_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J3_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J3_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J4_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J4_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J4_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J4_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J5_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J5_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J5_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J5_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J6_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J6_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J6_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J6_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J7_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J7_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J7_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J7_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX1_M/A P 2.616 N 2.611 skew 0.005 mm (budget 0.12)
+    J8_TX1_M/A delay P 14.5 ps N 14.4 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J8_TX1_M coupled 80.8% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX2_M/A P 2.591 N 2.591 skew 0.000 mm (budget 0.12)
+    J8_TX2_M/A delay P 14.3 ps N 14.3 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    J8_TX2_M coupled 80.6% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS3/A P 81.144 N 81.190 skew 0.046 mm (budget 0.12)
+    DS3/A legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 5.29 + In2.Cu 75.06, 6 layer change(s)] N [B.Cu 2.84 + F.Cu 4.11 + In2.Cu 74.24, 4 layer change(s)]
+    DS3/A delay P 528.6 ps N 528.4 ps skew 0.1 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS3/B P 83.004 N 83.064 skew 0.060 mm (budget 0.12)
+    DS3/B legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 7.15 + In2.Cu 75.06, 6 layer change(s)] N [B.Cu 4.85 + F.Cu 3.97 + In2.Cu 74.24, 4 layer change(s)]
+    DS3/B delay P 538.8 ps N 538.8 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS3 coupled 72.7% of 83.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS4/A P 85.390 N 85.436 skew 0.046 mm (budget 0.12)
+    DS4/A legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 5.50 + In2.Cu 79.09, 6 layer change(s)] N [B.Cu 2.34 + F.Cu 4.11 + In2.Cu 78.99, 4 layer change(s)]
+    DS4/A delay P 555.0 ps N 555.4 ps skew 0.4 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS4/B P 87.250 N 87.310 skew 0.060 mm (budget 0.12)
+    DS4/B legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 7.36 + In2.Cu 79.09, 6 layer change(s)] N [B.Cu 4.35 + F.Cu 3.97 + In2.Cu 78.99, 4 layer change(s)]
+    DS4/B delay P 565.3 ps N 565.8 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS4 coupled 81.8% of 88.0 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS5/A P 95.775 N 95.821 skew 0.046 mm (budget 0.12)
+    DS5/A legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 5.29 + In2.Cu 89.69, 6 layer change(s)] N [B.Cu 2.84 + F.Cu 4.11 + In2.Cu 88.87, 4 layer change(s)]
+    DS5/A delay P 620.3 ps N 620.2 ps skew 0.1 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS5/B P 97.636 N 97.696 skew 0.060 mm (budget 0.12)
+    DS5/B legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 7.15 + In2.Cu 89.69, 6 layer change(s)] N [B.Cu 4.85 + F.Cu 3.97 + In2.Cu 88.87, 4 layer change(s)]
+    DS5/B delay P 630.6 ps N 630.5 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS5 coupled 78.1% of 97.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS6/A P 78.747 N 78.793 skew 0.046 mm (budget 0.12)
+    DS6/A legs differ in layer or vias: P [B.Cu 72.11 + F.Cu 6.63, 4 layer change(s)] N [B.Cu 73.38 + F.Cu 5.41, 4 layer change(s)]
+    DS6/A delay P 473.8 ps N 474.1 ps skew 0.3 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS6/B P 80.607 N 80.667 skew 0.060 mm (budget 0.12)
+    DS6/B legs differ in layer or vias: P [B.Cu 72.11 + F.Cu 8.49, 4 layer change(s)] N [B.Cu 75.39 + F.Cu 5.28, 4 layer change(s)]
+    DS6/B delay P 484.1 ps N 484.5 ps skew 0.3 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS6 coupled 72.5% of 81.3 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS7/A P 90.138 N 90.184 skew 0.046 mm (budget 0.12)
+    DS7/A legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 5.50 + In2.Cu 83.84, 6 layer change(s)] N [B.Cu 2.34 + F.Cu 4.11 + In2.Cu 83.74, 4 layer change(s)]
+    DS7/A delay P 584.8 ps N 585.2 ps skew 0.4 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS7/B P 91.998 N 92.058 skew 0.060 mm (budget 0.12)
+    DS7/B legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 7.36 + In2.Cu 83.84, 6 layer change(s)] N [B.Cu 4.35 + F.Cu 3.97 + In2.Cu 83.74, 4 layer change(s)]
+    DS7/B delay P 595.1 ps N 595.6 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS7 coupled 82.6% of 92.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS8/A P 100.632 N 100.678 skew 0.046 mm (budget 0.12)
+    DS8/A legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 5.29 + In2.Cu 94.54, 6 layer change(s)] N [B.Cu 2.84 + F.Cu 4.11 + In2.Cu 93.73, 4 layer change(s)]
+    DS8/A delay P 650.7 ps N 650.6 ps skew 0.1 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS8/B P 102.492 N 102.552 skew 0.060 mm (budget 0.12)
+    DS8/B legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 7.15 + In2.Cu 94.54, 6 layer change(s)] N [B.Cu 4.85 + F.Cu 3.97 + In2.Cu 93.73, 4 layer change(s)]
+    DS8/B delay P 661.0 ps N 661.0 ps skew 0.0 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    DS8 coupled 78.5% of 102.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USA/A P 82.058 N 82.104 skew 0.046 mm (budget 0.12)
+    USA/A legs differ in layer or vias: P [B.Cu 76.56 + F.Cu 5.49, 4 layer change(s)] N [B.Cu 78.00 + F.Cu 4.11, 4 layer change(s)]
+    USA/A delay P 492.2 ps N 492.4 ps skew 0.3 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USA/B P 83.918 N 83.978 skew 0.060 mm (budget 0.12)
+    USA/B legs differ in layer or vias: P [B.Cu 76.56 + F.Cu 7.36, 4 layer change(s)] N [B.Cu 80.00 + F.Cu 3.97, 4 layer change(s)]
+    USA/B delay P 502.4 ps N 502.8 ps skew 0.3 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USA coupled 84.4% of 84.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USB/A P 71.373 N 71.419 skew 0.046 mm (budget 0.12)
+    USB/A legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 5.49 + In2.Cu 65.08, 6 layer change(s)] N [B.Cu 2.34 + F.Cu 4.11 + In2.Cu 64.97, 4 layer change(s)]
+    USB/A delay P 467.1 ps N 467.5 ps skew 0.4 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USB/B P 73.233 N 73.293 skew 0.060 mm (budget 0.12)
+    USB/B legs differ in layer or vias: P [B.Cu 0.80 + F.Cu 7.36 + In2.Cu 65.08, 6 layer change(s)] N [B.Cu 4.35 + F.Cu 3.97 + In2.Cu 64.97, 4 layer change(s)]
+    USB/B delay P 477.4 ps N 477.9 ps skew 0.5 ps (budget 0.66 ps; per-layer velocity and via barrels counted)
+    USB coupled 72.9% of 73.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    skew PASS, coupling FAIL
+G4 CLAIMS PASS
+G5 MECH UNMEASURED
+    UNMEASURED: ledger has no "mounts" section and no not_applicable reason for G5
+G6 BOM UNMEASURED
+    UNMEASURED: ledger has no "bom" section and no not_applicable reason for G6
+G7 THERMAL UNMEASURED
+    UNMEASURED: ledger has no "thermal" section and no not_applicable reason for G7
+G8 POWER UNMEASURED
+    UNMEASURED: ledger has no "power" section and no not_applicable reason for G8
+G9 HARNESS UNMEASURED
+    UNMEASURED: ledger has no "harness" section and no not_applicable reason for G9
+G10 FAB UNMEASURED
+    UNMEASURED: ledger has no "fab" section and no not_applicable reason for G10
+G11 CHANGE PASS
+G12 LANES UNMEASURED
+    UNMEASURED: ledger has no "lanes" section and no not_applicable reason for G12
+G13 STACKUP UNMEASURED
+    UNMEASURED: no required thickness on record (ledger stackup.thickness_mm with its tolerance, from a requirement)
+    UNMEASURED: 34 channel-layer(s) have pair copper not over ground (worst: DS6, 3.2 mm on B.Cu) and no limit is stated (stackup.off_ground_max_mm with ref_req, from a requirement); per pair: pcb_measure.py refplane
+    UNMEASURED: ledger has no "stackup" section: no maker construction per dielectric row and no laminate temperature record
+    UNMEASURED: pairs run on B.Cu and no impedance solution covers that layer
+    UNMEASURED: pairs run on F.Cu and no impedance solution covers that layer
+    UNMEASURED: pairs run on In2.Cu and no impedance solution covers that layer
+    ledger has no "stackup" section: only the checks the board file alone supports were run
+    rows sum to 1.600 mm copper + dielectric, 1.620 mm with solder mask; the file declares 1.6 mm
+    pairs on B.Cu: nearest copper layer In6.Cu at 0.102 mm; 319.4 mm over ground, 0.0 mm over another net, 17.1 mm over no copper
+    pairs on F.Cu: nearest copper layer In1.Cu at 0.102 mm; 2101.3 mm over ground, 0.0 mm over another net, 28.8 mm over no copper
+    pairs on In2.Cu: nearest copper layer In3.Cu at 0.101 mm; 1605.0 mm over ground, 0.0 mm over another net, 22.6 mm over no copper
+    thickness UNMEASURED, reference planes UNMEASURED, materials UNMEASURED, impedance UNMEASURED
+    a cross-section solve supports "the cross-section solves to N ohm" and nothing about the routed channel
+G14 SIM UNMEASURED
+    UNMEASURED: ledger has no "sims" section and no not_applicable reason for G14
+G15 DELIVERABLE UNMEASURED
+    UNMEASURED: ledger has no "deliverable" section and no not_applicable reason for G15
+RESULT: 5 PASS, 1 FAIL, 10 UNMEASURED, 0 NA -> exit 2

@@ -1,0 +1,114 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _45e7c4a0-20241224 OPENFOAM=2412 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : electroThermalFoam
+Date   : Dec 27 2026
+Time   : 05:17:23
+Host   : 68a186dc-53ae-4f10-bb93-d2bd00146184
+PID    : 1022
+--> FOAM Warning : 
+    From Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 552
+    PWD is not the cwd() - reverting to physical description
+I/O    : uncollated
+--> FOAM Warning : 
+    From Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 552
+    PWD is not the cwd() - reverting to physical description
+Case   : /work/rg/w1/base_STACKUP_ROGERS_json
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+=== outer 0 ===
+GAMG:  Solving for V_VBUS_J5, Initial residual = 1, Final residual = 9.889693036e-09, No Iterations 79
+NET VBUS_J5 outer 0 joule_W 0.004234880357 I_src_A 0 I_sink_A -0.1959999999 I_pin_A -0.1959999999 Vmin -0.02229922139 Vmax -2.380179598e-10
+GAMG:  Solving for V_VBUS_J6, Initial residual = 1, Final residual = 8.735007129e-09, No Iterations 96
+NET VBUS_J6 outer 0 joule_W 0.006424640501 I_src_A 0 I_sink_A -0.1959999999 I_pin_A -0.196 Vmin -0.03350628459 Vmax -8.180513642e-12
+GAMG:  Solving for V_VBUS_J8, Initial residual = 1, Final residual = 7.402456723e-09, No Iterations 75
+NET VBUS_J8 outer 0 joule_W 0.005900943821 I_src_A 0 I_sink_A -0.196 I_pin_A -0.196 Vmin -0.03105644012 Vmax -7.2732013e-09
+GAMG:  Solving for V_VBUS_J4, Initial residual = 1, Final residual = 9.096931807e-09, No Iterations 120
+NET VBUS_J4 outer 0 joule_W 0.005114502313 I_src_A 0 I_sink_A -0.196 I_pin_A -0.1960000001 Vmin -0.0269134138 Vmax -4.794152514e-12
+GAMG:  Solving for V_VBUS_J3, Initial residual = 1, Final residual = 8.586557376e-09, No Iterations 89
+NET VBUS_J3 outer 0 joule_W 0.00690841605 I_src_A 0 I_sink_A -0.196 I_pin_A -0.1960000002 Vmin -0.03591592576 Vmax -7.550962228e-12
+GAMG:  Solving for V_VBUS_J7, Initial residual = 1, Final residual = 8.404312728e-09, No Iterations 80
+NET VBUS_J7 outer 0 joule_W 0.005137838175 I_src_A 0 I_sink_A -0.1959999998 I_pin_A -0.1959999998 Vmin -0.02699456992 Vmax -4.980997665e-12
+GAMG:  Solving for V_p3V3_A, Initial residual = 1, Final residual = 1.808364133e-08, No Iterations 800
+NET p3V3_A outer 0 joule_W 0.0005634532733 I_src_A 0 I_sink_A -0.1815873016 I_pin_A -0.1815873016 Vmin -0.003411502843 Vmax -8.875363405e-12
+GAMG:  Solving for V_p1V2_A, Initial residual = 1, Final residual = 6.499740141e-09, No Iterations 78
+NET p1V2_A outer 0 joule_W 0.0002732050207 I_src_A 0 I_sink_A -0.3339682538 I_pin_A -0.3339682538 Vmin -0.001032194501 Vmax -1.915422809e-12
+GAMG:  Solving for V_p1V2C_A, Initial residual = 1, Final residual = 7.438799948e-09, No Iterations 56
+NET p1V2C_A outer 0 joule_W 0.0002930936133 I_src_A 0 I_sink_A -0.1168888888 I_pin_A -0.1168888888 Vmin -0.003914712524 Vmax -3.526736613e-12
+GAMG:  Solving for V_p3V3_B, Initial residual = 1, Final residual = 0.0001412369651, No Iterations 800
+NET p3V3_B outer 0 joule_W 0.0007698452116 I_src_A 0 I_sink_A -0.1815873016 I_pin_A -0.1815873306 Vmin -0.00472863858 Vmax -1.199092594e-11
+GAMG:  Solving for V_p1V2_B, Initial residual = 1, Final residual = 5.907657397e-09, No Iterations 65
+NET p1V2_B outer 0 joule_W 0.0002328163236 I_src_A 0 I_sink_A -0.3339682538 I_pin_A -0.3339682538 Vmin -0.001019667035 Vmax -8.426483417e-11
+GAMG:  Solving for V_p1V2C_B, Initial residual = 1, Final residual = 5.902497835e-09, No Iterations 50
+NET p1V2C_B outer 0 joule_W 0.0002966517984 I_src_A 0 I_sink_A -0.1168888888 I_pin_A -0.1168888886 Vmin -0.003934512475 Vmax -2.430337061e-12
+GAMG:  Solving for V_p5V_A, Initial residual = 1, Final residual = 8.870959091e-09, No Iterations 138
+NET p5V_A outer 0 joule_W 0.004643151484 I_src_A 0 I_sink_A -0.9152941174 I_pin_A -0.9152941171 Vmin -0.01044272255 Vmax -1.690339505e-08
+GAMG:  Solving for V_p5V_B, Initial residual = 1, Final residual = 8.955023859e-09, No Iterations 113
+NET p5V_B outer 0 joule_W 0.0047579546 I_src_A 0 I_sink_A -0.9152941174 I_pin_A -0.9152941174 Vmin -0.01036560146 Vmax -1.355587312e-11
+GAMG:  Solving for V_p5V_IN, Initial residual = 1, Final residual = 4.611427393e-09, No Iterations 60
+NET p5V_IN outer 0 joule_W 0.01251450558 I_src_A 0 I_sink_A -1.830588237 I_pin_A -1.830588237 Vmin -0.01082944488 Vmax -3.147886189e-17
+GAMG:  Solving for V_GND, Initial residual = 1, Final residual = 9.857160387e-09, No Iterations 653
+NET GND outer 0 joule_W 0.001889104304 I_src_A 0 I_sink_A -1.830588237 I_pin_A -1.830588237 Vmin -0.00118974274 Vmax -3.84969257e-15
+GAMG:  Solving for T, Initial residual = 1, Final residual = 9.048904181e-12, No Iterations 80
+THERMAL outer 0 newton 0 max|dT| 9.986652765
+GAMG:  Solving for T, Initial residual = 1.118748019e-11, Final residual = 9.826412483e-12, No Iterations 2
+THERMAL outer 0 newton 1 max|dT| 1.725766197e-10
+ENERGY outer 0 Q_parts_W 3.173183323 Q_joule_W 0.05995500243 out_plate_W 3.233138326 out_gas_W 0 out_rad_W 0 closure 1.108579895e-11 Tmax_K 360.8941406 Tmin_K 343.1633472
+
+=== outer 1 ===
+GAMG:  Solving for V_VBUS_J5, Initial residual = 1, Final residual = 5.732138428e-09, No Iterations 76
+NET VBUS_J5 outer 1 joule_W 0.004163844411 I_src_A 0 I_sink_A -0.1959999999 I_pin_A -0.196 Vmin -0.02193147325 Vmax -2.380658463e-10
+GAMG:  Solving for V_VBUS_J6, Initial residual = 1, Final residual = 9.095713485e-09, No Iterations 97
+NET VBUS_J6 outer 1 joule_W 0.006325913063 I_src_A 0 I_sink_A -0.1959999999 I_pin_A -0.1960000001 Vmin -0.03299891392 Vmax -8.242043084e-12
+GAMG:  Solving for V_VBUS_J8, Initial residual = 1, Final residual = 8.31930159e-09, No Iterations 75
+NET VBUS_J8 outer 1 joule_W 0.005833920333 I_src_A 0 I_sink_A -0.196 I_pin_A -0.196 Vmin -0.03071543664 Vmax -7.274004247e-09
+GAMG:  Solving for V_VBUS_J4, Initial residual = 1, Final residual = 9.704893394e-09, No Iterations 119
+NET VBUS_J4 outer 1 joule_W 0.005032359463 I_src_A 0 I_sink_A -0.196 I_pin_A -0.196 Vmin -0.02648834848 Vmax -4.811605199e-12
+GAMG:  Solving for V_VBUS_J3, Initial residual = 1, Final residual = 7.024823087e-09, No Iterations 94
+NET VBUS_J3 outer 1 joule_W 0.006781749474 I_src_A 0 I_sink_A -0.196 I_pin_A -0.196 Vmin -0.03526300003 Vmax -7.565451029e-12
+GAMG:  Solving for V_VBUS_J7, Initial residual = 1, Final residual = 8.226929674e-09, No Iterations 86
+NET VBUS_J7 outer 1 joule_W 0.005069957495 I_src_A 0 I_sink_A -0.1959999998 I_pin_A -0.1959999998 Vmin -0.02664784954 Vmax -4.992919913e-12
+GAMG:  Solving for V_p3V3_A, Initial residual = 1, Final residual = 1.791702756e-08, No Iterations 800
+NET p3V3_A outer 1 joule_W 0.0005496617184 I_src_A 0 I_sink_A -0.1815873016 I_pin_A -0.1815873016 Vmin -0.003327500893 Vmax -8.895764044e-12
+GAMG:  Solving for V_p1V2_A, Initial residual = 1, Final residual = 7.883137905e-09, No Iterations 76
+NET p1V2_A outer 1 joule_W 0.0002668584663 I_src_A 0 I_sink_A -0.3339682538 I_pin_A -0.3339682538 Vmin -0.001010161455 Vmax -1.940267269e-12
+GAMG:  Solving for V_p1V2C_A, Initial residual = 1, Final residual = 7.670693707e-09, No Iterations 65
+NET p1V2C_A outer 1 joule_W 0.0002876943587 I_src_A 0 I_sink_A -0.1168888888 I_pin_A -0.1168888889 Vmin -0.003850599465 Vmax -3.595105785e-12
+GAMG:  Solving for V_p3V3_B, Initial residual = 1, Final residual = 0.0001423054119, No Iterations 800
+NET p3V3_B outer 1 joule_W 0.0007513715932 I_src_A 0 I_sink_A -0.1815873016 I_pin_A -0.1815873311 Vmin -0.004622956531 Vmax -1.200489652e-11
+GAMG:  Solving for V_p1V2_B, Initial residual = 1, Final residual = 6.13065764e-09, No Iterations 65
+NET p1V2_B outer 1 joule_W 0.0002277853265 I_src_A 0 I_sink_A -0.3339682538 I_pin_A -0.3339682538 Vmin -0.001000272886 Vmax -8.426894423e-11
+GAMG:  Solving for V_p1V2C_B, Initial residual = 1, Final residual = 6.859773735e-09, No Iterations 50
+NET p1V2C_B outer 1 joule_W 0.0002914339717 I_src_A 0 I_sink_A -0.1168888888 I_pin_A -0.1168888889 Vmin -0.003872778415 Vmax -2.454406377e-12
+GAMG:  Solving for V_p5V_A, Initial residual = 1, Final residual = 9.640760888e-09, No Iterations 138
+NET p5V_A outer 1 joule_W 0.004530415158 I_src_A 0 I_sink_A -0.9152941174 I_pin_A -0.9152941171 Vmin -0.01020145119 Vmax -1.689936601e-08
+GAMG:  Solving for V_p5V_B, Initial residual = 1, Final residual = 6.651175823e-09, No Iterations 115
+NET p5V_B outer 1 joule_W 0.004643814593 I_src_A 0 I_sink_A -0.9152941174 I_pin_A -0.9152941174 Vmin -0.0101113196 Vmax -1.373837349e-11
+GAMG:  Solving for V_p5V_IN, Initial residual = 1, Final residual = 8.660181945e-09, No Iterations 58
+NET p5V_IN outer 1 joule_W 0.01220900696 I_src_A 0 I_sink_A -1.830588237 I_pin_A -1.830588237 Vmin -0.01055926083 Vmax -3.204074795e-17
+GAMG:  Solving for V_GND, Initial residual = 1, Final residual = 9.969647028e-09, No Iterations 654
+NET GND outer 1 joule_W 0.001849023015 I_src_A 0 I_sink_A -1.830588237 I_pin_A -1.830588237 Vmin -0.001166463387 Vmax -3.994273374e-15
+GAMG:  Solving for T, Initial residual = 2.998214357e-05, Final residual = 9.758938842e-12, No Iterations 50
+THERMAL outer 1 newton 0 max|dT| 0.004308195603
+GAMG:  Solving for T, Initial residual = 9.763180335e-12, Final residual = 9.763180335e-12, No Iterations 0
+THERMAL outer 1 newton 1 max|dT| 0
+ENERGY outer 1 Q_parts_W 3.173183323 Q_joule_W 0.0588148094 out_plate_W 3.231998132 out_gas_W 0 out_rad_W 0 closure 7.431610882e-12 Tmax_K 360.8936212 Tmin_K 343.1633343
+End
+

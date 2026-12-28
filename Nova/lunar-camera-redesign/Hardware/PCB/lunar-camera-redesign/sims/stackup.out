@@ -1,0 +1,18 @@
+== validation: zero-thickness symmetric stripline vs exact Cohn conformal map (er=4.0, b=465um) ==
+w=100: exact 74.428  fine=4/2/1um 73.425 73.799 74.018  err@2um -0.85%  Richardson -0.26%
+w=200: exact 54.422  fine=4/2/1um 53.920 54.097 54.204  err@2um -0.60%  Richardson -0.20%
+w=400: exact 36.218  fine=4/2/1um 35.988 36.067 36.113  err@2um -0.42%  Richardson -0.16%
+
+== 50 ohm single-ended ==
+L1 microstrip w=349um Z=50.00 (fine=1um 50.02) eeff=3.048 | no mask solver 51.42  Hammerstad 52.51 (+2.1%)  IPC-2141 49.09 (-4.5%)
+L3 stripline w=168um Z=50.00 eeff=4.000 | IPC-2141 (centred approx) 49.54 (-0.9%)
+
+== 100 ohm differential ==
+L1 edge-coupled microstrip w=226 s=200 Zdiff=100.00 eeff_odd=2.705 | fine=1um 100.06 | no mask 105.23  Hammerstad+IPC coupling 106.42 (+1.1%)
+L3 edge-coupled stripline w=115 s=200 Zdiff=100.01 eeff=4.000 | IPC 104.77 (+4.8%)
+
+== tolerance corners (w +-20um, h +-10%, er 3.8..4.2) ==
+SE microstrip: 44.7 .. 55.5  (-10.7% / +11.1%)  FAIL vs +-10%
+SE stripline: 43.8 .. 56.7  (-12.4% / +13.4%)  FAIL vs +-10%
+diff microstrip: 89.7 .. 110.7  (-10.3% / +10.7%)  FAIL vs +-10%
+diff stripline: 87.8 .. 113.5  (-12.2% / +13.5%)  FAIL vs +-10%

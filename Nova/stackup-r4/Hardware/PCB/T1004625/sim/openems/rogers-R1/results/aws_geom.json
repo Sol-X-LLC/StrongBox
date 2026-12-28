@@ -1,0 +1,161 @@
+{
+ "rows_sha256": "37776ac2fa7e7f9aa32cef0050eac3d958d2da029026a5e61ee4f959c6563144",
+ "evidence": "CALCULATED (2D quasi-static); nothing built or measured",
+ "geometries": [
+  {
+   "geometry": "0.30/0.17 (outside review: quoted as the outer pairs)",
+   "width_mm": 0.3,
+   "gap_mm": 0.17,
+   "zdiff_nominal_ohm": 66.0,
+   "zdiff_solver_B_ohm": 66.07,
+   "solver_difference_pct": 0.11,
+   "zdiff_h0p101_as_supplied_ohm": 66.71,
+   "zdiff_hmin_0p5um_ohm": 66.02,
+   "corners_ohm": {
+    "ply 0.081": 58.9,
+    "ply 0.117": 71.91,
+    "Dk 3.42": 66.73,
+    "Dk 3.62": 65.29,
+    "width -10%": 71.51,
+    "width +10%": 60.76,
+    "copper 0.033": 67.25,
+    "copper 0.050": 65.19,
+    "no mask": 69.32,
+    "mask 0.025": 65.42
+   },
+   "single_parameter_range_ohm": [
+    58.9,
+    71.91
+   ],
+   "rss_range_ohm": [
+    57.09,
+    74.86
+   ],
+   "window_ohm": [
+    81,
+    99
+   ],
+   "nominal_in_window": false,
+   "corners_in_window": false
+  },
+  {
+   "geometry": "0.20/0.20 (review seat geometry)",
+   "width_mm": 0.2,
+   "gap_mm": 0.2,
+   "zdiff_nominal_ohm": 83.6,
+   "zdiff_solver_B_ohm": 83.71,
+   "solver_difference_pct": 0.12,
+   "zdiff_h0p101_as_supplied_ohm": 84.41,
+   "zdiff_hmin_0p5um_ohm": 83.64,
+   "corners_ohm": {
+    "ply 0.081": 75.49,
+    "ply 0.117": 90.22,
+    "Dk 3.42": 84.49,
+    "Dk 3.62": 82.75,
+    "width -10%": 89.12,
+    "width +10%": 78.51,
+    "copper 0.033": 85.46,
+    "copper 0.050": 82.42,
+    "no mask": 88.68,
+    "mask 0.025": 82.76
+   },
+   "single_parameter_range_ohm": [
+    75.49,
+    90.22
+   ],
+   "rss_range_ohm": [
+    73.88,
+    93.81
+   ],
+   "window_ohm": [
+    81,
+    99
+   ],
+   "nominal_in_window": true,
+   "corners_in_window": false
+  },
+  {
+   "geometry": "0.16/0.17 (review suggested start)",
+   "width_mm": 0.16,
+   "gap_mm": 0.17,
+   "zdiff_nominal_ohm": 90.27,
+   "zdiff_solver_B_ohm": 90.4,
+   "solver_difference_pct": 0.14,
+   "zdiff_h0p101_as_supplied_ohm": 91.01,
+   "zdiff_hmin_0p5um_ohm": 90.32,
+   "corners_ohm": {
+    "ply 0.081": 82.58,
+    "ply 0.117": 96.33,
+    "Dk 3.42": 91.18,
+    "Dk 3.62": 89.39,
+    "width -10%": 95.94,
+    "width +10%": 84.97,
+    "copper 0.033": 92.7,
+    "copper 0.050": 88.73,
+    "no mask": 96.88,
+    "mask 0.025": 89.17
+   },
+   "single_parameter_range_ohm": [
+    82.58,
+    96.88
+   ],
+   "rss_range_ohm": [
+    80.7,
+    101.19
+   ],
+   "window_ohm": [
+    81,
+    99
+   ],
+   "nominal_in_window": true,
+   "corners_in_window": false
+  },
+  {
+   "geometry": "0.14/0.11 (routed on the pinned board)",
+   "width_mm": 0.14,
+   "gap_mm": 0.11,
+   "zdiff_nominal_ohm": 86.36,
+   "zdiff_solver_B_ohm": 86.49,
+   "solver_difference_pct": 0.15,
+   "zdiff_h0p101_as_supplied_ohm": 86.91,
+   "zdiff_hmin_0p5um_ohm": 86.42,
+   "corners_ohm": {
+    "ply 0.081": 80.51,
+    "ply 0.117": 90.73,
+    "Dk 3.42": 87.16,
+    "Dk 3.62": 85.59,
+    "width -10%": 92.7,
+    "width +10%": 80.17,
+    "copper 0.033": 89.48,
+    "copper 0.050": 84.4,
+    "no mask": 94.72,
+    "mask 0.025": 84.92
+   },
+   "single_parameter_range_ohm": [
+    80.17,
+    94.72
+   ],
+   "rss_range_ohm": [
+    77.47,
+    98.17
+   ],
+   "window_ohm": [
+    81,
+    99
+   ],
+   "nominal_in_window": true,
+   "corners_in_window": false
+  }
+ ],
+ "thickness": {
+  "dielectric_pressed_mm": 1.386,
+  "dielectric_as_supplied_mm": 1.42,
+  "copper_mm": 0.194,
+  "mask_mm": 0.04,
+  "total_pressed_mm": 1.62,
+  "total_as_supplied_no_fill_mm": 1.654,
+  "inner_facing_copper_per_ply_max_mm": 0.036,
+  "fill_limit_mm": 0.046,
+  "one_oz_facing_copper_mm": 0.07
+ }
+}

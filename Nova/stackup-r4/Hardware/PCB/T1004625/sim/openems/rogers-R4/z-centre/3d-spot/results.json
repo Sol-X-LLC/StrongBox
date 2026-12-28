@@ -1,0 +1,767 @@
+{
+ "r4-before": {
+  "coarse_J1M": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "coarse",
+   "case": "J1M",
+   "cells": 877734,
+   "voltage_tail_db": {
+    "1": -101.0,
+    "3": -118.1
+   },
+   "sdd21_db": {
+    "1.25": -0.04,
+    "2.5": -0.101,
+    "5": -0.145
+   },
+   "sdd11_db": {
+    "1.25": -22.13,
+    "2.5": -17.15,
+    "5": -15.46
+   },
+   "sdd11_worst_to_2p5": [
+    -17.15,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -15.2,
+    4.3
+   ],
+   "sdd21_worst_to_2p5": [
+    0.1,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -35.58,
+    5.0
+   ],
+   "delay_dd_ps": 69.12,
+   "delay_p_ps": 72.01,
+   "delay_n_ps": 71.19,
+   "skew_ps": 0.828,
+   "tdr_min_ohm": 88.8,
+   "tdr_max_ohm": 101.9,
+   "tdr_median_ohm": 100.7,
+   "passivity_max": 0.999,
+   "next_worst_to_0p48": [
+    -54.31,
+    0.48
+   ],
+   "next_worst_to_2p5": [
+    -40.86,
+    2.5
+   ],
+   "next_worst_to_5": [
+    -37.19,
+    5.0
+   ],
+   "fext_worst_to_0p48": [
+    -74.65,
+    0.48
+   ],
+   "fext_worst_to_2p5": [
+    -59.89,
+    2.5
+   ]
+  },
+  "coarse_VIA": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "coarse",
+   "case": "VIA",
+   "cells": 1023492,
+   "voltage_tail_db": {
+    "1": -114.1,
+    "3": -116.4
+   },
+   "sdd21_db": {
+    "1.25": -0.023,
+    "2.5": -0.03,
+    "5": -0.155
+   },
+   "sdd11_db": {
+    "1.25": -35.53,
+    "2.5": -27.93,
+    "5": -15.6
+   },
+   "sdd11_worst_to_2p5": [
+    -27.93,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -15.6,
+    5.0
+   ],
+   "sdd21_worst_to_2p5": [
+    0.03,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -39.45,
+    5.0
+   ],
+   "delay_dd_ps": 95.89,
+   "delay_p_ps": 93.02,
+   "delay_n_ps": 93.43,
+   "skew_ps": -0.415,
+   "tdr_min_ohm": 86.2,
+   "tdr_max_ohm": 102.2,
+   "tdr_median_ohm": 97.7,
+   "passivity_max": 0.998
+  },
+  "fine_J1M": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "fine",
+   "case": "J1M",
+   "cells": 1946360,
+   "voltage_tail_db": {
+    "1": -110.4,
+    "3": -117.7
+   },
+   "sdd21_db": {
+    "1.25": -0.04,
+    "2.5": -0.099,
+    "5": -0.122
+   },
+   "sdd11_db": {
+    "1.25": -22.1,
+    "2.5": -17.26,
+    "5": -16.36
+   },
+   "sdd11_worst_to_2p5": [
+    -17.26,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -15.72,
+    4.0
+   ],
+   "sdd21_worst_to_2p5": [
+    0.1,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -36.52,
+    5.0
+   ],
+   "delay_dd_ps": 68.13,
+   "delay_p_ps": 71.2,
+   "delay_n_ps": 69.95,
+   "skew_ps": 1.241,
+   "tdr_min_ohm": 88.8,
+   "tdr_max_ohm": 100.6,
+   "tdr_median_ohm": 99.6,
+   "passivity_max": 0.999,
+   "next_worst_to_0p48": [
+    -53.86,
+    0.48
+   ],
+   "next_worst_to_2p5": [
+    -40.56,
+    2.5
+   ],
+   "next_worst_to_5": [
+    -37.1,
+    5.0
+   ],
+   "fext_worst_to_0p48": [
+    -71.97,
+    0.48
+   ],
+   "fext_worst_to_2p5": [
+    -58.93,
+    2.5
+   ]
+  },
+  "fine_VIA": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "fine",
+   "case": "VIA",
+   "cells": 2200164,
+   "voltage_tail_db": {
+    "1": -121.1,
+    "3": -127.2
+   },
+   "sdd21_db": {
+    "1.25": -0.025,
+    "2.5": -0.037,
+    "5": -0.129
+   },
+   "sdd11_db": {
+    "1.25": -31.05,
+    "2.5": -25.55,
+    "5": -16.8
+   },
+   "sdd11_worst_to_2p5": [
+    -25.55,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -16.8,
+    5.0
+   ],
+   "sdd21_worst_to_2p5": [
+    0.04,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -41.72,
+    3.89
+   ],
+   "delay_dd_ps": 93.12,
+   "delay_p_ps": 91.18,
+   "delay_n_ps": 91.62,
+   "skew_ps": -0.438,
+   "tdr_min_ohm": 87.3,
+   "tdr_max_ohm": 102.0,
+   "tdr_median_ohm": 97.8,
+   "passivity_max": 0.998
+  }
+ },
+ "r4-after": {
+  "coarse_J1M": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "coarse",
+   "case": "J1M",
+   "cells": 877734,
+   "voltage_tail_db": {
+    "1": -101.1,
+    "3": -116.8
+   },
+   "sdd21_db": {
+    "1.25": -0.03,
+    "2.5": -0.067,
+    "5": -0.104
+   },
+   "sdd11_db": {
+    "1.25": -24.43,
+    "2.5": -19.36,
+    "5": -17.13
+   },
+   "sdd11_worst_to_2p5": [
+    -19.36,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -17.07,
+    4.62
+   ],
+   "sdd21_worst_to_2p5": [
+    0.07,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -37.71,
+    5.0
+   ],
+   "delay_dd_ps": 69.59,
+   "delay_p_ps": 72.66,
+   "delay_n_ps": 71.97,
+   "skew_ps": 0.685,
+   "tdr_min_ohm": 90.2,
+   "tdr_max_ohm": 100.6,
+   "tdr_median_ohm": 99.5,
+   "passivity_max": 0.999,
+   "next_worst_to_0p48": [
+    -53.98,
+    0.48
+   ],
+   "next_worst_to_2p5": [
+    -40.46,
+    2.5
+   ],
+   "next_worst_to_5": [
+    -36.78,
+    5.0
+   ],
+   "fext_worst_to_0p48": [
+    -80.55,
+    0.48
+   ],
+   "fext_worst_to_2p5": [
+    -61.65,
+    2.5
+   ]
+  },
+  "fine_J1M": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "fine",
+   "case": "J1M",
+   "cells": 1946360,
+   "voltage_tail_db": {
+    "1": -113.1,
+    "3": -124.4
+   },
+   "sdd21_db": {
+    "1.25": -0.025,
+    "2.5": -0.051,
+    "5": -0.065
+   },
+   "sdd11_db": {
+    "1.25": -25.73,
+    "2.5": -20.85,
+    "5": -19.61
+   },
+   "sdd11_worst_to_2p5": [
+    -20.85,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -19.19,
+    4.12
+   ],
+   "sdd21_worst_to_2p5": [
+    0.05,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -45.92,
+    5.0
+   ],
+   "delay_dd_ps": 67.01,
+   "delay_p_ps": 70.38,
+   "delay_n_ps": 70.08,
+   "skew_ps": 0.294,
+   "tdr_min_ohm": 89.2,
+   "tdr_max_ohm": 97.5,
+   "tdr_median_ohm": 96.7,
+   "passivity_max": 0.999,
+   "next_worst_to_0p48": [
+    -53.65,
+    0.48
+   ],
+   "next_worst_to_2p5": [
+    -40.2,
+    2.5
+   ],
+   "next_worst_to_5": [
+    -36.67,
+    5.0
+   ],
+   "fext_worst_to_0p48": [
+    -76.36,
+    0.48
+   ],
+   "fext_worst_to_2p5": [
+    -63.39,
+    2.5
+   ]
+  },
+  "coarse_VIA": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "coarse",
+   "case": "VIA",
+   "cells": 1023492,
+   "voltage_tail_db": {
+    "1": -116.8,
+    "3": -117.1
+   },
+   "sdd21_db": {
+    "1.25": -0.023,
+    "2.5": -0.031,
+    "5": -0.105
+   },
+   "sdd11_db": {
+    "1.25": -35.65,
+    "2.5": -27.6,
+    "5": -17.58
+   },
+   "sdd11_worst_to_2p5": [
+    -27.6,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -17.58,
+    5.0
+   ],
+   "sdd21_worst_to_2p5": [
+    0.03,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -33.64,
+    5.0
+   ],
+   "delay_dd_ps": 93.04,
+   "delay_p_ps": 91.88,
+   "delay_n_ps": 90.38,
+   "skew_ps": 1.503,
+   "tdr_min_ohm": 83.0,
+   "tdr_max_ohm": 95.4,
+   "tdr_median_ohm": 92.5,
+   "passivity_max": 0.998
+  },
+  "fine_VIA": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "fine",
+   "case": "VIA",
+   "cells": 2200164,
+   "voltage_tail_db": {
+    "1": -118.9,
+    "3": -122.1
+   },
+   "sdd21_db": {
+    "1.25": -0.021,
+    "2.5": -0.029,
+    "5": -0.094
+   },
+   "sdd11_db": {
+    "1.25": -40.82,
+    "2.5": -28.74,
+    "5": -18.24
+   },
+   "sdd11_worst_to_2p5": [
+    -28.74,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -18.24,
+    5.0
+   ],
+   "sdd21_worst_to_2p5": [
+    0.03,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -63.07,
+    3.65
+   ],
+   "delay_dd_ps": 89.34,
+   "delay_p_ps": 88.41,
+   "delay_n_ps": 88.26,
+   "skew_ps": 0.145,
+   "tdr_min_ohm": 83.8,
+   "tdr_max_ohm": 94.7,
+   "tdr_median_ohm": 93.0,
+   "passivity_max": 0.998
+  }
+ },
+ "r4b": {
+  "coarse_J1M": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "coarse",
+   "case": "J1M",
+   "cells": 904332,
+   "voltage_tail_db": {
+    "1": -103.8,
+    "3": -117.3
+   },
+   "sdd21_db": {
+    "1.25": -0.021,
+    "2.5": -0.038,
+    "5": -0.055
+   },
+   "sdd11_db": {
+    "1.25": -28.01,
+    "2.5": -23.03,
+    "5": -21.24
+   },
+   "sdd11_worst_to_2p5": [
+    -23.03,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -21.05,
+    4.37
+   ],
+   "sdd21_worst_to_2p5": [
+    0.04,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -33.39,
+    5.0
+   ],
+   "delay_dd_ps": 68.32,
+   "delay_p_ps": 71.9,
+   "delay_n_ps": 70.52,
+   "skew_ps": 1.375,
+   "tdr_min_ohm": 90.2,
+   "tdr_max_ohm": 96.5,
+   "tdr_median_ohm": 95.9,
+   "passivity_max": 0.999,
+   "next_worst_to_0p48": [
+    -53.55,
+    0.48
+   ],
+   "next_worst_to_2p5": [
+    -39.95,
+    2.5
+   ],
+   "next_worst_to_5": [
+    -36.13,
+    5.0
+   ],
+   "fext_worst_to_0p48": [
+    -88.78,
+    0.48
+   ],
+   "fext_worst_to_2p5": [
+    -65.84,
+    2.5
+   ]
+  },
+  "fine_J1M": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.01,
+    -0.01
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "fine",
+   "case": "J1M",
+   "cells": 1997580,
+   "voltage_tail_db": {
+    "1": -116.4,
+    "3": -125.0
+   },
+   "sdd21_db": {
+    "1.25": -0.021,
+    "2.5": -0.039,
+    "5": -0.048
+   },
+   "sdd11_db": {
+    "1.25": -27.58,
+    "2.5": -22.77,
+    "5": -21.77
+   },
+   "sdd11_worst_to_2p5": [
+    -22.77,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -21.24,
+    4.02
+   ],
+   "sdd21_worst_to_2p5": [
+    0.04,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -37.16,
+    5.0
+   ],
+   "delay_dd_ps": 66.79,
+   "delay_p_ps": 70.6,
+   "delay_n_ps": 69.4,
+   "skew_ps": 1.199,
+   "tdr_min_ohm": 89.8,
+   "tdr_max_ohm": 96.0,
+   "tdr_median_ohm": 95.4,
+   "passivity_max": 0.999,
+   "next_worst_to_0p48": [
+    -53.45,
+    0.48
+   ],
+   "next_worst_to_2p5": [
+    -40.0,
+    2.5
+   ],
+   "next_worst_to_5": [
+    -36.41,
+    5.0
+   ],
+   "fext_worst_to_0p48": [
+    -78.52,
+    0.48
+   ],
+   "fext_worst_to_2p5": [
+    -65.68,
+    2.5
+   ]
+  },
+  "coarse_VIAN": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "coarse",
+   "case": "VIAN",
+   "cells": 1021482,
+   "voltage_tail_db": {
+    "1": -121.3,
+    "3": -122.5
+   },
+   "sdd21_db": {
+    "1.25": -0.025,
+    "2.5": -0.035,
+    "5": -0.033
+   },
+   "sdd11_db": {
+    "1.25": -28.26,
+    "2.5": -24.74,
+    "5": -27.4
+   },
+   "sdd11_worst_to_2p5": [
+    -24.74,
+    2.5
+   ],
+   "sdd11_worst_to_5": [
+    -24.63,
+    2.8
+   ],
+   "sdd21_worst_to_2p5": [
+    0.04,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -30.0,
+    5.0
+   ],
+   "delay_dd_ps": 81.82,
+   "delay_p_ps": 82.78,
+   "delay_n_ps": 80.8,
+   "skew_ps": 1.981,
+   "tdr_min_ohm": 87.9,
+   "tdr_max_ohm": 92.6,
+   "tdr_median_ohm": 91.1,
+   "passivity_max": 0.998
+  }
+ },
+ "r4b-superseded-via-window-wide-in2-legs": {
+  "coarse_VIAN": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "coarse",
+   "case": "VIAN",
+   "cells": 1021482,
+   "voltage_tail_db": {
+    "1": -123.0,
+    "3": -125.0
+   },
+   "sdd21_db": {
+    "1.25": -0.02,
+    "2.5": -0.023,
+    "5": -0.048
+   },
+   "sdd11_db": {
+    "1.25": -37.15,
+    "2.5": -38.42,
+    "5": -24.76
+   },
+   "sdd11_worst_to_2p5": [
+    -36.22,
+    1.75
+   ],
+   "sdd11_worst_to_5": [
+    -24.76,
+    5.0
+   ],
+   "sdd21_worst_to_2p5": [
+    0.02,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -28.07,
+    5.0
+   ],
+   "delay_dd_ps": 82.33,
+   "delay_p_ps": 83.94,
+   "delay_n_ps": 81.26,
+   "skew_ps": 2.686,
+   "tdr_min_ohm": 87.2,
+   "tdr_max_ohm": 90.2,
+   "tdr_median_ohm": 88.3,
+   "passivity_max": 0.998
+  },
+  "fine_VIAN": {
+   "valid": true,
+   "leg_s21_db_0p1GHz": [
+    -0.02,
+    -0.02
+   ],
+   "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+   "mesh": "fine",
+   "case": "VIAN",
+   "cells": 2277150,
+   "voltage_tail_db": {
+    "1": -119.0,
+    "3": -120.5
+   },
+   "sdd21_db": {
+    "1.25": -0.019,
+    "2.5": -0.02,
+    "5": -0.054
+   },
+   "sdd11_db": {
+    "1.25": -40.95,
+    "2.5": -55.01,
+    "5": -21.29
+   },
+   "sdd11_worst_to_2p5": [
+    -40.89,
+    1.34
+   ],
+   "sdd11_worst_to_5": [
+    -21.29,
+    5.0
+   ],
+   "sdd21_worst_to_2p5": [
+    0.02,
+    2.5
+   ],
+   "scd21_worst_to_5": [
+    -39.87,
+    5.0
+   ],
+   "delay_dd_ps": 82.09,
+   "delay_p_ps": 82.52,
+   "delay_n_ps": 81.93,
+   "skew_ps": 0.589,
+   "tdr_min_ohm": 85.4,
+   "tdr_max_ohm": 89.5,
+   "tdr_median_ohm": 85.9,
+   "passivity_max": 0.998
+  }
+ }
+}

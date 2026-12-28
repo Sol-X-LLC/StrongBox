@@ -1,0 +1,416 @@
+{
+ "board_sha256": "6fa12f9905a3bb4b31d2a673a94f8d1eb789d45a10c6bc81dfe1ab29ed6ec3ad",
+ "pairs": 72,
+ "pair_copper_mm_by_layer": {
+  "F.Cu": 2126.7,
+  "In1.Cu": 0.0,
+  "In2.Cu": 1632.9,
+  "In3.Cu": 0.0,
+  "In4.Cu": 0.0,
+  "In5.Cu": 0.0,
+  "In6.Cu": 0.0,
+  "B.Cu": 336.4
+ },
+ "pair_copper_on_In5_mm": 0.0,
+ "width_mm_by_layer": {
+  "F.Cu": {
+   "0.1": 67.6,
+   "0.14": 2059.1
+  },
+  "In2.Cu": {
+   "0.11": 1632.9
+  },
+  "B.Cu": {
+   "0.1": 36.8,
+   "0.11": 4.8,
+   "0.14": 294.9
+  }
+ },
+ "top_width_gap_mm": {
+  "F.Cu": [
+   {
+    "width": 0.14,
+    "gap": 0.11,
+    "mm": 1754.6
+   },
+   {
+    "width": 0.14,
+    "gap": 0.26,
+    "mm": 80.8
+   },
+   {
+    "width": 0.14,
+    "gap": 0.36,
+    "mm": 54.7
+   },
+   {
+    "width": 0.1,
+    "gap": null,
+    "mm": 45.1
+   },
+   {
+    "width": 0.14,
+    "gap": 0.12,
+    "mm": 34.9
+   },
+   {
+    "width": 0.14,
+    "gap": 0.2,
+    "mm": 17.6
+   }
+  ],
+  "In2.Cu": [
+   {
+    "width": 0.11,
+    "gap": 0.13,
+    "mm": 1419.2
+   },
+   {
+    "width": 0.11,
+    "gap": 0.39,
+    "mm": 72.4
+   },
+   {
+    "width": 0.11,
+    "gap": null,
+    "mm": 60.9
+   },
+   {
+    "width": 0.11,
+    "gap": 0.25,
+    "mm": 13.5
+   },
+   {
+    "width": 0.11,
+    "gap": 0.14,
+    "mm": 12.0
+   },
+   {
+    "width": 0.11,
+    "gap": 0.15,
+    "mm": 5.4
+   }
+  ],
+  "B.Cu": [
+   {
+    "width": 0.14,
+    "gap": 0.11,
+    "mm": 260.5
+   },
+   {
+    "width": 0.1,
+    "gap": null,
+    "mm": 36.8
+   },
+   {
+    "width": 0.14,
+    "gap": 0.36,
+    "mm": 12.2
+   },
+   {
+    "width": 0.14,
+    "gap": null,
+    "mm": 9.1
+   },
+   {
+    "width": 0.11,
+    "gap": null,
+    "mm": 4.8
+   },
+   {
+    "width": 0.14,
+    "gap": 0.12,
+    "mm": 2.0
+   }
+  ]
+ },
+ "pair_copper_mm_by_same_layer_pour_clearance": {
+  "F.Cu 0.175-0.30": 0.1,
+  "F.Cu <=0.15": 1.0,
+  "F.Cu none within 0.5": 2125.6
+ },
+ "copper_fraction": {
+  "area_mm2": 20711,
+  "note": "copper bounding box; pads and vias ignored (lower bound)",
+  "by_layer": {
+   "F.Cu": 0.06,
+   "In1.Cu": 0.932,
+   "In2.Cu": 0.023,
+   "In3.Cu": 0.932,
+   "In4.Cu": 0.925,
+   "In5.Cu": 0.099,
+   "In6.Cu": 0.932,
+   "B.Cu": 0.011
+  }
+ },
+ "pair_vias": {
+  "total": 96,
+  "by_transition": {
+   "F.Cu<->In2.Cu": {
+    "count": 48,
+    "stub_top_mm": 0.0,
+    "stub_bottom_mm": 1.095,
+    "drill_mm": 0.2
+   },
+   "F.Cu<->B.Cu": {
+    "count": 36,
+    "stub_top_mm": 0.0,
+    "stub_bottom_mm": 0.0,
+    "drill_mm": 0.2
+   },
+   "In2.Cu<->B.Cu": {
+    "count": 12,
+    "stub_top_mm": 0.464,
+    "stub_bottom_mm": 0.0,
+    "drill_mm": 0.2
+   }
+  }
+ },
+ "in5_single_ended": {
+  "nets_on_In5": 57,
+  "in5_track_mm": 913.7,
+  "over_no_In4_copper_mm": 14.6,
+  "nets_with_split_or_void": 24,
+  "own_via_exclusion_radius_mm": 0.6,
+  "nets_touching_two_or_more_islands": 16,
+  "rows": [
+   {
+    "net": "+3V3_A",
+    "in5_mm": 99.4,
+    "over_no_In4_copper_mm": 3.0,
+    "island_changes_within_a_segment": 6,
+    "In4_islands_under": [
+     "+1V2_A",
+     "+1V2_B",
+     "+3V3_A",
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "+3V3_B",
+    "in5_mm": 90.5,
+    "over_no_In4_copper_mm": 1.2,
+    "island_changes_within_a_segment": 7,
+    "In4_islands_under": [
+     "+1V2_B",
+     "+3V3_B",
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "+5V_A",
+    "in5_mm": 72.3,
+    "over_no_In4_copper_mm": 0.6,
+    "island_changes_within_a_segment": 13,
+    "In4_islands_under": [
+     "+1V2_A",
+     "+3V3_A",
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "+5V_B",
+    "in5_mm": 66.8,
+    "over_no_In4_copper_mm": 0.3,
+    "island_changes_within_a_segment": 10,
+    "In4_islands_under": [
+     "+1V2_B",
+     "+3V3_B",
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "J1_SHIELD",
+    "in5_mm": 8.5,
+    "over_no_In4_copper_mm": 0.9,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "J2_SHIELD",
+    "in5_mm": 8.6,
+    "over_no_In4_copper_mm": 1.0,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "J3_SHIELD",
+    "in5_mm": 8.4,
+    "over_no_In4_copper_mm": 0.8,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "J4_SHIELD",
+    "in5_mm": 8.5,
+    "over_no_In4_copper_mm": 0.8,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "J5_SHIELD",
+    "in5_mm": 8.5,
+    "over_no_In4_copper_mm": 0.8,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "J5_VBUSDET",
+    "in5_mm": 4.4,
+    "over_no_In4_copper_mm": 0.1,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+3V3_A",
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "J6_SHIELD",
+    "in5_mm": 8.4,
+    "over_no_In4_copper_mm": 0.8,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "J7_ID_N",
+    "in5_mm": 20.9,
+    "over_no_In4_copper_mm": 0.4,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+1V2_B",
+     "+3V3_B"
+    ]
+   },
+   {
+    "net": "J7_SHIELD",
+    "in5_mm": 8.6,
+    "over_no_In4_copper_mm": 0.8,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "J7_VBUSDET",
+    "in5_mm": 5.1,
+    "over_no_In4_copper_mm": 0.1,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+3V3_B",
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "J8_PORT",
+    "in5_mm": 4.9,
+    "over_no_In4_copper_mm": 0.1,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+3V3_B",
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "J8_SHIELD",
+    "in5_mm": 8.5,
+    "over_no_In4_copper_mm": 0.7,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "RET4",
+    "in5_mm": 30.9,
+    "over_no_In4_copper_mm": 0.1,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+3V3_B",
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "STRAP_A_US_OVRCURR",
+    "in5_mm": 8.0,
+    "over_no_In4_copper_mm": 0.4,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+1V2_A",
+     "+3V3_A"
+    ]
+   },
+   {
+    "net": "STRAP_B_DS4_PWREN",
+    "in5_mm": 7.8,
+    "over_no_In4_copper_mm": 0.4,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+1V2_B",
+     "+3V3_B"
+    ]
+   },
+   {
+    "net": "STRAP_B_US_OVRCURR",
+    "in5_mm": 7.7,
+    "over_no_In4_copper_mm": 0.4,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+1V2_B",
+     "+3V3_B"
+    ]
+   },
+   {
+    "net": "VBUS_J3",
+    "in5_mm": 72.2,
+    "over_no_In4_copper_mm": 0.1,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+3V3_A",
+     "+5V_A"
+    ]
+   },
+   {
+    "net": "VBUS_J4",
+    "in5_mm": 17.8,
+    "over_no_In4_copper_mm": 0.6,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+1V2_A",
+     "+3V3_A"
+    ]
+   },
+   {
+    "net": "VBUS_J6",
+    "in5_mm": 67.0,
+    "over_no_In4_copper_mm": 0.2,
+    "island_changes_within_a_segment": 1,
+    "In4_islands_under": [
+     "+3V3_B",
+     "+5V_B"
+    ]
+   },
+   {
+    "net": "VBUS_J7",
+    "in5_mm": 14.2,
+    "over_no_In4_copper_mm": 0.0,
+    "island_changes_within_a_segment": 0,
+    "In4_islands_under": [
+     "+1V2_B",
+     "+3V3_B"
+    ]
+   }
+  ]
+ }
+}

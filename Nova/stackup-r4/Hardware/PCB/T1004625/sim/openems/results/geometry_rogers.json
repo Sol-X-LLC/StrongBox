@@ -1,0 +1,1082 @@
+{
+ "label": "RO4003C/RO4450F 1.600 mm, superseded routing 2bca242",
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "evidence": "TOOL (text parse of the board file by scripts/board_geom.py)",
+ "ss_pairs": 48,
+ "usb2_pairs": 8,
+ "ss_over_0p12mm": [
+  [
+   "J1_TX2",
+   0.265
+  ],
+  [
+   "J6_TX2",
+   -0.167
+  ],
+  [
+   "J2_TX2",
+   -0.154
+  ],
+  [
+   "J4_TX2",
+   -0.154
+  ],
+  [
+   "J7_TX2",
+   0.138
+  ]
+ ],
+ "ss_worst_mismatch": [
+  "J1_TX2",
+  0.265
+ ],
+ "usb2_worst_mismatch": [
+  "DS8",
+  2.235
+ ],
+ "ss_pairs_with_vias": [
+  "DS3_HRX",
+  "DS4_HRX",
+  "DS6_HTX",
+  "DS7_HTX",
+  "J1_RX1",
+  "J1_RX2",
+  "J1_TX2",
+  "J2_RX1",
+  "J2_RX2",
+  "J2_TX2",
+  "J3_RX1",
+  "J3_RX2",
+  "J3_TX2",
+  "J4_RX1",
+  "J4_RX2",
+  "J4_TX2",
+  "J5_RX1",
+  "J5_RX2",
+  "J5_TX2",
+  "J6_RX1",
+  "J6_RX2",
+  "J6_TX2",
+  "J7_RX1",
+  "J7_RX2",
+  "J7_TX2",
+  "J8_RX1",
+  "J8_RX2",
+  "J8_TX2",
+  "USA_HRX",
+  "USB_HTX"
+ ],
+ "ss_signal_vias": 142,
+ "usb2_signal_vias": 80,
+ "usb2_via_count_differs": [
+  "DS4",
+  "DS5",
+  "DS6",
+  "DS7",
+  "USB"
+ ],
+ "ss_copper_mm_by_layer": {
+  "B.Cu": 74.6,
+  "F.Cu": 819.3,
+  "In2.Cu": 446.0,
+  "In5.Cu": 19.9
+ },
+ "usb2_copper_mm_by_layer_p": {
+  "B.Cu": 105.2,
+  "F.Cu": 74.8,
+  "In2.Cu": 409.5,
+  "In5.Cu": 134.3
+ },
+ "usb2_copper_mm_by_layer_n": {
+  "B.Cu": 161.5,
+  "F.Cu": 54.2,
+  "In2.Cu": 441.5,
+  "In5.Cu": 62.6
+ },
+ "zone_nets_by_layer": {
+  "F.Cu": [
+   "GND"
+  ],
+  "In1.Cu": [
+   "GND"
+  ],
+  "In3.Cu": [
+   "GND"
+  ],
+  "In4.Cu": [
+   "+1V2_A",
+   "+1V2_B",
+   "+3V3_A",
+   "+3V3_B",
+   "+5V_A",
+   "+5V_B"
+  ],
+  "In5.Cu": [
+   "+5V_IN"
+  ],
+  "In6.Cu": [
+   "GND"
+  ]
+ },
+ "stack_layers": [
+  [
+   "F.Mask",
+   0.01
+  ],
+  [
+   "F.Cu",
+   0.035
+  ],
+  [
+   "dielectric 1",
+   0.102
+  ],
+  [
+   "In1.Cu",
+   0.018
+  ],
+  [
+   "dielectric 2",
+   0.305
+  ],
+  [
+   "In2.Cu",
+   0.018
+  ],
+  [
+   "dielectric 3",
+   0.101
+  ],
+  [
+   "In3.Cu",
+   0.018
+  ],
+  [
+   "dielectric 4",
+   0.406
+  ],
+  [
+   "In4.Cu",
+   0.018
+  ],
+  [
+   "dielectric 5",
+   0.101
+  ],
+  [
+   "In5.Cu",
+   0.018
+  ],
+  [
+   "dielectric 6",
+   0.305
+  ],
+  [
+   "In6.Cu",
+   0.018
+  ],
+  [
+   "dielectric 7",
+   0.102
+  ],
+  [
+   "B.Cu",
+   0.035
+  ],
+  [
+   "B.Mask",
+   0.01
+  ]
+ ],
+ "via_F_In2_through_mm": 0.425,
+ "board_F_to_B_mm": 1.53,
+ "via_F_In2_stub_mm": 1.087,
+ "pairs": {
+  "DS3": {
+   "kind": "USB2",
+   "p_mm": 96.674,
+   "n_mm": 96.359,
+   "p_minus_n_mm": 0.315,
+   "p_layers": {
+    "F.Cu": 8.57,
+    "B.Cu": 18.45,
+    "In2.Cu": 58.31,
+    "In5.Cu": 11.35
+   },
+   "n_layers": {
+    "F.Cu": 5.99,
+    "B.Cu": 22.36,
+    "In2.Cu": 57.36,
+    "In5.Cu": 10.65
+   },
+   "p_vias": 7,
+   "n_vias": 7
+  },
+  "DS3_HRX": {
+   "kind": "SS",
+   "p_mm": 64.926,
+   "n_mm": 64.926,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 1.34,
+    "In2.Cu": 63.58
+   },
+   "n_layers": {
+    "F.Cu": 1.34,
+    "In2.Cu": 63.58
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "DS3_HTX": {
+   "kind": "SS",
+   "p_mm": 64.767,
+   "n_mm": 64.767,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 64.77
+   },
+   "n_layers": {
+    "F.Cu": 64.77
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "DS4": {
+   "kind": "USB2",
+   "p_mm": 77.868,
+   "n_mm": 77.993,
+   "p_minus_n_mm": -0.125,
+   "p_layers": {
+    "F.Cu": 9.56,
+    "In2.Cu": 11.32,
+    "In5.Cu": 56.99
+   },
+   "n_layers": {
+    "F.Cu": 6.6,
+    "B.Cu": 63.56,
+    "In2.Cu": 7.84
+   },
+   "p_vias": 3,
+   "n_vias": 5
+  },
+  "DS4_HRX": {
+   "kind": "SS",
+   "p_mm": 56.441,
+   "n_mm": 56.471,
+   "p_minus_n_mm": -0.03,
+   "p_layers": {
+    "F.Cu": 2.33,
+    "In2.Cu": 54.12
+   },
+   "n_layers": {
+    "F.Cu": 2.41,
+    "In2.Cu": 54.06
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "DS4_HTX": {
+   "kind": "SS",
+   "p_mm": 57.461,
+   "n_mm": 57.461,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 57.46
+   },
+   "n_layers": {
+    "F.Cu": 57.46
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "DS5": {
+   "kind": "USB2",
+   "p_mm": 116.257,
+   "n_mm": 114.549,
+   "p_minus_n_mm": 1.709,
+   "p_layers": {
+    "F.Cu": 3.05,
+    "In2.Cu": 110.29,
+    "In5.Cu": 2.92
+   },
+   "n_layers": {
+    "F.Cu": 4.28,
+    "B.Cu": 13.37,
+    "In2.Cu": 96.89
+   },
+   "p_vias": 5,
+   "n_vias": 4
+  },
+  "DS5_HRX": {
+   "kind": "SS",
+   "p_mm": 65.497,
+   "n_mm": 65.497,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 65.5
+   },
+   "n_layers": {
+    "F.Cu": 65.5
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "DS5_HTX": {
+   "kind": "SS",
+   "p_mm": 64.586,
+   "n_mm": 64.586,
+   "p_minus_n_mm": -0.0,
+   "p_layers": {
+    "F.Cu": 64.59
+   },
+   "n_layers": {
+    "F.Cu": 64.59
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "DS6": {
+   "kind": "USB2",
+   "p_mm": 92.915,
+   "n_mm": 93.04,
+   "p_minus_n_mm": -0.126,
+   "p_layers": {
+    "F.Cu": 20.24,
+    "B.Cu": 19.01,
+    "In2.Cu": 53.66
+   },
+   "n_layers": {
+    "F.Cu": 7.52,
+    "B.Cu": 26.88,
+    "In2.Cu": 10.2,
+    "In5.Cu": 48.45
+   },
+   "p_vias": 7,
+   "n_vias": 6
+  },
+  "DS6_HRX": {
+   "kind": "SS",
+   "p_mm": 60.816,
+   "n_mm": 60.816,
+   "p_minus_n_mm": -0.0,
+   "p_layers": {
+    "F.Cu": 60.82
+   },
+   "n_layers": {
+    "F.Cu": 60.82
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "DS6_HTX": {
+   "kind": "SS",
+   "p_mm": 59.868,
+   "n_mm": 59.868,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 2.26,
+    "In2.Cu": 57.61
+   },
+   "n_layers": {
+    "F.Cu": 2.26,
+    "In2.Cu": 57.61
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "DS7": {
+   "kind": "USB2",
+   "p_mm": 83.274,
+   "n_mm": 83.261,
+   "p_minus_n_mm": 0.013,
+   "p_layers": {
+    "F.Cu": 9.27,
+    "B.Cu": 13.8,
+    "In5.Cu": 60.2
+   },
+   "n_layers": {
+    "F.Cu": 8.43,
+    "B.Cu": 21.95,
+    "In2.Cu": 49.42,
+    "In5.Cu": 3.46
+   },
+   "p_vias": 4,
+   "n_vias": 6
+  },
+  "DS7_HRX": {
+   "kind": "SS",
+   "p_mm": 60.568,
+   "n_mm": 60.568,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 60.57
+   },
+   "n_layers": {
+    "F.Cu": 60.57
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "DS7_HTX": {
+   "kind": "SS",
+   "p_mm": 59.743,
+   "n_mm": 59.661,
+   "p_minus_n_mm": 0.083,
+   "p_layers": {
+    "F.Cu": 2.41,
+    "In2.Cu": 57.34
+   },
+   "n_layers": {
+    "F.Cu": 2.37,
+    "In2.Cu": 57.29
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "DS8": {
+   "kind": "USB2",
+   "p_mm": 112.822,
+   "n_mm": 110.587,
+   "p_minus_n_mm": 2.235,
+   "p_layers": {
+    "F.Cu": 4.55,
+    "In2.Cu": 108.27
+   },
+   "n_layers": {
+    "F.Cu": 4.33,
+    "B.Cu": 13.37,
+    "In2.Cu": 92.88
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "DS8_HRX": {
+   "kind": "SS",
+   "p_mm": 69.132,
+   "n_mm": 69.132,
+   "p_minus_n_mm": -0.0,
+   "p_layers": {
+    "F.Cu": 69.13
+   },
+   "n_layers": {
+    "F.Cu": 69.13
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "DS8_HTX": {
+   "kind": "SS",
+   "p_mm": 67.609,
+   "n_mm": 67.609,
+   "p_minus_n_mm": -0.0,
+   "p_layers": {
+    "F.Cu": 67.61
+   },
+   "n_layers": {
+    "F.Cu": 67.61
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J1_RX1": {
+   "kind": "SS",
+   "p_mm": 14.054,
+   "n_mm": 14.024,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 10.31,
+    "In2.Cu": 3.75
+   },
+   "n_layers": {
+    "F.Cu": 10.2,
+    "In2.Cu": 3.83
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J1_RX2": {
+   "kind": "SS",
+   "p_mm": 9.472,
+   "n_mm": 9.431,
+   "p_minus_n_mm": 0.041,
+   "p_layers": {
+    "F.Cu": 4.11,
+    "In5.Cu": 5.36
+   },
+   "n_layers": {
+    "F.Cu": 3.91,
+    "In5.Cu": 5.52
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J1_TX1": {
+   "kind": "SS",
+   "p_mm": 5.737,
+   "n_mm": 5.82,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.74
+   },
+   "n_layers": {
+    "F.Cu": 5.82
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J1_TX2": {
+   "kind": "SS",
+   "p_mm": 20.862,
+   "n_mm": 20.597,
+   "p_minus_n_mm": 0.265,
+   "p_layers": {
+    "F.Cu": 3.21,
+    "B.Cu": 13.82,
+    "In2.Cu": 3.83
+   },
+   "n_layers": {
+    "F.Cu": 3.21,
+    "B.Cu": 13.4,
+    "In2.Cu": 3.98
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "J2_RX1": {
+   "kind": "SS",
+   "p_mm": 15.148,
+   "n_mm": 15.118,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 11.14,
+    "In2.Cu": 4.01
+   },
+   "n_layers": {
+    "F.Cu": 10.76,
+    "In2.Cu": 4.35
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J2_RX2": {
+   "kind": "SS",
+   "p_mm": 9.472,
+   "n_mm": 9.431,
+   "p_minus_n_mm": 0.041,
+   "p_layers": {
+    "F.Cu": 4.11,
+    "In5.Cu": 5.36
+   },
+   "n_layers": {
+    "F.Cu": 4.55,
+    "In5.Cu": 4.88
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J2_TX1": {
+   "kind": "SS",
+   "p_mm": 5.737,
+   "n_mm": 5.82,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.74
+   },
+   "n_layers": {
+    "F.Cu": 5.82
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J2_TX2": {
+   "kind": "SS",
+   "p_mm": 12.525,
+   "n_mm": 12.679,
+   "p_minus_n_mm": -0.154,
+   "p_layers": {
+    "F.Cu": 8.12,
+    "In2.Cu": 4.4
+   },
+   "n_layers": {
+    "F.Cu": 8.34,
+    "In2.Cu": 4.34
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J3_RX1": {
+   "kind": "SS",
+   "p_mm": 14.178,
+   "n_mm": 14.148,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 10.35,
+    "In2.Cu": 3.83
+   },
+   "n_layers": {
+    "F.Cu": 10.4,
+    "In2.Cu": 3.75
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J3_RX2": {
+   "kind": "SS",
+   "p_mm": 9.431,
+   "n_mm": 9.472,
+   "p_minus_n_mm": -0.041,
+   "p_layers": {
+    "F.Cu": 4.31,
+    "In5.Cu": 5.12
+   },
+   "n_layers": {
+    "F.Cu": 4.25,
+    "B.Cu": 5.22
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J3_TX1": {
+   "kind": "SS",
+   "p_mm": 5.779,
+   "n_mm": 5.861,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.78
+   },
+   "n_layers": {
+    "F.Cu": 5.86
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J3_TX2": {
+   "kind": "SS",
+   "p_mm": 18.828,
+   "n_mm": 18.922,
+   "p_minus_n_mm": -0.094,
+   "p_layers": {
+    "F.Cu": 2.79,
+    "B.Cu": 12.3,
+    "In2.Cu": 3.75
+   },
+   "n_layers": {
+    "F.Cu": 2.79,
+    "B.Cu": 11.73,
+    "In2.Cu": 4.41
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "J4_RX1": {
+   "kind": "SS",
+   "p_mm": 25.049,
+   "n_mm": 25.019,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 11.0,
+    "In2.Cu": 14.05
+   },
+   "n_layers": {
+    "F.Cu": 11.32,
+    "In2.Cu": 13.7
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J4_RX2": {
+   "kind": "SS",
+   "p_mm": 9.431,
+   "n_mm": 9.389,
+   "p_minus_n_mm": 0.041,
+   "p_layers": {
+    "F.Cu": 4.21,
+    "In2.Cu": 5.22
+   },
+   "n_layers": {
+    "F.Cu": 4.01,
+    "In2.Cu": 5.38
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J4_TX1": {
+   "kind": "SS",
+   "p_mm": 5.779,
+   "n_mm": 5.861,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.78
+   },
+   "n_layers": {
+    "F.Cu": 5.86
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J4_TX2": {
+   "kind": "SS",
+   "p_mm": 37.168,
+   "n_mm": 37.322,
+   "p_minus_n_mm": -0.154,
+   "p_layers": {
+    "F.Cu": 3.46,
+    "B.Cu": 14.4,
+    "In2.Cu": 19.3
+   },
+   "n_layers": {
+    "F.Cu": 3.47,
+    "B.Cu": 12.82,
+    "In2.Cu": 21.03
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "J5_RX1": {
+   "kind": "SS",
+   "p_mm": 14.178,
+   "n_mm": 14.148,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 10.35,
+    "In2.Cu": 3.83
+   },
+   "n_layers": {
+    "F.Cu": 10.4,
+    "In2.Cu": 3.75
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J5_RX2": {
+   "kind": "SS",
+   "p_mm": 9.431,
+   "n_mm": 9.389,
+   "p_minus_n_mm": 0.041,
+   "p_layers": {
+    "F.Cu": 4.51,
+    "In2.Cu": 4.92
+   },
+   "n_layers": {
+    "F.Cu": 4.41,
+    "In2.Cu": 4.98
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J5_TX1": {
+   "kind": "SS",
+   "p_mm": 5.779,
+   "n_mm": 5.861,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.78
+   },
+   "n_layers": {
+    "F.Cu": 5.86
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J5_TX2": {
+   "kind": "SS",
+   "p_mm": 12.746,
+   "n_mm": 12.84,
+   "p_minus_n_mm": -0.094,
+   "p_layers": {
+    "F.Cu": 8.5,
+    "In2.Cu": 4.24
+   },
+   "n_layers": {
+    "F.Cu": 8.18,
+    "In2.Cu": 4.66
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J6_RX1": {
+   "kind": "SS",
+   "p_mm": 23.679,
+   "n_mm": 23.649,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 11.06,
+    "In2.Cu": 12.62
+   },
+   "n_layers": {
+    "F.Cu": 11.63,
+    "In2.Cu": 12.02
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J6_RX2": {
+   "kind": "SS",
+   "p_mm": 9.597,
+   "n_mm": 9.567,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 5.5,
+    "In5.Cu": 4.1
+   },
+   "n_layers": {
+    "F.Cu": 4.05,
+    "In5.Cu": 5.51
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J6_TX1": {
+   "kind": "SS",
+   "p_mm": 5.779,
+   "n_mm": 5.861,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.78
+   },
+   "n_layers": {
+    "F.Cu": 5.86
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J6_TX2": {
+   "kind": "SS",
+   "p_mm": 10.707,
+   "n_mm": 10.875,
+   "p_minus_n_mm": -0.167,
+   "p_layers": {
+    "F.Cu": 2.14,
+    "In2.Cu": 8.57
+   },
+   "n_layers": {
+    "F.Cu": 2.14,
+    "In2.Cu": 8.74
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "J7_RX1": {
+   "kind": "SS",
+   "p_mm": 14.154,
+   "n_mm": 14.124,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 10.41,
+    "In2.Cu": 3.75
+   },
+   "n_layers": {
+    "F.Cu": 10.3,
+    "In2.Cu": 3.83
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J7_RX2": {
+   "kind": "SS",
+   "p_mm": 9.431,
+   "n_mm": 9.389,
+   "p_minus_n_mm": 0.041,
+   "p_layers": {
+    "F.Cu": 5.61,
+    "In2.Cu": 3.82
+   },
+   "n_layers": {
+    "F.Cu": 4.51,
+    "B.Cu": 4.88
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J7_TX1": {
+   "kind": "SS",
+   "p_mm": 5.779,
+   "n_mm": 5.861,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.78
+   },
+   "n_layers": {
+    "F.Cu": 5.86
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J7_TX2": {
+   "kind": "SS",
+   "p_mm": 20.78,
+   "n_mm": 20.642,
+   "p_minus_n_mm": 0.138,
+   "p_layers": {
+    "F.Cu": 2.79,
+    "B.Cu": 14.17,
+    "In2.Cu": 3.83
+   },
+   "n_layers": {
+    "F.Cu": 2.79,
+    "B.Cu": 13.61,
+    "In2.Cu": 4.24
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "J8_RX1": {
+   "kind": "SS",
+   "p_mm": 13.14,
+   "n_mm": 13.11,
+   "p_minus_n_mm": 0.03,
+   "p_layers": {
+    "F.Cu": 9.39,
+    "In2.Cu": 3.75
+   },
+   "n_layers": {
+    "F.Cu": 9.28,
+    "In2.Cu": 3.83
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "J8_RX2": {
+   "kind": "SS",
+   "p_mm": 9.887,
+   "n_mm": 9.917,
+   "p_minus_n_mm": -0.03,
+   "p_layers": {
+    "F.Cu": 5.55,
+    "B.Cu": 4.33
+   },
+   "n_layers": {
+    "F.Cu": 9.92
+   },
+   "p_vias": 2,
+   "n_vias": 0
+  },
+  "J8_TX1": {
+   "kind": "SS",
+   "p_mm": 5.779,
+   "n_mm": 5.861,
+   "p_minus_n_mm": -0.083,
+   "p_layers": {
+    "F.Cu": 5.78
+   },
+   "n_layers": {
+    "F.Cu": 5.86
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "J8_TX2": {
+   "kind": "SS",
+   "p_mm": 31.632,
+   "n_mm": 31.726,
+   "p_minus_n_mm": -0.094,
+   "p_layers": {
+    "F.Cu": 3.44,
+    "B.Cu": 15.58,
+    "In2.Cu": 12.62
+   },
+   "n_layers": {
+    "F.Cu": 3.44,
+    "B.Cu": 17.26,
+    "In2.Cu": 11.03
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "USA": {
+   "kind": "USB2",
+   "p_mm": 71.568,
+   "n_mm": 71.413,
+   "p_minus_n_mm": 0.155,
+   "p_layers": {
+    "F.Cu": 14.6,
+    "In2.Cu": 54.14,
+    "In5.Cu": 2.83
+   },
+   "n_layers": {
+    "F.Cu": 7.28,
+    "In2.Cu": 64.13
+   },
+   "p_vias": 4,
+   "n_vias": 4
+  },
+  "USA_HRX": {
+   "kind": "SS",
+   "p_mm": 47.01,
+   "n_mm": 46.927,
+   "p_minus_n_mm": 0.083,
+   "p_layers": {
+    "F.Cu": 2.26,
+    "In2.Cu": 44.75
+   },
+   "n_layers": {
+    "F.Cu": 2.22,
+    "In2.Cu": 44.71
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  },
+  "USA_HTX": {
+   "kind": "SS",
+   "p_mm": 46.881,
+   "n_mm": 46.881,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 46.88
+   },
+   "n_layers": {
+    "F.Cu": 46.88
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "USB": {
+   "kind": "USB2",
+   "p_mm": 72.452,
+   "n_mm": 72.531,
+   "p_minus_n_mm": -0.079,
+   "p_layers": {
+    "F.Cu": 4.98,
+    "B.Cu": 53.97,
+    "In2.Cu": 13.5
+   },
+   "n_layers": {
+    "F.Cu": 9.78,
+    "In2.Cu": 62.75
+   },
+   "p_vias": 4,
+   "n_vias": 6
+  },
+  "USB_HRX": {
+   "kind": "SS",
+   "p_mm": 46.881,
+   "n_mm": 46.881,
+   "p_minus_n_mm": 0.0,
+   "p_layers": {
+    "F.Cu": 46.88
+   },
+   "n_layers": {
+    "F.Cu": 46.88
+   },
+   "p_vias": 0,
+   "n_vias": 0
+  },
+  "USB_HTX": {
+   "kind": "SS",
+   "p_mm": 46.441,
+   "n_mm": 46.471,
+   "p_minus_n_mm": -0.03,
+   "p_layers": {
+    "F.Cu": 1.92,
+    "In2.Cu": 44.52
+   },
+   "n_layers": {
+    "F.Cu": 2.01,
+    "In2.Cu": 44.46
+   },
+   "p_vias": 2,
+   "n_vias": 2
+  }
+ }
+}

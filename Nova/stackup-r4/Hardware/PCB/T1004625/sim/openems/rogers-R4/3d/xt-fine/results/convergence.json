@@ -1,0 +1,36 @@
+{
+ "evidence": "SIMULATED",
+ "through_loss_diff_db_2p5": 0.129,
+ "impedance_diff_pct": 7.04,
+ "limits": {
+  "loss_db": 0.1,
+  "impedance_pct": 2.0,
+  "crosstalk_db_applied": 0.1
+ },
+ "crosstalk": {
+  "next_worst_to_0p48": {
+   "coarse_db": -43.24,
+   "fine_db": -43.53,
+   "diff_db": 0.29
+  },
+  "next_worst_to_2p5": {
+   "coarse_db": -31.33,
+   "fine_db": -31.68,
+   "diff_db": 0.35
+  },
+  "fext_worst_to_0p48": {
+   "coarse_db": -60.82,
+   "fine_db": -59.59,
+   "diff_db": 1.23
+  },
+  "fext_worst_to_2p5": {
+   "coarse_db": -42.36,
+   "fine_db": -41.89,
+   "diff_db": 0.47
+  }
+ },
+ "table_rule_pass": false,
+ "crosstalk_within_0p1db": false,
+ "si09b_limit_db": -34,
+ "si09b_limit_source": "working limit borrowed from SuperSpeed, unsourced"
+}

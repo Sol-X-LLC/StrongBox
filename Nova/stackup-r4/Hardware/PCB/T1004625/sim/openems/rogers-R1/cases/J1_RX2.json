@@ -1,0 +1,20 @@
+{
+  "designated_nets": [
+    "J1_RX2_P",
+    "J1_RX2_N"
+  ],
+  "board_offset": {
+    "top": 1.5,
+    "bottom": 1.5,
+    "left": 1.5,
+    "right": 1.5
+  },
+  "included_pads": [],
+  "excluded_pads": [
+    "D102"
+  ],
+  "hidden_pads": {
+    "designated_net": true,
+    "other_nets": true
+  }
+}

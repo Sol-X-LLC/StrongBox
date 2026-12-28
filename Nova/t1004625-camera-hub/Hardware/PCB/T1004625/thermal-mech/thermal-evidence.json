@@ -1,0 +1,142 @@
+{
+ "schema": null,
+ "board": {
+  "file": "../T1004625-Orin-Camera-Connection.kicad_pcb",
+  "sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+  "kicad_version": "10.0.9",
+  "previous_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+  "upstream": {
+   "remote": "https://github.com/barkleesanders/StrongBox",
+   "branch": "Xmas-Token-Maxxing",
+   "bound_sha": "d023507",
+   "reread_sha": "d023507",
+   "reread_at": "2026-12-27T04:10Z"
+  }
+ },
+ "requirements": [
+  {
+   "id": "R1",
+   "text": "Board never below 0 C; as many parts as possible to +125 C, heatsinks for the rest",
+   "tag": "PROMPT",
+   "status": "NOT-MET",
+   "source": "Blaze Sanders, Instagram 2026-12-26, relayed in lane addendum"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "operating with surroundings at +125 C is not met",
+   "class": "CALCULATED",
+   "artifact": "temp-table.csv",
+   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "depends_on": []
+  },
+  {
+   "id": "C2",
+   "text": "board on a colder cold plate: sink limits",
+   "class": "CALCULATED",
+   "artifact": "temp_table.py",
+   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "depends_on": []
+  },
+  {
+   "id": "C3",
+   "text": "cold end of ratings at 0 C floor",
+   "class": "CALCULATED",
+   "artifact": "temp-table.csv",
+   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "depends_on": []
+  },
+  {
+   "id": "C4",
+   "text": "unpowered survival to +125 C not met",
+   "class": "CALCULATED",
+   "artifact": "SURVIVAL.md",
+   "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+   "depends_on": []
+  }
+ ],
+ "thermal": {
+  "req": "R1",
+  "environment": "vacuum",
+  "parts": [
+   {
+    "part": "CYUSB3314-88LTXI",
+    "op_min_c": -40,
+    "op_max_c": 85,
+    "storage_min_c": -65,
+    "storage_max_c": 150,
+    "source": "Infineon 001-73643"
+   },
+   {
+    "part": "HD3SS3220IRNHR",
+    "op_min_c": -40,
+    "op_max_c": 85,
+    "storage_min_c": -65,
+    "storage_max_c": 150,
+    "source": "TI SLLSES1E"
+   },
+   {
+    "part": "Molex 105450-0101",
+    "op_min_c": -30,
+    "op_max_c": 85,
+    "storage_min_c": -30,
+    "storage_max_c": 85,
+    "source": "Molex 987651-4081, operating used for storage"
+   },
+   {
+    "part": "Molex 43045 headers",
+    "op_min_c": -40,
+    "op_max_c": 105,
+    "storage_min_c": -40,
+    "storage_max_c": 105,
+    "source": "DigiKey 2026-12-27, operating used for storage"
+   },
+   {
+    "part": "MU051CG-SY camera",
+    "op_min_c": 0,
+    "op_max_c": 50,
+    "storage_min_c": -25,
+    "storage_max_c": 70,
+    "source": "Ximea manual"
+   },
+   {
+    "part": "MLCC / Grade 1 ICs",
+    "op_min_c": -40,
+    "op_max_c": 125,
+    "storage_min_c": -55,
+    "storage_max_c": 125,
+    "source": "bom.csv"
+   }
+  ],
+  "cases": [
+   {
+    "name": "operating, surroundings and sink 125 C",
+    "mode": "operating",
+    "ambient_min_c": 0,
+    "ambient_max_c": 125,
+    "rise_k": 23.0,
+    "sim": "T1",
+    "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4"
+   },
+   {
+    "name": "unpowered",
+    "mode": "survival",
+    "ambient_min_c": 0,
+    "ambient_max_c": 125,
+    "board_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4"
+   }
+  ]
+ },
+ "build": {
+  "built": false,
+  "measured": false
+ },
+ "requirements_source": {
+  "prd_accessible": false,
+  "access_evidence": "repo codimango/blazesanders-cua-tasks 404 for barkleesanders (parent run, 2026-12-26)"
+ },
+ "not_applicable": {
+  "G11": "no board file changed by this lane"
+ }
+}

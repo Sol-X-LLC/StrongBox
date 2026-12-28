@@ -1,0 +1,30 @@
+{
+ "xml": "fine_XT_e3",
+ "pec_edges": 3094837,
+ "dump_scale": 0.001,
+ "checks": {
+  "leg 1-2 near joins far": true,
+  "leg 1-2 not on ground": true,
+  "leg 3-4 near joins far": true,
+  "leg 3-4 not on ground": true,
+  "leg 5-6 near joins far": true,
+  "leg 5-6 not on ground": true,
+  "leg 7-8 near joins far": true,
+  "leg 7-8 not on ground": true,
+  "leg 1 separate from leg 3": true,
+  "leg 1 separate from leg 5": true,
+  "leg 1 separate from leg 7": true,
+  "leg 3 separate from leg 5": true,
+  "leg 3 separate from leg 7": true,
+  "leg 5 separate from leg 7": true,
+  "port 1 reference on ground": true,
+  "port 2 reference on ground": true,
+  "port 3 reference on ground": true,
+  "port 4 reference on ground": true,
+  "port 5 reference on ground": true,
+  "port 6 reference on ground": true,
+  "port 7 reference on ground": true,
+  "port 8 reference on ground": true
+ },
+ "passed": true
+}

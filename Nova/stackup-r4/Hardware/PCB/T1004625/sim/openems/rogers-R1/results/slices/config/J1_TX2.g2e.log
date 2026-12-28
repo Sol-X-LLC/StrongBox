@@ -1,0 +1,137 @@
+[05:42:04][INFO] Parsing config
+[05:42:04][INFO] Loading config from ./run_a/slices/J1_TX2_Diff/simulation.json
+[05:42:04][INFO] Preprocessing board before simulation
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-F_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In1_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In2_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In3_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In4_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In5_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In6_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-B_Cu.gbr
+[05:42:04][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-Edge_Cuts.gbr
+[05:42:05][INFO] Parsing config
+[05:42:05][INFO] Loading config from ./run_a/slices/J1_TX2_Diff/simulation.json
+[05:42:05][INFO] Creating geometry
+[05:42:05][INFO] Processing gerber files (may take a while for larger boards)
+[05:42:06][INFO] Substrate_0: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:42:06][INFO] Substrate_1: eps 3.550 tand 0.0027 at 2.5e+09 Hz -> kappa 0.001333 S/m
+[05:42:06][INFO] Substrate_2: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:42:06][INFO] Substrate_3: eps 3.550 tand 0.0027 at 2.5e+09 Hz -> kappa 0.001333 S/m
+[05:42:06][INFO] Substrate_4: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:42:06][INFO] Substrate_5: eps 3.550 tand 0.0027 at 2.5e+09 Hz -> kappa 0.001333 S/m
+[05:42:06][INFO] Substrate_6: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:42:06][INFO] Adding copper from gerber files
+[05:42:09][INFO] Adding metal mesh for F_Cu
+[05:42:09][INFO] Adding metal mesh for In1_Cu
+[05:42:09][INFO] Adding metal mesh for In2_Cu
+[05:42:09][INFO] Adding metal mesh for In3_Cu
+[05:42:09][INFO] Adding metal mesh for In4_Cu
+[05:42:09][INFO] Adding metal mesh for In5_Cu
+[05:42:09][INFO] Adding metal mesh for In6_Cu
+[05:42:09][INFO] Adding metal mesh for B_Cu
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-Edge_Cuts.gbr
+[05:42:09][INFO] Adding ports grid
+[05:42:09][INFO] Compiling grid
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-F_Cu.gbr
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In1_Cu.gbr
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In2_Cu.gbr
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In3_Cu.gbr
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In4_Cu.gbr
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In5_Cu.gbr
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-In6_Cu.gbr
+[05:42:09][INFO] Parsing gerber file: ./run_a/slices/J1_TX2_Diff/fab/J1_TX2_Diff-B_Cu.gbr
+[05:42:09][INFO] ### Grid Generator: get nets of interest ###
+[05:42:09][INFO] ### Grid Generator: parse gerber files ###
+[05:42:09][INFO] ### Grid Generator: generate X axis ###
+ improvement from the last ten iterations.
+  q1 = fsolve(series_sum2, self.cell_ratio)[0]
+[05:42:09][INFO] ### Grid Generator: generate Y axis ###
+[05:42:09][INFO] ### Grid Generator: generate Z axis ###
+[05:42:09][INFO] Grid line count, x: 160, y: 154 z: 64. Total number of cells: ~1.58M
+[05:42:09][INFO] Minimal cell size, x: 26.400000, y: 27.700000 z: 18.000000 [um]
+[05:42:09][INFO] Max cell size ratio, x: 2.981949, y: 2.749141 z: 2.777778 
+[05:42:09][INFO] Adding substrates
+[05:42:09][INFO] Adding MUR boundary condition
+[05:42:09][INFO] Adding vias from excellon file
+[05:42:09][INFO] Adding ports
+[05:42:09][INFO] Saving geometry to ./run_a/slices/J1_TX2_Diff/ems/geometry/geometry.xml
+[05:42:11][INFO] Parsing config
+[05:42:11][INFO] Loading config from ./run_a/slices/J1_TX2_Diff/simulation.json
+[05:42:11][INFO] Running simulation
+[05:42:11][INFO] Loading geometry from ./run_a/slices/J1_TX2_Diff/ems/geometry/geometry.xml
+[05:42:11][INFO] Simulating with excitation on port #0
+[05:42:11][INFO] Setting up ports
+[05:42:11][INFO] Starting simulation
+Note: limiting the default thread count to 2 of 96 visible CPUs (CPU affinity and/or a cgroup CPU quota)
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 160x154x64 --> 1.57696e+06 FDTD cells 
+FDTD timestep is: 4.41153e-14 s; Nyquist rate: 1133 timesteps @1.00035e+10 Hz
+Excitation signal length is: 13253 timesteps (5.8466e-10s)
+Max. number of timesteps: 72229 ( --> 5.45001 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+	You may want to choose a higher number of max. timesteps... 
+Time for 72229 iterations with 1576960.00 cells : 536.18 sec
+Speed: 212.43 MCells/s 
+[05:51:25][INFO] Loading geometry from ./run_a/slices/J1_TX2_Diff/ems/geometry/geometry.xml
+[05:51:25][INFO] Simulating with excitation on port #2
+[05:51:25][INFO] Setting up ports
+[05:51:25][INFO] Starting simulation
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 160x154x64 --> 1576960.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 1133 timesteps @10003481524.00 Hz
+Excitation signal length is: 13253 timesteps (0.00s)
+Max. number of timesteps: 72229 ( --> 5.45 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+	You may want to choose a higher number of max. timesteps... 
+Time for 72229 iterations with 1576960.00 cells : 599.94 sec
+Speed: 189.86 MCells/s 
+[06:01:43][INFO] Adding ports
+[06:01:44][INFO] Processing all data from simulation. Calculating S-parameters and impedance
+[06:01:45][INFO] Parsing config
+[06:01:45][INFO] Loading config from ./run_a/slices/J1_TX2_Diff/simulation.json
+[06:01:45][INFO] Postprocessing
+[06:01:45][INFO] Processing all data from simulation. Calculating Delay & Impedance
+[06:01:45][INFO] Processing all data from simulation. Calculating differential S-parameters and impedance
+[06:01:45][INFO] Creating and filling SE matrix
+[06:01:45][INFO] Creating and filling SDD matrix
+[06:01:45][INFO] Saved touchstone data_se.s4p
+[06:01:45][INFO] Saved touchstone data_sdd.s2p
+[06:01:45][INFO] Rendering S-parameter plots
+[06:01:46][INFO] Rendering impedance plots
+[06:01:46][INFO] Rendering smith charts
+[06:01:46][INFO] Rendering differential pair S-parameter plots
+[06:01:46][INFO] Rendering differential pair impedance plots
+[06:01:46][INFO] Rendering trace delay plots
+[06:01:46][INFO] Calculate channel response
+RUNTIME_S=1185

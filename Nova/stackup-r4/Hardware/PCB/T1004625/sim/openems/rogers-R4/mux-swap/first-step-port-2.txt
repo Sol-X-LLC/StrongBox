@@ -1,0 +1,50 @@
+violations | clearance | Clearance violation (netclass 'POWER' clearance 0.0900 mm; actual 0.0500 mm) | Track [GND] on F.Cu, length 0.7000 mm @local -1.00,-0.60 ; Pad 1 [unconnected-(UM2-RSVD1-Pad1)] of UM2 on F.Cu @local -0.25,-1.00
+violations | shorting_items | Items shorting two nets (nets J2_VBUSDET and USB_HTX_P) | Track [J2_VBUSDET] on F.Cu, length 0.1000 mm @local -1.60,-0.20 ; Pad 3 [USB_HTX_P] of UM2 on F.Cu @local -1.15,-0.10
+violations | shorting_items | Items shorting two nets (nets GND and J2_RX1_P) | Pad 21 [GND] of UM2 on F.Cu @local -0.00,1.15 ; Track [J2_RX1_P] on F.Cu, length 0.8000 mm @local 0.25,3.30
+violations | clearance | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0250 mm) | Track [J2_RX1_P] on F.Cu, length 0.5985 mm @local 0.48,3.40 ; Pad 11 [GND] of UM2 on F.Cu @local 0.25,3.30
+violations | clearance | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0300 mm) | Pad 7 [USB_HRX_P] of UM2 on F.Cu @local -1.15,1.90 ; Track [USB_HRX_N] on F.Cu, length 4.3750 mm @local -1.55,1.80
+violations | clearance | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0700 mm) | Track [J2_RX1_P] on F.Cu, length 1.0252 mm @local 2.36,3.94 ; Track [J2_RX1_N] on F.Cu, length 1.6476 mm @local 1.75,2.40
+violations | clearance | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0300 mm) | Track [USB_HRX_P] on F.Cu, length 4.3750 mm @local -1.55,1.40 ; Pad 6 [+3V3_B] of UM2 on F.Cu @local -1.15,1.40
+violations | shorting_items | Items shorting two nets (nets USB_HRX_N and USB_HRX_P) | Track [USB_HRX_N] on F.Cu, length 0.3000 mm @local -1.25,1.80 ; Pad 7 [USB_HRX_P] of UM2 on F.Cu @local -1.15,1.90
+violations | shorting_items | Items shorting two nets (nets USB_HRX_P and +3V3_B) | Track [USB_HRX_P] on F.Cu, length 0.3000 mm @local -1.25,1.40 ; Pad 6 [+3V3_B] of UM2 on F.Cu @local -1.15,1.40
+violations | tracks_crossing | Tracks crossing | Track [J2_RX1_N] on F.Cu, length 2.2699 mm @local 1.11,3.47 ; Track [J2_RX1_P] on F.Cu, length 0.9270 mm @local 1.60,2.90
+violations | shorting_items | Items shorting two nets (nets J2_DIR and USB_HRX_N) | Track [J2_DIR] on F.Cu, length 2.1000 mm @local -0.80,4.60 ; Pad 8 [USB_HRX_N] of UM2 on F.Cu @local -1.15,2.40
+violations | clearance | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0050 mm) | Track [USB_HTX_P] on F.Cu, length 1.1500 mm @local -1.25,0.20 ; Pad 4 [USB_HTX_N] of UM2 on F.Cu @local -1.15,0.40
+violations | shorting_items | Items shorting two nets (nets +3V3_B and GND) | Track [+3V3_B] on F.Cu, length 0.7000 mm @local -1.50,1.00 ; Pad 5 [GND] of UM2 on F.Cu @local -1.15,0.90
+violations | shorting_items | Items shorting two nets (nets GND and unconnected-(UM2-RSVD1-Pad1)) | Via [GND] on F.Cu - B.Cu @local -0.30,-0.60 ; Pad 1 [unconnected-(UM2-RSVD1-Pad1)] of UM2 on F.Cu @local -0.25,-1.00
+violations | clearance | Clearance violation (netclass 'POWER' clearance 0.0900 mm; actual 0.0500 mm) | Track [GND] on F.Cu, length 0.7000 mm @local -1.00,-0.60 ; Pad 1 [unconnected-(UM2-RSVD1-Pad1)] of UM2 on F.Cu @local -0.25,-1.00
+violations | clearance | Clearance violation (netclass 'POWER' clearance 0.0900 mm; actual 0.0500 mm) | Track [GND] on F.Cu, length 0.7000 mm @local -1.00,-0.60 ; Pad 1 [unconnected-(UM2-RSVD1-Pad1)] of UM2 on F.Cu @local -0.25,-1.00
+violations | clearance | Clearance violation (netclass 'POWER' clearance 0.0900 mm; actual 0.0500 mm) | Track [GND] on F.Cu, length 0.7000 mm @local -1.00,-0.60 ; Pad 1 [unconnected-(UM2-RSVD1-Pad1)] of UM2 on F.Cu @local -0.25,-1.00
+violations | hole_clearance | Hole clearance violation (board setup constraints hole clearance 0.1500 mm; actual 0.0000  | Pad 1 [unconnected-(UM2-RSVD1-Pad1)] of UM2 on F.Cu @local -0.25,-1.00 ; Via [GND] on F.Cu - B.Cu @local -0.30,-0.60
+violations | solder_mask_bridge | Front solder mask aperture bridges items with different nets | Track [J2_RX1_P] on F.Cu, length 0.8000 mm @local 0.25,3.30 ; Pad 21 [GND] of UM2 on F.Cu @local -0.00,1.15
+violations | solder_mask_bridge | Front solder mask aperture bridges items with different nets | Track [J2_RX1_P] on F.Cu, length 0.8000 mm @local 0.25,3.30 ; Pad 11 [GND] of UM2 on F.Cu @local 0.25,3.30
+violations | solder_mask_bridge | Front solder mask aperture bridges items with different nets | Track [USB_HRX_P] on F.Cu, length 0.3000 mm @local -1.25,1.40 ; Pad 6 [+3V3_B] of UM2 on F.Cu @local -1.15,1.40
+violations | solder_mask_bridge | Front solder mask aperture bridges items with different nets | Track [USB_HRX_N] on F.Cu, length 0.3000 mm @local -1.25,1.80 ; Pad 7 [USB_HRX_P] of UM2 on F.Cu @local -1.15,1.90
+violations | solder_mask_bridge | Front solder mask aperture bridges items with different nets | Via [GND] on F.Cu - B.Cu @local -0.30,-0.60 ; Pad 1 [unconnected-(UM2-RSVD1-Pad1)] of UM2 on F.Cu @local -0.25,-1.00
+violations | track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.1414 mm @local -0.00,-2.50
+violations | track_dangling | Track has unconnected end | Track [+5V_B] on F.Cu, length 0.4000 mm @local -0.80,-2.30
+violations | track_dangling | Track has unconnected end | Track [+3V3_B] on F.Cu, length 0.7000 mm @local -1.50,1.00
+violations | track_dangling | Track has unconnected end | Track [USB_HTX_P] on F.Cu, length 1.1500 mm @local -1.25,0.20
+violations | track_dangling | Track has unconnected end | Track [USB_HTX_N] on F.Cu, length 1.0500 mm @local -1.25,0.60
+violations | track_dangling | Track has unconnected end | Track [J2_DIR] on F.Cu, length 2.1000 mm @local -0.80,4.60
+violations | via_dangling | Via is not connected or connected on only one layer | Via [unconnected-(UM2-RSVD2-Pad10)] on F.Cu - B.Cu @local -0.40,3.00
+violations | track_dangling | Track has unconnected end | Track [J2_RX1_P] on F.Cu, length 0.5985 mm @local 0.48,3.40
+violations | track_dangling | Track has unconnected end | Track [J2_RX1_N] on F.Cu, length 2.2699 mm @local 1.11,3.47
+violations | track_dangling | Track has unconnected end | Track [J2_CC1] on F.Cu, length 0.2000 mm @local -1.70,-1.40
+violations | track_dangling | Track has unconnected end | Track [J2_CC2] on F.Cu, length 0.2000 mm @local -1.50,-2.00
+violations | track_dangling | Track has unconnected end | Track [J2_VBUSDET] on F.Cu, length 0.1000 mm @local -1.60,-0.20
+unconnected_items | unconnected_items | Missing connection between items | Pad 11 [GND] of UM2 on F.Cu @local 0.25,3.30 ; Via [GND] on F.Cu - B.Cu @local -1.50,3.90
+unconnected_items | unconnected_items | Missing connection between items | Pad 4 [GND] of UC2 on B.Cu @local -5.10,-0.35 ; Via [GND] on F.Cu - B.Cu @local -2.79,-0.19
+unconnected_items | unconnected_items | Missing connection between items | Pad 10 [GND] of UC2 on B.Cu @local -5.50,-1.85 ; Pad 4 [GND] of UC2 on B.Cu @local -5.10,-0.35
+unconnected_items | unconnected_items | Missing connection between items | Pad 12 [+5V_B] of UC2 on B.Cu @local -4.70,-1.85 ; Via [+5V_B] on F.Cu - B.Cu @local -3.70,-3.50
+unconnected_items | unconnected_items | Missing connection between items | Pad 6 [+3V3_B] of UM2 on F.Cu @local -1.15,1.40 ; Track [+3V3_B] on F.Cu, length 0.7000 mm @local -1.50,1.00
+unconnected_items | unconnected_items | Missing connection between items | Track [USB_HTX_P] on F.Cu, length 1.1500 mm @local -1.25,0.20 ; Pad 3 [USB_HTX_P] of UM2 on F.Cu @local -1.15,-0.10
+unconnected_items | unconnected_items | Missing connection between items | Track [USB_HTX_N] on F.Cu, length 1.0500 mm @local -1.25,0.60 ; Pad 4 [USB_HTX_N] of UM2 on F.Cu @local -1.15,0.40
+unconnected_items | unconnected_items | Missing connection between items | Pad 7 [USB_HRX_P] of UM2 on F.Cu @local -1.15,1.90 ; Track [USB_HRX_P] on F.Cu, length 0.3000 mm @local -1.25,1.40
+unconnected_items | unconnected_items | Missing connection between items | Pad 8 [USB_HRX_N] of UM2 on F.Cu @local -1.15,2.40 ; Track [USB_HRX_N] on F.Cu, length 0.3000 mm @local -1.25,1.80
+unconnected_items | unconnected_items | Missing connection between items | Track [J2_DIR] on F.Cu, length 2.1000 mm @local -0.80,4.60 ; Pad 9 [J2_DIR] of UM2 on F.Cu @local -1.15,2.90
+unconnected_items | unconnected_items | Missing connection between items | Track [J2_DIR] on F.Cu, length 2.1000 mm @local -0.80,4.60 ; Pad 11 [J2_DIR] of UC2 on B.Cu @local -5.10,-1.85
+unconnected_items | unconnected_items | Missing connection between items | Track [J2_RX1_P] on F.Cu, length 0.8000 mm @local 0.25,3.30 ; Track [J2_RX1_P] on F.Cu, length 0.5985 mm @local 0.48,3.40
+unconnected_items | unconnected_items | Missing connection between items | Track [J2_CC1] on In2.Cu, length 8.6000 mm @local 6.60,-1.10 ; Pad 2 [J2_CC1] of UC2 on B.Cu @local -4.65,-0.90
+unconnected_items | unconnected_items | Missing connection between items | Track [J2_CC2] on In2.Cu, length 0.4243 mm @local -1.40,-1.90 ; Pad 1 [J2_CC2] of UC2 on B.Cu @local -4.65,-1.30
+unconnected_items | unconnected_items | Missing connection between items | Track [J2_VBUSDET] on F.Cu, length 0.4000 mm @local -2.40,-1.40 ; Pad 5 [J2_VBUSDET] of UC2 on B.Cu @local -5.50,-0.35

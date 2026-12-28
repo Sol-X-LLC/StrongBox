@@ -1,0 +1,45 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _45e7c4a0-20241224 OPENFOAM=2412 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : electroThermalFoam
+Date   : Dec 27 2026
+Time   : 04:44:56
+Host   : 68a186dc-53ae-4f10-bb93-d2bd00146184
+PID    : 8250
+--> FOAM Warning : 
+    From Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 552
+    PWD is not the cwd() - reverting to physical description
+I/O    : uncollated
+--> FOAM Warning : 
+    From Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 552
+    PWD is not the cwd() - reverting to physical description
+Case   : /work/run1/base_board
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+=== outer 0 ===
+GAMG:  Solving for T, Initial residual = 1, Final residual = 9.422816531e-12, No Iterations 75
+THERMAL outer 0 newton 0 max|dT| 21.06844913
+GAMG:  Solving for T, Initial residual = 0.0001206831059, Final residual = 9.760234165e-12, No Iterations 49
+THERMAL outer 0 newton 1 max|dT| 0.02369898756
+GAMG:  Solving for T, Initial residual = 5.047969346e-10, Final residual = 9.636090878e-12, No Iterations 13
+THERMAL outer 0 newton 2 max|dT| 1.522410571e-07
+ENERGY outer 0 Q_parts_W 4.217213438 Q_joule_W 0 out_plate_W 4.04205808 out_gas_W 0 out_rad_W 0.1751553582 closure -1.219524481e-11 Tmax_K 374.2091647 Tmin_K 343.1663449
+End
+

@@ -1,0 +1,35 @@
+{
+ "case": "ccx_holes_via_8_0p72_2",
+ "footprint_mm": 8.0,
+ "vias": 1,
+ "bc": "holes",
+ "nodes": 251321,
+ "elements": 234784,
+ "R_sink_KW": 2.0,
+ "P_hub_W": 0.72,
+ "hubA": {
+  "fv_max_K": 39.4775550394646,
+  "ccx_max_K": 38.54712,
+  "max_diff_pct": -2.3568709828520773,
+  "fv_mean_K": 38.06023708080984,
+  "ccx_mean_K": 37.12068458007812,
+  "mean_diff_pct": -2.4685934003428667
+ },
+ "hubB": {
+  "fv_max_K": 39.86949606191746,
+  "ccx_max_K": 38.948952500000004,
+  "max_diff_pct": -2.3088918919061507,
+  "fv_mean_K": 38.46149050023603,
+  "ccx_mean_K": 37.52185123046875,
+  "mean_diff_pct": -2.443065147882184
+ },
+ "shard": "ccx:holes_via:8:0.72:2",
+ "config": "holes_via",
+ "dx_mm": 0.5,
+ "nz_diel": 2,
+ "ccx_version": "This is Version 2.20",
+ "wall_s": 13.229418168019038,
+ "work_dir": "/work/out/ccx_holes_via_8_0p72_2_work",
+ "max_abs_hub_max_diff_pct": 2.3568709828520773,
+ "max_abs_hub_mean_diff_pct": 2.4685934003428667
+}

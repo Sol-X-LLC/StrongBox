@@ -1,0 +1,805 @@
+{
+  "board": {
+    "design_settings": {
+      "meta": {
+        "version": 2
+      },
+      "rules": {
+        "min_clearance": 0.09,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.25,
+        "min_hole_clearance": 0.15,
+        "min_hole_to_hole": 0.2,
+        "min_silk_clearance": 0.0,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.09,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.4,
+        "solder_mask_to_copper_clearance": 0.0
+      }
+    }
+  },
+  "boards": [],
+  "erc": {
+    "meta": {
+      "version": 0
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "T1004625-Orin-Camera-Connection.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.09,
+        "diff_pair_gap": 0.12,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.09,
+        "diff_pair_gap": 0.12,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "POWER",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.09,
+        "diff_pair_gap": 0.11,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.14,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB3_SS_90R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.14,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.09,
+        "diff_pair_gap": 0.11,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.14,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB2_HS_90R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.14,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "POWER",
+        "pattern": "\\+1V2C_A"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+1V2C_B"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+1V2_A"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+1V2_B"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+3V3SS_A"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+3V3SS_B"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+3V3_A"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+3V3_B"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+5V_A"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+5V_B"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "\\+5V_IN"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "U5_SW"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "U6_SW"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "U7_SW"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "U8_SW"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_J3"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_J4"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_J5"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_J6"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_J7"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_J8"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_US_A"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "VBUS_US_B"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS3_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS3_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS3_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS3_HTX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS4_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS4_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS4_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS4_HTX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS5_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS5_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS5_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS5_HTX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS6_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS6_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS6_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS6_HTX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS7_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS7_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS7_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS7_HTX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS8_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS8_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS8_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "DS8_HTX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J1_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J2_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J3_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J4_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J5_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J6_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J7_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_RX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_RX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_RX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_RX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX1_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX1_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX2_N_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "J8_TX2_P_M"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USA_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USA_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USA_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USA_HTX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USB_HRX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USB_HRX_P"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USB_HTX_N"
+      },
+      {
+        "netclass": "USB3_SS_90R",
+        "pattern": "USB_HTX_P"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS3_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS3_DP"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS4_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS4_DP"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS5_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS5_DP"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS6_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS6_DP"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS7_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS7_DP"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS8_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "DS8_DP"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "USA_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "USA_DP"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "USB_DM"
+      },
+      {
+        "netclass": "USB2_HS_90R",
+        "pattern": "USB_DP"
+      }
+    ]
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    }
+  },
+  "sheets": [
+    [
+      "bfc568b8-d89a-5c79-bf75-95a4ecd61f5b",
+      "Root"
+    ]
+  ],
+  "text_variables": {
+    "STACKUP": "8L RO4003C/RO4450F 1.600 mm, foil-laminated outer"
+  }
+}

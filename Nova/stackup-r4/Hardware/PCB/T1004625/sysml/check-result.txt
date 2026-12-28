@@ -1,0 +1,43 @@
+checker: OMG SysML v2 Pilot Implementation, release 2026-10, jupyter-sysml-kernel-0.64.0 (zip sha256 f6d1a50d1446396c8a1c060d84a448fbb498f178ceea99d7e232a50354afa7ac)
+openjdk version "21.0.13.1" 2026-11-17 LTS
+run: 2026-12-28T03:42:05Z, clean Linux container
+== T1004625.sysml sha256=71a4a5cc88d567dedce38d16577f57f92a3e06e3d725b380ff4b52beb710a355 exit=0
+T1004625.sysml: syntax_errors=0 semantic_errors=0 warnings=0
+== planted_type.sysml sha256=9a147b5b6d47d150545b33cc44848955ebcbc839ad590f176348b2fddc6e9765 exit=2
+planted_type.sysml: syntax_errors=0 semantic_errors=4 warnings=0
+  ERROR line 921: Couldn't resolve reference to Type 'SI_99'.
+  ERROR line 921: A requirement must be typed by one requirement definition.
+  ERROR line 1098: A usage must be typed by definitions.
+  ERROR line 1394: A requirement must be typed by one requirement definition.
+== planted_ref.sysml sha256=853e06fa181cfb1c908e10726bdf5485d495da7fc520d0c044a2b806e9a9c4b6 exit=2
+planted_ref.sysml: syntax_errors=0 semantic_errors=2 warnings=0
+  ERROR line 1067: Couldn't resolve reference to Feature 'Specificaton::spec'.
+  ERROR line 1067: Couldn't resolve reference to Feature 'sys_01'.
+== planted_syntax.sysml sha256=207b13667df7f97850e3bf3367c612070282784a420db039ccc013608d3fc08e exit=2
+planted_syntax.sysml: syntax_errors=2 semantic_errors=1653 warnings=168
+  ERROR line 156: no viable alternative at input 'doc'
+  ERROR line 2078: extraneous input '}' expecting EOF
+  ERROR line 857: Couldn't resolve reference to Namespace 'Definitions'.
+  ERROR line 859: Couldn't resolve reference to Type 'SYS_01'.
+  ERROR line 860: Couldn't resolve reference to Type 'SYS_02'.
+RESULT: model accepted, 3 planted errors rejected
+
+== check_trace.py
+trace consistent: 168 rows, every PASS/FAIL row has an evidence file
+== check_trace.py --selftest
+unmodified copy: accepted
+planted PASS without an evidence path: caught: SYS-03: PASS without an evidence path
+planted evidence path that does not exist: caught: SYS-03: evidence path sysml/evidence/no-such-file.json does not exist
+planted UNMEASURED row turned into PASS: caught: SYS-01: PASS without an evidence path
+planted wrong verdict in the model only: caught: SYS-01: trace.csv and the SysML model disagree
+planted another board hash: caught: SYS-03: not bound to the pinned board and stackup rows
+planted UNMEASURED without an owner: caught: SYS-01: UNMEASURED needs the missing evidence and an owner
+== build.py --selftest
+ok rejected missing evidence row: SYS-01: evidence TR:999 does not exist
+ok rejected orphaned evidence row: evidence rows with no requirement and no reason: TR:84
+ok rejected unknown parent: SYS-02: unknown parent SYS-99
+ok rejected source line never frozen: source skew-report.md:999 is not in evidence/source-lines.json
+ok rejected audit row left unmapped: crosswalk and audit checklist differ: STK-14
+ok rejected bad PRD reference: source PRD#Z-9 is not in evidence/source-lines.json
+ok rejected verdict on FR-4 rows hash: binding SI-01: stackup rows hash is not the target
+ok rejected verdict on wrong board: binding SI-01: board hash is not the target

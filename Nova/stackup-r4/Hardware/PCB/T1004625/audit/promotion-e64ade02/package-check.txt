@@ -1,0 +1,5 @@
+89da3bf09ceca703a6683016a7ead8885c00413634aa3a9224bb249128f8ae04  T1004625-kicad10-deliverable.zip
+zip sha256 89da3bf09ceca703a6683016a7ead8885c00413634aa3a9224bb249128f8ae04; files checked against the manifest(s): 112; problems: 0
+VERIFY-ZIP: PASS
+generate_bom.py --check exit 0
+BOMCHECK: PASS (generator BOM agrees with the schematic)

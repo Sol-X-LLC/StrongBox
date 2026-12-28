@@ -1,0 +1,619 @@
+{
+ "inputs": {
+  "outer": {
+   "w": 0.14,
+   "s": 0.11,
+   "h": 0.099,
+   "t": 0.043,
+   "er": 3.52,
+   "tm": 0.02,
+   "erm": 3.5,
+   "etch": 0.0
+  },
+  "inner": {
+   "w": 0.11,
+   "s": 0.13,
+   "below": 0.305,
+   "above": 0.086,
+   "t": 0.018,
+   "er_below": 3.55,
+   "er_above": 3.52,
+   "etch": 0.0
+  },
+  "tolerance": {
+   "ms": {
+    "pressed bondply h (ply 0.102+/-0.018, CU4000 foil)": {
+     "h": [
+      0.081,
+      0.117
+     ]
+    },
+    "bondply Dk (3.52+/-0.05 at 10 GHz; 2.5 GHz unpublished)": {
+     "er": [
+      3.42,
+      3.62
+     ]
+    },
+    "finished copper": {
+     "t": [
+      0.033,
+      0.05
+     ]
+    },
+    "mask thickness": {
+     "tm": [
+      0.0,
+      0.025
+     ]
+    },
+    "etch trapezoid per side": {
+     "etch": [
+      0.0,
+      0.01
+     ]
+    }
+   },
+   "sl": {
+    "pressed bondply (ply 0.102+/-0.018 and fill)": {
+     "above": [
+      0.064,
+      0.104
+     ]
+    },
+    "core thickness": {
+     "below": [
+      0.28,
+      0.33
+     ]
+    },
+    "core Dk 3.38+/-0.05 process to 3.55 design": {
+     "er_below": [
+      3.33,
+      3.55
+     ]
+    },
+    "bondply Dk (2.5 GHz unpublished)": {
+     "er_above": [
+      3.42,
+      3.62
+     ]
+    },
+    "inner copper": {
+     "t": [
+      0.015,
+      0.02
+     ]
+    },
+    "etch trapezoid per side": {
+     "etch": [
+      0.0,
+      0.005
+     ]
+    }
+   }
+  },
+  "width": {
+   "ms": {
+    "etched width +-10 % (WORKING)": {
+     "w": [
+      0.126,
+      0.154
+     ]
+    }
+   },
+   "sl": {
+    "etched width +-10 % (WORKING)": {
+     "w": [
+      0.099,
+      0.121
+     ]
+    }
+   }
+  },
+  "rows_sha256": "37776ac2fa7e7f9aa32cef0050eac3d958d2da029026a5e61ee4f959c6563144"
+ },
+ "thickness": {
+  "nominal_mm": 1.62,
+  "rss_mm": [
+   1.547,
+   1.685
+  ],
+  "all_worst_mm": [
+   1.374,
+   1.816
+  ],
+  "window_mm": [
+   1.44,
+   1.76
+  ]
+ },
+ "outer_A_xs2d": {
+  "hmin_um": [
+   2,
+   1,
+   0.5
+  ],
+  "zdiff": [
+   86.243,
+   86.363,
+   86.418
+  ],
+  "extrapolated": 86.47
+ },
+ "outer_B_fd2d": {
+  "levels": [
+   {
+    "hmin_um": 2.0,
+    "zdiff": 86.38920795173827,
+    "eeff_odd": 2.5977495208692867
+   },
+   {
+    "hmin_um": 1.0,
+    "zdiff": 86.49111761928523,
+    "eeff_odd": 2.597599863376108
+   },
+   {
+    "hmin_um": 0.5,
+    "zdiff": 86.53471047003228,
+    "eeff_odd": 2.5975601453898634
+   }
+  ],
+  "extrapolated": 86.57
+ },
+ "outer_tolerance": {
+  "material_and_process": {
+   "nominal_2um": 86.24,
+   "single": {
+    "pressed bondply h (ply 0.102+/-0.018, CU4000 foil)": {
+     "param": "h",
+     "range": [
+      0.081,
+      0.117
+     ],
+     "zdiff_at_low": 80.39,
+     "zdiff_at_high": 90.61
+    },
+    "bondply Dk (3.52+/-0.05 at 10 GHz; 2.5 GHz unpublished)": {
+     "param": "er",
+     "range": [
+      3.42,
+      3.62
+     ],
+     "zdiff_at_low": 87.04,
+     "zdiff_at_high": 85.47
+    },
+    "finished copper": {
+     "param": "t",
+     "range": [
+      0.033,
+      0.05
+     ],
+     "zdiff_at_low": 89.34,
+     "zdiff_at_high": 84.28
+    },
+    "mask thickness": {
+     "param": "tm",
+     "range": [
+      0.0,
+      0.025
+     ],
+     "zdiff_at_low": 94.53,
+     "zdiff_at_high": 84.8
+    },
+    "etch trapezoid per side": {
+     "param": "etch",
+     "range": [
+      0.0,
+      0.01
+     ],
+     "zdiff_at_low": 86.24,
+     "zdiff_at_high": 89.46
+    }
+   },
+   "rss": [
+    79.86,
+    96.65
+   ],
+   "all_worst": [
+    76.67,
+    107.95
+   ],
+   "all_worst_low_inputs": {
+    "h": 0.081,
+    "er": 3.62,
+    "t": 0.05,
+    "tm": 0.025,
+    "etch": 0.0
+   },
+   "all_worst_high_inputs": {
+    "h": 0.117,
+    "er": 3.42,
+    "t": 0.033,
+    "tm": 0.0,
+    "etch": 0.01
+   }
+  },
+  "plus_etched_width": {
+   "nominal_2um": 86.24,
+   "single": {
+    "pressed bondply h (ply 0.102+/-0.018, CU4000 foil)": {
+     "param": "h",
+     "range": [
+      0.081,
+      0.117
+     ],
+     "zdiff_at_low": 80.39,
+     "zdiff_at_high": 90.61
+    },
+    "bondply Dk (3.52+/-0.05 at 10 GHz; 2.5 GHz unpublished)": {
+     "param": "er",
+     "range": [
+      3.42,
+      3.62
+     ],
+     "zdiff_at_low": 87.04,
+     "zdiff_at_high": 85.47
+    },
+    "finished copper": {
+     "param": "t",
+     "range": [
+      0.033,
+      0.05
+     ],
+     "zdiff_at_low": 89.34,
+     "zdiff_at_high": 84.28
+    },
+    "mask thickness": {
+     "param": "tm",
+     "range": [
+      0.0,
+      0.025
+     ],
+     "zdiff_at_low": 94.53,
+     "zdiff_at_high": 84.8
+    },
+    "etch trapezoid per side": {
+     "param": "etch",
+     "range": [
+      0.0,
+      0.01
+     ],
+     "zdiff_at_low": 86.24,
+     "zdiff_at_high": 89.46
+    },
+    "etched width +-10 % (WORKING)": {
+     "param": "w",
+     "range": [
+      0.126,
+      0.154
+     ],
+     "zdiff_at_low": 92.57,
+     "zdiff_at_high": 80.06
+    }
+   },
+   "rss": [
+    77.36,
+    98.43
+   ],
+   "all_worst": [
+    71.08,
+    115.54
+   ],
+   "all_worst_low_inputs": {
+    "h": 0.081,
+    "er": 3.62,
+    "t": 0.05,
+    "tm": 0.025,
+    "etch": 0.0,
+    "w": 0.154
+   },
+   "all_worst_high_inputs": {
+    "h": 0.117,
+    "er": 3.42,
+    "t": 0.033,
+    "tm": 0.0,
+    "etch": 0.01,
+    "w": 0.126
+   }
+  }
+ },
+ "outer_loss_delay": {
+  "eeff_odd": 2.5984,
+  "zodd": 43.181,
+  "tpd_ps_per_mm": 5.3769,
+  "filling_factor": {
+   "bondply": 0.638,
+   "mask": 0.183
+  },
+  "2.5 GHz": {
+   "dielectric_dB_per_mm": 0.00261,
+   "conductor_smooth_dB_per_mm": 0.00601,
+   "total_dB_per_mm_by_Rq_um": {
+    "0.0": 0.00862,
+    "1.0": 0.01121,
+    "2.0": 0.01348,
+    "2.8": 0.01403
+   }
+  },
+  "5.0 GHz": {
+   "dielectric_dB_per_mm": 0.00522,
+   "conductor_smooth_dB_per_mm": 0.0085,
+   "total_dB_per_mm_by_Rq_um": {
+    "0.0": 0.01372,
+    "1.0": 0.01921,
+    "2.0": 0.02139,
+    "2.8": 0.02179
+   }
+  }
+ },
+ "outer_trim_option_90ohm": {
+  "pitch_mm": 0.25,
+  "width_mm": 0.1316,
+  "gap_mm": 0.1184
+ },
+ "inner_A_xs2d": {
+  "hmin_um": [
+   2,
+   1,
+   0.5
+  ],
+  "zdiff": [
+   90.514,
+   90.672,
+   90.745
+  ],
+  "extrapolated": 90.81
+ },
+ "inner_B_fd2d": {
+  "levels": [
+   {
+    "hmin_um": 2.0,
+    "zdiff": 90.64629229445593,
+    "eeff_odd": 3.530937083837605
+   },
+   {
+    "hmin_um": 1.0,
+    "zdiff": 90.79352832745677,
+    "eeff_odd": 3.5309239331656395
+   },
+   {
+    "hmin_um": 0.5,
+    "zdiff": 90.86031842614594,
+    "eeff_odd": 3.5309177172087773
+   }
+  ],
+  "extrapolated": 90.92
+ },
+ "inner_tolerance": {
+  "material_and_process": {
+   "nominal_2um": 90.51,
+   "single": {
+    "pressed bondply (ply 0.102+/-0.018 and fill)": {
+     "param": "above",
+     "range": [
+      0.064,
+      0.104
+     ],
+     "zdiff_at_low": 81.48,
+     "zdiff_at_high": 95.55
+    },
+    "core thickness": {
+     "param": "below",
+     "range": [
+      0.28,
+      0.33
+     ],
+     "zdiff_at_low": 90.29,
+     "zdiff_at_high": 90.68
+    },
+    "core Dk 3.38+/-0.05 process to 3.55 design": {
+     "param": "er_below",
+     "range": [
+      3.33,
+      3.55
+     ],
+     "zdiff_at_low": 91.56,
+     "zdiff_at_high": 90.51
+    },
+    "bondply Dk (2.5 GHz unpublished)": {
+     "param": "er_above",
+     "range": [
+      3.42,
+      3.62
+     ],
+     "zdiff_at_low": 91.34,
+     "zdiff_at_high": 89.71
+    },
+    "inner copper": {
+     "param": "t",
+     "range": [
+      0.015,
+      0.02
+     ],
+     "zdiff_at_low": 92.11,
+     "zdiff_at_high": 89.5
+    },
+    "etch trapezoid per side": {
+     "param": "etch",
+     "range": [
+      0.0,
+      0.005
+     ],
+     "zdiff_at_low": 90.51,
+     "zdiff_at_high": 93.1
+    }
+   },
+   "rss": [
+    81.39,
+    96.55
+   ],
+   "all_worst": [
+    79.7,
+    102.36
+   ],
+   "all_worst_low_inputs": {
+    "above": 0.064,
+    "below": 0.28,
+    "er_below": 3.55,
+    "er_above": 3.62,
+    "t": 0.02,
+    "etch": 0.0
+   },
+   "all_worst_high_inputs": {
+    "above": 0.104,
+    "below": 0.33,
+    "er_below": 3.33,
+    "er_above": 3.42,
+    "t": 0.015,
+    "etch": 0.005
+   }
+  },
+  "plus_etched_width": {
+   "nominal_2um": 90.51,
+   "single": {
+    "pressed bondply (ply 0.102+/-0.018 and fill)": {
+     "param": "above",
+     "range": [
+      0.064,
+      0.104
+     ],
+     "zdiff_at_low": 81.48,
+     "zdiff_at_high": 95.55
+    },
+    "core thickness": {
+     "param": "below",
+     "range": [
+      0.28,
+      0.33
+     ],
+     "zdiff_at_low": 90.29,
+     "zdiff_at_high": 90.68
+    },
+    "core Dk 3.38+/-0.05 process to 3.55 design": {
+     "param": "er_below",
+     "range": [
+      3.33,
+      3.55
+     ],
+     "zdiff_at_low": 91.56,
+     "zdiff_at_high": 90.51
+    },
+    "bondply Dk (2.5 GHz unpublished)": {
+     "param": "er_above",
+     "range": [
+      3.42,
+      3.62
+     ],
+     "zdiff_at_low": 91.34,
+     "zdiff_at_high": 89.71
+    },
+    "inner copper": {
+     "param": "t",
+     "range": [
+      0.015,
+      0.02
+     ],
+     "zdiff_at_low": 92.11,
+     "zdiff_at_high": 89.5
+    },
+    "etch trapezoid per side": {
+     "param": "etch",
+     "range": [
+      0.0,
+      0.005
+     ],
+     "zdiff_at_low": 90.51,
+     "zdiff_at_high": 93.1
+    },
+    "etched width +-10 % (WORKING)": {
+     "param": "w",
+     "range": [
+      0.099,
+      0.121
+     ],
+     "zdiff_at_low": 95.84,
+     "zdiff_at_high": 85.56
+    }
+   },
+   "rss": [
+    80.13,
+    98.57
+   ],
+   "all_worst": [
+    75.24,
+    108.38
+   ],
+   "all_worst_low_inputs": {
+    "above": 0.064,
+    "below": 0.28,
+    "er_below": 3.55,
+    "er_above": 3.62,
+    "t": 0.02,
+    "etch": 0.0,
+    "w": 0.121
+   },
+   "all_worst_high_inputs": {
+    "above": 0.104,
+    "below": 0.33,
+    "er_below": 3.33,
+    "er_above": 3.42,
+    "t": 0.015,
+    "etch": 0.005,
+    "w": 0.099
+   }
+  }
+ },
+ "inner_loss_delay": {
+  "eeff_odd": 3.5309,
+  "zodd": 45.336,
+  "tpd_ps_per_mm": 6.2679,
+  "filling_factor": {
+   "core": 0.366,
+   "bondply": 0.634
+  },
+  "2.5 GHz": {
+   "dielectric_dB_per_mm": 0.00141,
+   "conductor_smooth_dB_per_mm": 0.00855,
+   "total_dB_per_mm_by_Rq_um": {
+    "0.0": 0.00997,
+    "1.0": 0.01365,
+    "2.0": 0.01688,
+    "2.8": 0.01766
+   }
+  },
+  "5.0 GHz": {
+   "dielectric_dB_per_mm": 0.00289,
+   "conductor_smooth_dB_per_mm": 0.0121,
+   "total_dB_per_mm_by_Rq_um": {
+    "0.0": 0.01498,
+    "1.0": 0.02279,
+    "2.0": 0.02589,
+    "2.8": 0.02647
+   }
+  }
+ },
+ "inner_trim_option_90ohm": {
+  "pitch_mm": 0.24,
+  "width_mm": 0.1111,
+  "gap_mm": 0.1289
+ },
+ "inner_pressed_sweep": {
+  "0.064": 81.64,
+  "0.068": 83.59,
+  "0.082": 89.31,
+  "0.086": 90.67,
+  "0.101": 94.99,
+  "0.104": 95.72
+ },
+ "outer_pressed_sweep": {
+  "0.081": 80.51,
+  "0.099": 86.36,
+  "0.108": 88.7,
+  "0.117": 90.73,
+  "0.126": 92.5
+ },
+ "lopro_outer": {
+  "nominal": 88.7
+ },
+ "done": true
+}

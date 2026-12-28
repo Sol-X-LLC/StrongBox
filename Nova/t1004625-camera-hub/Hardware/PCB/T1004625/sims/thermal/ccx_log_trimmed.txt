@@ -1,0 +1,51 @@
+iteration= 91, error= 4.822159e-13, limit=4.542223e-13
+iteration= 92, error= 3.868927e-13, limit=4.542223e-13
+error condition (0=good, 1=bad) = 0
+# of iterations = 92
+ Using up to 2 cpu(s) for the heat flux calculation.
+
+ average flux= 0.000123
+ time avg. flux= 0.000123
+ largest residual flux= 0.000000 in node 1567 and dof 0
+ largest increment of temp= 6.169276e+01
+ largest correction to temp= 1.532598e-06 in node 60498 and dof 0
+
+ convergence
+
+ the increment size exceeds the remainder of the step and is decreased to 0.000000e+00
+
+ Using up to 2 cpu(s) for the heat flux calculation.
+
+
+ Job finished
+
+________________________________________
+
+Total CalculiX Time: 10.482927
+________________________________________
+
+*NODE, NSET=NALL
+1, 0, 0, 0
+2, 0.0005, 0, 0
+3, 0.001, 0, 0
+4, 0.0015, 0, 0
+5, 0.002, 0, 0
+6, 0.0025, 0, 0
+7, 0.003, 0, 0
+8, 0.0035, 0, 0
+9, 0.004, 0, 0
+10, 0.0045, 0, 0
+11, 0.005, 0, 0
+...
+*MATERIAL, NAME=M0
+*CONDUCTIVITY, TYPE=ORTHO
+0.65,0.65,0.65
+*SOLID SECTION, ELSET=S0, MATERIAL=M0, ORIENTATION=GLOB
+--
+*MATERIAL, NAME=M1
+*CONDUCTIVITY, TYPE=ORTHO
+19.8675,19.8675,19.8675
+*SOLID SECTION, ELSET=S1, MATERIAL=M1, ORIENTATION=GLOB
+--
+*MATERIAL, NAME=M2
+*CONDUCTIVITY, TYPE=ORTHO

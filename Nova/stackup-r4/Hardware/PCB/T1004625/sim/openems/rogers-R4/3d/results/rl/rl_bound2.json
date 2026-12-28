@@ -1,0 +1,261 @@
+{
+ "evidence": "CALCULATED",
+ "board_sha256": "982745b4e590ded95adc93630333e579daa2bf888bec6a39d7ae4eba553db2da",
+ "summary": {
+  "as_routed": {
+   "over_minus10": 11,
+   "of": 32,
+   "worst_db": -7.31
+  },
+  "coupled_to_target": {
+   "over_minus10": 19,
+   "of": 32,
+   "worst_db": -7.6
+  },
+  "uncoupled_to_target": {
+   "over_minus10": 1,
+   "of": 32,
+   "worst_db": -9.83
+  },
+  "both_to_target": {
+   "over_minus10": 8,
+   "of": 32,
+   "worst_db": -8.7
+  },
+  "as_routed_via45": {
+   "over_minus10": 10,
+   "of": 32,
+   "worst_db": -7.31
+  }
+ },
+ "via_piece_2d": {
+  "zvia_40": {
+   "1.25": {
+    "sdd11": -30.07,
+    "sdd21": -0.087
+   },
+   "2.5": {
+    "sdd11": -23.34,
+    "sdd21": -0.152
+   },
+   "5": {
+    "sdd11": -17.37,
+    "sdd21": -0.288
+   }
+  },
+  "zvia_45": {
+   "1.25": {
+    "sdd11": -31.73,
+    "sdd21": -0.086
+   },
+   "2.5": {
+    "sdd11": -24.9,
+    "sdd21": -0.146
+   },
+   "5": {
+    "sdd11": -18.93,
+    "sdd21": -0.263
+   }
+  },
+  "zvia_30": {
+   "1.25": {
+    "sdd11": -26.58,
+    "sdd21": -0.092
+   },
+   "2.5": {
+    "sdd11": -20.04,
+    "sdd21": -0.176
+   },
+   "5": {
+    "sdd11": -14.14,
+    "sdd21": -0.379
+   }
+  },
+  "zvia_60": {
+   "1.25": {
+    "sdd11": -36.68,
+    "sdd21": -0.084
+   },
+   "2.5": {
+    "sdd11": -29.8,
+    "sdd21": -0.137
+   },
+   "5": {
+    "sdd11": -23.92,
+    "sdd21": -0.224
+   }
+  }
+ },
+ "channels": {
+  "as_routed": {
+   "RX1_J1_to_USA_HRX": -10.65,
+   "TX1_USA_HTX_to_J1": -12.09,
+   "RX2_J1_to_USA_HRX": -10.66,
+   "TX2_USA_HTX_to_J1": -9.33,
+   "RX1_J2_to_USB_HRX": -12.64,
+   "TX1_USB_HTX_to_J2": -13.12,
+   "RX2_J2_to_USB_HRX": -12.4,
+   "TX2_USB_HTX_to_J2": -10.53,
+   "RX1_J3_to_DS3_HRX": -13.05,
+   "TX1_DS3_HTX_to_J3": -9.71,
+   "RX2_J3_to_DS3_HRX": -12.98,
+   "TX2_DS3_HTX_to_J3": -7.31,
+   "RX1_J4_to_DS4_HRX": -10.03,
+   "TX1_DS4_HTX_to_J4": -9.84,
+   "RX2_J4_to_DS4_HRX": -11.03,
+   "TX2_DS4_HTX_to_J4": -7.66,
+   "RX1_J5_to_DS5_HRX": -9.43,
+   "TX1_DS5_HTX_to_J5": -11.46,
+   "RX2_J5_to_DS5_HRX": -10.59,
+   "TX2_DS5_HTX_to_J5": -8.45,
+   "RX1_J6_to_DS6_HRX": -9.39,
+   "TX1_DS6_HTX_to_J6": -12.77,
+   "RX2_J6_to_DS6_HRX": -10.27,
+   "TX2_DS6_HTX_to_J6": -10.39,
+   "RX1_J7_to_DS7_HRX": -8.97,
+   "TX1_DS7_HTX_to_J7": -11.91,
+   "RX2_J7_to_DS7_HRX": -10.3,
+   "TX2_DS7_HTX_to_J7": -9.6,
+   "RX1_J8_to_DS8_HRX": -10.18,
+   "TX1_DS8_HTX_to_J8": -10.08,
+   "RX2_J8_to_DS8_HRX": -11.54,
+   "TX2_DS8_HTX_to_J8": -8.01
+  },
+  "coupled_to_target": {
+   "RX1_J1_to_USA_HRX": -9.11,
+   "TX1_USA_HTX_to_J1": -11.4,
+   "RX2_J1_to_USA_HRX": -9.12,
+   "TX2_USA_HTX_to_J1": -9.15,
+   "RX1_J2_to_USB_HRX": -9.69,
+   "TX1_USB_HTX_to_J2": -13.0,
+   "RX2_J2_to_USB_HRX": -9.97,
+   "TX2_USB_HTX_to_J2": -10.85,
+   "RX1_J3_to_DS3_HRX": -12.54,
+   "TX1_DS3_HTX_to_J3": -10.35,
+   "RX2_J3_to_DS3_HRX": -11.48,
+   "TX2_DS3_HTX_to_J3": -7.93,
+   "RX1_J4_to_DS4_HRX": -9.06,
+   "TX1_DS4_HTX_to_J4": -9.57,
+   "RX2_J4_to_DS4_HRX": -9.07,
+   "TX2_DS4_HTX_to_J4": -7.6,
+   "RX1_J5_to_DS5_HRX": -9.81,
+   "TX1_DS5_HTX_to_J5": -10.83,
+   "RX2_J5_to_DS5_HRX": -9.94,
+   "TX2_DS5_HTX_to_J5": -8.37,
+   "RX1_J6_to_DS6_HRX": -10.4,
+   "TX1_DS6_HTX_to_J6": -10.93,
+   "RX2_J6_to_DS6_HRX": -10.27,
+   "TX2_DS6_HTX_to_J6": -9.31,
+   "RX1_J7_to_DS7_HRX": -9.26,
+   "TX1_DS7_HTX_to_J7": -10.6,
+   "RX2_J7_to_DS7_HRX": -9.93,
+   "TX2_DS7_HTX_to_J7": -8.94,
+   "RX1_J8_to_DS8_HRX": -10.69,
+   "TX1_DS8_HTX_to_J8": -9.53,
+   "RX2_J8_to_DS8_HRX": -11.35,
+   "TX2_DS8_HTX_to_J8": -7.8
+  },
+  "uncoupled_to_target": {
+   "RX1_J1_to_USA_HRX": -11.31,
+   "TX1_USA_HTX_to_J1": -11.66,
+   "RX2_J1_to_USA_HRX": -11.47,
+   "TX2_USA_HTX_to_J1": -12.45,
+   "RX1_J2_to_USB_HRX": -11.37,
+   "TX1_USB_HTX_to_J2": -11.33,
+   "RX2_J2_to_USB_HRX": -11.42,
+   "TX2_USB_HTX_to_J2": -12.09,
+   "RX1_J3_to_DS3_HRX": -10.11,
+   "TX1_DS3_HTX_to_J3": -10.58,
+   "RX2_J3_to_DS3_HRX": -10.45,
+   "TX2_DS3_HTX_to_J3": -11.09,
+   "RX1_J4_to_DS4_HRX": -10.62,
+   "TX1_DS4_HTX_to_J4": -10.67,
+   "RX2_J4_to_DS4_HRX": -11.04,
+   "TX2_DS4_HTX_to_J4": -11.48,
+   "RX1_J5_to_DS5_HRX": -11.3,
+   "TX1_DS5_HTX_to_J5": -11.52,
+   "RX2_J5_to_DS5_HRX": -10.91,
+   "TX2_DS5_HTX_to_J5": -12.24,
+   "RX1_J6_to_DS6_HRX": -10.58,
+   "TX1_DS6_HTX_to_J6": -10.06,
+   "RX2_J6_to_DS6_HRX": -10.86,
+   "TX2_DS6_HTX_to_J6": -10.41,
+   "RX1_J7_to_DS7_HRX": -11.35,
+   "TX1_DS7_HTX_to_J7": -9.83,
+   "RX2_J7_to_DS7_HRX": -11.41,
+   "TX2_DS7_HTX_to_J7": -10.11,
+   "RX1_J8_to_DS8_HRX": -11.17,
+   "TX1_DS8_HTX_to_J8": -12.12,
+   "RX2_J8_to_DS8_HRX": -11.25,
+   "TX2_DS8_HTX_to_J8": -12.92
+  },
+  "both_to_target": {
+   "RX1_J1_to_USA_HRX": -11.29,
+   "TX1_USA_HTX_to_J1": -10.44,
+   "RX2_J1_to_USA_HRX": -10.55,
+   "TX2_USA_HTX_to_J1": -11.19,
+   "RX1_J2_to_USB_HRX": -11.29,
+   "TX1_USB_HTX_to_J2": -10.27,
+   "RX2_J2_to_USB_HRX": -10.55,
+   "TX2_USB_HTX_to_J2": -11.03,
+   "RX1_J3_to_DS3_HRX": -9.48,
+   "TX1_DS3_HTX_to_J3": -10.94,
+   "RX2_J3_to_DS3_HRX": -8.9,
+   "TX2_DS3_HTX_to_J3": -11.9,
+   "RX1_J4_to_DS4_HRX": -9.44,
+   "TX1_DS4_HTX_to_J4": -10.91,
+   "RX2_J4_to_DS4_HRX": -8.88,
+   "TX2_DS4_HTX_to_J4": -11.87,
+   "RX1_J5_to_DS5_HRX": -11.44,
+   "TX1_DS5_HTX_to_J5": -10.94,
+   "RX2_J5_to_DS5_HRX": -10.63,
+   "TX2_DS5_HTX_to_J5": -11.9,
+   "RX1_J6_to_DS6_HRX": -11.39,
+   "TX1_DS6_HTX_to_J6": -8.7,
+   "RX2_J6_to_DS6_HRX": -10.58,
+   "TX2_DS6_HTX_to_J6": -9.22,
+   "RX1_J7_to_DS7_HRX": -11.41,
+   "TX1_DS7_HTX_to_J7": -8.82,
+   "RX2_J7_to_DS7_HRX": -10.59,
+   "TX2_DS7_HTX_to_J7": -9.32,
+   "RX1_J8_to_DS8_HRX": -11.46,
+   "TX1_DS8_HTX_to_J8": -10.96,
+   "RX2_J8_to_DS8_HRX": -10.64,
+   "TX2_DS8_HTX_to_J8": -11.92
+  },
+  "as_routed_via45": {
+   "RX1_J1_to_USA_HRX": -10.65,
+   "TX1_USA_HTX_to_J1": -12.08,
+   "RX2_J1_to_USA_HRX": -10.66,
+   "TX2_USA_HTX_to_J1": -9.31,
+   "RX1_J2_to_USB_HRX": -12.64,
+   "TX1_USB_HTX_to_J2": -13.11,
+   "RX2_J2_to_USB_HRX": -12.4,
+   "TX2_USB_HTX_to_J2": -10.53,
+   "RX1_J3_to_DS3_HRX": -13.32,
+   "TX1_DS3_HTX_to_J3": -9.71,
+   "RX2_J3_to_DS3_HRX": -13.11,
+   "TX2_DS3_HTX_to_J3": -7.31,
+   "RX1_J4_to_DS4_HRX": -10.45,
+   "TX1_DS4_HTX_to_J4": -9.84,
+   "RX2_J4_to_DS4_HRX": -11.49,
+   "TX2_DS4_HTX_to_J4": -7.66,
+   "RX1_J5_to_DS5_HRX": -9.43,
+   "TX1_DS5_HTX_to_J5": -11.46,
+   "RX2_J5_to_DS5_HRX": -10.59,
+   "TX2_DS5_HTX_to_J5": -8.45,
+   "RX1_J6_to_DS6_HRX": -9.39,
+   "TX1_DS6_HTX_to_J6": -13.53,
+   "RX2_J6_to_DS6_HRX": -10.27,
+   "TX2_DS6_HTX_to_J6": -10.96,
+   "RX1_J7_to_DS7_HRX": -8.97,
+   "TX1_DS7_HTX_to_J7": -12.6,
+   "RX2_J7_to_DS7_HRX": -10.3,
+   "TX2_DS7_HTX_to_J7": -10.09,
+   "RX1_J8_to_DS8_HRX": -10.18,
+   "TX1_DS8_HTX_to_J8": -10.08,
+   "RX2_J8_to_DS8_HRX": -11.54,
+   "TX2_DS8_HTX_to_J8": -8.01
+  }
+ }
+}

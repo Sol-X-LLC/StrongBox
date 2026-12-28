@@ -1,0 +1,130 @@
+{
+ "design_board_rise_K": 33.53,
+ "design_TJ_rise_K": 36.24,
+ "no_via_worst_TJ_rise_K": 107.48,
+ "Q_board_W": 2.573,
+ "G_strap_W_K": 0.35,
+ "margin_K": 10.0,
+ "plate_limits_C": {
+  "board local <= 85 (hub ambient rating)": 41.47,
+  "TJ <= 125": 78.75999999999999,
+  "USB-C receptacle <= 85": 75.0,
+  "A-to-C cable end <= 80": 70.0,
+  "zone target <= 70": 70.0
+ },
+ "plate_max_C": 41.5,
+ "plate_min_C": -20.0,
+ "variants": {
+  "60x45": {
+   "G_parasitic": {
+    "mli": 0.0041,
+    "g10": 0.0077,
+    "ti_screws": 0.0181,
+    "usb_cables": 0.0312,
+    "sync_gpio": 0.0064,
+    "power_14awg": 0.0108,
+    "total": 0.0783
+   },
+   "sink_max_C_hot": 15.4,
+   "sink_min_C_no_heater_hubs_on": -20.5,
+   "sensitivity_sink_max_C": {
+    "Gs=0.2 Gp=0.5xbase": 12.3,
+    "Gs=0.2 Gp=1xbase": -4.1,
+    "Gs=0.2 Gp=2xbase": -36.8,
+    "Gs=0.35 Gp=0.5xbase": 24.8,
+    "Gs=0.35 Gp=1xbase": 15.4,
+    "Gs=0.35 Gp=2xbase": -3.3,
+    "Gs=0.6 Gp=0.5xbase": 31.7,
+    "Gs=0.6 Gp=1xbase": 26.3,
+    "Gs=0.6 Gp=2xbase": 15.4
+   },
+   "heater_demand_W_hubs_off": 12.85,
+   "heater_demand_W_hubs_on": 11.11,
+   "heater_ohm": 47.0,
+   "heater_W_at_24_28_32V": [
+    12.3,
+    16.7,
+    21.8
+   ],
+   "heater_A_at_32V": 0.68,
+   "watt_density_W_cm2_at_32V": 0.78,
+   "sink_min_C_heater_24V_hubs_off": -38.3,
+   "heat_capacity_J_K": 198,
+   "warmup_min_-40_to_-20_at_24V": 9.2,
+   "failed_on_plate_C_sink_at_max": 86.3,
+   "unpowered_eq_plate_C": {
+    "sink=-40": -9.8,
+    "sink=20": 39.2,
+    "sink=40": 55.5,
+    "sink=70": 80.1,
+    "sink=125": 125.0
+   },
+   "unpowered_max_sink_for_plate_80C": 69.9,
+   "tau_h": 0.13
+  },
+  "120x90": {
+   "G_parasitic": {
+    "mli": 0.01,
+    "g10": 0.0077,
+    "ti_screws": 0.0181,
+    "usb_cables": 0.0312,
+    "sync_gpio": 0.0064,
+    "power_14awg": 0.0108,
+    "total": 0.0842
+   },
+   "sink_max_C_hot": 14.0,
+   "sink_min_C_no_heater_hubs_on": -20.1,
+   "sensitivity_sink_max_C": {
+    "Gs=0.2 Gp=0.5xbase": 11.0,
+    "Gs=0.2 Gp=1xbase": -6.6,
+    "Gs=0.2 Gp=2xbase": -41.7,
+    "Gs=0.35 Gp=0.5xbase": 24.1,
+    "Gs=0.35 Gp=1xbase": 14.0,
+    "Gs=0.35 Gp=2xbase": -6.1,
+    "Gs=0.6 Gp=0.5xbase": 31.3,
+    "Gs=0.6 Gp=1xbase": 25.5,
+    "Gs=0.6 Gp=2xbase": 13.7
+   },
+   "heater_demand_W_hubs_off": 13.03,
+   "heater_demand_W_hubs_on": 11.29,
+   "heater_ohm": 47.0,
+   "heater_W_at_24_28_32V": [
+    12.3,
+    16.7,
+    21.8
+   ],
+   "heater_A_at_32V": 0.68,
+   "watt_density_W_cm2_at_32V": 0.78,
+   "sink_min_C_heater_24V_hubs_off": -37.8,
+   "heat_capacity_J_K": 410,
+   "warmup_min_-40_to_-20_at_24V": 19.4,
+   "failed_on_plate_C_sink_at_max": 85.7,
+   "unpowered_eq_plate_C": {
+    "sink=-40": -8.0,
+    "sink=20": 40.4,
+    "sink=40": 56.5,
+    "sink=70": 80.7,
+    "sink=125": 125.0
+   },
+   "unpowered_max_sink_for_plate_80C": 69.2,
+   "tau_h": 0.26
+  }
+ },
+ "strap": {
+  "length_m": 0.1,
+  "R_braid_K_W": 1.86,
+  "area_mm2": 197,
+  "mass_g": 176
+ },
+ "radiator_area_m2_if_no_cold_plate_sink": {
+  "note": "eps 0.85, deep-space view only, no solar/regolith load (ASSUMED); radiator at sink_max",
+  "60x45": 0.0273,
+  "120x90": 0.0293
+ },
+ "nominal_k_case": {
+  "board_rise_K": 17.93,
+  "plate_max_C": 57.1,
+  "60x45": 34.5,
+  "120x90": 33.4
+ }
+}

@@ -1,0 +1,6 @@
+case,mesh,grid,cells,hub_rise_max_K,hub_rise_mean_K,T_board_max_C,energy_closure,solver_s
+m_design_70_coarse,coarse,"[166, 172, 15]",428280,18.94,16.88,88.94,2.6e-12,4.2
+m_design_70_base,base,"[332, 344, 15]",1713120,20.24,18.91,90.24,-2.2e-11,28.3
+m_design_70_fine,fine,"[396, 472, 15]",2803680,26.73,25.49,96.73,2.1e-11,351.7
+m_design_70_base_nz2,base_nz2,"[332, 344, 22]",2512576,20.22,18.89,90.22,-2.5e-11,31.7
+m_design_70_xfine,xfine,"[412, 504, 15]",3114720,39.81,38.92,109.81,6.2e-12,401.9

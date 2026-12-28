@@ -1,0 +1,16 @@
+Gerber_0 z=0.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_0 z=430.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_1 z=-1170.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_1 z=-990.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_2 z=-4400.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_2 z=-4220.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_3 z=-5440.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_3 z=-5260.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_4 z=-9680.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_4 z=-9500.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_5 z=-10720.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_5 z=-10540.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_6 z=-13950.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_6 z=-13770.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_7 z=-15370.0000 nearest mesh line off by 0.0000 grid units  ok
+Gerber_7 z=-14940.0000 nearest mesh line off by 0.0000 grid units  ok

@@ -1,0 +1,112 @@
+{
+ "tag": "r3",
+ "stackup": "8L Isola 370HR high-Tg FR-4 1.588 mm (1.6 nom +/-10 %), foil-laminated outer, single lamination [as in board file]",
+ "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+ "evidence": "CALCULATED (2D 4-conductor quasi-TEM MTL, mtl2d.py); nothing measured",
+ "cases": {
+  "DS5_HTX-HRX F.Cu gap 0.105 mm, 42.9 mm": {
+   "gap_mm": 0.105,
+   "length_mm": 42.9,
+   "next_dd_db": {
+    "1.25GHz": -22.7,
+    "2.5GHz": -27.4,
+    "5GHz": -23.6
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -22.2,
+    1.03
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -22.2,
+    1.03
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -39.5,
+    "5GHz": -32.6
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -32.6,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.7
+  },
+  "DS8_HTX-HRX F.Cu gap 0.110 mm, 33.5 mm": {
+   "gap_mm": 0.11,
+   "length_mm": 33.5,
+   "next_dd_db": {
+    "1.25GHz": -22.6,
+    "2.5GHz": -35.8,
+    "5GHz": -30.2
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -22.6,
+    1.33
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -22.6,
+    1.33
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -38.8,
+    "5GHz": -33.1
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -33.1,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.5
+  },
+  "same 42.9 mm run at 3W spacing (0.42 mm)": {
+   "gap_mm": 0.42,
+   "length_mm": 42.9,
+   "next_dd_db": {
+    "1.25GHz": -41.7,
+    "2.5GHz": -46.1,
+    "5GHz": -42.4
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -41.2,
+    1.02
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -41.2,
+    1.02
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -39.2,
+    "5GHz": -33.7
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -33.7,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.6
+  },
+  "same 42.9 mm run at 5W spacing (0.70 mm)": {
+   "gap_mm": 0.7,
+   "length_mm": 42.9,
+   "next_dd_db": {
+    "1.25GHz": -52.9,
+    "2.5GHz": -57.2,
+    "5GHz": -53.5
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -52.3,
+    1.02
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -52.3,
+    1.02
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -47.0,
+    "5GHz": -41.5
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -41.5,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.6
+  }
+ }
+}

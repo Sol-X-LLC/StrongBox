@@ -1,0 +1,13 @@
+(version 1)
+
+# Stackup rule R1-IN5 (stackup/STACKUP.json): In5.Cu sits one RO4450F ply from the split power layer In4.
+(rule "R1-IN5 no differential pair tracks on In5.Cu"
+	(layer "In5.Cu")
+	(condition "A.hasNetclass('USB3_SS_90R') || A.hasNetclass('USB2_HS_90R')")
+	(constraint disallow track))
+
+(rule "R4-IN2 pair width and gap on In2.Cu"
+	(layer "In2.Cu")
+	(condition "A.hasNetclass('USB3_SS_90R') || A.hasNetclass('USB2_HS_90R')")
+	(constraint track_width (opt 0.16mm))
+	(constraint diff_pair_gap (opt 0.125mm)))

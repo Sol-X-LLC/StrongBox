@@ -1,0 +1,61 @@
+{
+ "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "solver": "xs2d stripline hmin 0.004 mm, nominal rows, no tolerance corner",
+ "layer": "inner",
+ "cases": [
+  {
+   "w_mm": 0.16,
+   "gap_mm": 0.125,
+   "zdiff_ohm": 89.38,
+   "envelope_mm": 0.445
+  },
+  {
+   "w_mm": 0.14,
+   "gap_mm": 0.1,
+   "zdiff_ohm": 88.85,
+   "envelope_mm": 0.38
+  },
+  {
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "zdiff_ohm": 91.08,
+   "envelope_mm": 0.39
+  },
+  {
+   "w_mm": 0.13,
+   "gap_mm": 0.1,
+   "zdiff_ohm": 91.14,
+   "envelope_mm": 0.36
+  },
+  {
+   "w_mm": 0.125,
+   "gap_mm": 0.1,
+   "zdiff_ohm": 92.36,
+   "envelope_mm": 0.35
+  },
+  {
+   "w_mm": 0.12,
+   "gap_mm": 0.11,
+   "zdiff_ohm": 96.07,
+   "envelope_mm": 0.35
+  },
+  {
+   "w_mm": 0.13,
+   "gap_mm": 0.09,
+   "zdiff_ohm": 88.52,
+   "envelope_mm": 0.35
+  },
+  {
+   "w_mm": 0.11,
+   "gap_mm": 0.13,
+   "zdiff_ohm": 103.27,
+   "envelope_mm": 0.35
+  },
+  {
+   "w_mm": 0.1,
+   "gap_mm": 0.12,
+   "zdiff_ohm": 104.31,
+   "envelope_mm": 0.32
+  }
+ ]
+}

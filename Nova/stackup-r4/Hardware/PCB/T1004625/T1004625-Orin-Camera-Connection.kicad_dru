@@ -1,0 +1,22 @@
+(version 1)
+
+# Stackup rule R1-IN5 (stackup/STACKUP.json): In5.Cu sits one RO4450F ply from the split power layer In4.
+(rule "R1-IN5 no differential pair tracks on In5.Cu"
+	(layer "In5.Cu")
+	(condition "A.hasNetclass('USB3_SS_90R') || A.hasNetclass('USB2_HS_90R')")
+	(constraint disallow track))
+
+(rule "R4-IN2 pair width and gap on In2.Cu"
+	(layer "In2.Cu")
+	(condition "A.hasNetclass('USB3_SS_90R') || A.hasNetclass('USB2_HS_90R')")
+	(constraint track_width (opt 0.16mm))
+	(constraint diff_pair_gap (opt 0.125mm)))
+
+(rule "R4-POUR 0.6 mm from pair tracks to zone fill on the same layer"
+	(condition "A.Type == 'Zone' && B.Type == 'Track' && (B.hasNetclass('USB3_SS_90R') || B.hasNetclass('USB2_HS_90R'))")
+	(constraint clearance (min 0.6mm)))
+
+# Blind-via variant only: blind vias F.Cu to In2.Cu are allowed on the SuperSpeed pair class and nowhere else.
+(rule "R4-BLIND blind vias only on SuperSpeed pairs"
+	(condition "A.Via_Type == \x27Blind\x27 && !A.hasNetclass(\x27USB3_SS_90R\x27)")
+	(constraint disallow via))

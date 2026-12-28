@@ -1,0 +1,92 @@
+{
+ "label": "J8_RX2",
+ "evidence": "SIMULATED (openEMS v0.37.0 FDTD via si-wrapper 0.9.0 + gerber2ems; PEC copper, loss-free laminate)",
+ "board_sha256": "33113b48322189a1a17e70410711945f62bc3821534142179665d9f22c1f0b35",
+ "stackup": "Isola 370HR FR-4 1.588 mm (NONCOMPLIANT stackup, comparison-only), superseded routing 2bca242",
+ "port_z0_ohm": 45.0,
+ "f_start_GHz": 0.2,
+ "f_stop_GHz": 10.0,
+ "mesh": {
+  "cells": "1.73M",
+  "min_cell_um": [
+   28.3,
+   27.7,
+   25.5
+  ],
+  "grid": {
+   "inter_layers": 4,
+   "optimal": 50.0,
+   "diagonal": 50.0,
+   "perpendicular": 200.0,
+   "max": 500.0,
+   "margin": {
+    "xy": 1500.0,
+    "z": 2000.0,
+    "from_trace": true
+   },
+   "cell_ratio": {
+    "xy": 1.2,
+    "z": 1.5
+   }
+  },
+  "timesteps": 60525,
+  "excitations": 4,
+  "final_energy_db": -28.74,
+  "runtime_s": 1847,
+  "ports_in_slice": 45
+ },
+ "sdd21_db": {
+  "1.25GHz": -0.264,
+  "2.5GHz": -0.819,
+  "5GHz": -2.595,
+  "7.5GHz": -7.669,
+  "10GHz": -8.257
+ },
+ "sdd11_db": {
+  "1.25GHz": -14.12,
+  "2.5GHz": -10.44,
+  "5GHz": -10.02
+ },
+ "sdd22_db": {
+  "1.25GHz": -14.01,
+  "2.5GHz": -9.97,
+  "5GHz": -10.97
+ },
+ "sdd11_worst_db_to_2p5GHz": [
+  -10.45,
+  2493200000.0
+ ],
+ "sdd11_worst_db_to_5GHz": [
+  -9.89,
+  4864800000.0
+ ],
+ "sdd22_worst_db_to_5GHz": [
+  -9.32,
+  3463400000.0
+ ],
+ "scd21_db": {
+  "1.25GHz": -19.03,
+  "2.5GHz": -12.61,
+  "5GHz": -5.46
+ },
+ "scd21_worst_db_to_5GHz": [
+  -5.48,
+  4992200000.0
+ ],
+ "phase_delay_p_ps": 111.63,
+ "phase_delay_n_ps": 81.51,
+ "intra_pair_skew_ps_phase": 30.12,
+ "tdt_delay_p_ps": 109.88,
+ "tdt_delay_n_ps": 74.45,
+ "intra_pair_skew_ps_tdt": 35.42,
+ "tdr_zdiff_ohm_50ps": {
+  "near_min": 83.5,
+  "near_max": 121.1,
+  "far_min": 82.8,
+  "far_max": 117.4
+ },
+ "deepest_sdd21_dip": {
+  "db": -15.43,
+  "f_GHz": 9.06
+ }
+}

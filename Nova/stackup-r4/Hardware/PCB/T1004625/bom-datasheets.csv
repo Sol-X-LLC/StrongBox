@@ -1,0 +1,17 @@
+mpn,datasheet_doc,datasheet_page,storage_c
+CYUSB3314-88LTXS,Infineon 002-11899 Rev *E,"p2, p41, p45",-65..+150
+HD3SS3220IRNHR,TI SLLSES1E,"p1, p5",-65..+150
+TPS25940AQRVCRQ1,TI SLVSDJ0E,p1,not read
+TPS62813QWRWYRQ1,TI SLVSDU1K,p1,not read
+TPS2553QDBVRQ1,TI SLVSBD0B,p1,not read
+SN74LVC244AQPWRQ1,TI SCAS790D,p1,not read
+TPD4E02B04QDQARQ1,TI SLVSDZ2A,p1,not read
+TPD4E05U06QDQARQ1,TI SLVSCO7C,p1,not read
+TPD1E10B06QDPYRQ1,TI SLVSDN7B,p1,not read
+SMBJ6.0A,Bourns SMBJ-Q series,p1,-55..+150
+Molex 105450-0101,Molex 987651-4081 Rev 5,p5,not published
+Molex 43045-0412,Molex 43045 sibling sheet (exact part sheet not read),p1,not read
+Molex 43045-1412,Molex 43045 sibling sheet (exact part sheet not read),p1,not read
+Molex 43045-2012,Molex 43045 sibling sheet (exact part sheet not read),p1,not read
+HD3SS3212IRKSR,TI SLASE74F,"p1, p5",-65..+150
+TUSB321AIRWBR,TI SLLSER2A,"p1, p4",-65..+150

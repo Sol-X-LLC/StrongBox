@@ -1,0 +1,62 @@
+PCB statistics report
+=====================
+- Date: Mon Dec 28 03:08:15 2026
+- Project: T1004625-Orin-Camera-Connection
+- Board name: T1004625-Orin-Camera-Connection
+
+Board
+-----
+- Width: 150.0000 mm
+- Height: 140.0000 mm
+- Area: 21000.00 mm²
+- Front copper area: 3045.231 mm²
+- Back copper area: 988.624 mm²
+- Min track clearance: 0.0900 mm
+- Min track width: 0.1000 mm
+- Min drill diameter: 0.2000 mm
+- Board stackup thickness: 1.6555 mm
+
+- Front footprint area: 4570.202 mm²
+- Back footprint area: 547.631 mm²
+- Front component density: 21.76 %
+- Back component density: 2.61 %
+Pads
+----
+- Through hole: 154
+- SMD: 2220
+- Connector: 0
+- NPTH: 31
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 1454
+- Blind vias: 16
+- Buried vias: 0
+- Micro vias: 0
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |          3 |         0 |     3 |
+|SMD:          |        398 |        94 |   492 |
+|Unspecified:  |         55 |         0 |    55 |
+|Total:        |        456 |        94 |   550 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|  1454 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|    72 | Round | 0.3000 mm | 0.3000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|    38 | Round | 1.0200 mm | 1.0200 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|    25 | Round | 3.4000 mm | 3.4000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|    16 |  Slot | 0.6000 mm | 1.6000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|    16 |  Slot | 0.6000 mm | 2.1000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|    16 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |        F.Cu |     In2.Cu |
+|    12 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     6 | Round | 1.0200 mm | 1.0200 mm |   NPTH |     Pad |        F.Cu |       B.Cu |

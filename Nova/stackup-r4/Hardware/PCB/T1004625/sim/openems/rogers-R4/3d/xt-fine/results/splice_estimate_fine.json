@@ -1,0 +1,14 @@
+{
+ "fine_XT_e1": {
+  "max_diff_le_2p5GHz": 0.006659980872125674,
+  "max_diff_to_10GHz": 0.04279333298645429,
+  "tol": 0.001,
+  "pass": false
+ },
+ "fine_XT_e3": {
+  "max_diff_le_2p5GHz": 0.0006658894557209225,
+  "max_diff_to_10GHz": 0.019903392480653353,
+  "tol": 0.001,
+  "pass": true
+ }
+}

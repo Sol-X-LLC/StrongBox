@@ -1,0 +1,38 @@
+validation max rel err 2.731148640577885e-14
++Z corner 1 0.00243 3.4129
++Z corner 2 0.00407 3.4129
++Z corner 4 0.00407 3.4129
++Z corner 8 0.00407 3.4129
++Z corner 16 0.00407 3.4129
++Z corner 32 0.00407 3.4129
+diag corner 1 0.047335 19.9436
+diag corner 2 0.047335 19.9436
+diag corner 4 0.047335 19.9436
+diag corner 8 0.047335 19.9436
+diag corner 16 0.047335 19.9436
+diag corner 32 0.047335 19.9436
++X face 1 0.00243 3.4129
++X face 2 0.004067 2.7764
++X face 4 0.004066 2.6449
++X face 8 0.004066 2.6185
++X face 16 0.004066 2.6262
++X face 32 0.004066 2.6281
++X face 3.175 {'max_reaction_kN': np.float64(3.4676), 'max_defl_mm': 0.0041, 'max_vm_MPa': np.float64(2.6185), 'util_215': np.float64(0.0122)}
++X face 4.7749999999999995 {'max_reaction_kN': np.float64(3.469), 'max_defl_mm': 0.0028, 'max_vm_MPa': np.float64(1.77), 'util_215': np.float64(0.0082)}
++X face 6.35 {'max_reaction_kN': np.float64(3.4704), 'max_defl_mm': 0.0021, 'max_vm_MPa': np.float64(1.3558), 'util_215': np.float64(0.0063)}
++X corner 3.175 {'max_reaction_kN': np.float64(4.9086), 'max_defl_mm': 0.0041, 'max_vm_MPa': np.float64(3.4129), 'util_215': np.float64(0.0159)}
++X corner 4.7749999999999995 {'max_reaction_kN': np.float64(4.9087), 'max_defl_mm': 0.0028, 'max_vm_MPa': np.float64(2.3301), 'util_215': np.float64(0.0108)}
++X corner 6.35 {'max_reaction_kN': np.float64(4.9087), 'max_defl_mm': 0.0021, 'max_vm_MPa': np.float64(1.7992), 'util_215': np.float64(0.0084)}
++Z face 3.175 {'max_reaction_kN': np.float64(3.4676), 'max_defl_mm': 0.0041, 'max_vm_MPa': np.float64(2.6185), 'util_215': np.float64(0.0122)}
++Z face 4.7749999999999995 {'max_reaction_kN': np.float64(3.469), 'max_defl_mm': 0.0028, 'max_vm_MPa': np.float64(1.77), 'util_215': np.float64(0.0082)}
++Z face 6.35 {'max_reaction_kN': np.float64(3.4704), 'max_defl_mm': 0.0021, 'max_vm_MPa': np.float64(1.3558), 'util_215': np.float64(0.0063)}
++Z corner 3.175 {'max_reaction_kN': np.float64(4.9086), 'max_defl_mm': 0.0041, 'max_vm_MPa': np.float64(3.4129), 'util_215': np.float64(0.0159)}
++Z corner 4.7749999999999995 {'max_reaction_kN': np.float64(4.9087), 'max_defl_mm': 0.0028, 'max_vm_MPa': np.float64(2.3301), 'util_215': np.float64(0.0108)}
++Z corner 6.35 {'max_reaction_kN': np.float64(4.9087), 'max_defl_mm': 0.0021, 'max_vm_MPa': np.float64(1.7992), 'util_215': np.float64(0.0084)}
+diag face 3.175 {'max_reaction_kN': np.float64(9.5534), 'max_defl_mm': 0.0373, 'max_vm_MPa': np.float64(13.0045), 'util_215': np.float64(0.0605)}
+diag face 4.7749999999999995 {'max_reaction_kN': np.float64(9.5783), 'max_defl_mm': 0.0255, 'max_vm_MPa': np.float64(8.9955), 'util_215': np.float64(0.0418)}
+diag face 6.35 {'max_reaction_kN': np.float64(9.6034), 'max_defl_mm': 0.0197, 'max_vm_MPa': np.float64(7.0354), 'util_215': np.float64(0.0327)}
+diag corner 3.175 {'max_reaction_kN': np.float64(19.62), 'max_defl_mm': 0.0473, 'max_vm_MPa': np.float64(19.9436), 'util_215': np.float64(0.0928)}
+diag corner 4.7749999999999995 {'max_reaction_kN': np.float64(19.62), 'max_defl_mm': 0.0323, 'max_vm_MPa': np.float64(13.7995), 'util_215': np.float64(0.0642)}
+diag corner 6.35 {'max_reaction_kN': np.float64(19.62), 'max_defl_mm': 0.0249, 'max_vm_MPa': np.float64(10.7952), 'util_215': np.float64(0.0502)}
+worst {'envelope_mm': '504.8x504.8x609.6', 'section_mm': 100.0, 'wall_mm': 3.175, 'total_mass_kg': 50, 'direction': 'diag', 'support': 'corner', 'total_load_kN': 19.62, 'max_reaction_kN': np.float64(19.61999999999979), 'n_support_nodes': 1, 'max_defl_mm': 0.2327907741678646, 'max_fibre_MPa': np.float64(47.40506165989073), 'max_vm_MPa': np.float64(47.40506165989073), 'util_215': np.float64(0.22048865888321267), 'frame_mass_kg': 47.38, 'mass_case_below_frame_mass': False}

@@ -1,0 +1,50 @@
+{
+ "evidence_class": "CALCULATED / TOOL; nothing built or measured",
+ "board_sha256": "ffeafc86abbd0e76fa5b4314f40bf4c96290e5503a611d13f113cbb759ab34f6",
+ "stackup_rows_sha256_in_board_block_unchanged": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "kicad": "10.0.9",
+ "gates_standard_with_R4_BLIND_rule": {
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_violations": 0,
+  "drc_types": {}
+ },
+ "gates_all_checks_on": {
+  "drc_violations": 24,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_violations": 0,
+  "drc_types": {
+   "track_not_centered_on_via": 22,
+   "footprint_type_mismatch": 2
+  }
+ },
+ "all_checks_on_ignored_checks": [],
+ "rule_R4_BLIND_planted_defect_violations": 1,
+ "blind_vias": {
+  "count": 16,
+  "span": "F.Cu..In2.Cu",
+  "pairs": [
+   "DS3_HRX",
+   "DS4_HRX",
+   "DS6_HTX",
+   "DS7_HTX"
+  ]
+ },
+ "manual_outer_layer_pairs": [
+  "USA_HTX",
+  "USB_HTX"
+ ],
+ "superspeed_vias_over_stub_limit": {
+  "base": 24,
+  "first_round": 20,
+  "manual_replan": 16,
+  "with_blind_vias": 0,
+  "of": 24,
+  "limit_mm": 0.38
+ },
+ "cascade_2d": "channel rows of the four blind-via pairs identical before and after: the cascade via model and stub census take every via as full length (its stub row still prints 16 of 24)",
+ "bound_to_stackup_rows_bf458058": "all impedance, loss, return-loss, skew-in-time and thickness figures; to be re-run on the two-press rows",
+ "press_cycles": "1 -> 2, ASSUMED, no fabricator confirmation, no cost figure"
+}

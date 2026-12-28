@@ -1,0 +1,77 @@
+{
+ "narrowed_inner_segments": 0,
+ "tuning": {
+  "CSI": {
+   "worst_intra_pair_mm": 0.0,
+   "worst_pair_to_clock_mm": 1.0,
+   "mean_len_mm": {
+    "CSI_CLK": 22.43,
+    "CSI_D0": 21.43,
+    "CSI_D1": 21.43,
+    "CSI_D2": 21.43,
+    "CSI_D3": 21.43
+   }
+  }
+ },
+ "csi_pairs": {
+  "CSI_CLK": {
+   "p_mm": 22.43,
+   "n_mm": 22.43,
+   "skew_mm": 0.0,
+   "vias": [
+    0,
+    0
+   ]
+  },
+  "CSI_D0": {
+   "p_mm": 21.43,
+   "n_mm": 21.43,
+   "skew_mm": 0.0,
+   "vias": [
+    0,
+    0
+   ]
+  },
+  "CSI_D1": {
+   "p_mm": 21.43,
+   "n_mm": 21.43,
+   "skew_mm": 0.0,
+   "vias": [
+    0,
+    0
+   ]
+  },
+  "CSI_D2": {
+   "p_mm": 21.43,
+   "n_mm": 21.43,
+   "skew_mm": 0.0,
+   "vias": [
+    0,
+    0
+   ]
+  },
+  "CSI_D3": {
+   "p_mm": 21.43,
+   "n_mm": 21.43,
+   "skew_mm": 0.0,
+   "vias": [
+    0,
+    0
+   ]
+  }
+ },
+ "rf": {
+  "COAX": {
+   "mm": 31.03,
+   "vias": 2
+  },
+  "DOUTN": {
+   "mm": 2.83,
+   "vias": 0
+  },
+  "DOUTP": {
+   "mm": 3.79,
+   "vias": 0
+  }
+ }
+}

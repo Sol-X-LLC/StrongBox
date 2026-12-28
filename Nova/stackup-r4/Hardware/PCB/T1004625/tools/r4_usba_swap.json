@@ -1,0 +1,8 @@
+{
+ "comment": "PROVISIONAL. Receptacle mouth at the same x as the present USB-C body face (-0.22 mm), centred on the present port axis. Origin = footprint pin 1.",
+ "x_strip_mm": 22.0,
+ "ports": [
+  {"port": 1, "x": 11.53, "y": 33.55, "rot": 270},
+  {"port": 2, "x": 11.53, "y": 89.55, "rot": 270}
+ ]
+}

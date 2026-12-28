@@ -1,0 +1,164 @@
+{
+ "assumed": {
+  "F_Cu_mm": 0.065,
+  "In2_Cu_mm": 0.04,
+  "In2_In3_above_mm": 0.1815,
+  "total_mm": 1.6555
+ },
+ "outer 0.300/0.170 | published": {
+  "nominal": 85.22,
+  "rss": [
+   79.7,
+   92.58
+  ],
+  "all_worst": [
+   72.92,
+   103.86
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "outer 0.300/0.170 | fab_note": {
+  "nominal": 85.22,
+  "rss": [
+   81.6,
+   89.6
+  ],
+  "all_worst": [
+   77.66,
+   95.73
+  ],
+  "rss_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "outer 0.310/0.165 | published": {
+  "nominal": 83.46,
+  "rss": [
+   78.01,
+   90.69
+  ],
+  "all_worst": [
+   71.33,
+   101.77
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "outer 0.310/0.165 | fab_note": {
+  "nominal": 83.46,
+  "rss": [
+   79.88,
+   87.77
+  ],
+  "all_worst": [
+   76.0,
+   93.79
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "outer 0.300/0.190 | published": {
+  "nominal": 87.69,
+  "rss": [
+   82.09,
+   94.95
+  ],
+  "all_worst": [
+   75.22,
+   106.26
+  ],
+  "rss_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "outer 0.300/0.190 | fab_note": {
+  "nominal": 87.69,
+  "rss": [
+   84.07,
+   92.0
+  ],
+  "all_worst": [
+   80.14,
+   98.09
+  ],
+  "rss_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "inner 0.160/0.125 | published": {
+  "nominal": 80.46,
+  "rss": [
+   74.86,
+   86.61
+  ],
+  "all_worst": [
+   68.8,
+   95.73
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "inner 0.160/0.125 | fab_note": {
+  "nominal": 80.46,
+  "rss": [
+   75.78,
+   85.87
+  ],
+  "all_worst": [
+   71.72,
+   93.38
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "inner 0.150/0.135 | published": {
+  "nominal": 84.04,
+  "rss": [
+   78.27,
+   90.37
+  ],
+  "all_worst": [
+   71.98,
+   99.83
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "inner 0.150/0.135 | fab_note": {
+  "nominal": 84.04,
+  "rss": [
+   79.21,
+   89.61
+  ],
+  "all_worst": [
+   75.0,
+   97.39
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "inner 0.155/0.130 | published": {
+  "nominal": 82.24,
+  "rss": [
+   76.56,
+   88.47
+  ],
+  "all_worst": [
+   70.38,
+   97.76
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ },
+ "inner 0.155/0.130 | fab_note": {
+  "nominal": 82.24,
+  "rss": [
+   77.49,
+   87.73
+  ],
+  "all_worst": [
+   73.35,
+   95.37
+  ],
+  "rss_verdict": "FAIL",
+  "all_worst_verdict": "FAIL"
+ }
+}

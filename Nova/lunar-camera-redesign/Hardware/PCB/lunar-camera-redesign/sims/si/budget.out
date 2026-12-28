@@ -1,0 +1,24 @@
+board trace 370HR L1 at 2.1 GHz: conductor 8.3 + dielectric 6.3 = 14.6 dB/m
+
+== FPD-Link III forward channel, 2.1 GHz, 3.0 m hot ==
+  coax RG316                            5.15 dB
+  end connectors 2 x 0.3                0.60 dB
+  inline bulkhead connector             0.30 dB
+  CIB trace 5 cm                        0.73 dB
+  head trace 3 cm                       0.44 dB
+  2 PoC networks (ngspice, derated)     0.20 dB
+  2 AC caps + footprints                0.20 dB
+  aging/bend/moisture allowance         0.50 dB
+  TOTAL 8.12 dB; limit 20.0 dB (954 RX test condition) less 3.0 dB margin = 17.0 dB -> PASS; margin to 20 dB = 11.9 dB
+  max coax length at 17 dB: 8.2 m
+  RX amplitude from 520 mVpp min TX: 204 mVpp vs 40 mV min -> PASS
+  back channel 25 MHz: coax 0.51 + PoC 0.41 + conn 0.1 + trace 0.08 = 1.10 dB -> RX 167 mV from 190 mV min 954 output
+
+== CSI-2 (800 Mbps/lane; DG-10653 Table 10-6 at the 1 Gbps column, conservative) ==
+  payload per port 1.33 Gb/s incl 20% overhead vs 4 x 0.8 = 3.2 Gb/s
+  loss 7.6 dB/m @0.5 GHz; carrier 150 mm (assumed) + CIB 100 mm + 2 connectors 0.4 dB = 2.30 dB vs 3.1 dB -> PASS
+  length 250 mm vs 435 mm -> PASS
+  L1 microstrip: intra-pair CIB share 0.5 of 1 ps = 0.091 mm; clk-data CIB share 20 of 40 ps = 3.6 mm
+  L3 stripline: intra-pair CIB share 0.5 of 1 ps = 0.075 mm; clk-data CIB share 20 of 40 ps = 3.0 mm
+  rule: intra-pair <= 0.08 mm, pair-to-clock <= 2.5 mm (= 13.7-16.7 ps); include via/connector delays
+  layer mixing: 50 mm routed L1 vs L3 differs 59 ps -> keep a port's clock and data on one layer

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "w0.28_g0.17_odd_L1_mask",
+  "name": "odd w=0.28 gap=0.17 L1 mask",
+  "w": 0.28,
+  "gap": 0.17,
+  "mode": "odd",
+  "level": "L1",
+  "res": 0.0167,
+  "mask": true
+ },
+ {
+  "id": "w0.30_g0.14_odd_L1_mask",
+  "name": "odd w=0.30 gap=0.14 L1 mask",
+  "w": 0.3,
+  "gap": 0.14,
+  "mode": "odd",
+  "level": "L1",
+  "res": 0.0167,
+  "mask": true
+ },
+ {
+  "id": "w0.32_g0.14_odd_L1_mask",
+  "name": "odd w=0.32 gap=0.14 L1 mask",
+  "w": 0.32,
+  "gap": 0.14,
+  "mode": "odd",
+  "level": "L1",
+  "res": 0.0167,
+  "mask": true
+ },
+ {
+  "id": "w0.34_g0.14_odd_L1_mask",
+  "name": "odd w=0.34 gap=0.14 L1 mask",
+  "w": 0.34,
+  "gap": 0.14,
+  "mode": "odd",
+  "level": "L1",
+  "res": 0.0167,
+  "mask": true
+ },
+ {
+  "id": "w0.36_g0.14_odd_L1_mask",
+  "name": "odd w=0.36 gap=0.14 L1 mask",
+  "w": 0.36,
+  "gap": 0.14,
+  "mode": "odd",
+  "level": "L1",
+  "res": 0.0167,
+  "mask": true
+ }
+]

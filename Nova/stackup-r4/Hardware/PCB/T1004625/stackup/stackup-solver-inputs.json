@@ -1,0 +1,113 @@
+{
+ "geometry_90ohm": {
+  "note": "EXISTING routed width/gap kept (no re-route). Zdiff below is that geometry solved on this stackup, cross-section only.",
+  "target_ohm": 90,
+  "tolerance_pct": 10,
+  "window_ohm": [
+   81,
+   99
+  ],
+  "outer": {
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "type": "edge-coupled masked microstrip",
+   "width_mm": 0.14,
+   "gap_mm": 0.11,
+   "h_mm": 0.127,
+   "t_mm": 0.043,
+   "mask_mm": 0.02,
+   "zdiff_ohm": 88.84,
+   "zdiff_by_solver": {
+    "xs2d_extrap": 88.84,
+    "fd2d_0p5um": 88.92
+   },
+   "zcomm_ohm": 36.2,
+   "z_se_ohm": 55.0,
+   "eeff_odd": 2.78,
+   "eeff_even": 3.254,
+   "tpd_ps_per_mm": 5.562,
+   "width_for_exact_90_at_same_pitch_mm": 0.137,
+   "loss_dB_per_inch_2p5GHz": 0.381
+  },
+  "inner": {
+   "layers": [
+    "In2.Cu",
+    "In5.Cu"
+   ],
+   "type": "edge-coupled offset stripline; trace on the 0.102 mm core; near plane In1/In6 GND; far plane In3 GND / In4 POWER at 0.245 mm",
+   "width_mm": 0.11,
+   "gap_mm": 0.13,
+   "near_mm": 0.102,
+   "far_mm": 0.245,
+   "t_mm": 0.018,
+   "zdiff_ohm": 88.81,
+   "zdiff_by_solver": {
+    "xs2d_extrap": 88.81,
+    "fd2d_0p5um": 88.89
+   },
+   "zcomm_ohm": 28.6,
+   "z_se_ohm": 49.9,
+   "eeff_odd": 4.005,
+   "tpd_ps_per_mm": 6.675,
+   "width_for_exact_90_at_same_pitch_mm": 0.107,
+   "loss_dB_per_inch_2p5GHz": 0.557
+  },
+  "single_ended": {
+   "outer": {
+    "z_se at w=0.10": 67.49,
+    "z_se at w=0.11": 65.27,
+    "z_se at w=0.14": 59.51,
+    "z_se at w=0.25": 45.38,
+    "w for 50 ohm": 0.207,
+    "eeff at 50 ohm": 3.15
+   },
+   "inner": {
+    "z_se at w=0.10": 53.16,
+    "z_se at w=0.11": 51.04,
+    "z_se at w=0.14": 45.67,
+    "z_se at w=0.25": 33.19,
+    "w for 50 ohm": 0.115,
+    "eeff at 50 ohm": 4.0
+   }
+  },
+  "solver": "xs2d.py (bt100fs-si-solver lane, 2D finite volume, Richardson 2/1/0.5 um) cross-checked with fd2d.py (repo si/, 2D finite difference) and atlc 4.6.1; see stackup/solver/"
+ },
+ "changes_vs_rogers": [
+  "In5 pairs: nearest plane was split In4 POWER at 0.101 mm; it is now solid In6 GND at 0.102 mm (In4 is 0.245 mm away). A slot of any width in In4 under a pair now moves the cross-section Zdiff by at most +1.6 ohm (was +13 to +22 ohm).",
+  "Pair delay: outer 5.53 -> 5.562 ps/mm, inner 6.27 -> 6.675 ps/mm. Layer-velocity skew of pairs whose legs are on different layers grows about 1.5x (USB2 DS4 44.2 -> 66.8 ps).",
+  "Loss at 2.5 GHz on the routed geometry: outer 0.23 -> 0.38 dB/inch, inner 0.33 -> 0.56 dB/inch (CALCULATED).",
+  "Through-plane thermal conductivity of the dielectric 0.71 (RO4003C) -> 0.4 W/m.K (370HR): thermal models must be re-run.",
+  "Dielectric Df 0.0027-0.004 -> 0.019-0.022; Dk 3.52-3.55 -> 3.97-4.25."
+ ],
+ "thermal": {
+  "dielectric_k_W_mK": 0.4,
+  "source": "Isola 370HR data sheet (ASTM E1952)",
+  "xy_cte_ppm_C": [
+   13,
+   14
+  ],
+  "z_cte_ppm_C_below_Tg": 45,
+  "z_cte_ppm_C_above_Tg": 230,
+  "Tg_C_DSC": 180,
+  "Td_C": 340,
+  "UL_MOT_C": 130
+ },
+ "alternatives": {
+  "drop_in_lower_loss": "Isola FR408HR (Dk 3.68, Df 0.0092): same construction solves about 4 ohm higher; re-solve thicknesses before use",
+  "equivalents_need_resolve": "Shengyi S1000-2M, ITEQ IT-180A (Dk 4.3-4.6 at 1 GHz): existing geometry solves 84.6-86.3 ohm on these thicknesses"
+ },
+ "applied_board_sha256": "33113b48322189a1a17e70410711945f62bc3821534142179665d9f22c1f0b35",
+ "rule_check_after_apply": {
+  "kicad": "10.0.9",
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_violations": 0,
+  "zones_refilled": true,
+  "rules_changed": false,
+  "evidence": "stackup/checks/chk-final/",
+  "evidence_class": "TOOL"
+ }
+}

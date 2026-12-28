@@ -1,0 +1,22 @@
+step_nom_c10           Vhead settled@1.2W 8.19 V, min on step to 2.2W 7.32 V, peak after release 8.19 V | startup: I_pk 400 mA, time at limit 0.21 ms, Vhead max 8.19 V, reaches 6 V at 0.48 ms | I@2.2W 300 mA | VPoC step 71 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 18.94 mVpp
+step_hot_c10           Vhead settled@1.2W 7.84 V, min on step to 2.2W 6.30 V, peak after release 7.84 V | startup: I_pk 400 mA, time at limit 0.16 ms, Vhead max 7.84 V, reaches 6 V at 0.52 ms | I@2.2W 349 mA | VPoC step 113 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 20.69 mVpp
+step_hot_c47           Vhead settled@1.2W 7.84 V, min on step to 2.2W 6.32 V, peak after release 7.84 V | startup: I_pk 400 mA, time at limit 1.01 ms, Vhead max 7.84 V, reaches 6 V at 1.13 ms | I@2.2W 346 mA | VPoC step 110 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 4.52 mVpp
+step_hot_c100          Vhead settled@1.2W 7.80 V, min on step to 2.2W 6.47 V, peak after release 7.79 V | startup: I_pk 400 mA, time at limit 1.93 ms, Vhead max 7.61 V, reaches 6 V at 2.08 ms | I@2.2W 325 mA | VPoC step 89 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 2.38 mVpp
+step_hot_c47_ilim600   Vhead settled@1.2W 7.84 V, min on step to 2.2W 6.38 V, peak after release 7.84 V | startup: I_pk 600 mA, time at limit 0.34 ms, Vhead max 7.84 V, reaches 6 V at 0.82 ms | I@2.2W 343 mA | VPoC step 71 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 4.40 mVpp
+short_cib              I_protector pk 400 mA, L1(CIB) pk 2912 mA, head L pk 1938 mA, coax-node min -7.60 V, head min 0.01 V, protector dissipation 3.25 W while limiting
+short_head             I_protector pk 400 mA, L1(CIB) pk 1448 mA, head L pk 1448 mA, coax-node min 0.86 V, head min 0.01 V, protector dissipation 2.77 W while limiting
+step_hot_v11           Vhead settled@1.2W 10.54 V, min on step to 2.2W 9.67 V, peak after release 10.54 V | startup: I_pk 400 mA, time at limit 0.57 ms, Vhead max 10.54 V, reaches 6 V at 0.46 ms | I@2.2W 228 mA | VPoC step 42 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 14.14 mVpp
+step_nom_v12           Vhead settled@1.2W 11.42 V, min on step to 2.2W 10.88 V, peak after release 11.42 V | startup: I_pk 400 mA, time at limit 0.68 ms, Vhead max 11.42 V, reaches 6 V at 0.43 ms | I@2.2W 202 mA | VPoC step 35 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 13.01 mVpp
+short_cib_c1           I_protector pk 400 mA, L1(CIB) pk 2118 mA, head L pk 2599 mA, coax-node min -9.80 V, head min 0.01 V, protector dissipation 3.25 W while limiting
+short_cib_v11          I_protector pk 400 mA, L1(CIB) pk 3664 mA, head L pk 2591 mA, coax-node min -9.80 V, head min 0.01 V, protector dissipation 3.25 W while limiting
+step_hot_v11_c22       Vhead settled@1.2W 10.54 V, min on step to 2.2W 9.67 V, peak after release 10.54 V | startup: I_pk 400 mA, time at limit 0.94 ms, Vhead max 10.54 V, reaches 6 V at 0.67 ms | I@2.2W 228 mA | VPoC step 42 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 6.50 mVpp
+step_hot_v11_c47       Vhead settled@1.2W 10.54 V, min on step to 2.2W 9.67 V, peak after release 10.54 V | startup: I_pk 400 mA, time at limit 1.64 ms, Vhead max 10.53 V, reaches 6 V at 1.11 ms | I@2.2W 227 mA | VPoC step 42 mV
+                       coax-node -> SerDes pin transient through 33nF/50ohm: 3.07 mVpp

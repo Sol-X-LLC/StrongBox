@@ -1,0 +1,56 @@
+== CIB, hot: chassis/mount seat +70 C (lane R TTP design limit). Limits: Tj <= 110 C (derated), ambient/board <= 105 C (UB954 rating) ==
+nominal (R_mount 2 K/W, radiation to 70 C)           P=4.21 W  board max  76.7 C  worst Tj LM61460 buck  80.9 C  UB954#2 Tj  80.5 C -> PASS
+pessimistic (R 8 K/W, half copper, no radiation)     P=4.21 W  board max  86.4 C  worst Tj UB954 #2  90.1 C  UB954#2 Tj  90.1 C -> PASS
+pessimistic + Orin-side environment +15 K            P=4.21 W  board max  87.9 C  worst Tj UB954 #2  91.6 C  UB954#2 Tj  91.6 C -> PASS
+pessimistic + 2 mounts lost (next to buck)           P=4.21 W  board max  92.3 C  worst Tj LM61460 buck  98.3 C  UB954#2 Tj  91.2 C -> PASS
+no mounts conducting (radiation only)                P=4.21 W  board max  97.0 C  worst Tj LM61460 buck 101.0 C  UB954#2 Tj 100.8 C -> PASS
+  per part (pessimistic):  UB954 #1 board 85/Tj 89, UB954 #2 board 86/Tj 90, UB954 #3 board 85/Tj 89, MAX20089 #1 board 80/Tj 84, MAX20089 #2 board 81/Tj 85, TPS25940 eFuse board 77/Tj 79, LM74800+FETs board 76/Tj 78, LM61460 buck board 82/Tj 88, CSI connector/misc board 80/Tj 80
+CIB cold start, chassis -35 C, unpowered: all parts -35 C vs -40 C rating -> PASS (5 K margin)
+
+== Camera head node (MLI 0.03 m2 eff 0.03, aperture 0.0012 m2 eps 0.8, as lane R). Tj = housing + P*R_bh(10 K/W) + Pic*theta_jb ==
+-- mount G=0.05 W/K, extra radiator 0.0 m2
+   baseline hot: polar, grazing sun on lens, struct 330 K   housing   89.6 C  953A Tj  116.1 C -> FAIL (<=110)
+   baseline: polar shaded, struct 250 K                     housing    9.1 C  953A Tj   35.5 C -> PASS (<=110)
+   off-design: equator noon, sun on lens                    housing  105.4 C  953A Tj  131.8 C -> FAIL (<=110)
+-- mount G=0.02 W/K, extra radiator 0.0 m2
+   baseline hot: polar, grazing sun on lens, struct 330 K   housing  112.9 C  953A Tj  139.4 C -> FAIL (<=110)
+   baseline: polar shaded, struct 250 K                     housing   40.1 C  953A Tj   66.6 C -> PASS (<=110)
+   off-design: equator noon, sun on lens                    housing  137.1 C  953A Tj  163.5 C -> FAIL (<=110)
+-- mount G=0.05 W/K, extra radiator 0.005 m2
+   baseline hot: polar, grazing sun on lens, struct 330 K   housing   52.2 C  953A Tj   78.6 C -> PASS (<=110)
+   baseline: polar shaded, struct 250 K                     housing   -8.1 C  953A Tj   18.4 C -> PASS (<=110)
+   off-design: equator noon, sun on lens                    housing   87.1 C  953A Tj  113.6 C -> FAIL (<=110)
+-- mount G=0.2 W/K, extra radiator 0.0 m2
+   baseline hot: polar, grazing sun on lens, struct 330 K   housing   67.1 C  953A Tj   93.6 C -> PASS (<=110)
+   baseline: polar shaded, struct 250 K                     housing  -14.1 C  953A Tj   12.3 C -> PASS (<=110)
+   off-design: equator noon, sun on lens                    housing   72.3 C  953A Tj   98.8 C -> PASS (<=110)
+
+== Cold, descent transient 15 min over shadow (95 K surface, struct 250 K), C=180 J/K, P=1.5 W ==
+   G=0.02: start 0 C ->    2.1 C  PASS (>=-40)
+   G=0.02: start -20 C ->  -15.3 C  PASS (>=-40)
+   G=0.05: start 0 C ->   -1.0 C  PASS (>=-40)
+   G=0.05: start -20 C ->  -16.0 C  PASS (>=-40)
+   G=0.2: start 0 C ->  -11.5 C  PASS (>=-40)
+   G=0.2: start -20 C ->  -18.6 C  PASS (>=-40)
+
+== Cold steady (indefinite shadow, struct 150 K): power needed in head to hold -35 C, and PoC current at 10.5 V head ==
+   G=0.02: total   2.1 W =  200 mA -> PASS vs 315 mA (70 % of 450 mA L1); unpowered-heater equilibrium -59 C
+   G=0.05: total   4.7 W =  452 mA -> FAIL vs 315 mA (70 % of 450 mA L1); unpowered-heater equilibrium -95 C
+   G=0.2: total  18.0 W = 1711 mA -> FAIL vs 315 mA (70 % of 450 mA L1); unpowered-heater equilibrium -116 C
+
+== Head debug loop: sweep radiator area / mount conductance (baseline hot, cold -35 C hold power, descent transient from -20 C) ==
+   G=0.02 rad= 10 cm2: hot Tj  119.8 C, cold hold  2.3 W ( 214 mA), descent end  -16.2 C -> fail
+   G=0.02 rad= 20 cm2: hot Tj  105.3 C, cold hold  2.4 W ( 229 mA), descent end  -17.2 C -> PASS all
+   G=0.02 rad= 30 cm2: hot Tj   93.9 C, cold hold  2.6 W ( 244 mA), descent end  -18.1 C -> PASS all
+   G=0.02 rad= 40 cm2: hot Tj   84.5 C, cold hold  2.7 W ( 258 mA), descent end  -19.0 C -> PASS all
+   G=0.02 rad= 50 cm2: hot Tj   76.6 C, cold hold  2.9 W ( 273 mA), descent end  -19.9 C -> PASS all
+   G=0.05 rad= 10 cm2: hot Tj  105.9 C, cold hold  4.9 W ( 466 mA), descent end  -16.9 C -> fail
+   G=0.05 rad= 20 cm2: hot Tj   97.5 C, cold hold  5.0 W ( 481 mA), descent end  -17.8 C -> fail
+   G=0.05 rad= 30 cm2: hot Tj   90.3 C, cold hold  5.2 W ( 495 mA), descent end  -18.6 C -> fail
+   G=0.05 rad= 40 cm2: hot Tj   84.1 C, cold hold  5.4 W ( 510 mA), descent end  -19.5 C -> fail
+   G=0.05 rad= 50 cm2: hot Tj   78.6 C, cold hold  5.5 W ( 525 mA), descent end  -20.3 C -> fail
+
+== Chosen head design: G=0.02 W/K, 30 cm2 radiator ==
+   baseline hot polar         housing   67.4 C, 953A Tj   93.9 C PASS
+   baseline shaded            housing   12.8 C, 953A Tj   39.3 C PASS
+   off-design equator noon    housing  107.3 C, 953A Tj  133.8 C FAIL

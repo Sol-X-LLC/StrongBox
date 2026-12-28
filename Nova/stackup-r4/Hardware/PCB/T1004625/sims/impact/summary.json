@@ -1,0 +1,54 @@
+{
+ "v_ms": 44.704,
+ "strokes_m": {
+  "40g_average": 2.546441916411825,
+  "40g_peak_halfsine": 3.9999416086962514,
+  "40g_peak_triangular": 5.09288383282365,
+  "40g_peak_constant": 2.546441916411825
+ },
+ "t40g_avg_ms": 113.92456676860347,
+ "pcb": {
+  "bare_board_g": 11.409066,
+  "component_allowance_g": 40.0,
+  "total_g": 51.409066,
+  "assumption": "100% copper on all 8 layers (upper bound), dielectric 1850 kg/m3, 40 g components incl. connectors; cable loads excluded",
+  "loads": [
+   {
+    "g": 40,
+    "total_N": 20.172917498400004,
+    "per_mount_of_4_N": 5.043229374600001
+   },
+   {
+    "g": 299.14148797789426,
+    "total_N": 150.8639139331669,
+    "per_mount_of_4_N": 37.71597848329173
+   },
+   {
+    "g": 2037.1535331294597,
+    "total_N": 1027.3832538848667,
+    "per_mount_of_4_N": 256.8458134712167
+   },
+   {
+    "g": 10185.7676656473,
+    "total_N": 5136.916269424334,
+    "per_mount_of_4_N": 1284.2290673560835
+   }
+  ],
+  "strip_model": {
+   "E_GPa": 14.0,
+   "defl_40g_mm": 0.2638408224714006,
+   "f1_Hz": 218.59124835785855,
+   "note": "simply supported strip, crude"
+  }
+ },
+ "masses_kg": {
+  "drawing_13.9": 13.9,
+  "doc_27": 27.0,
+  "thruster_doc_50": 50.0,
+  "frame_only_340p5_101p6x3.175": 24.3,
+  "frame_only_340p5_101p6x4.775": 35.95,
+  "frame_only_340p5_101p6x6.35": 47.03,
+  "frame_only_sc_main_100x6.35": 92.72
+ },
+ "flow_stress_MPa": 360.0
+}

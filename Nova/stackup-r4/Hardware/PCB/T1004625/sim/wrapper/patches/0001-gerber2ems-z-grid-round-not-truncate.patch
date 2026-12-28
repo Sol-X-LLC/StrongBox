@@ -1,0 +1,14 @@
+diff -ruN a/src/gerber2ems/grid_gen.py c/src/gerber2ems/grid_gen.py
+--- a/src/gerber2ems/grid_gen.py	2026-12-27 03:20:21.815343861 +0000
++++ c/src/gerber2ems/grid_gen.py	2026-12-27 03:26:02.333541049 +0000
+@@ -87,7 +87,9 @@
+         z_lines = Region(zmin, zmax).densify_region_grid(z_lines, grid_max, grid_min, cell_ratio)
+         z_lines = Region(zmax, margin).densify_region_grid(z_lines, grid_max, grid_min, cell_ratio)
+         z_lines = Region(offset - margin, zmin).densify_region_grid(z_lines, grid_max, grid_min, cell_ratio)
+-        return [int(x) for x in dedup_grid(z_lines, grid_min, [])]
++        # round, not int(): layer offsets are floats (0.102 mm -> 1019.9999999999999) and truncation moves the grid
++        # line 0.1 um off the copper polygon, which openEMS then drops from the mesh (the plane disappears)
++        return [round(x) for x in dedup_grid(z_lines, grid_min, [])]
+ 
+     def generate(self, grid: CSRectGrid) -> CSRectGrid:
+         """Generate complete dynamic grid."""

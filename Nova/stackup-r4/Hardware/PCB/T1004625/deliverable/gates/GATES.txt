@@ -1,0 +1,11 @@
+ERC exit code 0; DRC exit code 0
+KiCad version (ERC report): 10.0.9; (DRC report): 10.0.9
+ERC violations: 0
+DRC violations: 0
+DRC unconnected items: 0
+Schematic parity issues: 0
+Excluded (waived) items in the reports: 0
+Severities included: ERC ['error', 'warning', 'exclusion'], DRC ['error', 'warning', 'exclusion']
+ERC checks set to ignore: single_global_label, four_way_junction, simulation_model_issue, footprint_filter
+DRC checks set to ignore: missing_courtyard, track_not_centered_on_via, tuning_profile_track_geometries, footprint_filters_mismatch, footprint_type_mismatch
+GATES: PASS (all 0, 0 exclusions)

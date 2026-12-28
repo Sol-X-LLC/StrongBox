@@ -1,0 +1,14 @@
+{
+ "kicad": "10.0.9",
+ "drc_violations": 249,
+ "unconnected": 499,
+ "schematic_parity": 46,
+ "erc_violations": 0,
+ "drc_types": {
+  "shorting_items": 88,
+  "clearance": 8,
+  "solder_mask_bridge": 88,
+  "isolated_copper": 63,
+  "lib_footprint_mismatch": 2
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "method": "stackup/rogers-R4-audit/scripts analyze.py and runs.py (0.05 mm samples); TOOL, geometry only",
+ "before": {
+  "board_sha256": "f0d31c2277ca827fdc319e057875a81455365d6117d5335f9ab84d51554cae80",
+  "all_leg_mm": 4127.9,
+  "target_leg_mm": 2546.5,
+  "target_pct_of_all": 61.7,
+  "target_pct_of_coupled": 67.8,
+  "out_of_band_leg_mm": 794.2,
+  "out_of_band_pct_of_all": 19.2,
+  "any_copper_lt_0p6_leg_mm": 2082.4,
+  "nonpair_track_lt_0p6_leg_mm": 430.5,
+  "other_pair_lt_0p6_leg_mm": 704.4
+ },
+ "after": {
+  "board_sha256": "982745b4e590ded95adc93630333e579daa2bf888bec6a39d7ae4eba553db2da",
+  "all_leg_mm": 4129.6,
+  "target_leg_mm": 2542.5,
+  "target_pct_of_all": 61.6,
+  "target_pct_of_coupled": 67.7,
+  "out_of_band_leg_mm": 799.8,
+  "out_of_band_pct_of_all": 19.4,
+  "any_copper_lt_0p6_leg_mm": 1878.8,
+  "nonpair_track_lt_0p6_leg_mm": 348.0,
+  "other_pair_lt_0p6_leg_mm": 569.6
+ }
+}

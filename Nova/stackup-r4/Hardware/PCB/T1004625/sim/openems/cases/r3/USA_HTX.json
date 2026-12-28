@@ -1,0 +1,18 @@
+{
+  "designated_nets": [
+    "USA_HTX_P",
+    "USA_HTX_N"
+  ],
+  "board_offset": {
+    "top": 1.5,
+    "bottom": 1.5,
+    "left": 1.5,
+    "right": 1.5
+  },
+  "included_pads": [],
+  "excluded_pads": [],
+  "hidden_pads": {
+    "designated_net": true,
+    "other_nets": true
+  }
+}

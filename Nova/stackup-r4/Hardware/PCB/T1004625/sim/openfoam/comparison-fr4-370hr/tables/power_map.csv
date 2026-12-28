@@ -1,0 +1,54 @@
+ref,part,kind,x_mm,y_mm,W_typical,W_design,W_bound,W_usb900,evidence_class,source
+R3007,1.5k 1%,bleed,140.56,8.32,0.01667,0.01667,0.01667,0.01667,CALCULATED from VENDOR/ASSUMED inputs,VBUS bleed resistor 5 V^2 / 1.5 kohm (CALCULATED)
+R4007,1.5k 1%,bleed,140.8,30.15,0.01667,0.01667,0.01667,0.01667,CALCULATED from VENDOR/ASSUMED inputs,VBUS bleed resistor 5 V^2 / 1.5 kohm (CALCULATED)
+R5007,1.5k 1%,bleed,140.8,50.75,0.01667,0.01667,0.01667,0.01667,CALCULATED from VENDOR/ASSUMED inputs,VBUS bleed resistor 5 V^2 / 1.5 kohm (CALCULATED)
+R6007,1.5k 1%,bleed,136.0,77.86,0.01667,0.01667,0.01667,0.01667,CALCULATED from VENDOR/ASSUMED inputs,VBUS bleed resistor 5 V^2 / 1.5 kohm (CALCULATED)
+R7007,1.5k 1%,bleed,140.8,96.45,0.01667,0.01667,0.01667,0.01667,CALCULATED from VENDOR/ASSUMED inputs,VBUS bleed resistor 5 V^2 / 1.5 kohm (CALCULATED)
+R8007,1.5k 1%,bleed,140.8,117.05,0.01667,0.01667,0.01667,0.01667,CALCULATED from VENDOR/ASSUMED inputs,VBUS bleed resistor 5 V^2 / 1.5 kohm (CALCULATED)
+U3,TPS25940AQRVCRQ1,efuse,34.0,16.0,0.02297,0.03519,0.14046,0.38491,CALCULATED from VENDOR/ASSUMED inputs,TPS25940-Q1 I^2 x 42 mohm typical (recalled in repo; the 12 V budget uses 49 mohm)
+U4,TPS25940AQRVCRQ1,efuse,34.0,114.0,0.02297,0.03519,0.14046,0.38491,CALCULATED from VENDOR/ASSUMED inputs,TPS25940-Q1 I^2 x 42 mohm typical (recalled in repo; the 12 V budget uses 49 mohm)
+FB101,220R@100MHz,fb,63.35,45.7,0.00028,0.00068,0.00171,0.00068,CALCULATED from VENDOR/ASSUMED inputs,ferrite bead I^2 x 50 mohm (ASSUMED)
+FB102,220R@100MHz,fb,64.45,28.3,4e-05,0.0001,0.00026,0.0001,CALCULATED from VENDOR/ASSUMED inputs,ferrite bead I^2 x 50 mohm (ASSUMED)
+FB201,220R@100MHz,fb,63.35,101.7,0.00028,0.00068,0.00171,0.00068,CALCULATED from VENDOR/ASSUMED inputs,ferrite bead I^2 x 50 mohm (ASSUMED)
+FB202,220R@100MHz,fb,64.45,84.3,4e-05,0.0001,0.00026,0.0001,CALCULATED from VENDOR/ASSUMED inputs,ferrite bead I^2 x 50 mohm (ASSUMED)
+U1,CYUSB3314-88LTXI Hub A,hub,70.0,37.0,0.644,1.0,1.58,1.0,CALCULATED from VENDOR/ASSUMED inputs,"CYUSB3314 datasheet power table via lane-b-datasheet-power-thermal.md s1.6 (0.644 W at 3 SuperSpeed devices, VENDOR); design case 1.0 W (ASSUMED budget), bound 1.58 W = ICC-max (CALCULATED)"
+U2,CYUSB3314-88LTXI Hub B,hub,70.0,93.0,0.644,1.0,1.58,1.0,CALCULATED from VENDOR/ASSUMED inputs,"CYUSB3314 datasheet power table via lane-b-datasheet-power-thermal.md s1.6 (0.644 W at 3 SuperSpeed devices, VENDOR); design case 1.0 W (ASSUMED budget), bound 1.58 W = ICC-max (CALCULATED)"
+L101,0.47uH,ind,50.25,20.0,0.01139,0.01768,0.02794,0.01768,CALCULATED from VENDOR/ASSUMED inputs,"inductor share 25 % of the buck loss (ASSUMED, repo electrothermal.py)"
+L102,0.47uH,ind,50.25,56.0,0.01703,0.02644,0.04177,0.02644,CALCULATED from VENDOR/ASSUMED inputs,"inductor share 25 % of the buck loss (ASSUMED, repo electrothermal.py)"
+L201,0.47uH,ind,50.25,110.0,0.01139,0.01768,0.02794,0.01768,CALCULATED from VENDOR/ASSUMED inputs,"inductor share 25 % of the buck loss (ASSUMED, repo electrothermal.py)"
+L202,0.47uH,ind,50.25,76.0,0.01703,0.02644,0.04177,0.02644,CALCULATED from VENDOR/ASSUMED inputs,"inductor share 25 % of the buck loss (ASSUMED, repo electrothermal.py)"
+J9,PWR 5.2V IN,j9,40.0,6.5,0.03281,0.05027,0.20066,0.54987,CALCULATED from VENDOR/ASSUMED inputs,inlet contacts 2 x (I/2)^2 x 30 mohm (ASSUMED)
+US1,SN74LVC244AQPWRQ1,logic,45.0,123.0,0.02,0.02,0.02,0.02,CALCULATED from VENDOR/ASSUMED inputs,74LVC244 20 mW (ASSUMED in repo)
+US2,SN74LVC244AQPWRQ1,logic,64.0,123.0,0.02,0.02,0.02,0.02,CALCULATED from VENDOR/ASSUMED inputs,74LVC244 20 mW (ASSUMED in repo)
+UM1,HD3SS3220IRNHR,mux,18.0,37.0,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+UM2,HD3SS3220IRNHR,mux,18.0,93.0,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+UM3,HD3SS3220IRNHR,mux,132.0,16.2,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+UM4,HD3SS3220IRNHR,mux,132.0,36.8,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+UM5,HD3SS3220IRNHR,mux,132.0,57.4,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+UM6,HD3SS3220IRNHR,mux,132.0,82.5,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+UM7,HD3SS3220IRNHR,mux,132.0,103.1,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+UM8,HD3SS3220IRNHR,mux,132.0,123.7,0.015,0.065,0.065,0.065,CALCULATED from VENDOR/ASSUMED inputs,HD3SS3220 15 mW + VCONN 5 V x 20 mA x 50 % on board (ASSUMED in repo electrothermal.py; datasheet active current not re-read)
+U5,TPS62813QWRWYRQ1,reg,46.0,20.0,0.03416,0.05304,0.08381,0.05304,CALCULATED from VENDOR/ASSUMED inputs,"TPS62813-Q1 loss = P_rail x (1/0.85 - 1), 75 % in the IC (efficiency 85 % ASSUMED in repo; maker efficiency curve not read: UNVERIFIED, conservative for 3.3 V)"
+U6,TPS62813QWRWYRQ1,reg,46.0,110.0,0.03416,0.05304,0.08381,0.05304,CALCULATED from VENDOR/ASSUMED inputs,"TPS62813-Q1 loss = P_rail x (1/0.85 - 1), 75 % in the IC (efficiency 85 % ASSUMED in repo; maker efficiency curve not read: UNVERIFIED, conservative for 3.3 V)"
+U7,TPS62813QWRWYRQ1,reg,46.0,56.0,0.05108,0.07931,0.12531,0.07931,CALCULATED from VENDOR/ASSUMED inputs,"TPS62813-Q1 loss = P_rail x (1/0.85 - 1), 75 % in the IC (efficiency 85 % ASSUMED in repo; maker efficiency curve not read: UNVERIFIED, conservative for 3.3 V)"
+U8,TPS62813QWRWYRQ1,reg,46.0,76.0,0.05108,0.07931,0.12531,0.07931,CALCULATED from VENDOR/ASSUMED inputs,"TPS62813-Q1 loss = P_rail x (1/0.85 - 1), 75 % in the IC (efficiency 85 % ASSUMED in repo; maker efficiency curve not read: UNVERIFIED, conservative for 3.3 V)"
+UP3,TPS2553QDBVRQ1,sw,74.8,46.45,0.00498,0.00519,0.02795,0.10935,CALCULATED from VENDOR/ASSUMED inputs,"TPS2553-Q1 I^2 x 135 mohm (datasheet maximum, recalled in repo)"
+UP4,TPS2553QDBVRQ1,sw,60.5,34.15,0.00498,0.00519,0.02795,0.10935,CALCULATED from VENDOR/ASSUMED inputs,"TPS2553-Q1 I^2 x 135 mohm (datasheet maximum, recalled in repo)"
+UP5,TPS2553QDBVRQ1,sw,79.7,33.2,0.00498,0.00519,0.02795,0.10935,CALCULATED from VENDOR/ASSUMED inputs,"TPS2553-Q1 I^2 x 135 mohm (datasheet maximum, recalled in repo)"
+UP6,TPS2553QDBVRQ1,sw,74.8,102.45,0.00498,0.00519,0.02795,0.10935,CALCULATED from VENDOR/ASSUMED inputs,"TPS2553-Q1 I^2 x 135 mohm (datasheet maximum, recalled in repo)"
+UP7,TPS2553QDBVRQ1,sw,60.5,90.15,0.00498,0.00519,0.02795,0.10935,CALCULATED from VENDOR/ASSUMED inputs,"TPS2553-Q1 I^2 x 135 mohm (datasheet maximum, recalled in repo)"
+UP8,TPS2553QDBVRQ1,sw,79.7,89.2,0.00498,0.00519,0.02795,0.10935,CALCULATED from VENDOR/ASSUMED inputs,"TPS2553-Q1 I^2 x 135 mohm (datasheet maximum, recalled in repo)"
+J3,USB-C Cam01,usb,145.66,16.25,0.00111,0.00115,0.00621,0.0243,CALCULATED from VENDOR/ASSUMED inputs,receptacle contact I^2 x 30 mohm per contact (ASSUMED; maker contact resistance not read)
+J4,USB-C Cam02,usb,145.66,36.85,0.00111,0.00115,0.00621,0.0243,CALCULATED from VENDOR/ASSUMED inputs,receptacle contact I^2 x 30 mohm per contact (ASSUMED; maker contact resistance not read)
+J5,USB-C Cam03,usb,145.66,57.45,0.00111,0.00115,0.00621,0.0243,CALCULATED from VENDOR/ASSUMED inputs,receptacle contact I^2 x 30 mohm per contact (ASSUMED; maker contact resistance not read)
+J6,USB-C Cam04,usb,145.66,82.55,0.00111,0.00115,0.00621,0.0243,CALCULATED from VENDOR/ASSUMED inputs,receptacle contact I^2 x 30 mohm per contact (ASSUMED; maker contact resistance not read)
+J7,USB-C Cam05,usb,145.66,103.15,0.00111,0.00115,0.00621,0.0243,CALCULATED from VENDOR/ASSUMED inputs,receptacle contact I^2 x 30 mohm per contact (ASSUMED; maker contact resistance not read)
+J8,USB-C Cam06,usb,145.66,123.75,0.00111,0.00115,0.00621,0.0243,CALCULATED from VENDOR/ASSUMED inputs,receptacle contact I^2 x 30 mohm per contact (ASSUMED; maker contact resistance not read)
+(not on board) c_usb900_12V_70,12V->5V buck LM61495 + inductor (power-12v.md s5; location ASSUMED),12 V front end,50,3,,,,,CALCULATED (12 V power budget); location ASSUMED,"2.92 W placed on rect [50, 3, 62, 15] mm; inferred 12 V architecture is NOT applied to the board"
+(not on board) c_usb900_12V_70,12 V fuse + P-FET + eFuse (power-12v.md s5; location ASSUMED),12 V front end,50,16,,,,,CALCULATED (12 V power budget); location ASSUMED,"0.49 W placed on rect [50, 16, 58, 22] mm; inferred 12 V architecture is NOT applied to the board"
+(not on board) c_design_12V_70,12V->5V buck LM61495 + inductor (power-12v.md s5; location ASSUMED),12 V front end,50,3,,,,,CALCULATED (12 V power budget); location ASSUMED,"0.97 W placed on rect [50, 3, 62, 15] mm; inferred 12 V architecture is NOT applied to the board"
+(not on board) c_design_12V_70,12 V fuse + P-FET + eFuse (power-12v.md s5; location ASSUMED),12 V front end,50,16,,,,,CALCULATED (12 V power budget); location ASSUMED,"0.05 W placed on rect [50, 16, 58, 22] mm; inferred 12 V architecture is NOT applied to the board"
+(copper),Joule heat in power-net copper,I^2R,,,see cases_summary.csv Q_joule_W,see cases_summary.csv Q_joule_W,see cases_summary.csv Q_joule_W,see cases_summary.csv Q_joule_W,SIMULATED (electroThermalFoam DC solve on board copper),this lane
+(none),"ESD arrays TPD*, crystals, passives",negligible,,,0,0,0,0,ASSUMED,leakage-level dissipation (uW); not modelled
+(none),Orin interface J1/J2 upstream receptacles,no board power,,,0,0,0,0,DERIVED,upstream ports draw no VBUS load current from this board; SuperSpeed signal power is inside the hub figure
+(off board),cameras MU051CG-SY,off-board heat,,,0.96 W each x6 leaves through the cables,0.98 W each x6 leaves through the cables,2.27 W each x6 leaves through the cables,4.50 W each x6 leaves through the cables,VENDOR/ASSUMED,camera heat is not on this board; only its current's I^2R is

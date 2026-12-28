@@ -1,0 +1,155 @@
+{
+ "status": "from stackup/STACKUP.json (working) by stackup/apply_stackup.py; CALCULATED with a 2D field solver, nothing built or measured; pressed thicknesses need fabricator confirmation",
+ "stackup_name": "8L Rogers RO4003C core + RO4450F bondply, construction R4B, 1.655 mm, two press cycles, top-to-In2 blind vias; WORKING, plating and pressed thickness ASSUMED",
+ "tolerance_pct": 10,
+ "f_GHz": 2.5,
+ "outer": {
+  "width_mm": 0.28,
+  "gap_mm": 0.19,
+  "layers": [
+   "F.Cu"
+  ],
+  "zdiff_ohm": 90.14,
+  "type": "edge-coupled masked microstrip"
+ },
+ "inner": {
+  "width_mm": 0.135,
+  "gap_mm": 0.15,
+  "layers": [
+   "In2.Cu"
+  ],
+  "zdiff_ohm": 89.57,
+  "type": "edge-coupled offset stripline"
+ },
+ "solver": "xs2d 2D quasi-static finite volume (stackup/solver/xs2d.py)",
+ "stackup": [
+  {
+   "name": "F.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "material": "LPI solder mask",
+   "er": 3.5,
+   "df": 0.025
+  },
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t_mm": 0.065,
+   "function": "signal + components: pairs as masked microstrip over In1 GND (two RO4450F plies)"
+  },
+  {
+   "name": "dielectric 1",
+   "type": "prepreg",
+   "t_mm": 0.2,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "construction": "2 x RO4450F, 0.004 in (0.101 mm) each as supplied"
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for F.Cu; reference for In2"
+  },
+  {
+   "name": "dielectric 2",
+   "type": "core",
+   "t_mm": 0.203,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027,
+   "construction": "RO4003C 0.008 in core (+/-0.001 in)"
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t_mm": 0.04,
+   "function": "signal: pairs as offset stripline between In1 GND and In3 GND"
+  },
+  {
+   "name": "dielectric 3",
+   "type": "prepreg",
+   "t_mm": 0.1815,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "construction": "2 x RO4450F, 0.004 in (0.101 mm) each as supplied"
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for In2; return plane for the In4 power islands"
+  },
+  {
+   "name": "dielectric 4",
+   "type": "core",
+   "t_mm": 0.203,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027,
+   "construction": "RO4003C 0.008 in core (+/-0.001 in)"
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "POWER, split islands. Rule: no differential pair copper on In5"
+  },
+  {
+   "name": "dielectric 5",
+   "type": "prepreg",
+   "t_mm": 0.187,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "construction": "2 x RO4450F, 0.004 in (0.101 mm) each as supplied"
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "single-ended signals and power copper ONLY"
+  },
+  {
+   "name": "dielectric 6",
+   "type": "core",
+   "t_mm": 0.203,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027,
+   "construction": "RO4003C 0.008 in core (+/-0.001 in)"
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for B.Cu"
+  },
+  {
+   "name": "dielectric 7",
+   "type": "prepreg",
+   "t_mm": 0.2,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "construction": "2 x RO4450F, 0.004 in (0.101 mm) each as supplied"
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t_mm": 0.043,
+   "function": "signal + components: pairs as masked microstrip over In6 GND (two RO4450F plies)"
+  },
+  {
+   "name": "B.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "material": "LPI solder mask",
+   "er": 3.5,
+   "df": 0.025
+  }
+ ],
+ "previous": "R4 (rows bf458058) as working construction: blind vias accepted for the via-stub rule - superseded; see stackup/STACKUP.md for what changes"
+}

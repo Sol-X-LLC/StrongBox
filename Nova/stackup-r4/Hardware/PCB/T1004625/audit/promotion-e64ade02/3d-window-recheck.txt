@@ -1,0 +1,9 @@
+DIFFERENT
+1,4c1,4
+< coarse_XT_e1/leg.xml 7b4e204328dde472337df1b77f124fd25eb408cb94bfc54a52d852cf29625a21
+< coarse_XT_e3/leg.xml 2fc5b29841618c8111522661e08bb9493390cd6c7ce26a7d9ab03c12f6b04a8c
+< fine_XT_e1/leg.xml e85a19bfed5e5302f5d0c11758b79860d68ad1ce1a8ff3ebfb97aac84fec5e1e
+< fine_XT_e3/leg.xml d2b7d9e9593f81ac9be69caf4090f950d33d08406a96cc9f670ea5ff9cc705f1
+---
+> coarse_XT_e1/leg.xml daf375644a3780ae1fd7c09be3de8b95f87212a73373b80bf14fa187d394bd4d
+> coarse_XT_e3/leg.xml 12c7a6d209917e7119a4516f2dafcb3a031becdc71be0686d6080597c2fb1c9c

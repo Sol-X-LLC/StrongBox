@@ -1,0 +1,82 @@
+== Internal heat loads (calculated from lane-b sourced loads) ==
+hub board heat typical: 1.54 W (2 hubs + regulator loss @85% eff ASSUMPTION + 0.02W switches)
+hub board heat hub at 1W BGA limit: 2.37 W (2 hubs + regulator loss @85% eff ASSUMPTION + 0.02W switches)
+each camera: 0.96 W typ / 0.98 W max; 6 cameras 5.76 W typ (separate thermal zones)
+
+== Hub junction via conduction only ==
+TJ = Tcoldplate + P_hub*(thetaJC 12 C/W sourced + R_interface ASSUMPTION)
+R_if= 2.0 C/W P=0.644W Tplate=40C -> TJ=49.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 2.0 C/W P=0.644W Tplate=60C -> TJ=69.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 2.0 C/W P=0.644W Tplate=70C -> TJ=79.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 2.0 C/W P=1.000W Tplate=40C -> TJ=54.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 2.0 C/W P=1.000W Tplate=60C -> TJ=74.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 2.0 C/W P=1.000W Tplate=70C -> TJ=84.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 5.0 C/W P=0.644W Tplate=40C -> TJ=50.9C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 5.0 C/W P=0.644W Tplate=60C -> TJ=70.9C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 5.0 C/W P=0.644W Tplate=70C -> TJ=80.9C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 5.0 C/W P=1.000W Tplate=40C -> TJ=57.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 5.0 C/W P=1.000W Tplate=60C -> TJ=77.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if= 5.0 C/W P=1.000W Tplate=70C -> TJ=87.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if=10.0 C/W P=0.644W Tplate=40C -> TJ=54.2C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if=10.0 C/W P=0.644W Tplate=60C -> TJ=74.2C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if=10.0 C/W P=0.644W Tplate=70C -> TJ=84.2C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if=10.0 C/W P=1.000W Tplate=40C -> TJ=62.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if=10.0 C/W P=1.000W Tplate=60C -> TJ=82.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+R_if=10.0 C/W P=1.000W Tplate=70C -> TJ=92.0C (limit 125C, ambient rating 85C is the tighter constraint on local environment)
+
+== Enclosure parasitic leak vs external temperature ==
+Q_leak = G_par*(T_ext - T_int); G_par ASSUMPTION scenarios
+G=0.02 W/K Text=+125C Tint= +70C Q=+1.10 W (+ into enclosure)
+G=0.02 W/K Text=+125C Tint= +40C Q=+1.70 W (+ into enclosure)
+G=0.02 W/K Text= -40C Tint= +10C Q=-1.00 W (+ into enclosure)
+G=0.02 W/K Text= -40C Tint= -10C Q=-0.60 W (+ into enclosure)
+G=0.05 W/K Text=+125C Tint= +70C Q=+2.75 W (+ into enclosure)
+G=0.05 W/K Text=+125C Tint= +40C Q=+4.25 W (+ into enclosure)
+G=0.05 W/K Text= -40C Tint= +10C Q=-2.50 W (+ into enclosure)
+G=0.05 W/K Text= -40C Tint= -10C Q=-1.50 W (+ into enclosure)
+G=0.10 W/K Text=+125C Tint= +70C Q=+5.50 W (+ into enclosure)
+G=0.10 W/K Text=+125C Tint= +40C Q=+8.50 W (+ into enclosure)
+G=0.10 W/K Text= -40C Tint= +10C Q=-5.00 W (+ into enclosure)
+G=0.10 W/K Text= -40C Tint= -10C Q=-3.00 W (+ into enclosure)
+G=0.20 W/K Text=+125C Tint= +70C Q=+11.00 W (+ into enclosure)
+G=0.20 W/K Text=+125C Tint= +40C Q=+17.00 W (+ into enclosure)
+G=0.20 W/K Text= -40C Tint= +10C Q=-10.00 W (+ into enclosure)
+G=0.20 W/K Text= -40C Tint= -10C Q=-6.00 W (+ into enclosure)
+
+== Cold-plate conductance required (hot case) ==
+G_plate >= (Q_board + Q_leak) / (T_int - T_sink)
+G_par=0.02 Q_total=2.64W Tint=70C Tsink=0C G_plate>=0.038 W/K
+G_par=0.02 Q_total=2.64W Tint=70C Tsink=20C G_plate>=0.053 W/K
+G_par=0.02 Q_total=2.64W Tint=70C Tsink=40C G_plate>=0.088 W/K
+G_par=0.05 Q_total=4.29W Tint=70C Tsink=0C G_plate>=0.061 W/K
+G_par=0.05 Q_total=4.29W Tint=70C Tsink=20C G_plate>=0.086 W/K
+G_par=0.05 Q_total=4.29W Tint=70C Tsink=40C G_plate>=0.143 W/K
+G_par=0.10 Q_total=7.04W Tint=70C Tsink=0C G_plate>=0.101 W/K
+G_par=0.10 Q_total=7.04W Tint=70C Tsink=20C G_plate>=0.141 W/K
+G_par=0.10 Q_total=7.04W Tint=70C Tsink=40C G_plate>=0.235 W/K
+Copper strap sizing G=kA/L, k=400 W/mK ASSUMPTION, L=0.10m:
+G=0.05 W/K -> A=13 mm2 copper (aluminium k=167: 30 mm2)
+G=0.10 W/K -> A=25 mm2 copper (aluminium k=167: 60 mm2)
+G=0.20 W/K -> A=50 mm2 copper (aluminium k=167: 120 mm2)
+
+== Radiation (vacuum) ==
+eps=0.03 (MLI effective ASSUMPTION) A=0.05m2 125C->70C: 0.96 W; 70C->0C sink: 0.71 W; 40C->-40C: 0.57 W
+eps=0.85 (painted radiator ASSUMPTION) A=0.05m2 125C->70C: 27.15 W; 70C->0C sink: 20.00 W; 40C->-40C: 16.05 W
+
+== Heater sizing (cold case, steady state) ==
+Q_heater = G_par*(T_int - T_ext) - Q_internal, floor 0
+G=0.02 hub enclosure Tint=10C Text=-40C Q_int=1.54W heater=0.00 W
+G=0.02 one camera enclosure Tint=10C Text=-40C Q_int=0.96W heater=0.04 W
+G=0.05 hub enclosure Tint=10C Text=-40C Q_int=1.54W heater=0.96 W
+G=0.05 one camera enclosure Tint=10C Text=-40C Q_int=0.96W heater=1.54 W
+G=0.10 hub enclosure Tint=10C Text=-40C Q_int=1.54W heater=3.46 W
+G=0.10 one camera enclosure Tint=10C Text=-40C Q_int=0.96W heater=4.04 W
+Cold-soak startup energy ASSUMPTION: heat 0.5kg Al (cp 900) -40->10C = 6.2 Wh before losses; camera 0.2kg Al -25->5C = 1.5 Wh
+
+== Unpowered survival transient (insulation only delays) ==
+tau=C/G; t to limit in 125C soak from 40C: t=-tau*ln((125-Tlim)/(125-40))
+camera storage limit 70C: m=0.2kg G=0.01 W/K tau=5.0h time 40C->70C at 125C soak = 2.18 h
+camera, leakier: m=0.2kg G=0.02 W/K tau=2.5h time 40C->70C at 125C soak = 1.09 h
+hub enclosure ambient limit 85C: m=2.0kg G=0.05 W/K tau=10.0h time 40C->85C at 125C soak = 7.54 h
+
+Conclusion: passive insulation cannot meet unpowered -40..+125C survival with frozen camera (storage -25..+70C). Survival must be redefined, shortened to a bounded transient, or keep-alive thermal control must stay powered.

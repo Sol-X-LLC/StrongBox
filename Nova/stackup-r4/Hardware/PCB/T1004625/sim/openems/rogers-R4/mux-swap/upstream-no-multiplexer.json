@@ -1,0 +1,100 @@
+{
+ "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+ "note": "2D cascade, nominal; upstream connector model is the present USB-C receptacle model used as a stand-in: no USB-A model exists in the project",
+ "channels": {
+  "RX1_J1_to_USA_HRX": {
+   "with_HD3SS3220": "-10.65 / -10.92 dB, IL 1.42 dB, skew 0.0 ps",
+   "multiplexer_removed": "-9.97 / -10.47 dB, IL 0.85 dB, skew 0.0 ps",
+   "exists_with_USB_A": true
+  },
+  "TX1_USA_HTX_to_J1": {
+   "with_HD3SS3220": "-12.09 / -12.13 dB, IL 1.47 dB, skew 0.13 ps",
+   "multiplexer_removed": "-14.28 / -13.57 dB, IL 0.87 dB, skew 0.13 ps",
+   "exists_with_USB_A": true
+  },
+  "RX2_J1_to_USA_HRX": {
+   "with_HD3SS3220": "-10.66 / -11.29 dB, IL 1.41 dB, skew 0.08 ps",
+   "multiplexer_removed": "-11.40 / -11.87 dB, IL 0.79 dB, skew 0.08 ps",
+   "exists_with_USB_A": false
+  },
+  "TX2_USA_HTX_to_J1": {
+   "with_HD3SS3220": "-9.33 / -9.04 dB, IL 1.87 dB, skew 0.23 ps",
+   "multiplexer_removed": "-13.17 / -12.32 dB, IL 0.99 dB, skew 0.23 ps",
+   "exists_with_USB_A": false
+  },
+  "RX1_J2_to_USB_HRX": {
+   "with_HD3SS3220": "-12.64 / -13.33 dB, IL 1.23 dB, skew -0.16 ps",
+   "multiplexer_removed": "-9.47 / -9.98 dB, IL 1.01 dB, skew -0.16 ps",
+   "exists_with_USB_A": true
+  },
+  "TX1_USB_HTX_to_J2": {
+   "with_HD3SS3220": "-13.12 / -12.05 dB, IL 1.39 dB, skew -0.12 ps",
+   "multiplexer_removed": "-12.44 / -11.91 dB, IL 0.98 dB, skew -0.12 ps",
+   "exists_with_USB_A": true
+  },
+  "RX2_J2_to_USB_HRX": {
+   "with_HD3SS3220": "-12.40 / -13.84 dB, IL 1.23 dB, skew -0.08 ps",
+   "multiplexer_removed": "-10.92 / -11.41 dB, IL 0.90 dB, skew -0.08 ps",
+   "exists_with_USB_A": false
+  },
+  "TX2_USB_HTX_to_J2": {
+   "with_HD3SS3220": "-10.53 / -9.71 dB, IL 1.70 dB, skew -0.04 ps",
+   "multiplexer_removed": "-12.64 / -11.87 dB, IL 0.97 dB, skew -0.04 ps",
+   "exists_with_USB_A": false
+  }
+ },
+ "counts": {
+  "base board, HD3SS3220 on all 8 ports, 32 channels": {
+   "channels": 32,
+   "near_over": 11,
+   "far_over": 13,
+   "near_worst": [
+    -7.31,
+    "TX2_DS3_HTX_to_J3"
+   ],
+   "far_worst": [
+    -7.78,
+    "TX2_DS4_HTX_to_J4"
+   ]
+  },
+  "this board: HD3SS3212 (TI file) on the six downstream ports, HD3SS3220 on the two upstream ports, 32 channels": {
+   "channels": 32,
+   "near_over": 2,
+   "far_over": 2,
+   "near_worst": [
+    -9.33,
+    "TX2_USA_HTX_to_J1"
+   ],
+   "far_worst": [
+    -9.04,
+    "TX2_USA_HTX_to_J1"
+   ]
+  },
+  "this board: same, upstream multiplexers removed, upstream lane 2 still counted, 32 channels": {
+   "channels": 32,
+   "near_over": 3,
+   "far_over": 1,
+   "near_worst": [
+    -9.47,
+    "RX1_J2_to_USB_HRX"
+   ],
+   "far_worst": [
+    -9.98,
+    "RX1_J2_to_USB_HRX"
+   ]
+  },
+  "POST-DECISION: six downstream ports HD3SS3212 (TI file), two upstream ports no multiplexer and one lane each (present USB-C connector model as a stand-in), 28 channels": {
+   "channels": 28,
+   "near_over": 3,
+   "far_over": 1,
+   "near_worst": [
+    -9.47,
+    "RX1_J2_to_USB_HRX"
+   ],
+   "far_worst": [
+    -9.98,
+    "RX1_J2_to_USB_HRX"
+   ]
+  }
+ }
+}

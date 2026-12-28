@@ -1,0 +1,609 @@
+{
+ "board": "T1004625-Orin-Camera-Connection.kicad_pcb",
+ "target_mm": 0.03,
+ "bumps": 36,
+ "channels": [
+  {
+   "channel": "DS3_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "DS3_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.05,
+   "skew_after_mm": 0.05
+  },
+  {
+   "channel": "DS4_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.015,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS4_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "DS5_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.124,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS5_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.133,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS6_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.182,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS6_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.047,
+   "skew_after_mm": 0.047
+  },
+  {
+   "channel": "DS7_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.182,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS7_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.012,
+   "skew_after_mm": 0.012
+  },
+  {
+   "channel": "DS8_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.058,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS8_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J1_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.087,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J1_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J1_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J1_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.268,
+   "skew_after_mm": 0.019
+  },
+  {
+   "channel": "J2_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.087,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J2_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J2_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J2_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.268,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J3_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.301,
+   "skew_after_mm": 0.053
+  },
+  {
+   "channel": "J3_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J3_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J3_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.268,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J4_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.301,
+   "skew_after_mm": 0.053
+  },
+  {
+   "channel": "J4_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J4_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J4_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.268,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J5_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.063,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J5_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J5_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J5_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.268,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J6_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.301,
+   "skew_after_mm": 0.053
+  },
+  {
+   "channel": "J6_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J6_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J6_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.097,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J7_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.063,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J7_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J7_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J7_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.097,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "J8_RX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.301,
+   "skew_after_mm": 0.053
+  },
+  {
+   "channel": "J8_RX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.024,
+   "skew_after_mm": 0.024
+  },
+  {
+   "channel": "J8_TX1",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.0,
+   "skew_after_mm": 0.0
+  },
+  {
+   "channel": "J8_TX2",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.268,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "USA_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.182,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "USA_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.083,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "USB_HRX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.182,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "USB_HTX",
+   "class": "SuperSpeed",
+   "skew_before_mm": 0.03,
+   "skew_after_mm": 0.03
+  },
+  {
+   "channel": "DS3 D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.049,
+   "skew_after_mm": 0.049
+  },
+  {
+   "channel": "DS3 D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.063,
+   "skew_after_mm": 0.063
+  },
+  {
+   "channel": "DS4 D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.056,
+   "skew_after_mm": 0.056
+  },
+  {
+   "channel": "DS4 D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.042,
+   "skew_after_mm": 0.042
+  },
+  {
+   "channel": "DS5 D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.068,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS5 D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.083,
+   "skew_after_mm": 0.029
+  },
+  {
+   "channel": "DS6 D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.228,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS6 D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.242,
+   "skew_after_mm": 0.029
+  },
+  {
+   "channel": "DS7 D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.071,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "DS7 D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.085,
+   "skew_after_mm": 0.029
+  },
+  {
+   "channel": "DS8 D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.033,
+   "skew_after_mm": 0.033
+  },
+  {
+   "channel": "DS8 D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.048,
+   "skew_after_mm": 0.048
+  },
+  {
+   "channel": "USA D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.151,
+   "skew_after_mm": 0.029
+  },
+  {
+   "channel": "USA D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.137,
+   "skew_after_mm": 0.015
+  },
+  {
+   "channel": "USB D+/D- (row A)",
+   "class": "USB2",
+   "skew_before_mm": 0.036,
+   "skew_after_mm": 0.036
+  },
+  {
+   "channel": "USB D+/D- (row B)",
+   "class": "USB2",
+   "skew_before_mm": 0.05,
+   "skew_after_mm": 0.05
+  }
+ ],
+ "bump_list": [
+  [
+   "DS5 D+/D- (row A)",
+   "DS5_DP",
+   "In2.Cu",
+   0.065
+  ],
+  [
+   "DS5_HRX",
+   "DS5_HRX_N",
+   "F.Cu",
+   0.132
+  ],
+  [
+   "DS5_HTX",
+   "DS5_HTX_N",
+   "F.Cu",
+   0.142
+  ],
+  [
+   "DS6 D+/D- (row A)",
+   "DS6_DP",
+   "B.Cu",
+   0.257
+  ],
+  [
+   "DS6_HRX",
+   "DS6_HRX_P",
+   "F.Cu",
+   0.202
+  ],
+  [
+   "DS7 D+/D- (row A)",
+   "DS7_DP",
+   "In2.Cu",
+   0.067
+  ],
+  [
+   "DS7_HRX",
+   "DS7_HRX_P",
+   "F.Cu",
+   0.202
+  ],
+  [
+   "DS8_HRX",
+   "DS8_HRX_P",
+   "F.Cu",
+   0.052
+  ],
+  [
+   "J1_RX1",
+   "J1_RX1_P",
+   "F.Cu",
+   0.086
+  ],
+  [
+   "J1_TX2",
+   "J1_TX2_N",
+   "F.Cu",
+   0.3
+  ],
+  [
+   "J2_RX1",
+   "J2_RX1_P",
+   "F.Cu",
+   0.086
+  ],
+  [
+   "J2_TX2",
+   "J2_TX2_N",
+   "F.Cu",
+   0.147
+  ],
+  [
+   "J2_TX2",
+   "J2_TX2_N",
+   "F.Cu",
+   0.054
+  ],
+  [
+   "J2_TX2",
+   "J2_TX2_N",
+   "F.Cu",
+   0.104
+  ],
+  [
+   "J3_RX1",
+   "J3_RX1_N",
+   "F.Cu",
+   0.3
+  ],
+  [
+   "J3_TX2",
+   "J3_TX2_N",
+   "F.Cu",
+   0.147
+  ],
+  [
+   "J3_TX2",
+   "J3_TX2_N",
+   "F.Cu",
+   0.158
+  ],
+  [
+   "J4_RX1",
+   "J4_RX1_N",
+   "F.Cu",
+   0.3
+  ],
+  [
+   "J4_TX2",
+   "J4_TX2_N",
+   "F.Cu",
+   0.103
+  ],
+  [
+   "J4_TX2",
+   "J4_TX2_N",
+   "F.Cu",
+   0.202
+  ],
+  [
+   "J5_RX1",
+   "J5_RX1_P",
+   "F.Cu",
+   0.058
+  ],
+  [
+   "J5_TX2",
+   "J5_TX2_N",
+   "F.Cu",
+   0.147
+  ],
+  [
+   "J5_TX2",
+   "J5_TX2_N",
+   "F.Cu",
+   0.158
+  ],
+  [
+   "J6_RX1",
+   "J6_RX1_N",
+   "F.Cu",
+   0.3
+  ],
+  [
+   "J6_TX2",
+   "J6_TX2_P",
+   "F.Cu",
+   0.099
+  ],
+  [
+   "J7_RX1",
+   "J7_RX1_P",
+   "F.Cu",
+   0.058
+  ],
+  [
+   "J7_TX2",
+   "J7_TX2_P",
+   "F.Cu",
+   0.099
+  ],
+  [
+   "J8_RX1",
+   "J8_RX1_N",
+   "F.Cu",
+   0.3
+  ],
+  [
+   "J8_TX2",
+   "J8_TX2_N",
+   "F.Cu",
+   0.147
+  ],
+  [
+   "J8_TX2",
+   "J8_TX2_N",
+   "F.Cu",
+   0.054
+  ],
+  [
+   "J8_TX2",
+   "J8_TX2_N",
+   "F.Cu",
+   0.104
+  ],
+  [
+   "USA D+/D- (row B)",
+   "USA_DM",
+   "B.Cu",
+   0.147
+  ],
+  [
+   "USA_HRX",
+   "USA_HRX_N",
+   "F.Cu",
+   0.202
+  ],
+  [
+   "USA_HTX",
+   "USA_HTX_N",
+   "In2.Cu",
+   0.082
+  ],
+  [
+   "USB_HRX",
+   "USB_HRX_P",
+   "F.Cu",
+   0.141
+  ],
+  [
+   "USB_HRX",
+   "USB_HRX_P",
+   "F.Cu",
+   0.061
+  ]
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "stackup": "8L RO4003C/RO4450F 1.600 mm, foil-laminated outer [as in board file]",
+ "source_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "roughness_rq_um": 1.0,
+ "hmin_mm": 0.001,
+ "evidence": "CALCULATED (2D quasi-TEM, mtl2d.py)",
+ "rows": [
+  {
+   "layer": "F.Cu",
+   "kind": "pair",
+   "w_mm": 0.14,
+   "s_mm": 0.11,
+   "geometry": {
+    "kind": "masked microstrip",
+    "h": 0.102,
+    "er": 3.52,
+    "df": 0.004,
+    "t": 0.035
+   },
+   "zdiff_ohm": 89.55,
+   "zodd_ohm": 44.77,
+   "zeven_ohm": 66.77,
+   "z_single_ohm": 53.57,
+   "zdiff_if_uncoupled_ohm": null,
+   "eeff": 2.634,
+   "tpd_ps_per_mm": 5.4137,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.224,
+    "1.25GHz": 0.664,
+    "2.5GHz": 1.13,
+    "5GHz": 1.941,
+    "7.5GHz": 2.634,
+    "10GHz": 3.257
+   },
+   "zdiff_ohm_half_mesh": 89.59
+  },
+  {
+   "layer": "B.Cu",
+   "kind": "pair",
+   "w_mm": 0.14,
+   "s_mm": 0.11,
+   "geometry": {
+    "kind": "masked microstrip",
+    "h": 0.102,
+    "er": 3.52,
+    "df": 0.004,
+    "t": 0.035
+   },
+   "zdiff_ohm": 89.55,
+   "zodd_ohm": 44.77,
+   "zeven_ohm": 66.77,
+   "z_single_ohm": 53.57,
+   "zdiff_if_uncoupled_ohm": null,
+   "eeff": 2.634,
+   "tpd_ps_per_mm": 5.4137,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.224,
+    "1.25GHz": 0.664,
+    "2.5GHz": 1.13,
+    "5GHz": 1.941,
+    "7.5GHz": 2.634,
+    "10GHz": 3.257
+   },
+   "zdiff_ohm_half_mesh": 89.59
+  },
+  {
+   "layer": "In2.Cu",
+   "kind": "pair",
+   "w_mm": 0.11,
+   "s_mm": 0.13,
+   "geometry": {
+    "kind": "offset stripline",
+    "base_h": 0.305,
+    "base_er": 3.55,
+    "emb_h": 0.083,
+    "emb_er": 3.52,
+    "near_ref": "In3.Cu",
+    "t": 0.018
+   },
+   "zdiff_ohm": 89.53,
+   "zodd_ohm": 44.77,
+   "zeven_ohm": 56.45,
+   "z_single_ohm": 49.92,
+   "zdiff_if_uncoupled_ohm": null,
+   "eeff": 3.531,
+   "tpd_ps_per_mm": 6.2678,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.296,
+    "1.25GHz": 0.81,
+    "2.5GHz": 1.347,
+    "5GHz": 2.249,
+    "7.5GHz": 2.991,
+    "10GHz": 3.634
+   },
+   "zdiff_ohm_half_mesh": 89.61
+  },
+  {
+   "layer": "In5.Cu",
+   "kind": "pair",
+   "w_mm": 0.11,
+   "s_mm": 0.13,
+   "geometry": {
+    "kind": "offset stripline",
+    "base_h": 0.305,
+    "base_er": 3.55,
+    "emb_h": 0.083,
+    "emb_er": 3.52,
+    "near_ref": "In4.Cu",
+    "t": 0.018
+   },
+   "zdiff_ohm": 89.53,
+   "zodd_ohm": 44.77,
+   "zeven_ohm": 56.45,
+   "z_single_ohm": 49.92,
+   "zdiff_if_uncoupled_ohm": null,
+   "eeff": 3.531,
+   "tpd_ps_per_mm": 6.2678,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.296,
+    "1.25GHz": 0.81,
+    "2.5GHz": 1.347,
+    "5GHz": 2.249,
+    "7.5GHz": 2.991,
+    "10GHz": 3.634
+   },
+   "zdiff_ohm_half_mesh": 89.61
+  },
+  {
+   "layer": "F.Cu",
+   "kind": "single",
+   "w_mm": 0.14,
+   "s_mm": null,
+   "geometry": {
+    "kind": "masked microstrip",
+    "h": 0.102,
+    "er": 3.52,
+    "df": 0.004,
+    "t": 0.035
+   },
+   "zdiff_ohm": null,
+   "zodd_ohm": 56.55,
+   "zeven_ohm": 56.87,
+   "z_single_ohm": 56.71,
+   "zdiff_if_uncoupled_ohm": 113.42,
+   "eeff": 2.827,
+   "tpd_ps_per_mm": 5.6084,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.195,
+    "1.25GHz": 0.576,
+    "2.5GHz": 0.98,
+    "5GHz": 1.684,
+    "7.5GHz": 2.288,
+    "10GHz": 2.832
+   }
+  },
+  {
+   "layer": "F.Cu",
+   "kind": "single",
+   "w_mm": 0.1,
+   "s_mm": null,
+   "geometry": {
+    "kind": "masked microstrip",
+    "h": 0.102,
+    "er": 3.52,
+    "df": 0.004,
+    "t": 0.035
+   },
+   "zdiff_ohm": null,
+   "zodd_ohm": 64.86,
+   "zeven_ohm": 65.21,
+   "z_single_ohm": 65.04,
+   "zdiff_if_uncoupled_ohm": 130.07,
+   "eeff": 2.796,
+   "tpd_ps_per_mm": 5.5776,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.205,
+    "1.25GHz": 0.606,
+    "2.5GHz": 1.031,
+    "5GHz": 1.77,
+    "7.5GHz": 2.405,
+    "10GHz": 2.976
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "kind": "single",
+   "w_mm": 0.14,
+   "s_mm": null,
+   "geometry": {
+    "kind": "masked microstrip",
+    "h": 0.102,
+    "er": 3.52,
+    "df": 0.004,
+    "t": 0.035
+   },
+   "zdiff_ohm": null,
+   "zodd_ohm": 56.55,
+   "zeven_ohm": 56.87,
+   "z_single_ohm": 56.71,
+   "zdiff_if_uncoupled_ohm": 113.42,
+   "eeff": 2.827,
+   "tpd_ps_per_mm": 5.6084,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.195,
+    "1.25GHz": 0.576,
+    "2.5GHz": 0.98,
+    "5GHz": 1.684,
+    "7.5GHz": 2.288,
+    "10GHz": 2.832
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "kind": "single",
+   "w_mm": 0.1,
+   "s_mm": null,
+   "geometry": {
+    "kind": "masked microstrip",
+    "h": 0.102,
+    "er": 3.52,
+    "df": 0.004,
+    "t": 0.035
+   },
+   "zdiff_ohm": null,
+   "zodd_ohm": 64.86,
+   "zeven_ohm": 65.21,
+   "z_single_ohm": 65.04,
+   "zdiff_if_uncoupled_ohm": 130.07,
+   "eeff": 2.796,
+   "tpd_ps_per_mm": 5.5776,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.205,
+    "1.25GHz": 0.606,
+    "2.5GHz": 1.031,
+    "5GHz": 1.77,
+    "7.5GHz": 2.405,
+    "10GHz": 2.976
+   }
+  },
+  {
+   "layer": "In2.Cu",
+   "kind": "single",
+   "w_mm": 0.11,
+   "s_mm": null,
+   "geometry": {
+    "kind": "offset stripline",
+    "base_h": 0.305,
+    "base_er": 3.55,
+    "emb_h": 0.083,
+    "emb_er": 3.52,
+    "near_ref": "In3.Cu",
+    "t": 0.018
+   },
+   "zdiff_ohm": null,
+   "zodd_ohm": 50.81,
+   "zeven_ohm": 50.81,
+   "z_single_ohm": 50.81,
+   "zdiff_if_uncoupled_ohm": 101.62,
+   "eeff": 3.529,
+   "tpd_ps_per_mm": 6.2666,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.277,
+    "1.25GHz": 0.761,
+    "2.5GHz": 1.267,
+    "5GHz": 2.12,
+    "7.5GHz": 2.824,
+    "10GHz": 3.436
+   }
+  },
+  {
+   "layer": "In2.Cu",
+   "kind": "single",
+   "w_mm": 0.1,
+   "s_mm": null,
+   "geometry": {
+    "kind": "offset stripline",
+    "base_h": 0.305,
+    "base_er": 3.55,
+    "emb_h": 0.083,
+    "emb_er": 3.52,
+    "near_ref": "In3.Cu",
+    "t": 0.018
+   },
+   "zdiff_ohm": null,
+   "zodd_ohm": 53.0,
+   "zeven_ohm": 53.01,
+   "z_single_ohm": 53.01,
+   "zdiff_if_uncoupled_ohm": 106.01,
+   "eeff": 3.53,
+   "tpd_ps_per_mm": 6.2667,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.282,
+    "1.25GHz": 0.773,
+    "2.5GHz": 1.286,
+    "5GHz": 2.151,
+    "7.5GHz": 2.864,
+    "10GHz": 3.484
+   }
+  },
+  {
+   "layer": "In5.Cu",
+   "kind": "single",
+   "w_mm": 0.1,
+   "s_mm": null,
+   "geometry": {
+    "kind": "offset stripline",
+    "base_h": 0.305,
+    "base_er": 3.55,
+    "emb_h": 0.083,
+    "emb_er": 3.52,
+    "near_ref": "In4.Cu",
+    "t": 0.018
+   },
+   "zdiff_ohm": null,
+   "zodd_ohm": 53.0,
+   "zeven_ohm": 53.01,
+   "z_single_ohm": 53.01,
+   "zdiff_if_uncoupled_ohm": 106.01,
+   "eeff": 3.53,
+   "tpd_ps_per_mm": 6.2667,
+   "loss_db_per_100mm": {
+    "0.24GHz": 0.282,
+    "1.25GHz": 0.773,
+    "2.5GHz": 1.286,
+    "5GHz": 2.151,
+    "7.5GHz": 2.864,
+    "10GHz": 3.484
+   }
+  }
+ ]
+}

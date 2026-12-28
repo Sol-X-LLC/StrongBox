@@ -1,0 +1,81 @@
+{
+ "default_mesh": "coarse",
+ "net_min_A": 0.1,
+ "meshes": {
+  "coarse": {
+   "dx": 1.0,
+   "dxf": 0.5
+  },
+  "base": {
+   "dx": 0.5,
+   "dxf": 0.25
+  },
+  "fine": {
+   "dx": 0.5,
+   "dxf": 0.125
+  },
+  "xfine": {
+   "dx": 0.5,
+   "dxf": 0.0625,
+   "half": 4.0
+  },
+  "base_nz2": {
+   "dx": 0.5,
+   "dxf": 0.25,
+   "nz_diel": 2
+  }
+ },
+ "k_dielectric": {
+  "RO4003C": [
+   0.71,
+   0.71
+  ],
+  "RO4450F": [
+   0.65,
+   0.65
+  ],
+  "370HR": [
+   0.4,
+   0.4
+  ],
+  "default": [
+   0.4,
+   0.4
+  ]
+ },
+ "cases": {
+  "old_E_design_70_coarse": {
+   "load": "design",
+   "T_plate_C": 70,
+   "mesh": "coarse",
+   "kscale": 0.5
+  },
+  "old_E_usb900_70_coarse": {
+   "load": "usb900",
+   "T_plate_C": 70,
+   "mesh": "coarse",
+   "kscale": 0.5
+  },
+  "old_X_design_70_base_k05": {
+   "load": "design",
+   "T_plate_C": 70,
+   "mesh": "base",
+   "kscale": 0.5,
+   "electric": false
+  },
+  "old_X_design_70_base_k1": {
+   "load": "design",
+   "T_plate_C": 70,
+   "mesh": "base",
+   "kscale": 1.0,
+   "electric": false
+  },
+  "old_X_typical_70_base_k05": {
+   "load": "typical",
+   "T_plate_C": 70,
+   "mesh": "base",
+   "kscale": 0.5,
+   "electric": false
+  }
+ }
+}

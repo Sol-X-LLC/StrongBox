@@ -1,0 +1,16 @@
+{
+ "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "board_sha256": "f0d31c2277ca827fdc319e057875a81455365d6117d5335f9ab84d51554cae80",
+ "hub_mesh_correction_K": 2.08,
+ "mesh_steps_K": [
+  0.62,
+  1.05,
+  0.41
+ ],
+ "missing_cases": [],
+ "unrated_refs": [],
+ "z_cte_dielectric_ppm_C": 48.24,
+ "via_drills_mm": {
+  "0.2": 1451
+ }
+}

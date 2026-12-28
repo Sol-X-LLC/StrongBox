@@ -1,0 +1,106 @@
+{
+ "rows_sha256": "37776ac2fa7e7f9aa32cef0050eac3d958d2da029026a5e61ee4f959c6563144",
+ "stackup_status": "final",
+ "evidence": "CALCULATED (mtl2d.py 2D quasi-TEM, Rq 1 um); nothing measured",
+ "window_ohm": [
+  81,
+  99
+ ],
+ "nominal": {
+  "F.Cu": {
+   "zdiff_ohm": 86.24,
+   "delay_ps_per_mm": 5.3775,
+   "loss_dB_per_100mm": {
+    "0.24GHz": 0.219,
+    "1.25GHz": 0.65,
+    "2.5GHz": 1.107,
+    "5GHz": 1.902
+   },
+   "half_mesh_zdiff_ohm": 86.28
+  },
+  "In2.Cu": {
+   "zdiff_ohm": 90.55,
+   "delay_ps_per_mm": 6.2679,
+   "loss_dB_per_100mm": {
+    "0.24GHz": 0.292,
+    "1.25GHz": 0.799,
+    "2.5GHz": 1.328,
+    "5GHz": 2.219
+   },
+   "half_mesh_zdiff_ohm": 90.62
+  }
+ },
+ "sweeps": {
+  "F.Cu": {
+   "single_zdiff_ohm": {
+    "ply thickness (Rogers +/-0.018)": [
+     80.4,
+     90.59
+    ],
+    "RO4450F Dk 3.42..3.62": [
+     87.03,
+     85.47
+    ],
+    "finished copper": [
+     89.35,
+     84.28
+    ],
+    "width +/-10 %": [
+     92.57,
+     80.06
+    ],
+    "mask 0..0.025": [
+     94.57,
+     84.78
+    ],
+    "LoPro foil +0.009 (ply 0.108)": [
+     88.57
+    ]
+   },
+   "rss_ohm": [
+    77.36,
+    98.02
+   ],
+   "linear_stack_of_all_ohm": [
+    70.03,
+    109.15
+   ]
+  },
+  "In2.Cu": {
+   "single_zdiff_ohm": {
+    "ply thickness (Rogers +/-0.018)": [
+     81.53,
+     95.58
+    ],
+    "RO4450F Dk 3.42..3.62": [
+     91.37,
+     89.74
+    ],
+    "finished copper": [
+     92.15,
+     89.53
+    ],
+    "core thickness +/-0.025": [
+     90.33,
+     90.7
+    ],
+    "core Dk process 3.33 / design 3.55": [
+     91.59,
+     90.55
+    ],
+    "width +/-10 %": [
+     95.89,
+     85.59
+    ]
+   },
+   "rss_ohm": [
+    80.17,
+    98.18
+   ],
+   "linear_stack_of_all_ohm": [
+    74.52,
+    104.53
+   ]
+  }
+ }
+}

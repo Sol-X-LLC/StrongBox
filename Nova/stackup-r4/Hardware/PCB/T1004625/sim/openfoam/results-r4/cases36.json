@@ -1,0 +1,154 @@
+{
+ "default_mesh": "base",
+ "net_min_A": 0.1,
+ "meshes": {
+  "base": {
+   "dx": 0.5,
+   "dxf": 0.25
+  },
+  "h3_250": {
+   "dx": 0.5,
+   "dxf": 0.25,
+   "half": 3.0
+  },
+  "h3_125": {
+   "dx": 0.5,
+   "dxf": 0.125,
+   "half": 3.0
+  },
+  "h3_0625": {
+   "dx": 0.5,
+   "dxf": 0.0625,
+   "half": 3.0
+  },
+  "h3_0313": {
+   "dx": 0.5,
+   "dxf": 0.03125,
+   "half": 3.0
+  },
+  "u250": {
+   "dx": 0.25,
+   "dxf": 0.25,
+   "half": 3.0
+  },
+  "z2": {
+   "dx": 0.5,
+   "dxf": 0.25,
+   "half": 3.0,
+   "nz_diel": 2
+  }
+ },
+ "k_dielectric": {
+  "RO4003C": [
+   0.71,
+   0.71
+  ],
+  "RO4450F": [
+   0.65,
+   0.65
+  ],
+  "default": [
+   0.65,
+   0.65
+  ]
+ },
+ "k_dielectric_sources": {
+  "RO4003C": "Rogers RO4000 data sheet PUB 92-004: 0.71 W/m/K z, 80 C; in-plane not published, taken = z",
+  "RO4450F": "Rogers RO4450F bondply data sheet: 0.65 W/m/K z, 80 C; in-plane not published, taken = z"
+ },
+ "cases": {
+  "h36_design_70": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "Hardware/PCB/T1004625/stackup/rogers-R4/STACKUP-ROGERS-R4.json",
+   "whatif": "36-hole hub field: NOT on the board (collides with routed copper); solver what-if only"
+  },
+  "h36_env_design_70": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "Hardware/PCB/T1004625/stackup/rogers-R4/STACKUP-ROGERS-R4.json",
+   "whatif": "36-hole hub field: NOT on the board (collides with routed copper); solver what-if only",
+   "hub_ped_mm": 11.0,
+   "hub_pad_t_mm": 1.0,
+   "hub_pad_k": 6.0,
+   "extra_pedestals": [
+    [
+     61.0,
+     28.0,
+     79.0,
+     46.0
+    ],
+    [
+     61.0,
+     84.0,
+     79.0,
+     102.0
+    ],
+    [
+     128.0,
+     53.4,
+     136.0,
+     61.4
+    ],
+    [
+     14.0,
+     89.0,
+     22.0,
+     97.0
+    ],
+    [
+     128.0,
+     78.5,
+     136.0,
+     86.5
+    ],
+    [
+     128.0,
+     119.7,
+     136.0,
+     127.7
+    ],
+    [
+     14.0,
+     33.0,
+     22.0,
+     41.0
+    ],
+    [
+     128.0,
+     99.1,
+     136.0,
+     107.1
+    ],
+    [
+     128.0,
+     32.8,
+     136.0,
+     40.8
+    ],
+    [
+     128.0,
+     12.2,
+     136.0,
+     20.2
+    ]
+   ]
+  },
+  "h36_s22_design_70": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "Hardware/PCB/T1004625/stackup/rogers-R4/STACKUP-ROGERS-R4.json",
+   "hub_top_R_KW": 22.0,
+   "whatif": "36-hole hub field: NOT on the board (collides with routed copper); solver what-if only"
+  }
+ }
+}

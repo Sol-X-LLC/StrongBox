@@ -1,0 +1,3 @@
+bom.csv: 83 lines; board 61 lines / 489 parts, 0 parts without MPN, 0 MPNs without rating []
+  NOT APPLIED MUSBRM1CBQ0: 8 refs
+generate_bom.py --check after: exit=0

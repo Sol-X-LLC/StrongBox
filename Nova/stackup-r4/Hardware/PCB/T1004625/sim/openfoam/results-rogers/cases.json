@@ -1,0 +1,407 @@
+{
+ "default_mesh": "base",
+ "net_min_A": 0.1,
+ "meshes": {
+  "base": {
+   "dx": 0.5,
+   "dxf": 0.25
+  },
+  "h3_250": {
+   "dx": 0.5,
+   "dxf": 0.25,
+   "half": 3.0
+  },
+  "h3_125": {
+   "dx": 0.5,
+   "dxf": 0.125,
+   "half": 3.0
+  },
+  "h3_0625": {
+   "dx": 0.5,
+   "dxf": 0.0625,
+   "half": 3.0
+  },
+  "h3_0313": {
+   "dx": 0.5,
+   "dxf": 0.03125,
+   "half": 3.0
+  }
+ },
+ "k_dielectric": {
+  "RO4003C": [
+   0.71,
+   0.71
+  ],
+  "RO4450F": [
+   0.65,
+   0.65
+  ],
+  "default": [
+   0.65,
+   0.65
+  ]
+ },
+ "k_dielectric_sources": {
+  "RO4003C": "Rogers RO4000 data sheet PUB 92-004: 0.71 W/m/K z, 80 C; in-plane not published, taken = z",
+  "RO4450F": "Rogers RO4450F bondply data sheet: 0.65 W/m/K z, 80 C; in-plane not published, taken = z"
+ },
+ "cases": {
+  "E_design_70": {
+   "load": "design",
+   "T_plate_C": 70,
+   "save_qj": true,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "E_usb900_70": {
+   "load": "usb900",
+   "T_plate_C": 70,
+   "save_qj": true,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_0": {
+   "T_plate_C": 0,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_25": {
+   "T_plate_C": 25,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_70": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_85": {
+   "T_plate_C": 85,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_105": {
+   "T_plate_C": 105,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_125": {
+   "T_plate_C": 125,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "c_vac_design_0": {
+   "T_plate_C": 0,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_usb900_5V_0": {
+   "T_plate_C": 0,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "c_vac_design_85": {
+   "T_plate_C": 85,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_usb900_5V_85": {
+   "T_plate_C": 85,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "c_vac_design_105": {
+   "T_plate_C": 105,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_usb900_5V_105": {
+   "T_plate_C": 105,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "c_vac_design_125": {
+   "T_plate_C": 125,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_usb900_5V_125": {
+   "T_plate_C": 125,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_typical_70": {
+   "T_plate_C": 70,
+   "load": "typical",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_70_k1": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 1.0,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "c_design_70_noped": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "pedestals": false,
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "p12_usb900_0": {
+   "T_plate_C": 0,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "heat_override": {
+    "J9": 0.135
+   },
+   "extra_sources": [
+    {
+     "name": "12V->5V buck LM61495 + inductor (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      3,
+      62,
+      15
+     ],
+     "W": 2.92
+    },
+    {
+     "name": "12 V fuse + P-FET + eFuse (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      16,
+      58,
+      22
+     ],
+     "W": 0.49
+    }
+   ],
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "p12_usb900_70": {
+   "T_plate_C": 70,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "heat_override": {
+    "J9": 0.135
+   },
+   "extra_sources": [
+    {
+     "name": "12V->5V buck LM61495 + inductor (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      3,
+      62,
+      15
+     ],
+     "W": 2.92
+    },
+    {
+     "name": "12 V fuse + P-FET + eFuse (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      16,
+      58,
+      22
+     ],
+     "W": 0.49
+    }
+   ],
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "p12_usb900_85": {
+   "T_plate_C": 85,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "heat_override": {
+    "J9": 0.135
+   },
+   "extra_sources": [
+    {
+     "name": "12V->5V buck LM61495 + inductor (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      3,
+      62,
+      15
+     ],
+     "W": 2.92
+    },
+    {
+     "name": "12 V fuse + P-FET + eFuse (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      16,
+      58,
+      22
+     ],
+     "W": 0.49
+    }
+   ],
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "p12_usb900_70_ped": {
+   "T_plate_C": 70,
+   "load": "usb900",
+   "joule_from": "E_usb900_70",
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "heat_override": {
+    "J9": 0.135
+   },
+   "extra_sources": [
+    {
+     "name": "12V->5V buck LM61495 + inductor (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      3,
+      62,
+      15
+     ],
+     "W": 2.92
+    },
+    {
+     "name": "12 V fuse + P-FET + eFuse (power-12v.md s5; location ASSUMED)",
+     "rect": [
+      50,
+      16,
+      58,
+      22
+     ],
+     "W": 0.49
+    }
+   ],
+   "extra_pedestals": [
+    [
+     50,
+     3,
+     62,
+     15
+    ]
+   ],
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "d_EARTHLAB_design_25_air": {
+   "T_plate_C": 25,
+   "T_gas_C": 25,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "h_gas": 5.0,
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "d_EARTHLAB_design_70_air": {
+   "T_plate_C": 70,
+   "T_gas_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "h_gas": 5.0,
+   "eps_eff": 0.099,
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_70_k1_kd05": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 1.0,
+   "kd_scale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "a_design_70_k1_kd15": {
+   "T_plate_C": 70,
+   "load": "design",
+   "joule_from": "E_design_70",
+   "eps_eff": 0.099,
+   "kscale": 1.0,
+   "kd_scale": 1.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "m_design_70_h3_250": {
+   "load": "design",
+   "T_plate_C": 70,
+   "electric": false,
+   "mesh": "h3_250",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "m_design_70_h3_125": {
+   "load": "design",
+   "T_plate_C": 70,
+   "electric": false,
+   "mesh": "h3_125",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "m_design_70_h3_0625": {
+   "load": "design",
+   "T_plate_C": 70,
+   "electric": false,
+   "mesh": "h3_0625",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  },
+  "m_design_70_h3_0313": {
+   "load": "design",
+   "T_plate_C": 70,
+   "electric": false,
+   "mesh": "h3_0313",
+   "kscale": 0.5,
+   "stack": "STACKUP-ROGERS.json"
+  }
+ }
+}

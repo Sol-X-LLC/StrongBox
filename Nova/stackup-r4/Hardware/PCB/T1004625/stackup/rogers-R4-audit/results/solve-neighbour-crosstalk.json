@@ -1,0 +1,622 @@
+{
+ "stackup_rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "outer": {
+  "h": 0.2,
+  "t": 0.043,
+  "er": 3.52,
+  "tm": 0.02,
+  "erm": 3.5
+ },
+ "inner": {
+  "below": 0.203,
+  "above": 0.187,
+  "t": 0.018,
+  "er_below": 3.55,
+  "er_above": 3.52
+ },
+ "kernel": "stackup/solver/xs2d.py cmatrix (repo); geometry and line solve by the audit lane",
+ "evidence_class": "CALCULATED (2D quasi-static, lossless line); nothing built or measured",
+ "geometry_check": {
+  "outer target 0.30/0.17": {
+   "zdiff": 89.22,
+   "zcomm": 33.63,
+   "z_leg_a": 53.6,
+   "z_leg_b": 53.61,
+   "leg_imbalance_pct": -0.02
+  },
+  "inner target 0.16/0.125": {
+   "zdiff": 89.68,
+   "zcomm": 31.32,
+   "z_leg_a": 52.26,
+   "z_leg_b": 52.27,
+   "leg_imbalance_pct": -0.02
+  },
+  "outer 0.21/0.11": {
+   "zdiff": 89.76,
+   "zcomm": 42.27,
+   "z_leg_a": 58.6,
+   "z_leg_b": 58.61,
+   "leg_imbalance_pct": -0.02
+  },
+  "outer 0.15/0.10": {
+   "zdiff": 95.69,
+   "zcomm": 49.76,
+   "z_leg_a": 64.59,
+   "z_leg_b": 64.6,
+   "leg_imbalance_pct": -0.02
+  },
+  "outer 0.145/0.10": {
+   "zdiff": 96.55,
+   "zcomm": 50.47,
+   "z_leg_a": 65.28,
+   "z_leg_b": 65.3,
+   "leg_imbalance_pct": -0.02
+  },
+  "outer neck 0.14/0.11": {
+   "zdiff": 100.97,
+   "zcomm": 50.63,
+   "z_leg_a": 67.34,
+   "z_leg_b": 67.36,
+   "leg_imbalance_pct": -0.02
+  },
+  "outer loose 0.14/0.26": {
+   "zdiff": 130.39,
+   "zcomm": 45.0,
+   "z_leg_a": 75.57,
+   "z_leg_b": 75.59,
+   "leg_imbalance_pct": -0.02
+  },
+  "inner 0.14/0.10": {
+   "zdiff": 89.2,
+   "zcomm": 34.45,
+   "z_leg_a": 54.15,
+   "z_leg_b": 54.16,
+   "leg_imbalance_pct": -0.02
+  },
+  "inner 0.125/0.10": {
+   "zdiff": 92.75,
+   "zcomm": 36.41,
+   "z_leg_a": 56.66,
+   "z_leg_b": 56.67,
+   "leg_imbalance_pct": -0.02
+  },
+  "inner neck 0.11/0.13": {
+   "zdiff": 103.7,
+   "zcomm": 37.23,
+   "z_leg_a": 61.13,
+   "z_leg_b": 61.14,
+   "leg_imbalance_pct": -0.03
+  },
+  "inner loose 0.11/0.25": {
+   "zdiff": 118.35,
+   "zcomm": 34.01,
+   "z_leg_a": 63.29,
+   "z_leg_b": 63.29,
+   "leg_imbalance_pct": -0.01
+  }
+ },
+ "neighbour": [
+  {
+   "zdiff": 84.23,
+   "zcomm": 30.46,
+   "z_leg_a": 53.58,
+   "z_leg_b": 46.49,
+   "leg_imbalance_pct": 14.18,
+   "case": "outer target",
+   "neighbour_gap_mm": 0.09,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 86.12,
+   "zcomm": 31.52,
+   "z_leg_a": 53.58,
+   "z_leg_b": 48.93,
+   "leg_imbalance_pct": 9.07,
+   "case": "outer target",
+   "neighbour_gap_mm": 0.125,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 87.59,
+   "zcomm": 32.4,
+   "z_leg_a": 53.58,
+   "z_leg_b": 50.97,
+   "leg_imbalance_pct": 5.0,
+   "case": "outer target",
+   "neighbour_gap_mm": 0.18,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 88.42,
+   "zcomm": 32.95,
+   "z_leg_a": 53.59,
+   "z_leg_b": 52.21,
+   "leg_imbalance_pct": 2.6,
+   "case": "outer target",
+   "neighbour_gap_mm": 0.25,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.0,
+   "zcomm": 33.39,
+   "z_leg_a": 53.59,
+   "z_leg_b": 53.16,
+   "leg_imbalance_pct": 0.8,
+   "case": "outer target",
+   "neighbour_gap_mm": 0.4,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.17,
+   "zcomm": 33.55,
+   "z_leg_a": 53.6,
+   "z_leg_b": 53.48,
+   "leg_imbalance_pct": 0.22,
+   "case": "outer target",
+   "neighbour_gap_mm": 0.6,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 83.22,
+   "zcomm": 29.7,
+   "z_leg_a": 48.92,
+   "z_leg_b": 48.92,
+   "leg_imbalance_pct": 0.0,
+   "case": "outer target, neighbour on both sides",
+   "neighbour_gap_mm": 0.125,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 87.63,
+   "zcomm": 32.31,
+   "z_leg_a": 52.2,
+   "z_leg_b": 52.2,
+   "leg_imbalance_pct": 0.0,
+   "case": "outer target, neighbour on both sides",
+   "neighbour_gap_mm": 0.25,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 90.69,
+   "zcomm": 43.37,
+   "z_leg_a": 64.52,
+   "z_leg_b": 55.28,
+   "leg_imbalance_pct": 15.43,
+   "case": "outer compact 0.15/0.10",
+   "neighbour_gap_mm": 0.09,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 92.7,
+   "zcomm": 45.52,
+   "z_leg_a": 64.53,
+   "z_leg_b": 58.59,
+   "leg_imbalance_pct": 9.65,
+   "case": "outer compact 0.15/0.10",
+   "neighbour_gap_mm": 0.125,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 94.2,
+   "zcomm": 47.32,
+   "z_leg_a": 64.54,
+   "z_leg_b": 61.31,
+   "leg_imbalance_pct": 5.12,
+   "case": "outer compact 0.15/0.10",
+   "neighbour_gap_mm": 0.18,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 95.0,
+   "zcomm": 48.43,
+   "z_leg_a": 64.55,
+   "z_leg_b": 62.93,
+   "leg_imbalance_pct": 2.54,
+   "case": "outer compact 0.15/0.10",
+   "neighbour_gap_mm": 0.25,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 95.52,
+   "zcomm": 49.31,
+   "z_leg_a": 64.56,
+   "z_leg_b": 64.11,
+   "leg_imbalance_pct": 0.7,
+   "case": "outer compact 0.15/0.10",
+   "neighbour_gap_mm": 0.4,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 95.65,
+   "zcomm": 49.62,
+   "z_leg_a": 64.58,
+   "z_leg_b": 64.47,
+   "leg_imbalance_pct": 0.17,
+   "case": "outer compact 0.15/0.10",
+   "neighbour_gap_mm": 0.6,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.86,
+   "zcomm": 42.03,
+   "z_leg_a": 58.55,
+   "z_leg_b": 58.55,
+   "leg_imbalance_pct": -0.0,
+   "case": "outer compact 0.15/0.10, neighbour on both sides",
+   "neighbour_gap_mm": 0.125,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 94.32,
+   "zcomm": 47.22,
+   "z_leg_a": 62.89,
+   "z_leg_b": 62.89,
+   "leg_imbalance_pct": -0.0,
+   "case": "outer compact 0.15/0.10, neighbour on both sides",
+   "neighbour_gap_mm": 0.25,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 87.06,
+   "zcomm": 30.01,
+   "z_leg_a": 52.26,
+   "z_leg_b": 48.78,
+   "leg_imbalance_pct": 6.9,
+   "case": "inner target",
+   "neighbour_gap_mm": 0.09,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 88.26,
+   "zcomm": 30.6,
+   "z_leg_a": 52.26,
+   "z_leg_b": 50.35,
+   "leg_imbalance_pct": 3.74,
+   "case": "inner target",
+   "neighbour_gap_mm": 0.125,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.11,
+   "zcomm": 31.03,
+   "z_leg_a": 52.26,
+   "z_leg_b": 51.48,
+   "leg_imbalance_pct": 1.5,
+   "case": "inner target",
+   "neighbour_gap_mm": 0.18,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.49,
+   "zcomm": 31.23,
+   "z_leg_a": 52.26,
+   "z_leg_b": 52.01,
+   "leg_imbalance_pct": 0.48,
+   "case": "inner target",
+   "neighbour_gap_mm": 0.25,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.66,
+   "zcomm": 31.31,
+   "z_leg_a": 52.26,
+   "z_leg_b": 52.25,
+   "leg_imbalance_pct": 0.03,
+   "case": "inner target",
+   "neighbour_gap_mm": 0.4,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.68,
+   "zcomm": 31.32,
+   "z_leg_a": 52.26,
+   "z_leg_b": 52.27,
+   "leg_imbalance_pct": -0.01,
+   "case": "inner target",
+   "neighbour_gap_mm": 0.6,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 86.89,
+   "zcomm": 29.92,
+   "z_leg_a": 50.34,
+   "z_leg_b": 50.34,
+   "leg_imbalance_pct": -0.0,
+   "case": "inner target, neighbour on both sides",
+   "neighbour_gap_mm": 0.125,
+   "neighbour_w_mm": 0.25
+  },
+  {
+   "zdiff": 89.31,
+   "zcomm": 31.13,
+   "z_leg_a": 52.01,
+   "z_leg_b": 52.01,
+   "leg_imbalance_pct": -0.01,
+   "case": "inner target, neighbour on both sides",
+   "neighbour_gap_mm": 0.25,
+   "neighbour_w_mm": 0.25
+  }
+ ],
+ "crosstalk": [
+  {
+   "case": "DS8_HRX beside DS8_HTX, branch method (uniform 19.2 mm at 0.33)",
+   "layer": "outer",
+   "geometry": "0.300/0.170",
+   "sections_gap_mm_len_mm": [
+    [
+     0.33,
+     19.2
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -30.4,
+   "fext_worst_db_to_2p5GHz": -40.4,
+   "next_worst_db_to_0p48GHz": -41.4,
+   "fext_worst_db_to_0p48GHz": -63.8,
+   "note": ""
+  },
+  {
+   "case": "DS8_HRX beside DS8_HTX, measured profile",
+   "layer": "outer",
+   "geometry": "0.300/0.170",
+   "sections_gap_mm_len_mm": [
+    [
+     0.33,
+     17.0
+    ],
+    [
+     0.45,
+     0.55
+    ],
+    [
+     0.55,
+     1.6
+    ],
+    [
+     0.65,
+     1.96
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -30.5,
+   "fext_worst_db_to_2p5GHz": -39.9,
+   "next_worst_db_to_0p48GHz": -41.7,
+   "fext_worst_db_to_0p48GHz": -62.7,
+   "note": ""
+  },
+  {
+   "case": "DS5_HRX beside DS5_HTX, branch method (uniform 46.7 mm at 0.43)",
+   "layer": "outer",
+   "geometry": "0.300/0.170",
+   "sections_gap_mm_len_mm": [
+    [
+     0.43,
+     46.7
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -34.1,
+   "fext_worst_db_to_2p5GHz": -35.1,
+   "next_worst_db_to_0p48GHz": -38.1,
+   "fext_worst_db_to_0p48GHz": -52.4,
+   "note": ""
+  },
+  {
+   "case": "DS5_HRX beside DS5_HTX, measured profile",
+   "layer": "outer",
+   "geometry": "0.300/0.170",
+   "sections_gap_mm_len_mm": [
+    [
+     0.325,
+     19.6
+    ],
+    [
+     0.375,
+     0.55
+    ],
+    [
+     0.45,
+     23.5
+    ],
+    [
+     0.55,
+     3.9
+    ],
+    [
+     0.65,
+     2.3
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -32.4,
+   "fext_worst_db_to_2p5GHz": -34.5,
+   "next_worst_db_to_0p48GHz": -36.4,
+   "fext_worst_db_to_0p48GHz": -51.7,
+   "note": ""
+  },
+  {
+   "case": "DS5_HRX beside DS5_HTX, close part alone (19.6 mm at 0.325)",
+   "layer": "outer",
+   "geometry": "0.300/0.170",
+   "sections_gap_mm_len_mm": [
+    [
+     0.325,
+     19.6
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -30.2,
+   "fext_worst_db_to_2p5GHz": -40.1,
+   "next_worst_db_to_0p48GHz": -41.0,
+   "fext_worst_db_to_0p48GHz": -63.7,
+   "note": ""
+  },
+  {
+   "case": "DS4 beside DS5 (USB2), branch method (uniform 49.7 mm at 0.305)",
+   "layer": "inner",
+   "geometry": "0.160/0.125",
+   "sections_gap_mm_len_mm": [
+    [
+     0.305,
+     49.7
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -35.9,
+   "fext_worst_db_to_2p5GHz": -55.1,
+   "next_worst_db_to_0p48GHz": -38.1,
+   "fext_worst_db_to_0p48GHz": -57.3,
+   "note": ""
+  },
+  {
+   "case": "DS4 beside DS5 (USB2), measured profile",
+   "layer": "inner",
+   "geometry": "0.160/0.125",
+   "sections_gap_mm_len_mm": [
+    [
+     0.11,
+     10.6
+    ],
+    [
+     0.14,
+     8.9
+    ],
+    [
+     0.175,
+     0.5
+    ],
+    [
+     0.225,
+     2.6
+    ],
+    [
+     0.275,
+     1.55
+    ],
+    [
+     0.325,
+     28.2
+    ],
+    [
+     0.45,
+     0.9
+    ],
+    [
+     0.6,
+     1.1
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -23.8,
+   "fext_worst_db_to_2p5GHz": -41.1,
+   "next_worst_db_to_0p48GHz": -30.6,
+   "fext_worst_db_to_0p48GHz": -49.1,
+   "note": ""
+  },
+  {
+   "case": "DS4 beside DS5 (USB2), close part alone (19.5 mm at 0.11..0.14)",
+   "layer": "inner",
+   "geometry": "0.160/0.125",
+   "sections_gap_mm_len_mm": [
+    [
+     0.11,
+     10.6
+    ],
+    [
+     0.14,
+     8.9
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -23.4,
+   "fext_worst_db_to_2p5GHz": -40.7,
+   "next_worst_db_to_0p48GHz": -32.6,
+   "fext_worst_db_to_0p48GHz": -50.0,
+   "note": ""
+  },
+  {
+   "case": "DS4 beside DS5 (USB2), close part drawn at the compact 0.14/0.10 pair",
+   "layer": "inner",
+   "geometry": "0.140/0.100",
+   "sections_gap_mm_len_mm": [
+    [
+     0.11,
+     10.6
+    ],
+    [
+     0.14,
+     8.9
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -23.7,
+   "fext_worst_db_to_2p5GHz": -40.6,
+   "next_worst_db_to_0p48GHz": -32.9,
+   "fext_worst_db_to_0p48GHz": -49.9,
+   "note": ""
+  },
+  {
+   "case": "DS3 (USB2) beside DS3_HRX, measured profile",
+   "layer": "inner",
+   "geometry": "0.160/0.125",
+   "sections_gap_mm_len_mm": [
+    [
+     0.275,
+     2.5
+    ],
+    [
+     0.325,
+     2.0
+    ],
+    [
+     0.375,
+     27.0
+    ],
+    [
+     0.45,
+     2.1
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -40.2,
+   "fext_worst_db_to_2p5GHz": -59.5,
+   "next_worst_db_to_0p48GHz": -44.8,
+   "fext_worst_db_to_0p48GHz": -64.1,
+   "note": ""
+  },
+  {
+   "case": "connector row: J*_TX2 beside J*_RX2, measured profile (worst port)",
+   "layer": "outer",
+   "geometry": "0.300/0.170",
+   "sections_gap_mm_len_mm": [
+    [
+     0.12,
+     0.2
+    ],
+    [
+     0.175,
+     0.45
+    ],
+    [
+     0.225,
+     0.4
+    ],
+    [
+     0.275,
+     0.65
+    ],
+    [
+     0.35,
+     0.7
+    ],
+    [
+     0.45,
+     0.95
+    ],
+    [
+     0.55,
+     1.2
+    ],
+    [
+     0.65,
+     2.35
+    ]
+   ],
+   "next_worst_db_to_2p5GHz": -37.7,
+   "fext_worst_db_to_2p5GHz": -57.7,
+   "next_worst_db_to_0p48GHz": -52.1,
+   "fext_worst_db_to_0p48GHz": -78.3,
+   "note": ""
+  }
+ ]
+}

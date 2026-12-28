@@ -1,0 +1,37 @@
+{
+ "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+ "kicad": "10.0.9",
+ "project_settings": {
+  "erc_violations": 0,
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0
+ },
+ "all_check_types_on": {
+  "erc_violations": 0,
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "check_types_switched_on": {
+   "erc": [
+    "single_global_label",
+    "four_way_junction",
+    "simulation_model_issue",
+    "footprint_filter"
+   ],
+   "drc": [
+    "missing_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries",
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch"
+   ]
+  },
+  "still_ignored": []
+ },
+ "previous_default_board_49fd5eef": {
+  "project_settings": "0 / 0 / 0 / 0",
+  "all_check_types_on_warnings": 24
+ },
+ "planted_defect_proof": "a via moved 1 um off its track end: project settings 0, all types on 2 (track_not_centered_on_via); a blind via on GND: rule R4-BLIND 1"
+}

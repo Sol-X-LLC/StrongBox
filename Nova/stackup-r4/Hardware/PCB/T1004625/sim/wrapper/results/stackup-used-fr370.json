@@ -1,0 +1,166 @@
+{
+ "stackup_name": "8L Isola 370HR high-Tg FR-4, 1.59 mm (1.6 nominal), foil-laminated outer, single lamination",
+ "layers": [
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t_mm": 0.043,
+   "function": "signal + components: SuperSpeed/USB2 pairs as masked microstrip over In1",
+   "weight": "0.5 oz (17.5 um) foil + ~25 um plating = 43 um finished nominal (33-50)"
+  },
+  {
+   "name": "dielectric 1",
+   "type": "prepreg",
+   "t_mm": 0.127,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "1 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "table 0.130 mm; 0.127 after fill of the In1 plane",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for F.Cu; NEAR reference (0.102 mm) for In2",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 2",
+   "type": "core",
+   "t_mm": 0.102,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 3.97,
+   "df": 0.022,
+   "er_df_freq_GHz": 2,
+   "construction": "0.004 in core, 1 x 106 + 1 x 1080",
+   "resin_content_pct": 60,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "In2 traces sit on this core",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "signal: SuperSpeed/USB2 pairs as offset stripline (near In1 GND, far In3 GND)",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 3",
+   "type": "prepreg",
+   "t_mm": 0.245,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "2 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "table 2 x 0.130 mm; 0.245 = In2 trace top to In3 plane after resin fill",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: far reference for In2; return plane for the In4 power islands",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 4",
+   "type": "core",
+   "t_mm": 0.406,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.25,
+   "df": 0.019,
+   "er_df_freq_GHz": 2,
+   "construction": "0.016 in core, 2 x 7628",
+   "resin_content_pct": 46,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "POWER, split islands (+5V/+3V3/+1V2 A/B): now the FAR plane (0.245 mm) for In5, never its near reference",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 5",
+   "type": "prepreg",
+   "t_mm": 0.245,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "2 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "as dielectric 3",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "signal: USB2/SuperSpeed pairs as offset stripline (near In6 GND 0.102 mm, far In4 POWER 0.245 mm)",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 6",
+   "type": "core",
+   "t_mm": 0.102,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 3.97,
+   "df": 0.022,
+   "er_df_freq_GHz": 2,
+   "construction": "0.004 in core, 1 x 106 + 1 x 1080",
+   "resin_content_pct": 60,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "In5 traces sit on this core",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for B.Cu; NEAR reference (0.102 mm) for In5",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 7",
+   "type": "prepreg",
+   "t_mm": 0.127,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "1 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "as dielectric 1",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t_mm": 0.043,
+   "function": "signal + components: SuperSpeed/USB2 pairs as masked microstrip over In6",
+   "weight": "0.5 oz foil + plating, 43 um finished nominal"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+validation corner-supported square lambda 7.11 (lit 7.12)
+
+== CIB 150x100x2.4, 12 mounts; GEVS qual 14.1 grms
+  nominal 0.25 kg                                    f1=  901 Hz  40g sag 0.010 mm  Q=30.0   73.2 grms  Z3s 0.067 mm / allow 0.170  margin 2.53 PASS
+  heavy 0.40 kg                                      f1=  712 Hz  40g sag 0.016 mm  Q=26.7   69.1 grms  Z3s 0.102 mm / allow 0.170  margin 1.67 PASS
+  0.40 kg, E=18 GPa (hot FR-4)                       f1=  644 Hz  40g sag 0.019 mm  Q=25.4   64.1 grms  Z3s 0.115 mm / allow 0.170  margin 1.48 PASS
+  0.40 kg, chassis amplification x2                  f1=  712 Hz  40g sag 0.016 mm  Q=26.7  138.2 grms  Z3s 0.203 mm / allow 0.170  margin 0.84 FAIL
+  one mount(s) lost, worst case [(0.006, 0.094)]     f1=  301 Hz  40g sag 0.176 mm  Q=17.4   36.3 grms  Z3s 0.297 mm / allow 0.170  margin 0.57 FAIL
+  two mount(s) lost, worst case [(0.144, 0.006), (0. f1=  173 Hz  40g sag 0.582 mm  Q=13.2   24.0 grms  Z3s 0.593 mm / allow 0.170  margin 0.29 FAIL
+  convergence N=12, 0.40 kg                          f1=  711 Hz  40g sag 0.018 mm  Q=26.7   69.0 grms  Z3s 0.102 mm / allow 0.170  margin 1.67 PASS
+  convergence N=14, 0.40 kg                          f1=  710 Hz  40g sag 0.019 mm  Q=26.7   69.0 grms  Z3s 0.102 mm / allow 0.170  margin 1.67 PASS
+
+== camera head PCB 40x40x1.6, 4 screws (3 mm inset), 0.03 kg
+  nominal                                            f1=  685 Hz  40g sag 0.030 mm  Q=26.2   67.1 grms  Z3s 0.107 mm / allow 0.127  margin 1.19 PASS
+
+== camera head assembly 0.15 kg (assumed) on 4x G10 standoffs OD6/ID3.2 x 10 mm + Ti M3 screws
+  lateral mode 2921 Hz (fixed-guided, rigid bracket)
+  40 g lateral: 59 N vs friction 0.2 x 4 x 800 N preload = 640 N -> PASS; overturning screw tension 25 N each << preload PASS; standoff compression 40 MPa vs G10 ~400 MPa PASS (creep not modelled)
+  thermal conductance of this mount 0.015 W/K (G10 0.5 W/mK, Ti 6.7) vs 0.02 W/K used in thermal model
+
+== CIB mounts and 100 mph
+     40 g: board inertial load 0.16 kN, 13 N per mount; static sag 0.02 mm (linear); 0.15 kg head 59 N
+   1000 g: board inertial load 3.92 kN, 327 N per mount; static sag 0.39 mm (linear); 0.15 kg head 1471 N
+   1600 g: board inertial load 6.28 kN, 523 N per mount; static sag 0.62 mm (linear); 0.15 kg head 2354 N
+  44.7 m/s stopped in 100 mm (constant) -> 1019 g
+  44.7 m/s stopped in 500 mm (constant) -> 204 g
+  44.7 m/s stopped in 2550 mm (constant) -> 40 g
+
+== Debug loop: mount layouts (0.40 kg, E=18 GPa)
+  15 mounts 5x3, amp x2                              f1=  714 Hz  40g sag 0.011 mm  Q=26.7  138.6 grms  Z3s 0.202 mm / allow 0.170  margin 0.84 FAIL
+  15 mounts 5x3, lost (6,94) amp x1                  f1=  396 Hz  40g sag 0.101 mm  Q=19.9   44.5 grms  Z3s 0.211 mm / allow 0.170  margin 0.80 FAIL
+  16 mounts 4x4, amp x2                              f1=  657 Hz  40g sag 0.012 mm  Q=25.6  130.1 grms  Z3s 0.225 mm / allow 0.170  margin 0.76 FAIL
+  16 mounts 4x4, lost (144,6) amp x1                 f1=  445 Hz  40g sag 0.080 mm  Q=21.1   48.6 grms  Z3s 0.183 mm / allow 0.170  margin 0.93 FAIL
+  12 + 4 twins beside corners, amp x2                f1=  657 Hz  40g sag 0.015 mm  Q=25.6  130.1 grms  Z3s 0.225 mm / allow 0.170  margin 0.76 FAIL
+  12 + 4 twins beside corners, lost (52,6) amp x1    f1=  352 Hz  40g sag 0.123 mm  Q=18.8   40.7 grms  Z3s 0.245 mm / allow 0.170  margin 0.69 FAIL
+  20 mounts 5x4, amp x2                              f1= 1164 Hz  40g sag 0.004 mm  Q=34.1  137.3 grms  Z3s 0.076 mm / allow 0.170  margin 2.25 PASS
+  20 mounts 5x4, lost (144,6) amp x1                 f1=  566 Hz  40g sag 0.053 mm  Q=23.8   58.2 grms  Z3s 0.135 mm / allow 0.170  margin 1.26 PASS

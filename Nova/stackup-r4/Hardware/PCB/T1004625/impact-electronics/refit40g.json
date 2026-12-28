@@ -1,0 +1,1708 @@
+{
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "status": "SIMULATION; nothing built or measured",
+ "board_mm": [
+  150.0,
+  140.0,
+  1.6
+ ],
+ "mounts": 40,
+ "screws": 25,
+ "edge_grips": 15,
+ "holes": [
+  [
+   14.0,
+   48.0
+  ],
+  [
+   28.0,
+   84.0
+  ],
+  [
+   8.0,
+   106.0
+  ],
+  [
+   76.0,
+   4.0
+  ],
+  [
+   36.0,
+   50.0
+  ],
+  [
+   4.0,
+   76.0
+  ],
+  [
+   4.0,
+   126.0
+  ],
+  [
+   116.0,
+   24.0
+  ],
+  [
+   22.0,
+   122.0
+  ],
+  [
+   20.0,
+   68.0
+  ],
+  [
+   86.0,
+   56.0
+  ],
+  [
+   100.0,
+   12.0
+  ],
+  [
+   4.0,
+   4.0
+  ],
+  [
+   114.0,
+   98.0
+  ],
+  [
+   114.0,
+   74.0
+  ],
+  [
+   86.0,
+   22.0
+  ],
+  [
+   20.0,
+   16.0
+  ],
+  [
+   132.0,
+   4.0
+  ],
+  [
+   75.0,
+   70.0
+  ],
+  [
+   132.0,
+   70.0
+  ],
+  [
+   96.0,
+   70.0
+  ],
+  [
+   48.0,
+   66.0
+  ],
+  [
+   36.0,
+   28.0
+  ],
+  [
+   92.0,
+   132.0
+  ],
+  [
+   116.0,
+   54.0
+  ]
+ ],
+ "grips": [
+  [
+   0.6,
+   26.5
+  ],
+  [
+   15.0,
+   139.4
+  ],
+  [
+   34.5,
+   0.6
+  ],
+  [
+   54.5,
+   0.6
+  ],
+  [
+   56.0,
+   139.4
+  ],
+  [
+   68.0,
+   139.4
+  ],
+  [
+   114.5,
+   0.6
+  ],
+  [
+   130.0,
+   139.4
+  ],
+  [
+   149.4,
+   5.0
+  ],
+  [
+   149.4,
+   26.5
+  ],
+  [
+   149.4,
+   48.0
+  ],
+  [
+   149.4,
+   71.0
+  ],
+  [
+   149.4,
+   93.0
+  ],
+  [
+   149.4,
+   114.0
+  ],
+  [
+   149.4,
+   135.0
+  ]
+ ],
+ "median_mount_spacing_mm": 19.9,
+ "Z_board_mm": 0.616,
+ "Z_span_mm": 0.082,
+ "hole_clearance": [
+  {
+   "x": 14.0,
+   "y": 48.0,
+   "nearest_fp": "R1002",
+   "fp_gap_mm": 6.93,
+   "track_edge_mm": 6.56,
+   "via_edge_mm": 7.26
+  },
+  {
+   "x": 28.0,
+   "y": 84.0,
+   "nearest_fp": "R2003",
+   "fp_gap_mm": 7.53,
+   "track_edge_mm": 3.67,
+   "via_edge_mm": 9.71
+  },
+  {
+   "x": 8.0,
+   "y": 106.0,
+   "nearest_fp": "J2",
+   "fp_gap_mm": 7.65,
+   "track_edge_mm": 8.75,
+   "via_edge_mm": 9.08
+  },
+  {
+   "x": 76.0,
+   "y": 4.0,
+   "nearest_fp": "D9",
+   "fp_gap_mm": 20.35,
+   "track_edge_mm": 15.42,
+   "via_edge_mm": 15.52
+  },
+  {
+   "x": 36.0,
+   "y": 50.0,
+   "nearest_fp": "R132",
+   "fp_gap_mm": 7.8,
+   "track_edge_mm": 4.7,
+   "via_edge_mm": 8.6
+  },
+  {
+   "x": 4.0,
+   "y": 76.0,
+   "nearest_fp": "R2001",
+   "fp_gap_mm": 8.0,
+   "track_edge_mm": 9.15,
+   "via_edge_mm": 9.91
+  },
+  {
+   "x": 4.0,
+   "y": 126.0,
+   "nearest_fp": "TP29",
+   "fp_gap_mm": 12.21,
+   "track_edge_mm": 12.85,
+   "via_edge_mm": 12.78
+  },
+  {
+   "x": 116.0,
+   "y": 24.0,
+   "nearest_fp": "R3003",
+   "fp_gap_mm": 8.44,
+   "track_edge_mm": 6.02,
+   "via_edge_mm": 8.56
+  },
+  {
+   "x": 22.0,
+   "y": 122.0,
+   "nearest_fp": "R901",
+   "fp_gap_mm": 6.78,
+   "track_edge_mm": 5.89,
+   "via_edge_mm": 8.3
+  },
+  {
+   "x": 20.0,
+   "y": 68.0,
+   "nearest_fp": "R2003",
+   "fp_gap_mm": 18.42,
+   "track_edge_mm": 18.95,
+   "via_edge_mm": 19.14
+  },
+  {
+   "x": 86.0,
+   "y": 56.0,
+   "nearest_fp": "TP17",
+   "fp_gap_mm": 7.26,
+   "track_edge_mm": 8.61,
+   "via_edge_mm": 9.64
+  },
+  {
+   "x": 100.0,
+   "y": 12.0,
+   "nearest_fp": "TP28",
+   "fp_gap_mm": 7.0,
+   "track_edge_mm": 4.41,
+   "via_edge_mm": 7.57
+  },
+  {
+   "x": 4.0,
+   "y": 4.0,
+   "nearest_fp": "TP27",
+   "fp_gap_mm": 15.0,
+   "track_edge_mm": 15.68,
+   "via_edge_mm": 15.62
+  },
+  {
+   "x": 114.0,
+   "y": 98.0,
+   "nearest_fp": "R7004",
+   "fp_gap_mm": 10.09,
+   "track_edge_mm": 4.15,
+   "via_edge_mm": 10.3
+  },
+  {
+   "x": 114.0,
+   "y": 74.0,
+   "nearest_fp": "R6005",
+   "fp_gap_mm": 11.34,
+   "track_edge_mm": 5.25,
+   "via_edge_mm": 11.57
+  },
+  {
+   "x": 86.0,
+   "y": 22.0,
+   "nearest_fp": "R5008",
+   "fp_gap_mm": 9.35,
+   "track_edge_mm": 4.49,
+   "via_edge_mm": 9.68
+  },
+  {
+   "x": 20.0,
+   "y": 16.0,
+   "nearest_fp": "C169",
+   "fp_gap_mm": 8.43,
+   "track_edge_mm": 8.36,
+   "via_edge_mm": 8.46
+  },
+  {
+   "x": 132.0,
+   "y": 4.0,
+   "nearest_fp": "C3010",
+   "fp_gap_mm": 6.99,
+   "track_edge_mm": 6.68,
+   "via_edge_mm": 6.6
+  },
+  {
+   "x": 75.0,
+   "y": 70.0,
+   "nearest_fp": "R7010",
+   "fp_gap_mm": 12.59,
+   "track_edge_mm": 3.46,
+   "via_edge_mm": 3.65
+  },
+  {
+   "x": 132.0,
+   "y": 70.0,
+   "nearest_fp": "C5013",
+   "fp_gap_mm": 7.22,
+   "track_edge_mm": 6.98,
+   "via_edge_mm": 6.9
+  },
+  {
+   "x": 96.0,
+   "y": 70.0,
+   "nearest_fp": "UG8",
+   "fp_gap_mm": 21.17,
+   "track_edge_mm": 9.85,
+   "via_edge_mm": 12.11
+  },
+  {
+   "x": 48.0,
+   "y": 66.0,
+   "nearest_fp": "C179",
+   "fp_gap_mm": 6.76,
+   "track_edge_mm": 6.17,
+   "via_edge_mm": 7.12
+  },
+  {
+   "x": 36.0,
+   "y": 28.0,
+   "nearest_fp": "C167",
+   "fp_gap_mm": 7.22,
+   "track_edge_mm": 3.68,
+   "via_edge_mm": 7.8
+  },
+  {
+   "x": 92.0,
+   "y": 132.0,
+   "nearest_fp": "J11",
+   "fp_gap_mm": 8.92,
+   "track_edge_mm": 3.45,
+   "via_edge_mm": 14.61
+  },
+  {
+   "x": 116.0,
+   "y": 54.0,
+   "nearest_fp": "R5004",
+   "fp_gap_mm": 7.84,
+   "track_edge_mm": 3.84,
+   "via_edge_mm": 7.7
+  }
+ ],
+ "holes_inside_boss_radius": [],
+ "connector_gap_to_nearest_hole_mm": {
+  "J2": 7.65,
+  "J9": 3.26,
+  "J6": 5.15,
+  "J1": 5.25,
+  "J8": 4.45,
+  "J11": 2.92,
+  "J4": 5.05,
+  "J3": 4.95,
+  "J7": 4.85,
+  "J5": 4.15,
+  "J10": 2.92
+ },
+ "masses_estimated_from_area": [],
+ "runs": [
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "washer",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 218.20049999999998,
+   "freq_Hz": [
+    909.7702,
+    985.0692,
+    1115.135,
+    1350.493,
+    1405.285,
+    1435.069,
+    1442.888,
+    1473.196
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.01826038295491136,
+    "vm_max_MPa": 9.58214999077951,
+    "vm_p99_MPa": 2.302802087320331,
+    "vm_max_away_from_clamp_MPa": 2.5750846091504487,
+    "ue_max_away_from_clamp": 127.35400506231416,
+    "reaction_sum_N": [
+     -1.927834998e-12,
+     9.321179260000003e-13,
+     84.57028591999999
+    ],
+    "reaction_max_per_hole_N": 5.246309,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.75,
+     140.0
+    ]
+   },
+   "tag": "nominal",
+   "random3s_defl_mm": 0.057585773923462646,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 171,
+   "hub_ue": {
+    "U2": 26,
+    "U1": 17
+   },
+   "conn_ue": {
+    "J2": 103,
+    "J9": 46,
+    "J6": 95,
+    "J1": 107,
+    "J8": 116,
+    "J11": 119,
+    "J4": 100,
+    "J3": 102,
+    "J7": 99,
+    "J5": 100,
+    "J10": 127
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.705
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 0.91
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.17
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 218.20049999999998,
+   "freq_Hz": [
+    806.9123,
+    825.9642,
+    942.2163,
+    1028.383,
+    1163.244,
+    1284.94,
+    1337.571,
+    1373.748
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0221849,
+    "vm_max_MPa": 10.701709480585475,
+    "vm_p99_MPa": 2.5341981249254895,
+    "vm_max_away_from_clamp_MPa": 2.8140535380560143,
+    "ue_max_away_from_clamp": 141.50440372836482,
+    "reaction_sum_N": [
+     -1.73565281e-13,
+     -3.384202671e-12,
+     85.62631982999997
+    ],
+    "reaction_max_per_hole_N": 5.36335,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
+   },
+   "tag": "nominal",
+   "random3s_defl_mm": 0.07428745631421173,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 175,
+   "hub_ue": {
+    "U2": 29,
+    "U1": 22
+   },
+   "conn_ue": {
+    "J2": 135,
+    "J9": 52,
+    "J6": 97,
+    "J1": 125,
+    "J8": 118,
+    "J11": 133,
+    "J4": 99,
+    "J3": 111,
+    "J7": 100,
+    "J5": 104,
+    "J10": 142
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.909
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.174
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.51
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 3,
+   "bc": "washer",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 26632,
+   "elements": 3717,
+   "mass_g": 218.2005,
+   "freq_Hz": [
+    934.0404,
+    1034.839,
+    1109.131,
+    1372.24,
+    1382.673,
+    1440.736,
+    1454.429,
+    1470.157
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.017187214350597998,
+    "vm_max_MPa": 7.738179919399651,
+    "vm_p99_MPa": 2.427705069389287,
+    "vm_max_away_from_clamp_MPa": 2.6625048748685907,
+    "ue_max_away_from_clamp": 140.00469467823044,
+    "reaction_sum_N": [
+     -2.4536816030000005e-12,
+     -1.9010312020000007e-12,
+     84.62158944000001
+    ],
+    "reaction_max_per_hole_N": 5.322975,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     37.5,
+     140.0
+    ]
+   },
+   "tag": "conv",
+   "random3s_defl_mm": 0.05349261671873793,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C4002",
+   "peak_part_ue": 157,
+   "hub_ue": {
+    "U2": 26,
+    "U1": 18
+   },
+   "conn_ue": {
+    "J2": 111,
+    "J9": 47,
+    "J6": 96,
+    "J1": 114,
+    "J8": 122,
+    "J11": 109,
+    "J4": 102,
+    "J3": 109,
+    "J7": 101,
+    "J5": 96,
+    "J10": 122
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.655
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 0.845
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.087
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 2,
+   "bc": "washer",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 44996,
+   "elements": 6314,
+   "mass_g": 218.2005,
+   "freq_Hz": [
+    909.8758,
+    1020.774,
+    1113.41,
+    1340.723,
+    1395.434,
+    1463.858,
+    1474.97,
+    1480.128
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.018234612738617994,
+    "vm_max_MPa": 8.509035245421655,
+    "vm_p99_MPa": 2.4312356504060824,
+    "vm_max_away_from_clamp_MPa": 2.590932522351224,
+    "ue_max_away_from_clamp": 129.45841061955642,
+    "reaction_sum_N": [
+     -2.4629496600000033e-13,
+     -5.722841958000001e-12,
+     84.54787928
+    ],
+    "reaction_max_per_hole_N": 5.232156,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     37.0,
+     140.0
+    ]
+   },
+   "tag": "conv",
+   "random3s_defl_mm": 0.057501168131532276,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C3011",
+   "peak_part_ue": 151,
+   "hub_ue": {
+    "U2": 26,
+    "U1": 17
+   },
+   "conn_ue": {
+    "J2": 102,
+    "J9": 46,
+    "J6": 98,
+    "J1": 105,
+    "J8": 109,
+    "J11": 111,
+    "J4": 103,
+    "J3": 96,
+    "J7": 98,
+    "J5": 96,
+    "J10": 134
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.704
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 0.909
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.168
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.25,
+   "bc": "washer",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 117668,
+   "elements": 16625,
+   "mass_g": 218.2005,
+   "freq_Hz": [
+    929.6966,
+    987.4027,
+    1120.288,
+    1345.075,
+    1373.868,
+    1420.986,
+    1427.415,
+    1461.18
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0175084,
+    "vm_max_MPa": 12.922343351540384,
+    "vm_p99_MPa": 2.287788149598273,
+    "vm_max_away_from_clamp_MPa": 2.7096164785364074,
+    "ue_max_away_from_clamp": 141.92912351679422,
+    "reaction_sum_N": [
+     1.3759752519999998e-12,
+     3.3629284799999997e-13,
+     84.55663139
+    ],
+    "reaction_max_per_hole_N": 5.231433,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     37.2,
+     140.0
+    ]
+   },
+   "tag": "conv",
+   "random3s_defl_mm": 0.05461941180201137,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C3002",
+   "peak_part_ue": 180,
+   "hub_ue": {
+    "U2": 26,
+    "U1": 17
+   },
+   "conn_ue": {
+    "J2": 107,
+    "J9": 46,
+    "J6": 100,
+    "J1": 110,
+    "J8": 118,
+    "J11": 118,
+    "J4": 107,
+    "J3": 102,
+    "J7": 101,
+    "J5": 100,
+    "J10": 124
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.669
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 0.863
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.11
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 3,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 26632,
+   "elements": 3717,
+   "mass_g": 218.2005,
+   "freq_Hz": [
+    827.7497,
+    865.347,
+    957.7803,
+    1005.136,
+    1172.795,
+    1317.726,
+    1382.646,
+    1401.537
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0209356,
+    "vm_max_MPa": 9.04630131763402,
+    "vm_p99_MPa": 2.695398522516142,
+    "vm_max_away_from_clamp_MPa": 2.760120979353827,
+    "ue_max_away_from_clamp": 142.1885884961025,
+    "reaction_sum_N": [
+     -4.549016500000003e-13,
+     -3.692430398999999e-12,
+     85.68106365
+    ],
+    "reaction_max_per_hole_N": 5.277214,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
+   },
+   "tag": "conv",
+   "random3s_defl_mm": 0.06921609219013049,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C4002",
+   "peak_part_ue": 159,
+   "hub_ue": {
+    "U2": 30,
+    "U1": 21
+   },
+   "conn_ue": {
+    "J2": 142,
+    "J9": 52,
+    "J6": 97,
+    "J1": 127,
+    "J8": 123,
+    "J11": 123,
+    "J4": 102,
+    "J3": 117,
+    "J7": 101,
+    "J5": 99,
+    "J10": 137
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.847
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.094
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.407
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 2,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 44996,
+   "elements": 6314,
+   "mass_g": 218.2005,
+   "freq_Hz": [
+    808.2561,
+    850.7103,
+    950.8759,
+    1050.475,
+    1201.017,
+    1267.146,
+    1330.002,
+    1365.686
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0221556,
+    "vm_max_MPa": 9.98131861984217,
+    "vm_p99_MPa": 2.661450346138222,
+    "vm_max_away_from_clamp_MPa": 2.8378396308941234,
+    "ue_max_away_from_clamp": 142.5426588126114,
+    "reaction_sum_N": [
+     -2.9414055299999998e-12,
+     -8.990650433999999e-12,
+     85.65132272000001
+    ],
+    "reaction_max_per_hole_N": 5.133019,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
+   },
+   "tag": "conv",
+   "random3s_defl_mm": 0.07412764456817628,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C3011",
+   "peak_part_ue": 161,
+   "hub_ue": {
+    "U2": 29,
+    "U1": 22
+   },
+   "conn_ue": {
+    "J2": 132,
+    "J9": 51,
+    "J6": 99,
+    "J1": 121,
+    "J8": 110,
+    "J11": 127,
+    "J4": 103,
+    "J3": 105,
+    "J7": 98,
+    "J5": 100,
+    "J10": 154
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.907
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.172
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.506
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.25,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 117668,
+   "elements": 16625,
+   "mass_g": 218.2005,
+   "freq_Hz": [
+    807.9008,
+    829.9661,
+    940.4404,
+    1013.789,
+    1171.774,
+    1280.975,
+    1329.699,
+    1339.074
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0216441,
+    "vm_max_MPa": 15.507821022993527,
+    "vm_p99_MPa": 2.5133135702933607,
+    "vm_max_away_from_clamp_MPa": 2.7872247430594936,
+    "ue_max_away_from_clamp": 139.90362348538005,
+    "reaction_sum_N": [
+     3.1902552860000003e-12,
+     -9.167839812999999e-12,
+     85.61914852000001
+    ],
+    "reaction_max_per_hole_N": 5.216294,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
+   },
+   "tag": "conv",
+   "random3s_defl_mm": 0.07243220276864216,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C3002",
+   "peak_part_ue": 194,
+   "hub_ue": {
+    "U2": 30,
+    "U1": 22
+   },
+   "conn_ue": {
+    "J2": 138,
+    "J9": 51,
+    "J6": 102,
+    "J1": 126,
+    "J8": 120,
+    "J11": 132,
+    "J4": 107,
+    "J3": 112,
+    "J7": 101,
+    "J5": 103,
+    "J10": 142
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.887
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.145
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.472
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "washer",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 14000,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 218.20049999999998,
+   "freq_Hz": [
+    770.8652,
+    834.6674,
+    944.875,
+    1144.297,
+    1190.724,
+    1215.96,
+    1222.586,
+    1248.266
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.02543409769456411,
+    "vm_max_MPa": 9.58214999077951,
+    "vm_p99_MPa": 2.302802087320331,
+    "vm_max_away_from_clamp_MPa": 2.5750846091504487,
+    "ue_max_away_from_clamp": 177.3860754562358,
+    "reaction_sum_N": [
+     5.3253414169999995e-12,
+     3.1700627635000015e-12,
+     84.57028591999999
+    ],
+    "reaction_max_per_hole_N": 5.246309,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.75,
+     140.0
+    ]
+   },
+   "tag": "E14",
+   "random3s_defl_mm": 0.08396276818700346,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 239,
+   "hub_ue": {
+    "U2": 36,
+    "U1": 24
+   },
+   "conn_ue": {
+    "J2": 144,
+    "J9": 64,
+    "J6": 133,
+    "J1": 149,
+    "J8": 162,
+    "J11": 165,
+    "J4": 139,
+    "J3": 142,
+    "J7": 138,
+    "J5": 140,
+    "J10": 177
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 1.028
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.327
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.706
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 14000,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 218.20049999999998,
+   "freq_Hz": [
+    683.7118,
+    699.8548,
+    798.3573,
+    871.3681,
+    985.6381,
+    1088.754,
+    1133.349,
+    1164.002
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0309005,
+    "vm_max_MPa": 10.701709480585475,
+    "vm_p99_MPa": 2.5341981249254895,
+    "vm_max_away_from_clamp_MPa": 2.8140535380560143,
+    "ue_max_away_from_clamp": 197.0957256121152,
+    "reaction_sum_N": [
+     4.1267327800000003e-13,
+     -4.1680650399999994e-13,
+     85.62631982999997
+    ],
+    "reaction_max_per_hole_N": 5.36335,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
+   },
+   "tag": "E14",
+   "random3s_defl_mm": 0.09606899283660046,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 243,
+   "hub_ue": {
+    "U2": 41,
+    "U1": 30
+   },
+   "conn_ue": {
+    "J2": 188,
+    "J9": 72,
+    "J6": 135,
+    "J1": 174,
+    "J8": 164,
+    "J11": 185,
+    "J4": 139,
+    "J3": 155,
+    "J7": 139,
+    "J5": 144,
+    "J10": 197
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 1.176
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.518
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.952
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "washer",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 24000,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 218.20049999999998,
+   "freq_Hz": [
+    1009.299,
+    1092.836,
+    1237.132,
+    1498.237,
+    1559.023,
+    1592.066,
+    1600.74,
+    1634.364
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.014836548656434929,
+    "vm_max_MPa": 9.58214999077951,
+    "vm_p99_MPa": 2.302802087320331,
+    "vm_max_away_from_clamp_MPa": 2.5750846091504487,
+    "ue_max_away_from_clamp": 103.47507332832055,
+    "reaction_sum_N": [
+     -1.0222098930000001e-12,
+     -2.351078221e-12,
+     84.57028591999999
+    ],
+    "reaction_max_per_hole_N": 5.246309,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.75,
+     140.0
+    ]
+   },
+   "tag": "E24",
+   "random3s_defl_mm": 0.044421594558415115,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 139,
+   "hub_ue": {
+    "U2": 21,
+    "U1": 14
+   },
+   "conn_ue": {
+    "J2": 84,
+    "J9": 37,
+    "J6": 78,
+    "J1": 87,
+    "J8": 95,
+    "J11": 96,
+    "J4": 81,
+    "J3": 83,
+    "J7": 80,
+    "J5": 81,
+    "J10": 103
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.544
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 0.702
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 0.903
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 24000,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 218.20049999999998,
+   "freq_Hz": [
+    895.1888,
+    916.325,
+    1045.295,
+    1140.889,
+    1290.503,
+    1425.513,
+    1483.902,
+    1524.037
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0180253,
+    "vm_max_MPa": 10.701709480585475,
+    "vm_p99_MPa": 2.5341981249254895,
+    "vm_max_away_from_clamp_MPa": 2.8140535380560143,
+    "ue_max_away_from_clamp": 114.97245704231932,
+    "reaction_sum_N": [
+     6.749684399999989e-13,
+     -5.60567616e-13,
+     85.62631982999997
+    ],
+    "reaction_max_per_hole_N": 5.36335,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     36.0,
+     140.0
+    ]
+   },
+   "tag": "E24",
+   "random3s_defl_mm": 0.05730550733772484,
+   "worst_defl_part": "J10",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 142,
+   "hub_ue": {
+    "U2": 24,
+    "U1": 17
+   },
+   "conn_ue": {
+    "J2": 110,
+    "J9": 42,
+    "J6": 79,
+    "J1": 101,
+    "J8": 96,
+    "J11": 108,
+    "J4": 81,
+    "J3": 90,
+    "J7": 81,
+    "J5": 84,
+    "J10": 115
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.702
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 0.906
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.164
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "washer",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 10.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 238.2005,
+   "freq_Hz": [
+    729.0343,
+    911.7771,
+    986.9507,
+    1059.147,
+    1350.472,
+    1405.285,
+    1435.069,
+    1442.887
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.0245818,
+    "vm_max_MPa": 9.546734565975576,
+    "vm_p99_MPa": 2.431365738203209,
+    "vm_max_away_from_clamp_MPa": 2.6691156120447785,
+    "ue_max_away_from_clamp": 145.0302932508589,
+    "reaction_sum_N": [
+     -2.392569528e-12,
+     2.3668046850000007e-12,
+     92.41592485000001
+    ],
+    "reaction_max_per_hole_N": 5.363302,
+    "expected_N": 93.437957333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     66.5,
+     100.66666666666667
+    ]
+   },
+   "tag": "heatsink10g",
+   "random3s_defl_mm": 0.0789166888404394,
+   "worst_defl_part": "C230",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 171,
+   "hub_ue": {
+    "U2": 86,
+    "U1": 69
+   },
+   "conn_ue": {
+    "J2": 103,
+    "J9": 51,
+    "J6": 95,
+    "J1": 107,
+    "J8": 116,
+    "J11": 117,
+    "J4": 100,
+    "J3": 102,
+    "J7": 99,
+    "J5": 100,
+    "J10": 130
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 0.966
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.247
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.604
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 40,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 10.0,
+   "nodes": 82703,
+   "elements": 11660,
+   "mass_g": 238.2005,
+   "freq_Hz": [
+    605.4967,
+    816.989,
+    837.5501,
+    851.626,
+    1025.783,
+    1163.277,
+    1284.637,
+    1337.495
+   ],
+   "g40_z": {
+    "max_defl_mm": 0.032429921528501285,
+    "vm_max_MPa": 10.605623438793966,
+    "vm_p99_MPa": 2.6306329206149797,
+    "vm_max_away_from_clamp_MPa": 2.940847600978099,
+    "ue_max_away_from_clamp": 145.47648724937778,
+    "reaction_sum_N": [
+     2.725990949999999e-13,
+     -2.5003169069999996e-12,
+     93.47195593
+    ],
+    "reaction_max_per_hole_N": 5.320765,
+    "expected_N": 93.437957333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     66.5,
+     100.0
+    ]
+   },
+   "tag": "heatsink10g",
+   "random3s_defl_mm": 0.09488181446810404,
+   "worst_defl_part": "C230",
+   "peak_strain_part": "C7002",
+   "peak_part_ue": 173,
+   "hub_ue": {
+    "U2": 95,
+    "U1": 80
+   },
+   "conn_ue": {
+    "J2": 133,
+    "J9": 61,
+    "J6": 96,
+    "J1": 125,
+    "J8": 118,
+    "J11": 128,
+    "J4": 99,
+    "J3": 111,
+    "J7": 99,
+    "J5": 104,
+    "J10": 145
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": true,
+     "random_ratio": 1.162
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": true,
+     "random_ratio": 1.5
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": true,
+     "random_ratio": 1.928
+    }
+   }
+  },
+  {
+   "name": "f",
+   "W": 150.0,
+   "H": 140.0,
+   "h": 1.5,
+   "bc": "point",
+   "nz": 1,
+   "mounts": 25,
+   "plugs": true,
+   "E": 19500.0,
+   "rho": 2.3e-09,
+   "hs_g": 0.0,
+   "nodes": 77488,
+   "elements": 10920,
+   "mass_g": 218.2005,
+   "freq_Hz": [
+    131.6751,
+    258.2126,
+    328.9667,
+    375.0921,
+    506.2697,
+    558.6951,
+    629.0835,
+    721.267
+   ],
+   "g40_z": {
+    "max_defl_mm": 1.0376751027795845,
+    "vm_max_MPa": 66.37076910526802,
+    "vm_p99_MPa": 13.183361028750864,
+    "vm_max_away_from_clamp_MPa": 15.655591162149205,
+    "ue_max_away_from_clamp": 845.694129974251,
+    "reaction_sum_N": [
+     -3.9953133199999994e-11,
+     -3.00127657e-11,
+     85.61994707999999
+    ],
+    "reaction_max_per_hole_N": 29.577,
+    "expected_N": 85.592637333,
+    "spring_force_max_N": 0.0,
+    "defl_at": [
+     150.0,
+     140.0
+    ]
+   },
+   "tag": "screws_only",
+   "random3s_defl_mm": 1.4157755840552535,
+   "worst_defl_part": "J8",
+   "peak_strain_part": "C6010",
+   "peak_part_ue": 710,
+   "hub_ue": {
+    "U2": 51,
+    "U1": 32
+   },
+   "conn_ue": {
+    "J2": 148,
+    "J9": 93,
+    "J6": 486,
+    "J1": 141,
+    "J8": 195,
+    "J11": 565,
+    "J4": 236,
+    "J3": 186,
+    "J7": 306,
+    "J5": 357,
+    "J10": 187
+   },
+   "steinberg": {
+    "L6_c1.75": {
+     "allow_mm": 0.0817,
+     "g40_pass": false,
+     "random_ratio": 17.332
+    },
+    "L10_c1.75": {
+     "allow_mm": 0.0633,
+     "g40_pass": false,
+     "random_ratio": 22.376
+    },
+    "L10_c2.25": {
+     "allow_mm": 0.0492,
+     "g40_pass": false,
+     "random_ratio": 28.769
+    }
+   }
+  }
+ ],
+ "shock": [
+  {
+   "support": "washer",
+   "total_stroke_mm": 100.0,
+   "equiv_g": 1706,
+   "defl_mm": 0.779,
+   "hub_ue": 1109,
+   "peak_part_ue": 7293
+  },
+  {
+   "support": "washer",
+   "total_stroke_mm": 300.0,
+   "equiv_g": 536,
+   "defl_mm": 0.245,
+   "hub_ue": 349,
+   "peak_part_ue": 2292
+  },
+  {
+   "support": "washer",
+   "total_stroke_mm": 2547.0,
+   "equiv_g": 63,
+   "defl_mm": 0.029,
+   "hub_ue": 41,
+   "peak_part_ue": 269
+  },
+  {
+   "support": "point",
+   "total_stroke_mm": 100.0,
+   "equiv_g": 1760,
+   "defl_mm": 0.976,
+   "hub_ue": 1276,
+   "peak_part_ue": 7699
+  },
+  {
+   "support": "point",
+   "total_stroke_mm": 300.0,
+   "equiv_g": 537,
+   "defl_mm": 0.298,
+   "hub_ue": 389,
+   "peak_part_ue": 2348
+  },
+  {
+   "support": "point",
+   "total_stroke_mm": 2547.0,
+   "equiv_g": 63,
+   "defl_mm": 0.035,
+   "hub_ue": 46,
+   "peak_part_ue": 275
+  }
+ ]
+}

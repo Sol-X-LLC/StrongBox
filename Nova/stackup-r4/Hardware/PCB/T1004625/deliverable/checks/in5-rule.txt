@@ -1,0 +1,7 @@
+board sha256 e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec
+pair nets with track copper: 144
+  B.Cu        512.589 mm
+  F.Cu       2154.096 mm
+  In2.Cu     1456.350 mm
+IN5-RULE: PASS (pair copper on In5.Cu 0.000 mm, limit 0 mm, source: the In5 rule of stackup/STACKUP.json, R1-IN5 / IN5)
+IN5-RULE SELFTEST: planted 1.000 mm pair segment on In5.Cu -> FAIL

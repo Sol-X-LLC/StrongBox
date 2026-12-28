@@ -1,0 +1,140 @@
+{
+ "layers": [
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.043,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 1",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.127,
+   "material": "Isola 370HR",
+   "epsilon": 4.04,
+   "lossTangent": 0.021
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 2",
+   "type": "core",
+   "color": null,
+   "thickness": 0.102,
+   "material": "Isola 370HR",
+   "epsilon": 3.97,
+   "lossTangent": 0.022
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 3",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.245,
+   "material": "Isola 370HR",
+   "epsilon": 4.04,
+   "lossTangent": 0.021
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 4",
+   "type": "core",
+   "color": null,
+   "thickness": 0.406,
+   "material": "Isola 370HR",
+   "epsilon": 4.25,
+   "lossTangent": 0.019
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 5",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.245,
+   "material": "Isola 370HR",
+   "epsilon": 4.04,
+   "lossTangent": 0.021
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 6",
+   "type": "core",
+   "color": null,
+   "thickness": 0.102,
+   "material": "Isola 370HR",
+   "epsilon": 3.97,
+   "lossTangent": 0.022
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 7",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.127,
+   "material": "Isola 370HR",
+   "epsilon": 4.04,
+   "lossTangent": 0.021
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.043,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  }
+ ],
+ "format_version": "1.0"
+}

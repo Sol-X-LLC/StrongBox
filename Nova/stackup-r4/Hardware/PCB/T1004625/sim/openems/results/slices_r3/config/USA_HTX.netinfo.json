@@ -1,0 +1,28 @@
+{
+  "nets": [
+    {
+      "name": "USA_HTX_P",
+      "length": "47.730",
+      "width": "0.110",
+      "impedance": 50.0,
+      "diff": true,
+      "charts": {
+        "impedance": "./results/Z_*",
+        "smith": "./results/*_smith.png",
+        "s-param": "./results/S_*"
+      }
+    },
+    {
+      "name": "USA_HTX_N",
+      "length": "47.813",
+      "width": "0.110",
+      "impedance": 50.0,
+      "diff": true,
+      "charts": {
+        "impedance": "./results/Z_*",
+        "smith": "./results/*_smith.png",
+        "s-param": "./results/S_*"
+      }
+    }
+  ]
+}

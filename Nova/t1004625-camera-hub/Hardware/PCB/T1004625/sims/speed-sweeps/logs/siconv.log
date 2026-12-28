@@ -1,0 +1,39 @@
+== si-conv0
+w0.28_g0.14_odd_L3_mask Z2.5=44.683 Z5=44.692 eeff=2.574 cells=228000 414s
+== si-conv1
+w0.28_g0.27_odd_L3_mask Z2.5=51.505 Z5=51.471 eeff=2.599 cells=252320 550s
+== si-conv2
+w0.34_g0.20_odd_L3_mask Z2.5=44.572 Z5=44.639 eeff=2.607 cells=261440 584s
+== si-conv3
+w0.28_g0.14_odd_L0_mask Z2.5=45.145 Z5=45.162 eeff=2.621 cells=76960 48s
+w0.28_g0.14_odd_L2_mask Z2.5=44.771 Z5=44.778 eeff=2.594 cells=156800 172s
+== si-conv4
+w0.28_g0.27_odd_L0_mask Z2.5=51.721 Z5=51.736 eeff=2.651 cells=81120 53s
+w0.28_g0.27_odd_L2_mask Z2.5=51.191 Z5=51.258 eeff=2.662 cells=176400 202s
+== si-conv5
+w0.34_g0.20_odd_L0_mask Z2.5=44.868 Z5=44.885 eeff=2.649 cells=83200 52s
+w0.34_g0.20_odd_L2_mask Z2.5=44.653 Z5=44.691 eeff=2.622 cells=179200 240s
+== si-corner0
+w0.26_g0.12_even_L1_mask Z2.5=78.332 Z5=78.331 eeff=2.965 cells=100800 84s
+w0.32_g0.18_even_L1_mask Z2.5=67.080 Z5=67.068 eeff=3.012 cells=115200 94s
+== si-corner1
+w0.26_g0.12_odd_L1_mask Z2.5=44.667 Z5=44.684 eeff=2.557 cells=100800 63s
+w0.32_g0.18_odd_L1_mask Z2.5=45.246 Z5=45.262 eeff=2.581 cells=115200 75s
+== si-corner2
+w0.26_g0.16_even_L1_mask Z2.5=75.892 Z5=75.893 eeff=2.974 cells=105600 86s
+w0.32_g0.22_even_L1_mask Z2.5=65.699 Z5=65.695 eeff=3.015 cells=117600 101s
+== si-corner3
+w0.26_g0.16_odd_L1_mask Z2.5=48.055 Z5=48.071 eeff=2.558 cells=105600 62s
+w0.32_g0.22_odd_L1_mask Z2.5=47.101 Z5=47.118 eeff=2.590 cells=117600 83s
+== si-corner4
+w0.30_g0.12_even_L1_mask Z2.5=72.343 Z5=72.359 eeff=2.991 cells=108000 87s
+w0.36_g0.18_even_L1_mask Z2.5=62.686 Z5=62.687 eeff=3.035 cells=120000 101s
+== si-corner5
+w0.30_g0.12_odd_L1_mask Z2.5=42.301 Z5=42.310 eeff=2.569 cells=108000 69s
+w0.36_g0.18_odd_L1_mask Z2.5=42.904 Z5=42.925 eeff=2.597 cells=120000 93s
+== si-corner6
+w0.30_g0.16_even_L1_mask Z2.5=70.268 Z5=70.268 eeff=3.000 cells=112800 95s
+w0.36_g0.22_even_L1_mask Z2.5=61.485 Z5=61.485 eeff=3.036 cells=122400 100s
+== si-corner7
+w0.30_g0.16_odd_L1_mask Z2.5=45.338 Z5=45.352 eeff=2.572 cells=112800 68s
+w0.36_g0.22_odd_L1_mask Z2.5=44.578 Z5=44.594 eeff=2.608 cells=122400 94s

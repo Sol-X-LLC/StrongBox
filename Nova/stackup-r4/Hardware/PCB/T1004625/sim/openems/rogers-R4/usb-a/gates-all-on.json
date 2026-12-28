@@ -1,0 +1,1842 @@
+{
+ "state": "SCRATCH TRIAL, not gate clean",
+ "erc": 0,
+ "violations": [
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.4000 mm",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.6000 mm",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Track [GND] on F.Cu, length 0.6000 mm"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Track [GND] on F.Cu, length 0.5000 mm"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 8 [GND] of D101 on F.Cu",
+    "PTH pad 1 [VBUS_US_A] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USA_HRX_N] of D101 on F.Cu",
+    "PTH pad 1 [VBUS_US_A] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USA_HRX_P] of D101 on F.Cu",
+    "PTH pad 1 [VBUS_US_A] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_B] of D204 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_A] of D104 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 1 [VBUS_US_B] of J2",
+    "Pad 8 [GND] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 1 [VBUS_US_B] of J2",
+    "Pad 10 [USB_HRX_P] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_B] of C202 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [GND] of C202 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USB_HRX_N] of D201 on F.Cu",
+    "PTH pad 1 [VBUS_US_B] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [GND] of D104 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [GND] of D204 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [J1_TX1_P] of C1003 on F.Cu",
+    "PTH pad 8 [J1_TX1_N] of J1"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [J2_TX1_P] of C2003 on F.Cu",
+    "PTH pad 8 [J2_TX1_N] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USB_DP] of J2",
+    "Pad 6 [unconnected-(D203-NC-Pad6)] of D203 on F.Cu"
+   ]
+  },
+  {
+   "type": "clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USB_DP] of J2",
+    "Pad 7 [unconnected-(D203-NC-Pad7)] of D203 on F.Cu"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 2 [USA_DM] of J1",
+    "Pad 10 [USA_DP] of D103 on F.Cu"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USB_DP] of D203 on F.Cu",
+    "PTH pad 2 [USB_DM] of J2"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USA_DP] of J1",
+    "Pad 6 [unconnected-(D103-NC-Pad6)] of D103 on F.Cu"
+   ]
+  },
+  {
+   "type": "clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USA_DP] of J1",
+    "Pad 7 [unconnected-(D103-NC-Pad7)] of D103 on F.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Pad 2 [GND] of C102 on F.Cu"
+   ]
+  },
+  {
+   "type": "shorting_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Pad 1 [VBUS_US_A] of C102 on F.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "hole_clearance",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint C1002",
+    "Footprint J1"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint D101",
+    "Footprint J1"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 1 [VBUS_US_A] of J1",
+    "Footprint D101"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint C1001",
+    "Footprint J1"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint C102",
+    "Footprint J1"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Footprint C102"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint C2001",
+    "Footprint J2"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J1",
+    "Footprint D103"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 2 [USA_DM] of J1",
+    "Footprint D103"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USA_DP] of J1",
+    "Footprint D103"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J1",
+    "Footprint C1004"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 8 [J1_TX1_N] of J1",
+    "Footprint C1004"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J1",
+    "Footprint D104"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Footprint D104"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J1",
+    "Footprint C1003"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 8 [J1_TX1_N] of J1",
+    "Footprint C1003"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint C202",
+    "Footprint J2"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Footprint C202"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint C2002",
+    "Footprint J2"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint D201",
+    "Footprint J2"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 1 [VBUS_US_B] of J2",
+    "Footprint D201"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J2",
+    "Footprint D203"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 2 [USB_DM] of J2",
+    "Footprint D203"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USB_DP] of J2",
+    "Footprint D203"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J2",
+    "Footprint C2003"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 8 [J2_TX1_N] of J2",
+    "Footprint C2003"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J2",
+    "Footprint C2004"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad 8 [J2_TX1_N] of J2",
+    "Footprint C2004"
+   ]
+  },
+  {
+   "type": "courtyards_overlap",
+   "severity": "error",
+   "items": [
+    "Footprint J2",
+    "Footprint D204"
+   ]
+  },
+  {
+   "type": "pth_inside_courtyard",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Footprint D204"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.4000 mm",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.6000 mm",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 2 [J1_TX1_P] of C1003 on F.Cu",
+    "PTH pad 8 [J1_TX1_N] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_B] of D204 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 2 [GND] of D204 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 2 [J2_TX1_P] of C2003 on F.Cu",
+    "PTH pad 8 [J2_TX1_N] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_A] of C102 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 2 [GND] of C102 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 8 [GND] of D201 on F.Cu",
+    "PTH pad 1 [VBUS_US_B] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USB_HRX_N] of D201 on F.Cu",
+    "PTH pad 1 [VBUS_US_B] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USB_HRX_P] of D201 on F.Cu",
+    "PTH pad 1 [VBUS_US_B] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.6000 mm",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 6 [unconnected-(D103-NC-Pad6)] of D103 on F.Cu",
+    "PTH pad 3 [USA_DP] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Via [GND] on F.Cu - B.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.5000 mm",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USA_DP] of D103 on F.Cu",
+    "PTH pad 2 [USA_DM] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "PTH pad 2 [USB_DM] of J2",
+    "Pad 10 [USB_DP] of D203 on F.Cu"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USB_DP] of J2",
+    "Pad 6 [unconnected-(D203-NC-Pad6)] of D203 on F.Cu"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Pad 2 [GND] of C202 on F.Cu"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Pad 1 [VBUS_US_B] of C202 on F.Cu"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 8 [GND] of D101 on F.Cu",
+    "PTH pad 1 [VBUS_US_A] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_A] of D104 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 2 [GND] of D104 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USA_HRX_N] of D101 on F.Cu",
+    "PTH pad 1 [VBUS_US_A] of J1"
+   ]
+  },
+  {
+   "type": "solder_mask_bridge",
+   "severity": "error",
+   "items": [
+    "PTH pad 1 [VBUS_US_A] of J1",
+    "Pad 10 [USA_HRX_P] of D101 on F.Cu"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.2000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.1000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.6000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 3.1675 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.3000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.3000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.1414 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.3000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.3000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.2000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.1000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.1414 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 3.1675 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [GND] on F.Cu, length 0.1414 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+3V3_A] on F.Cu, length 1.1000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+3V3_A] on F.Cu, length 34.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+5V_B] on F.Cu, length 0.4000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USB_HTX_P] on In2.Cu, length 0.1131 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USB_HTX_N] on In2.Cu, length 0.2546 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+3V3_B] on F.Cu, length 0.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+3V3_B] on F.Cu, length 35.0000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+3V3_B] on F.Cu, length 34.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+3V3_B] on F.Cu, length 34.7000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USB_HRX_P] on F.Cu, length 0.1061 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USB_HRX_N] on F.Cu, length 0.1061 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [+5V_A] on F.Cu, length 0.4000 mm"
+   ]
+  },
+  {
+   "type": "via_dangling",
+   "severity": "warning",
+   "items": [
+    "Via [VBUS_US_B] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "via_dangling",
+   "severity": "warning",
+   "items": [
+    "Via [VBUS_US_A] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USA_DP] on B.Cu, length 0.1556 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USA_DM] on B.Cu, length 0.2081 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USB_DP] on In2.Cu, length 0.0318 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USB_DM] on In2.Cu, length 0.0318 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USA_HTX_N] on In2.Cu, length 0.2546 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USA_HTX_P] on In2.Cu, length 0.1131 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USA_HRX_N] on F.Cu, length 0.1061 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "severity": "warning",
+   "items": [
+    "Track [USA_HRX_P] on F.Cu, length 0.1061 mm"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "severity": "warning",
+   "items": [
+    "Segment of C1001 on F.Silkscreen",
+    "Segment of J1 on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "severity": "warning",
+   "items": [
+    "Segment of C2001 on F.Silkscreen",
+    "Segment of J2 on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of C102 on F.Silkscreen",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of C102 on F.Silkscreen",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of J1 on F.Silkscreen",
+    "Pad 2 [GND] of C1002 on F.Cu"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of J1 on F.Silkscreen",
+    "Pad 1 [USA_HTX_N] of C1004 on F.Cu"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of J1 on F.Silkscreen",
+    "Pad 1 [USA_HTX_P] of C1003 on F.Cu"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of C202 on F.Silkscreen",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of C202 on F.Silkscreen",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of J2 on F.Silkscreen",
+    "Pad 2 [GND] of C2002 on F.Cu"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of J2 on F.Silkscreen",
+    "Pad 1 [USB_HTX_P] of C2003 on F.Cu"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "severity": "warning",
+   "items": [
+    "Segment of J2 on F.Silkscreen",
+    "Pad 1 [USB_HTX_N] of C2004 on F.Cu"
+   ]
+  }
+ ],
+ "unconnected": [
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.1414 mm",
+    "Track [GND] on F.Cu, length 0.7000 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Track [GND] on F.Cu, length 0.6000 mm",
+    "Track [GND] on F.Cu, length 0.2000 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "Pad 1 [J1_SHIELD] of C1001 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J1_SHIELD] of J1",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J1_SHIELD] of R1001 on F.Cu",
+    "Pad 1 [J1_SHIELD] of C1001 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J1_SHIELD] of C1002 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J1_SHIELD] of C1002 on F.Cu",
+    "Pad 1 [J1_SHIELD] of C1001 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J1_SHIELD] of C1002 on F.Cu",
+    "PTH pad SH [J1_SHIELD] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USA_HRX_P] of D101 on F.Cu",
+    "Pad 1 [USA_HRX_P] of D101 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 6 [USA_HRX_P] of J1",
+    "Pad 10 [USA_HRX_P] of D101 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Track [USA_HRX_P] on F.Cu, length 0.1061 mm",
+    "PTH pad 6 [USA_HRX_P] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USA_HRX_N] of D101 on F.Cu",
+    "Pad 2 [USA_HRX_N] of D101 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USA_HRX_N] of D101 on F.Cu",
+    "PTH pad 5 [USA_HRX_N] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 5 [USA_HRX_N] of J1",
+    "Track [USA_HRX_N] on F.Cu, length 0.1061 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 4 [J1_TX1_P] of D101 on F.Cu",
+    "Pad 7 [J1_TX1_P] of D101 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 7 [J1_TX1_P] of D101 on F.Cu",
+    "PTH pad 9 [J1_TX1_P] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [J1_TX1_P] of C1003 on F.Cu",
+    "PTH pad 9 [J1_TX1_P] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 6 [J1_TX1_N] of D101 on F.Cu",
+    "Pad 5 [J1_TX1_N] of D101 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 8 [J1_TX1_N] of J1",
+    "Pad 6 [J1_TX1_N] of D101 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_B] of C202 on F.Cu",
+    "PTH pad 1 [VBUS_US_B] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_B] of D204 on F.Cu",
+    "PTH pad 1 [VBUS_US_B] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Track [VBUS_US_B] on B.Cu, length 16.2000 mm",
+    "PTH pad 1 [VBUS_US_B] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_A] of C102 on F.Cu",
+    "PTH pad 1 [VBUS_US_A] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 1 [VBUS_US_A] of J1",
+    "Track [VBUS_US_A] on In2.Cu, length 1.5000 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [VBUS_US_A] of D104 on F.Cu",
+    "PTH pad 1 [VBUS_US_A] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "Pad 1 [J2_SHIELD] of C2001 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad SH [J2_SHIELD] of J2",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J2_SHIELD] of R2001 on F.Cu",
+    "Pad 1 [J2_SHIELD] of C2001 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J2_SHIELD] of C2002 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J2_SHIELD] of C2002 on F.Cu",
+    "Pad 1 [J2_SHIELD] of C2001 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [J2_SHIELD] of C2002 on F.Cu",
+    "PTH pad SH [J2_SHIELD] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USA_DM] of D103 on F.Cu",
+    "Pad 2 [USA_DM] of D103 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 2 [USA_DM] of J1",
+    "Pad 9 [USA_DM] of D103 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Track [USA_DM] on B.Cu, length 0.2081 mm",
+    "PTH pad 2 [USA_DM] of J1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [USA_DP] of D103 on F.Cu",
+    "Pad 10 [USA_DP] of D103 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USA_DP] of J1",
+    "Pad 10 [USA_DP] of D103 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 3 [USA_DP] of J1",
+    "Track [USA_DP] on B.Cu, length 0.1556 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USB_HRX_P] of D201 on F.Cu",
+    "Pad 1 [USB_HRX_P] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 6 [USB_HRX_P] of J2",
+    "Pad 10 [USB_HRX_P] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Track [USB_HRX_P] on F.Cu, length 0.1061 mm",
+    "PTH pad 6 [USB_HRX_P] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USB_HRX_N] of D201 on F.Cu",
+    "Pad 2 [USB_HRX_N] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 5 [USB_HRX_N] of J2",
+    "Pad 9 [USB_HRX_N] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Track [USB_HRX_N] on F.Cu, length 0.1061 mm",
+    "PTH pad 5 [USB_HRX_N] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 4 [J2_TX1_P] of D201 on F.Cu",
+    "Pad 7 [J2_TX1_P] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 7 [J2_TX1_P] of D201 on F.Cu",
+    "PTH pad 9 [J2_TX1_P] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [J2_TX1_P] of C2003 on F.Cu",
+    "PTH pad 9 [J2_TX1_P] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 6 [J2_TX1_N] of D201 on F.Cu",
+    "Pad 5 [J2_TX1_N] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 8 [J2_TX1_N] of J2",
+    "Pad 6 [J2_TX1_N] of D201 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 2 [USB_DM] of D203 on F.Cu",
+    "Pad 9 [USB_DM] of D203 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 9 [USB_DM] of D203 on F.Cu",
+    "PTH pad 2 [USB_DM] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "PTH pad 2 [USB_DM] of J2",
+    "Track [USB_DM] on In2.Cu, length 0.0318 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [USB_DP] of D203 on F.Cu",
+    "Pad 10 [USB_DP] of D203 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USB_DP] of D203 on F.Cu",
+    "PTH pad 3 [USB_DP] of J2"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 10 [USB_DP] of D203 on F.Cu",
+    "Track [USB_DP] on In2.Cu, length 0.0318 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [USA_HTX_N] of C1004 on F.Cu",
+    "Track [USA_HTX_N] on In2.Cu, length 0.2546 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [USA_HTX_P] of C1003 on F.Cu",
+    "Track [USA_HTX_P] on In2.Cu, length 0.1131 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [USB_HTX_P] of C2003 on F.Cu",
+    "Track [USB_HTX_P] on In2.Cu, length 0.1131 mm"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "severity": "error",
+   "items": [
+    "Pad 1 [USB_HTX_N] of C2004 on F.Cu",
+    "Track [USB_HTX_N] on In2.Cu, length 0.2546 mm"
+   ]
+  }
+ ],
+ "parity": [
+  {
+   "type": "footprint_symbol_field_mismatch",
+   "severity": "warning",
+   "items": [
+    "Footprint J1"
+   ]
+  },
+  {
+   "type": "footprint_symbol_field_mismatch",
+   "severity": "warning",
+   "items": [
+    "Footprint J2"
+   ]
+  }
+ ],
+ "ignored_checks": []
+}

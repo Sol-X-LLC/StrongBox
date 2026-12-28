@@ -1,0 +1,6 @@
+('DS4_DM', 'In2.Cu') segs 85 97 len_mm 79.76674 79.89722 max_centreline_offset_mm 0.030000 same_endpoints True
+('DS4_DP', 'In2.Cu') segs 87 99 len_mm 80.72862 80.85909 max_centreline_offset_mm 0.030000 same_endpoints True
+('DS5_DM', 'In2.Cu') segs 54 56 len_mm 89.06871 89.08735 max_centreline_offset_mm 0.022500 same_endpoints True
+('DS5_DP', 'In2.Cu') segs 62 64 len_mm 90.73487 90.75351 max_centreline_offset_mm 0.022500 same_endpoints True
+('DS8_DM', 'In2.Cu') segs 57 59 len_mm 93.84221 93.86085 max_centreline_offset_mm 0.022500 same_endpoints True
+('DS8_DP', 'In2.Cu') segs 62 64 len_mm 95.46731 95.48595 max_centreline_offset_mm 0.022500 same_endpoints True

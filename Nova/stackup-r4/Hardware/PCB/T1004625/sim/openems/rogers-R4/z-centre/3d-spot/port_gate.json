@@ -1,0 +1,212 @@
+{
+ "r4-before": {
+  "coarse_J1M": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PEC",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -37.8,
+   "freq": "0.1 GHz",
+   "pass": true
+  },
+  "coarse_VIA": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PML_8",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -41.3,
+   "freq": "0.1 GHz",
+   "pass": true,
+   "tdr_ohm_at_235ps": 91.7
+  },
+  "fine_J1M": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PEC",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -38.1,
+   "freq": "0.1 GHz",
+   "pass": true
+  },
+  "fine_VIA": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PML_8",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -41.5,
+   "freq": "0.1 GHz",
+   "pass": true,
+   "tdr_ohm_at_235ps": 90.9
+  }
+ },
+ "r4-after": {
+  "coarse_J1M": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PEC",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -37.7,
+   "freq": "0.1 GHz",
+   "pass": true
+  },
+  "fine_J1M": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PEC",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -37.7,
+   "freq": "0.1 GHz",
+   "pass": true
+  },
+  "coarse_VIA": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PML_8",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -41.2,
+   "freq": "0.1 GHz",
+   "pass": true,
+   "tdr_ohm_at_235ps": 92.1
+  },
+  "fine_VIA": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PML_8",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -41.5,
+   "freq": "0.1 GHz",
+   "pass": true,
+   "tdr_ohm_at_235ps": 91.2
+  }
+ },
+ "r4b": {
+  "coarse_J1M": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PEC",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -37.4,
+   "freq": "0.1 GHz",
+   "pass": true
+  },
+  "fine_J1M": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PEC",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.01,
+   "through_N_dB": -0.01,
+   "near_P_to_N_dB": -37.6,
+   "freq": "0.1 GHz",
+   "pass": true
+  },
+  "coarse_VIAN": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PML_8",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -42.6,
+   "freq": "0.1 GHz",
+   "pass": true,
+   "tdr_ohm_at_235ps": 86.0
+  }
+ },
+ "r4b-superseded-via-window-wide-in2-legs": {
+  "coarse_VIAN": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PML_8",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -42.5,
+   "freq": "0.1 GHz",
+   "pass": true,
+   "tdr_ohm_at_235ps": 87.5
+  },
+  "fine_VIAN": {
+   "boundaries": {
+    "xmin": "PML_8",
+    "xmax": "PML_8",
+    "ymin": "PML_8",
+    "ymax": "PML_8",
+    "zmin": "PML_8",
+    "zmax": "PML_8"
+   },
+   "through_P_dB": -0.02,
+   "through_N_dB": -0.02,
+   "near_P_to_N_dB": -42.2,
+   "freq": "0.1 GHz",
+   "pass": true,
+   "tdr_ohm_at_235ps": 87.0
+  }
+ }
+}

@@ -1,0 +1,47 @@
+violations 51 {'track_dangling': 51}
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.2000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.7000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.1000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.6000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.7000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.1414 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.5000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.7000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.2000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.1000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.7000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.1414 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.5000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.7000 mm
+   track_dangling | Track has unconnected end | Track [GND] on F.Cu, length 0.1414 mm
+   track_dangling | Track has unconnected end | Track [+3V3_A] on F.Cu, length 1.1000 mm
+   track_dangling | Track has unconnected end | Track [+5V_B] on F.Cu, length 0.4000 mm
+   track_dangling | Track has unconnected end | Track [J2_CC2] on F.Cu, length 0.2000 mm
+   track_dangling | Track has unconnected end | Track [J2_CC1] on F.Cu, length 0.2000 mm
+   track_dangling | Track has unconnected end | Track [J2_VBUSDET] on F.Cu, length 0.1000 mm
+   track_dangling | Track has unconnected end | Track [USB_HTX_P] on F.Cu, length 1.1500 mm
+   track_dangling | Track has unconnected end | Track [USB_HTX_N] on F.Cu, length 1.0500 mm
+   track_dangling | Track has unconnected end | Track [+3V3_B] on F.Cu, length 0.7000 mm
+   track_dangling | Track has unconnected end | Track [USB_HRX_P] on F.Cu, length 0.3000 mm
+   track_dangling | Track has unconnected end | Track [USB_HRX_N] on F.Cu, length 0.3000 mm
+   track_dangling | Track has unconnected end | Track [J2_DIR] on F.Cu, length 2.1000 mm
+   track_dangling | Track has unconnected end | Track [J2_RX1_P] on F.Cu, length 0.3000 mm
+   track_dangling | Track has unconnected end | Track [J2_RX1_N] on F.Cu, length 0.3000 mm
+   track_dangling | Track has unconnected end | Track [J2_TX1_P_M] on F.Cu, length 0.0200 mm
+   track_dangling | Track has unconnected end | Track [J2_TX1_N_M] on F.Cu, length 0.0200 mm
+   track_dangling | Track has unconnected end | Track [J2_RX2_N] on F.Cu, length 0.0500 mm
+   track_dangling | Track has unconnected end | Track [J2_RX2_P] on F.Cu, length 0.0500 mm
+   track_dangling | Track has unconnected end | Track [J2_TX2_N_M] on F.Cu, length 0.0200 mm
+   track_dangling | Track has unconnected end | Track [J2_TX2_P_M] on F.Cu, length 0.0200 mm
+   track_dangling | Track has unconnected end | Track [+5V_A] on F.Cu, length 0.4000 mm
+   track_dangling | Track has unconnected end | Track [J1_RX1_P] on F.Cu, length 0.3000 mm
+   track_dangling | Track has unconnected end | Track [J1_RX1_N] on F.Cu, length 0.3000 mm
+   track_dangling | Track has unconnected end | Track [J1_TX2_P_M] on F.Cu, length 0.0200 mm
+   track_dangling | Track has unconnected end | Track [J1_DIR] on F.Cu, length 2.1000 mm
+   track_dangling | Track has unconnected end | Track [J1_TX2_N_M] on F.Cu, length 0.0200 mm
+unconnected_items 2 {'unconnected_items': 2}
+   unconnected_items | Missing connection between items | Track [GND] on F.Cu, length 0.1414 mm ; Track [GND] on F.Cu, length 0.7000 mm
+   unconnected_items | Missing connection between items | Track [GND] on F.Cu, length 0.2000 mm ; Track [GND] on F.Cu, length 0.6000 mm
+schematic_parity 2 {'missing_footprint': 2}
+   missing_footprint | Missing footprint UM1 (HD3SS3220IRNHR) | 
+   missing_footprint | Missing footprint UM2 (HD3SS3220IRNHR) | 

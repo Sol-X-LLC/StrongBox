@@ -1,0 +1,15 @@
+file	token_in_tree	generator_version	token_written_by_kicad_10.0.9	bytes_changed_by_resave	verdict
+T1004625-Orin-Camera-Connection.kicad_pcb	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625-Orin-Camera-Connection.kicad_sch	20260306	10.0	20260306	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.kicad_sym	20251024	10.0	20251024	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/Infineon_VFBGA-100_6x6mm_P0.5mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/MountingHole_3.4mm_M3.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/TI_DPY0002A_X1SON-2.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/TI_DQA0010A_USON-10_1x2.5mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/TI_RKS0020A_VQFN-20-1EP_2.5x4.5mm_P0.5mm_EP1x3mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/TI_RWB0012A_X2QFN-12_1.6x1.6mm_P0.4mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/Texas_RWY0009A_VQFN-HR-9_2x3mm_P0.5mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/USB3_A_Molex_48393-001.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+# files checked: 12; files not in the running KiCad's format: 0
+# NOT part of this project and NOT checked or converted here (17 KiCad files in other folders; token shown as stored): coupon/T1004625-r4-coupon.kicad_pcb 20260206; lane1-revb-qfn/T1004625-Orin-Camera-Connection.kicad_pcb 20260206; lane1-revb-qfn/T1004625-Orin-Camera-Connection.kicad_sch 20250114; lane1-revb-qfn/T1004625.kicad_sym 20241209; lane1-revb-qfn/T1004625.pretty/Harwin_Datamate_J-Tek_M80-5101042_2x05_P2.00mm_Vertical.kicad_mod 20241229; lane1-revb-qfn/T1004625.pretty/Harwin_Datamate_J-Tek_M80-5102042_2x10_P2.00mm_Vertical.kicad_mod 20241229; lane1-revb-qfn/T1004625.pretty/MountingHole_M2_2.2mm_Pad3.0mm.kicad_mod 20241229; lane1-revb-qfn/T1004625.pretty/QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm.kicad_mod 20241229; lane1-revb-qfn/T1004625.pretty/Texas_RWY0009A_VQFN-HR-9_2x3mm_P0.5mm.kicad_mod 20241229; r4-partial/R4-PARTIAL-FAILS-DRC.kicad_pcb 20260206; si/coupon/T1004625-coupon.kicad_pcb 20260206; sim/openems/coupon/T1004625-si-coupon.kicad_pcb 20260206; sim/openems/rogers-R1/coupon/T1004625-si-coupon.kicad_pcb 20260206; sim/openems/rogers-R4/mux-swap/variant-all-8-ports/T1004625-Orin-Camera-Connection.kicad_sch 20260306; sim/openems/rogers-R4/mux-swap/variant-all-8-ports/T1004625.kicad_sym 20251024; sim/openems/rogers-R4/usb-a/variant/T1004625-Orin-Camera-Connection.kicad_sch 20260306; sim/openems/rogers-R4/usb-a/variant/T1004625.kicad_sym 20251024

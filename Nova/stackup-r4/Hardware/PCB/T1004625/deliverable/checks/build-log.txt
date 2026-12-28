@@ -1,0 +1,124 @@
+kicad-cli 10.0.9
+git HEAD 3dc6afb6337ac35383e79aee6cccbbcb8c2dd847
+board sha256 e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec
+schematic sha256 (in tree) 85c5931ebdf107cf7dfb36e522c0fab17d64e1e8a2277bea54c0c23e7eddf9d2
+title-block: unchanged T1004625-Orin-Camera-Connection.kicad_pcb e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec
+unchanged    T1004625-Orin-Camera-Connection.kicad_pcb  e64ade02d51b -> e64ade02d51b
+unchanged    T1004625-Orin-Camera-Connection.kicad_pro  7a1166c517b2 -> 7a1166c517b2
+unchanged    si-geometry.json  5f76b6bdb3d4 -> 5f76b6bdb3d4
+stackup: 8L Rogers RO4003C core + RO4450F bondply, construction R4B, 1.655 mm, two press cycles, top-to-In2 blind vias; WORKING, plating and pressed thickness ASSUMED [working]
+stackup: apply_stackup.py --check passes (board carries stackup/STACKUP.json)
++ kicad-cli pcb upgrade --force T1004625-Orin-Camera-Connection.kicad_pcb
+Successfully saved board file using the latest format
++ kicad-cli sch upgrade --force T1004625-Orin-Camera-Connection.kicad_sch
+Successfully saved schematic file using the latest format
++ kicad-cli sym upgrade --force T1004625.kicad_sym
+Saving symbol library in updated format
++ kicad-cli fp upgrade --force T1004625.pretty
++ kicad-cli pcb upgrade --force T1004625-Orin-Camera-Connection.kicad_pcb
+Successfully saved board file using the latest format
++ kicad-cli sch upgrade --force T1004625-Orin-Camera-Connection.kicad_sch
+Successfully saved schematic file using the latest format
++ kicad-cli sym upgrade --force T1004625.kicad_sym
+Saving symbol library in updated format
++ kicad-cli fp upgrade --force T1004625.pretty
++ kicad-cli sch export netlist --format kicadsexpr -o /tmp/tmp.yuINmjlI5g/net-orig.net /tmp/tmp.yuINmjlI5g/orig/T1004625-Orin-Camera-Connection.kicad_sch
++ kicad-cli sch export netlist --format kicadsexpr -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/netlist/T1004625-Orin-Camera-Connection.net /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_sch
+Found 0 violations
+Saved ERC Report to /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gates/erc.json
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gates/drc.json
+Saved board
+Found 0 violations
+Saved ERC Report to /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gates/erc.rpt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gates/drc.rpt
++ kicad-cli pcb export gerbers -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/ --layers F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,In5.Cu,In6.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.SilkS,B.SilkS,Edge.Cuts --precision 6 --subtract-soldermask /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-F_Cu.gtl'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-In1_Cu.g1'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-In2_Cu.g2'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-In3_Cu.g3'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-In4_Cu.g4'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-In5_Cu.g5'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-In6_Cu.g6'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-B_Cu.gbl'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-F_Paste.gtp'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-B_Paste.gbp'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-F_Silkscreen.gto'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-B_Silkscreen.gbo'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-F_Mask.gts'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-B_Mask.gbs'.
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/gerbers/T1004625-Orin-Camera-Connection-Edge_Cuts.gm1'.
++ kicad-cli pcb export drill -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/ --format excellon --excellon-units mm --excellon-zeros-format decimal --excellon-separate-th --drill-origin absolute --generate-map --map-format pdf --generate-report --report-path /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/T1004625-Orin-Camera-Connection-drill-report.txt /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Created file '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/T1004625-Orin-Camera-Connection-PTH.drl'
+Created file '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/T1004625-Orin-Camera-Connection-front-in2.drl'
+Created file '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/T1004625-Orin-Camera-Connection-NPTH.drl'
+Created file '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/T1004625-Orin-Camera-Connection-PTH-drl_map.pdf'.
+Created file '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/T1004625-Orin-Camera-Connection-front-in2-drl_map.pdf'.
+Created file '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/drill/T1004625-Orin-Camera-Connection-NPTH-drl_map.pdf'.
+Done.
++ kicad-cli pcb export ipcd356 -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/netlist/T1004625-Orin-Camera-Connection.d356 /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Successfully created IPC-D-356 file
++ kicad-cli pcb export ipc2581 -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/ipc2581/T1004625-Orin-Camera-Connection-ipc2581c.xml --version C --units mm --precision 6 --bom-col-mfg-pn MPN /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
++ kicad-cli pcb export odb -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/odb/T1004625-Orin-Camera-Connection-odb.zip --compression zip --units mm /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
++ kicad-cli pcb export stats --format report -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/board-statistics.txt /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Wrote board statistics to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/board-statistics.txt'.
++ kicad-cli pcb export pos --format csv --units mm --side front --exclude-dnp -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/T1004625-Orin-Camera-Connection-pos-front.csv /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Wrote position data to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/T1004625-Orin-Camera-Connection-pos-front.csv'.
++ kicad-cli pcb export pos --format csv --units mm --side back --exclude-dnp -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/T1004625-Orin-Camera-Connection-pos-back.csv /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Wrote position data to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/T1004625-Orin-Camera-Connection-pos-back.csv'.
++ kicad-cli pcb export pos --format csv --units mm --side both -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/T1004625-Orin-Camera-Connection-pos-all-including-dnp.csv /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Wrote position data to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/T1004625-Orin-Camera-Connection-pos-all-including-dnp.csv'.
++ kicad-cli sch export bom -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/bom-schematic-raw.csv --fields Reference,Value,Footprint,MPN,${DNP} --labels Reference,Value,Footprint,MPN,DNP --ref-range-delimiter  /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_sch
+Wrote bill of materials to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/assembly/bom-schematic-raw.csv'.
++ kicad-cli sch export pdf -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-schematic.pdf /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_sch
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-schematic.pdf'.
+Done.
+drawing copy: /tmp/tmp.yuINmjlI5g/T1004625-Orin-Camera-Connection-fabdrawing.kicad_pcb: 138 text items, title block rev 'B-PRELIM'
+drawing copy shifted by (20, 22) mm
++ kicad-cli pcb export pdf -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-fab-drawing.pdf --layers Edge.Cuts,Dwgs.User,Cmts.User,F.Fab --include-border-title --drill-shape-opt 2 --mode-single --black-and-white /tmp/tmp.yuINmjlI5g/T1004625-Orin-Camera-Connection-fabdrawing.kicad_pcb
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-fab-drawing.pdf'.
+Done.
++ kicad-cli pcb export pdf -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-layers.pdf --layers F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,In5.Cu,In6.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.SilkS,B.SilkS --common-layers Edge.Cuts --mode-multipage --black-and-white /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-layers.pdf'.
+Done.
++ kicad-cli pcb export pdf -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-assembly-front.pdf --layers F.Fab,F.SilkS,Edge.Cuts --mode-single --black-and-white /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-assembly-front.pdf'.
+Done.
++ kicad-cli pcb export pdf -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-assembly-back.pdf --layers B.Fab,B.SilkS,Edge.Cuts --mirror --mode-single --black-and-white /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Plotted to '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/docs/T1004625-Orin-Camera-Connection-assembly-back.pdf'.
+Done.
++ kicad-cli pcb export step -o /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/3d/T1004625-Orin-Camera-Connection.step --force --subst-models --no-dnp /tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/kicad10-project/T1004625-Orin-Camera-Connection.kicad_pcb
+Could not add 3D model for UM2.
+File not found: ${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm.step
+Could not add 3D model for J6.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+Could not add 3D model for J9.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical.step
+Could not add 3D model for J11.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-1412_2x07_P3.00mm_Vertical.step
+Could not add 3D model for J5.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+Could not add 3D model for J7.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+Could not add 3D model for J2.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+Could not add 3D model for UM1.
+File not found: ${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm.step
+Could not add 3D model for J4.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+Could not add 3D model for J1.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+Could not add 3D model for J10.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-2012_2x10_P3.00mm_Vertical.step
+Could not add 3D model for J8.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+Could not add 3D model for J3.
+File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+STEP file '/tmp/tmp.yuINmjlI5g/T1004625-kicad10-deliverable/3d/T1004625-Orin-Camera-Connection.step' created.
+
+Export time 1.197 s

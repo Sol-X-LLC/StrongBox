@@ -1,0 +1,393 @@
+{
+ "schema": "t1004625-stackup/1",
+ "status": "final",
+ "id": "R1",
+ "name": "8L Rogers RO4003C core + RO4450F bondply, construction R1: foil-bonded outers, one press cycle, cores In1/In2 0.305, In3/In4 0.406, In5/In6 0.305 mm, four single RO4450F plies",
+ "kicad_stackup_property": "8L Rogers RO4003C core + RO4450F bondply, construction R1, 1.620 mm (1.6 nom +/-10 %), foil-bonded outer, single lamination; pressed thickness ASSUMED, fabricator confirmation owed",
+ "rows_sha256": "37776ac2fa7e7f9aa32cef0050eac3d958d2da029026a5e61ee4f959c6563144",
+ "rows_sha256_definition": "sha256 of json.dumps([[name,type,t_mm,material,er,df] for each layer top to bottom], separators=(\",\",\":\")); copper rows carry null material/er/df",
+ "evidence_class": "CALCULATED (2D quasi-static field solvers); VENDOR (Rogers published core thickness, Dk, Df); ASSUMED (pressed bondply thickness, finished copper, mask); nothing built or measured; WORKING construction selected by the coordinator (D9) without vendor contact; no fabricator has confirmed it",
+ "copper_pin": "PR #4 head bbe288087c05197c31b8a8c768a96b4ca4c94fec (round-4 routing + VBUS moves), coordinator decision D10",
+ "replaces": "8L Isola 370HR high-Tg FR-4 1.588 mm (NONCOMPLIANT / comparison-only per owner addendum 2026-12-26)",
+ "material_family": "Rogers RO4003C hydrocarbon/ceramic laminate (Tg >280 C TMA, Td 425 C, z-CTE 46 ppm/C, 0.71 W/m.K) + RO4450F bondply (Tg >280 C, Td 390 C, z-CTE 50 ppm/C, 0.65 W/m.K)",
+ "f_GHz": 2.5,
+ "kicad_board_thickness_mm": 1.62,
+ "thickness_mm": {
+  "sum_copper_dielectric": 1.58,
+  "sum_with_mask": 1.62,
+  "target": 1.6,
+  "tolerance_pct": 10,
+  "window_mm": [
+   1.44,
+   1.76
+  ]
+ },
+ "rules": [
+  {
+   "id": "R1-IN5",
+   "text": "No differential pair copper on In5.Cu (0.086 mm from split power In4, 0.305 mm from GND In6). Gate: pair copper on In5 = 0 mm, measured by stackup/rogers-R1/census.py on every routing head."
+  },
+  {
+   "id": "R1-CU",
+   "text": "Inner layers 0.5 oz only: one RO4450F ply fills at most 0.046 mm of facing copper (PUB 92-005 p.2); R1 uses 0.036 mm on the inner openings. No margin for 1 oz."
+  },
+  {
+   "id": "R1-FOIL",
+   "text": "Outer foil type is not chosen. Rows carry CU4000; CU4000 LoPro adds about 0.009 mm (outer pairs 88.7 ohm nominal, pressed range 0.090 to 0.126 mm). The fab drawing must name the foil."
+  }
+ ],
+ "layers": [
+  {
+   "name": "F.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "er": 3.5,
+   "df": 0.025,
+   "material": "LPI solder mask",
+   "evidence": "ASSUMED",
+   "note": "20 um over copper, Dk 3.5, Df 0.025: ASSUMED (no mask data sheet selected); range 0-25 um in the tolerance analysis"
+  },
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t_mm": 0.043,
+   "function": "signal + components: SuperSpeed/USB2 pairs as masked microstrip over In1 GND (one RO4450F ply)",
+   "weight": "0.5 oz (17.5 um) foil + ~25 um plating = 43 um finished nominal (33-50); Rogers recommends CU4000 / CU4000 LoPro foil for foil-bonded outers (PUB 92-005 p.1)",
+   "evidence": "ASSUMED finished thickness (plating is the fabricator's)"
+  },
+  {
+   "name": "dielectric 1",
+   "type": "prepreg",
+   "t_mm": 0.099,
+   "material": "RO4450F",
+   "kicad_material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "er_df_freq_GHz": 10,
+   "er_tol": 0.05,
+   "er_2p5GHz": "UNMEASURED (Rogers publishes no RO4450F Dk/Df below 10 GHz); bracketed 3.42-3.62 in the tolerance analysis",
+   "construction": "1 x RO4450F, 0.004 in (0.101 mm) as supplied between flat surfaces",
+   "t_as_supplied_mm": 0.101,
+   "t_range_mm": [
+    0.081,
+    0.117
+   ],
+   "thermal_conductivity_W_mK": 0.65,
+   "evidence": "ASSUMED pressed thickness over copper (fabricator confirmation owed); VENDOR as-supplied thickness, Dk, Df",
+   "note": "foil-bonded outer: 0.101 minus fill of the In1 plane (copper fraction 0.90 assumed); 0.110 if CU4000 LoPro foil adds 0.009",
+   "source": "Rogers RO4400 Series data sheet PUB 92-150 rev 060515 (SECONDARY: distributor copy, Rogers-hosted URL returned 404); sha256 f3ddd7e5...; accessed 2026-12-27; Rogers RO4400 bondply fabrication guidelines PUB 92-005 rev 010323, pages 1-2; sha256 dbccd163...; accessed 2026-12-27",
+   "t_range_basis": "Rogers supplied ply 0.102 +/-0.018 mm minus copper fill (CU4000 foil); CU4000 LoPro adds about 0.009 mm (range then 0.090-0.126); foil type not chosen"
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for F.Cu; FAR plane (0.305 mm core) for In2",
+   "weight": "0.5 oz ED copper clad on the RO4003C core",
+   "evidence": "VENDOR"
+  },
+  {
+   "name": "dielectric 2",
+   "type": "core",
+   "t_mm": 0.305,
+   "material": "RO4003C",
+   "kicad_material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027,
+   "er_df_freq_GHz": 10,
+   "er_process": 3.38,
+   "er_process_tol": 0.05,
+   "df_2p5GHz": 0.0021,
+   "construction": "RO4003C 0.012 in core (+/-0.001 in), clad In1/In2",
+   "t_tol_mm": 0.025,
+   "thermal_conductivity_W_mK": 0.71,
+   "evidence": "VENDOR (published thickness, tolerance, Dk, Df)",
+   "note": "In2 traces sit on this core",
+   "source": "Rogers RO4000 Series data sheet PUB 92-004 (RO4003C/RO4350B), pages 3-4; sha256 51b920d8...; accessed 2026-12-27"
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "signal: SuperSpeed/USB2 pairs as offset stripline; NEAR plane In3 GND through one RO4450F ply, far plane In1 GND through the 0.305 core",
+   "weight": "0.5 oz ED copper clad on the RO4003C core",
+   "evidence": "VENDOR"
+  },
+  {
+   "name": "dielectric 3",
+   "type": "prepreg",
+   "t_mm": 0.086,
+   "material": "RO4450F",
+   "kicad_material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "er_df_freq_GHz": 10,
+   "er_tol": 0.05,
+   "er_2p5GHz": "UNMEASURED (Rogers publishes no RO4450F Dk/Df below 10 GHz); bracketed 3.42-3.62 in the tolerance analysis",
+   "construction": "1 x RO4450F, 0.004 in (0.101 mm) as supplied between flat surfaces",
+   "t_as_supplied_mm": 0.101,
+   "t_range_mm": [
+    0.064,
+    0.104
+   ],
+   "thermal_conductivity_W_mK": 0.65,
+   "evidence": "ASSUMED pressed thickness over copper (fabricator confirmation owed); VENDOR as-supplied thickness, Dk, Df",
+   "note": "In2 trace top to In3 plane: 0.101 minus fill of In2 (fraction 0.25 assumed) and In3 (0.90). THE open number: moves In2 pair impedance about 5 ohm across the range",
+   "source": "Rogers RO4400 Series data sheet PUB 92-150 rev 060515 (SECONDARY: distributor copy, Rogers-hosted URL returned 404); sha256 f3ddd7e5...; accessed 2026-12-27; Rogers RO4400 bondply fabrication guidelines PUB 92-005 rev 010323, pages 1-2; sha256 dbccd163...; accessed 2026-12-27",
+   "t_range_basis": "Rogers supplied ply 0.102 +/-0.018 mm (0.0040 +/-0.0007 in) minus copper fill; low end also covers the board copper census (In2 fill fraction about 0.02-0.10, nominal about 0.082 mm)"
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: NEAR reference for In2; return plane for the In4 power islands",
+   "weight": "0.5 oz ED copper clad on the RO4003C core",
+   "evidence": "VENDOR"
+  },
+  {
+   "name": "dielectric 4",
+   "type": "core",
+   "t_mm": 0.406,
+   "material": "RO4003C",
+   "kicad_material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027,
+   "er_df_freq_GHz": 10,
+   "er_process": 3.38,
+   "er_process_tol": 0.05,
+   "df_2p5GHz": 0.0021,
+   "construction": "RO4003C 0.016 in core (+/-0.0015 in), clad In3/In4",
+   "t_tol_mm": 0.038,
+   "thermal_conductivity_W_mK": 0.71,
+   "evidence": "VENDOR (published thickness, tolerance, Dk, Df)",
+   "note": "",
+   "source": "Rogers RO4000 Series data sheet PUB 92-004 (RO4003C/RO4350B), pages 3-4; sha256 51b920d8...; accessed 2026-12-27"
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "POWER, split islands: NEAR plane for In5 (one ply). RULE R1-IN5: no differential pair copper on In5",
+   "weight": "0.5 oz ED copper clad on the RO4003C core",
+   "evidence": "VENDOR"
+  },
+  {
+   "name": "dielectric 5",
+   "type": "prepreg",
+   "t_mm": 0.086,
+   "material": "RO4450F",
+   "kicad_material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "er_df_freq_GHz": 10,
+   "er_tol": 0.05,
+   "er_2p5GHz": "UNMEASURED (Rogers publishes no RO4450F Dk/Df below 10 GHz); bracketed 3.42-3.62 in the tolerance analysis",
+   "construction": "1 x RO4450F, 0.004 in (0.101 mm) as supplied between flat surfaces",
+   "t_as_supplied_mm": 0.101,
+   "t_range_mm": [
+    0.064,
+    0.104
+   ],
+   "thermal_conductivity_W_mK": 0.65,
+   "evidence": "ASSUMED pressed thickness over copper (fabricator confirmation owed); VENDOR as-supplied thickness, Dk, Df",
+   "note": "as dielectric 3 (In4 plane to In5 trace top)",
+   "source": "Rogers RO4400 Series data sheet PUB 92-150 rev 060515 (SECONDARY: distributor copy, Rogers-hosted URL returned 404); sha256 f3ddd7e5...; accessed 2026-12-27; Rogers RO4400 bondply fabrication guidelines PUB 92-005 rev 010323, pages 1-2; sha256 dbccd163...; accessed 2026-12-27",
+   "t_range_basis": "Rogers supplied ply 0.102 +/-0.018 mm (0.0040 +/-0.0007 in) minus copper fill; low end also covers the board copper census (In2 fill fraction about 0.02-0.10, nominal about 0.082 mm)"
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "single-ended signals and power copper ONLY. RULE R1-IN5: differential pair copper on In5 = 0 mm (it sits one ply from the split power layer In4 and 0.305 mm from GND In6)",
+   "weight": "0.5 oz ED copper clad on the RO4003C core",
+   "evidence": "VENDOR"
+  },
+  {
+   "name": "dielectric 6",
+   "type": "core",
+   "t_mm": 0.305,
+   "material": "RO4003C",
+   "kicad_material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027,
+   "er_df_freq_GHz": 10,
+   "er_process": 3.38,
+   "er_process_tol": 0.05,
+   "df_2p5GHz": 0.0021,
+   "construction": "RO4003C 0.012 in core (+/-0.001 in), clad In5/In6",
+   "t_tol_mm": 0.025,
+   "thermal_conductivity_W_mK": 0.71,
+   "evidence": "VENDOR (published thickness, tolerance, Dk, Df)",
+   "note": "In5 copper sits on this core",
+   "source": "Rogers RO4000 Series data sheet PUB 92-004 (RO4003C/RO4350B), pages 3-4; sha256 51b920d8...; accessed 2026-12-27"
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for B.Cu; far plane (0.305 mm core) for In5",
+   "weight": "0.5 oz ED copper clad on the RO4003C core",
+   "evidence": "VENDOR"
+  },
+  {
+   "name": "dielectric 7",
+   "type": "prepreg",
+   "t_mm": 0.099,
+   "material": "RO4450F",
+   "kicad_material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004,
+   "er_df_freq_GHz": 10,
+   "er_tol": 0.05,
+   "er_2p5GHz": "UNMEASURED (Rogers publishes no RO4450F Dk/Df below 10 GHz); bracketed 3.42-3.62 in the tolerance analysis",
+   "construction": "1 x RO4450F, 0.004 in (0.101 mm) as supplied between flat surfaces",
+   "t_as_supplied_mm": 0.101,
+   "t_range_mm": [
+    0.081,
+    0.117
+   ],
+   "thermal_conductivity_W_mK": 0.65,
+   "evidence": "ASSUMED pressed thickness over copper (fabricator confirmation owed); VENDOR as-supplied thickness, Dk, Df",
+   "note": "as dielectric 1",
+   "source": "Rogers RO4400 Series data sheet PUB 92-150 rev 060515 (SECONDARY: distributor copy, Rogers-hosted URL returned 404); sha256 f3ddd7e5...; accessed 2026-12-27; Rogers RO4400 bondply fabrication guidelines PUB 92-005 rev 010323, pages 1-2; sha256 dbccd163...; accessed 2026-12-27",
+   "t_range_basis": "Rogers supplied ply 0.102 +/-0.018 mm minus copper fill (CU4000 foil); CU4000 LoPro adds about 0.009 mm (range then 0.090-0.126); foil type not chosen"
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t_mm": 0.043,
+   "function": "signal + components: SuperSpeed/USB2 pairs as masked microstrip over In6 GND (one RO4450F ply)",
+   "weight": "0.5 oz (17.5 um) foil + ~25 um plating = 43 um finished nominal (33-50); Rogers recommends CU4000 / CU4000 LoPro foil for foil-bonded outers (PUB 92-005 p.1)",
+   "evidence": "ASSUMED finished thickness (plating is the fabricator's)"
+  },
+  {
+   "name": "B.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "er": 3.5,
+   "df": 0.025,
+   "material": "LPI solder mask",
+   "evidence": "ASSUMED",
+   "note": "20 um over copper, Dk 3.5, Df 0.025: ASSUMED (no mask data sheet selected); range 0-25 um in the tolerance analysis"
+  }
+ ],
+ "note": "FINAL by lane rogers-stackup (bt100rg) 2026-12-27. rows_sha256 unchanged from the candidate; t_range_mm widened per the audit lane (Rogers ply 0.102 +/-0.018 mm), so consumers must use the new corners.",
+ "geometry_90ohm": {
+  "note": "EXISTING routed width/gap kept (no re-route). Nominal passes on every pair layer; tolerance corners do NOT (see corners).",
+  "target_ohm": 90,
+  "tolerance_pct": 10,
+  "window_ohm": [
+   81,
+   99
+  ],
+  "outer": {
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "type": "edge-coupled masked microstrip over one RO4450F ply",
+   "width_mm": 0.14,
+   "gap_mm": 0.11,
+   "h_mm": 0.099,
+   "t_mm": 0.043,
+   "mask_mm": 0.02,
+   "zdiff_ohm": 86.5,
+   "tpd_ps_per_mm": 5.3769,
+   "zdiff_range_ohm_pressed_0p081_to_0p117": [
+    80.51,
+    90.73
+   ],
+   "corners_ohm": {
+    "material_and_process": {
+     "rss": [
+      79.86,
+      96.65
+     ],
+     "all_worst": [
+      76.67,
+      107.95
+     ]
+    },
+    "plus_etched_width": {
+     "rss": [
+      77.36,
+      98.43
+     ],
+     "all_worst": [
+      71.08,
+      115.54
+     ]
+    }
+   },
+   "loss_dB_per_mm_Rq2um_ASSUMED": {
+    "2.5 GHz": 0.01348,
+    "5.0 GHz": 0.02139
+   }
+  },
+  "inner": {
+   "layers": [
+    "In2.Cu"
+   ],
+   "type": "edge-coupled offset stripline; trace on the 0.305 mm core; near plane In3 GND through one RO4450F ply (0.086 mm pressed, ASSUMED); far plane In1 GND at 0.305 mm",
+   "width_mm": 0.11,
+   "gap_mm": 0.13,
+   "near_mm": 0.086,
+   "far_mm": 0.305,
+   "t_mm": 0.018,
+   "zdiff_ohm": 90.8,
+   "tpd_ps_per_mm": 6.2679,
+   "zdiff_range_ohm_pressed_0p064_to_0p104": [
+    81.64,
+    95.72
+   ],
+   "corners_ohm": {
+    "material_and_process": {
+     "rss": [
+      81.39,
+      96.55
+     ],
+     "all_worst": [
+      79.7,
+      102.36
+     ]
+    },
+    "plus_etched_width": {
+     "rss": [
+      80.13,
+      98.57
+     ],
+     "all_worst": [
+      75.24,
+      108.38
+     ]
+    }
+   },
+   "loss_dB_per_mm_Rq2um_ASSUMED": {
+    "2.5 GHz": 0.01688,
+    "5.0 GHz": 0.02589
+   }
+  },
+  "solver": "A xs2d (finite volume, 0.5 um mesh + extrapolation) 86.47/90.81; B fd2d (finite difference, energy) 86.57/90.92; C atlc 4.6.1 (third-party) outer/inner, see STACKUP-ROGERS.md; outer/inner ohm"
+ },
+ "board_sha256_solved_against": "c9da2fddd85150ade3a7e0abc863361429e9cb727c751b863d53365cd0feb5f9",
+ "sim_copy": {
+  "how": "git show bbe288087c05197c31b8a8c768a96b4ca4c94fec:Hardware/PCB/T1004625/T1004625-Orin-Camera-Connection.kicad_pcb (sha256 c9da2fdd...) then stackup/apply_stackup.py --stackup rogers-R1/STACKUP-ROGERS.json",
+  "caveat": "the board hash depends on the kicad_stackup_property string and the layer rows only; if the final file keeps both, the sim copy hash is unchanged. Bind results to rows_sha256 + board hash.",
+  "apply_check": "scratch run of stackup/apply_stackup.py on the bbe2880 board: written, then --check exit 0",
+  "sim_copy_board_sha256": "a1aa48c4bef0818b49b0944b941da03ac725cd5209307b5c62b93dff1515e378"
+ },
+ "status_scope": "Final = the row values, hash and solved numbers lanes bind to. The CONSTRUCTION is WORKING: no fabricator has confirmed it, and it fails three ECSS-Q-ST-70-12C reference rules (open owner decision). Not a release for any fabrication.",
+ "open_owner_decisions": [
+  "Which PCB standard applies. Against ECSS-Q-ST-70-12C Rev.1 (reference only) R1 fails: two prepreg sheets per opening (R1 has 1), 0.100 mm designed dielectric (0.086/0.099), via aspect ratio <=7 (8.1)."
+ ],
+ "fabricator_confirmation_owed": [
+  "Pressed thickness of one RO4450F ply over In2/In3 and In4/In5 and under the outer foil on this copper pattern",
+  "Foil-bonded outers: CU4000 or CU4000 LoPro foil, and peel strength under connector pads",
+  "Single-ply fill at about 750 psi with 0.036 mm facing copper",
+  "Rogers technical-service review: more than six metal layers (PUB 92-005 p.2)",
+  "Etched width tolerance on 0.11/0.14 mm lines, finished copper, mask product and thickness",
+  "Layer registration, 0.20 mm drill in 1.62 mm (aspect 8.1), plating thickness",
+  "Bondply shelf life (6 months from shipment) and stock",
+  "All of the above only after export classification (EAR 9A515 / ITAR, unresolved, counsel owed); R1 was selected without vendor contact"
+ ]
+}

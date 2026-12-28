@@ -1,0 +1,23 @@
+{
+ "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+ "kicad": "10.0.9",
+ "check_types_switched_on": {
+  "erc": [
+   "single_global_label",
+   "four_way_junction",
+   "simulation_model_issue",
+   "footprint_filter"
+  ],
+  "drc": [
+   "missing_courtyard",
+   "track_not_centered_on_via",
+   "tuning_profile_track_geometries",
+   "footprint_filters_mismatch",
+   "footprint_type_mismatch"
+  ]
+ },
+ "erc_violations": 0,
+ "drc_violations": 0,
+ "unconnected": 0,
+ "schematic_parity": 0
+}

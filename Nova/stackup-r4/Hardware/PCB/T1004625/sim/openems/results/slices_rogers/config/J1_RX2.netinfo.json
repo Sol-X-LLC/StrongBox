@@ -1,0 +1,28 @@
+{
+  "nets": [
+    {
+      "name": "J1_RX2_P",
+      "length": "9.472",
+      "width": "0.100",
+      "impedance": 50.0,
+      "diff": true,
+      "charts": {
+        "impedance": "./results/Z_*",
+        "smith": "./results/*_smith.png",
+        "s-param": "./results/S_*"
+      }
+    },
+    {
+      "name": "J1_RX2_N",
+      "length": "9.431",
+      "width": "0.100",
+      "impedance": 50.0,
+      "diff": true,
+      "charts": {
+        "impedance": "./results/Z_*",
+        "smith": "./results/*_smith.png",
+        "s-param": "./results/S_*"
+      }
+    }
+  ]
+}

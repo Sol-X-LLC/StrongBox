@@ -1,0 +1,169 @@
+id	verdict	value	unit	evidence	source_lane	note	owner	pending_lane	assumption
+SYS-01	UNMEASURED					missing: a system-level design for both halves (this board is one half)	programme owner		
+SYS-02	UNMEASURED					missing: an owner confirmation of the baseline rule	requirements owner		
+SYS-03	PASS	2 hubs, 6 camera receptacles, 2 uplinks on one board	count	sysml/evidence/r4-inspection.json	this lane (board file)	carried to 49fd5eef: board facts re-read and identical (audit/promotion-49fd5eef/PROMOTION.md); board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)			
+SYS-04	PASS	two SN74LVC244A-Q1 buffers to a 20-pin locking Micro-Fit	parts	sysml/evidence/r4-inspection.json	this lane (board file)	carried to 49fd5eef: board facts re-read and identical (audit/promotion-49fd5eef/PROMOTION.md); board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)			
+SYS-05	UNMEASURED					missing: frame-rate evidence with hardware	programme owner		
+SYS-06	UNMEASURED			sysml/evidence/r4-inspection.json	this lane	missing: owner approval: the board carries CYUSB3314-88LTXS, the requirement text names -88LTXI	requirements owner		
+SYS-07	UNMEASURED					missing: the J30 pins verified on the target JetPack	programme owner		
+SYS-08	UNMEASURED			sysml/evidence/r4-inspection.json	this lane	missing: an ESD check of the test points (all 8 receptacles carry arrays)	board lane		
+SYS-09	UNMEASURED					missing: a trigger skew analysis of buffer plus cable	harness lane		
+SYS-10	PASS	1.0 m USB cables listed	m	bom.csv	this lane (BOM)	specification only; cable list unchanged; the upstream cable type follows the pending connector change			
+SYS-11	UNMEASURED					missing: a written and accepted single-point-of-failure list	requirements owner		
+SYS-12	UNMEASURED					missing: defined radiation and vibration spectrum requirements	programme owner		
+STK-01	PASS	8 layers, 1.6555 nominal with solder mask (window 1.44 to 1.76)	mm	stackup/STACKUP.json;sim/openems/rogers-R4/z-centre/R4B.md	integration	nominal only; the all-worst corner fails (STK-17)			
+STK-02	PASS	RO4003C cores and RO4450F bondply only	materials	stackup/STACKUP.json;sysml/evidence/r4-inspection.json	integration	materials re-read on e64ade02			
+STK-03	UNMEASURED			sim/openems/rogers-R4/z-centre/R4B.md	integration	missing: a fill check of the In2 to In3 bondply opening over the 0.040 mm plated In2 copper of construction R4B; on board 49fd5eef this row was PASS (at most 36 um copper filled per two-ply opening um)	stackup lane		
+STK-04	UNMEASURED					missing: one tolerance set agreed with a fabricator	fabricator step (project owner)		
+STK-05	PASS	Tg above 280 for RO4003C and RO4450F (published)	C	stackup/STACKUP.json	integration	material property, same materials on R4B			
+STK-06	UNMEASURED					missing: project-specific qualification for use below -55 C or above +85 C	programme owner		
+STK-07	UNMEASURED			sim/openfoam/results-r4/verdicts.csv	r4therm	missing: screening data for solder mask, coating and pads, and a NASA row for RO4450F (vendor data only)	programme owner		
+STK-08	UNMEASURED					missing: a price basis (no price limit is stated)	programme owner		
+STK-09	FAIL	not mirror-symmetric on R4B: F.Cu 0.065 against B.Cu 0.043, In2 0.040 against In5 0.018, bondply In2-In3 0.1815 against In4-In5 0.187	mm	stackup/STACKUP.json;sim/openems/rogers-R4/z-centre/R4B.md	integration	the blind-via sub-assembly is plated once more than the rest; bow and twist not assessed; the board inspection file compares the material order only and still says symmetric	stackup lane		
+STK-10	PASS	0.000 pair copper on In5	mm	deliverable/checks/in5-rule.txt	r4fix	re-run on e64ade02 by the package build			
+STK-11	PASS	RO4450F Dk bracketed 3.42-3.62	Dk	stackup/STACKUP.json	integration	material property; the R4B solve uses the same Dk values			
+STK-12	PASS	8.3 through vias against 10:1; blind vias 2.63	ratio	sim/openems/rogers-R4/z-centre/R4B.md	integration	no board maker has confirmed a capability figure			
+STK-13	FAIL	0.100 annular ring against 4 mil = 0.1016 (short by 1.6 um)	mm	sysml/evidence/r4-inspection.json	this lane (board file)	marginal; board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)	board lane		
+STK-14	UNMEASURED					missing: fabricator confirmation of 0.09 mm track, via 0.4/0.2 mm and etch tolerance	fabricator step (project owner)		
+STK-15	UNMEASURED					missing: a CAF requirement and test data	programme owner		
+STK-16	UNMEASURED					missing: written fabricator confirmation, after the legal review that precedes any vendor step	project owner, then fabricator step		
+SI-01	FAIL	8.4-21.3 percent of each SuperSpeed channel outside 81-99 ohm; tolerance corners all-worst 77.36-109.44	percent / ohm	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	target geometry alone solves 90.14 / 89.57 ohm nominal on R4B	routing owner		A-BROW-1
+SI-02	UNMEASURED			sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md;sim/openems/rogers-R4/integrated/summary.json	integration	missing: upstream ports J1 / J2 after the connector change (pending on another branch); the 24 downstream channels read 1.68 dB worst with ply and via sweeps against 2.5; on board 49fd5eef this row was PASS (2.29 worst with ply and via sweeps (marginal) dB at 2.5 GHz)	SI owner		
+SI-03	UNMEASURED			sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md;sim/openems/rogers-R4/integrated/summary.json	integration	missing: upstream ports J1 / J2 after the connector change (pending on another branch); the 24 downstream channels: 0 over -10 dB at nominal and in the ply and via sweeps, worst -10.53 near side / -10.76 far side (2D cascade, TI S-parameter file for the switch, margin about 0.5 dB); as built with USB-C and the upstream multiplexers: 0 of 32 nominal (worst -10.31), 1 of 32 in the sweeps (worst -9.81); 28 channels without an upstream multiplexer (present connector model as a stand-in): 0 of 28 nominal, 0 in the sweeps (worst -10.42); on board 49fd5eef this row was FAIL (-7.31 worst; 11 of 32 channels above -10 dB)	SI owner		
+SI-04	UNMEASURED			skew-report.md	integration	missing: upstream ports J1 / J2 after the connector change (pending on another branch); as built, all channels: 0.062 SuperSpeed / 0.064 USB2 worst against 0.12 mm; on board 49fd5eef this row was PASS (0.053 SuperSpeed / 0.064 USB2 worst mm)	SI owner		
+SI-05	UNMEASURED			sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	missing: upstream ports J1 / J2 after the connector change (pending on another branch); the 24 downstream channels read 0.56 ps worst; as built, all 32: 0.56 ps (limit 0.626 / 0.752); on board 49fd5eef this row was PASS (0.49 worst ps)	SI owner		
+SI-06	FAIL	DS8_HRX beside DS8_HTX edge gap 0.35 against 0.70	mm	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	limit 0.70 mm; closest long parallel SuperSpeed run of the cascade list	routing owner		A-BROW-1
+SI-07	UNMEASURED			sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	missing: upstream ports J1 / J2 after the connector change (pending on another branch); downstream couples: worst -37.0 dB (DS8_HRX beside DS8_HTX) against the requirement's -34 and against the tighter working limit -37 (no margin at -37; that limit is borrowed from the mated-connector mask); on board 49fd5eef this row was PASS (-37.3 worst SuperSpeed couple (working limit, 2D nominal) dB)	SI owner		
+SI-08	FAIL	SuperSpeed 0 of 24 signal vias over 0.38 (16 blind vias top layer to In2, two pairs moved to the bottom layer); USB 2.0 36 of 72 over, max 1.046	mm	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md;audit/promotion-e64ade02/precheck-r4b.txt	integration	the remaining failure is the USB 2.0 pair vias, which were not re-planned; second press cycle for the blind vias is ASSUMED, no board maker asked; no back-drill	routing owner		A-STUB-1
+SI-09	UNMEASURED			sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	missing: upstream ports J1 / J2 after the connector change (pending on another branch); as built no SuperSpeed signal via has a stub (longest 0.000 mm), so no stub resonance exists on this board; on board 49fd5eef this row was PASS (about 38 quarter-wave, bare stub (working limit) GHz)	SI owner		A-STUB-1
+SI-10	FAIL	0.00 mm over plane splits or open gaps; B.Cu 19.7, F.Cu 25.3, In2.Cu 15.6 mm inside via or pad anti-pads against 0	mm	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration		routing owner		
+SI-11	FAIL	USB2 channels 10.6-24.6 percent uncoupled and 0.7-3.9 percent coupled out of band	percent	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	same rule as SI-01	routing owner		
+SI-12	UNMEASURED			sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	missing: upstream ports J1 / J2 after the connector change (pending on another branch); as built, all 8 pairs: worst 5.5 ps against 6.52; on board 49fd5eef this row was PASS (5.07 worst, 0 of 8 pairs over 6.62 ps)	SI owner		
+SI-13	UNMEASURED			sim/openems/rogers-R4/results/REQUIREMENTS-R4.md	r4fix	missing: eye on a model with measured or vendor channel data; the board figure is an ISI-only estimate (108-118 mV, 0.53-0.59 UI)	SI lane		
+SI-14	FAIL	out-of-window stretches remain (8.4-21.3 percent of each SuperSpeed channel)	percent	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	no agreed per-channel reflection test; return loss: see SI-03	routing owner		A-BROW-1
+SI-15	FAIL	4.2-80.1 percent of each SuperSpeed channel at the R4B target geometry	percent	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md;audit/promotion-e64ade02/precheck-r4b.txt	integration	the pre-check counts 59.2 percent of SuperSpeed and 68.0 percent of USB 2.0 pair copper at the class target width	routing owner		A-BROW-1
+SI-16	FAIL	71 of 96 pair signal vias have no ground via within 1.0; worst 3.086	mm	sysml/evidence/r4-inspection.json	integration	re-read on e64ade02	routing owner		
+SI-17	UNMEASURED			sysml/evidence/r4-inspection.json	this lane (board file)	missing: a judgement of the one extra via on the DM net of 8 USB2 pairs (DM 5, DP 4); channel paths are equal (0/0, 2/2, 4/4) and layers match; DS4_DP takes a two-via B.Cu jumper that DS4_DM does not (3D lane, 982745b4)	routing owner		
+SI-18	FAIL	380.1 leg-mm of pair within 0.6 of power copper, closest 0.095	leg-mm	audit/promotion-e64ade02/pair-neighbour.txt	integration	limit 0.76 mm; re-counted on e64ade02	routing owner		
+SI-19	UNMEASURED					missing: a pin-map and AC-coupling check of every mux and hub pin on this netlist (schematic parity 0 does not prove the map)	board lane		
+SI-20	UNMEASURED					missing: a test-point-on-pair and copper-to-edge check on this board	board lane		
+SI-21	UNMEASURED			coupon/COUPON-SPEC.md		missing: a built and measured coupon (an R4 coupon is drawn and specified in coupon/, not built)	programme owner		
+SI-22	UNMEASURED			sim/openems/rogers-R4/3d/README.md		missing: 3D solve of the remaining connector and breakout regions; the two solved windows read 87.7 to 102.6 ohm, inside 75 to 105, which covers one receptacle and one via only; 3D windows were solved on board 49fd5eef or earlier and are UNMEASURED ON THIS BOARD	SI owner		A-BROW-1
+SIM-01	UNMEASURED			sim/openems/rogers-R4/3d/README.md		missing: 3D solve of whole channels with parts and connectors; only windows (pieces) are solved; 3D windows were solved on board 49fd5eef or earlier and are UNMEASURED ON THIS BOARD	SI owner		
+SIM-02	PASS	2D solver inputs carry rows 22b3a378 and board e64ade02	hash	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md	integration	2D only; the cascade now reads each via's own span			
+SIM-03	UNMEASURED					missing: a 3D mesh of this board with every copper layer present; 3D windows do not state that every copper plane is meshed	SI lane		
+SIM-04	UNMEASURED					missing: a clean-container openEMS flow reproduction recorded for this board; three model defects found in the flow on the R1 slices (mesh short, cut ground return, boundary never set); 3D results made before the repair are not quotable; the 3D lane used its own windows, not the wrapper flow	SI lane		
+SIM-05	PASS	closed-form thermal cases within 0.02 percent	percent	sim/openfoam/comparison-fr4-370hr/verification/verification.csv	thermal	solver property; the trace resistance check is within 4.7 percent; does not depend on the board change			
+SIM-06	PASS	limitations listed after patches	list	sim/wrapper/DECOMPILE.md	wrapper	tool property, not board dependent; does not depend on the board change			
+THM-01	FAIL	at least 27 parts rated below the +125 C plate temperature	count	sim/openfoam/results-r4b-composed/summary.json	integration	bound argument: no part can be colder than the plate; includes the six TUSB321AI controllers	programme owner		
+THM-02	UNMEASURED			sim/openfoam/results-r4/citations/verdicts-cited.csv	this lane	missing: Murata data sheet for the crystal (Y1, Y2) for the 0 C case, and a cold-case heating result on this board	thermal lane, enclosure lane		
+THM-03	UNMEASURED			sim/openfoam/results-r4/citations/ratings-citations.csv	this lane	missing: designed heat sinks for the parts not rated hot, and the crystal data sheet (54 of 55 part numbers cited)	thermal and enclosure lanes		
+THM-04	FAIL	hubs 88.0 against ambient 85 at a +70 C plate (junction estimate 94.9 against 125); 81.0 at the +63 C design target (estimated by shifting the plate)	C	sim/openfoam/results-r4b-composed/summary.json;sim/openfoam/results-r4b-composed/README.md	integration	board temperature under the part taken as ambient; hubs judged against the 85 C of the data sheet ambient table (conservative basis); warmest plate that keeps every part in rating: 67.0 C at zero margin, 57.0 C with 10 K (set by U2); with 105 C hubs 70.1 / 60.1 C (set by UC8); target plate 63 C	thermal lane, programme owner		A-THERM-1 A-HOLES-1
+THM-05	FAIL	warmest switch UM8 77.0, warmest Type-C controller UC8 84.9 on the base mesh and 86.3 on the mesh checks at a +70 C plate (limit 85); 79.3 at +63 C (shifted)	C	sim/openfoam/results-r4b-composed/summary.json;sim/openfoam/results-r4b-composed/README.md	integration	margin 0.1 K on the base mesh, less than the mesh sensitivity (the mesh checks carry part heat only and still read higher), so judged on the highest reading; set by the Type-C controller, whose VCONN heat share is ASSUMED; design load; ports 3 to 8 carry HD3SS3212 + TUSB321AI (both +85 C), ports 1 and 2 the HD3SS3220; the +85 C plate case is soft and fails: 24 parts over rating			A-THERM-1
+THM-06	UNMEASURED			sim/openfoam/results-r4b-composed/summary.json;sim/openfoam/results-r4b-composed/README.md	integration	missing: the upstream connector of the pending change; as built at design load, +70 C plate: USB-C 77.4 against 85, Micro-Fit 76.3 against 105; on board 49fd5eef this row was PASS (USB-C 79.4 against 85, Micro-Fit 77.8 against 105 at design load, +70 C plate C)	thermal lane		A-THERM-1
+THM-07	UNMEASURED					missing: a camera thermal result (cameras are off board)	enclosure lane		
+THM-08	FAIL	cables -30 to +80 or unverified against -40 to +125	C	bom.csv	this lane (BOM)	does not depend on the board change	harness lane		
+THM-09	UNMEASURED					missing: storage ratings for every part and a survival analysis	parts lane		
+THM-10	UNMEASURED					missing: an enclosure thermal result on this board for hub -20..70 C and camera 5..40 C	enclosure lane		
+THM-11	UNMEASURED					missing: a solder joint cycle target and analysis	programme owner		
+THM-12	UNMEASURED					missing: an expansion-versus-clearance calculation for the M3 holes	enclosure lane		
+THM-13	UNMEASURED			sim/openfoam/results-r4/citations/ratings-citations.csv	this lane	missing: the crystal rating from its data sheet (54 of 55 part numbers cited with page)	parts lane		
+THM-14	UNMEASURED					missing: test data for thermal cycling, outgassing, CAF, mask and finish	programme owner		
+THM-15	UNMEASURED			sim/openfoam/results-r4/via_fatigue.csv	r4therm	missing: a mission cycle count to compare the calculated via life with	programme owner		
+THM-16	PASS	shown at +70 C plate: 900 mA case, copper loss 0.86 W, hottest cell 109.4	C	sim/openfoam/results-r4b-composed/summary.json;sim/openfoam/results-r4b-composed/README.md	integration	showing only; in that case 9 parts are over rating and the warmest allowed plate is 63.7 C (soft case, not ruled)			A-THERM-1
+THM-17	UNMEASURED			deliverable/docs/FAB-NOTES.txt	r4therm	missing: fill and cap callout and confirmation; the board now has 36 holes per hub but the fab notes state neither	board lane		
+THM-18	UNMEASURED			audit/promotion-49fd5eef/netlist.txt		missing: a test-pad check of the 18 x 18 mm pedestal areas (part height is inside 0.5 mm per the netlist check)	enclosure lane		
+THM-19	FAIL	at least 22 parts over at +105 C and 27 at +125 C (rated below the plate temperature)	count	sim/openfoam/results-r4b-composed/summary.json	integration	bound argument; 0..125 C external not met	programme owner		
+THM-20	PASS	vacuum cases use conduction and radiation only; air cases are labelled Earth-lab	cases	sim/openfoam/results-r4b-composed/runs/a_design_70.json;sim/openfoam/results-r4/REQUIREMENTS.md	integration	vacuum cases solved on e64ade02 use conduction and radiation only			
+THM-21	UNMEASURED			sim/openfoam/results-r4/REQUIREMENTS.md	r4therm	missing: the 12 V front end (not on the board)	power lane		
+PWR-01	FAIL	5.2 V input connector; no 12 V front end on the board	V	bom.csv;power-12v.md	this lane (BOM)	the 12 V design exists on paper only; does not depend on the board change	power lane		
+PWR-02	UNMEASURED					missing: an input-path rating check of every part at 1.4 x 7.0 A	power lane		
+PWR-03	FAIL	ports limited at about 0.455 (64.9k ILIM), not the 900 mA class	A	bom.csv;sim/openfoam/results-r4/load_cases.csv	this lane (BOM)	900 mA on six ports at once is not a hard requirement (assumption A-THERM-1); the per-port 900 mA class is still not fitted; does not depend on the board change	power lane		A-THERM-1
+PWR-04	UNMEASURED					missing: VBUS drop analysis or measurement at every receptacle	power lane		
+PWR-05	UNMEASURED					missing: eFuse trip analysis with three ports at limit (1.84 A against 1.85 A minimum recorded as marginal) and surge	power lane		
+PWR-06	UNMEASURED					missing: a reverse-polarity and overcurrent check of the input	power lane		
+PWR-07	UNMEASURED					missing: a decision on the sync buffer supply from hub A	requirements owner		
+PWR-08	UNMEASURED					missing: maker DC-bias curves for the capacitors	parts lane		
+PWR-09	PASS	22 k x 1 uF = 22 on both hubs (nominal)	ms	sysml/evidence/r4-inspection.json	this lane (board file)	carried to 49fd5eef: board facts re-read and identical (audit/promotion-49fd5eef/PROMOTION.md); board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)			
+PWR-10	PASS	no resistor on any of 16 CC nets	nets	sysml/evidence/r4-inspection.json	this lane (board file)	carried to 49fd5eef: board facts re-read and identical (audit/promotion-49fd5eef/PROMOTION.md); board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json); ports 3 to 8: the TUSB321AI controller presents Rp (the HD3SS3212 has no CC logic); ports 1 and 2: HD3SS3220			
+PWR-11	UNMEASURED					missing: a VBUS track temperature-rise result against the power-12v limit	power lane		
+PWR-12	UNMEASURED					missing: a clamp analysis (12 V front end not on the board)	power lane		
+PWR-13	PASS	150.1 on each of the six camera VBUS nets (nominal)	uF	sysml/evidence/r4-inspection.json	this lane (board file)	tolerance and ageing not derated; board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)			
+PWR-14	UNMEASURED					missing: a discharge time calculation or measurement	power lane		
+PWR-15	PASS	1 uF on C102 and C202 (nominal; DC bias not applied)	uF	sysml/evidence/r4-inspection.json	this lane (board file)	carried to 49fd5eef: board facts re-read and identical (audit/promotion-49fd5eef/PROMOTION.md); board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)			
+PWR-16	UNMEASURED					missing: a supply sequencing analysis	power lane		
+PWR-17	UNMEASURED					missing: VCONN bulk capacitance after DC bias per port	parts lane		
+PWR-18	UNMEASURED					missing: a buck ripple simulation or measurement	power lane		
+PWR-19	UNMEASURED					missing: the crystal data sheet drive level	parts lane		
+MECH-01	UNMEASURED					missing: a fabricator answer on +/-0.05 mm	fabricator step (project owner)		
+MECH-02	UNMEASURED					missing: a screw-lock decision confirmed by the requirement owner and a sample fit; working decision: enclosure port plates, board unchanged	enclosure lane		A-LOCK-1
+MECH-03	UNMEASURED			sysml/evidence/r4-inspection.json	integration	missing: the port pitch with the upstream connectors of the pending change; as built the smallest pitch is 20.6 mm against a 19.4 mm overmold; on board 49fd5eef this row was PASS (20.6 port pitch against a 19.4 overmold mm)	enclosure lane		A-LOCK-1
+MECH-04	UNMEASURED			sysml/evidence/r4-inspection.json	this lane	missing: courtyard-to-hole clearance on this board (25 holes of 3.4 mm are present)	board lane		A-BROW-1
+MECH-05	UNMEASURED					missing: a post-to-pad clearance check at J10/J11	enclosure lane		
+MECH-06	UNMEASURED					missing: a 40 g deflection screen on this board (other-board results only)	enclosure lane		
+MECH-07	UNMEASURED			sysml/evidence/enclosure-trace.csv	enclosure	missing: a random-vibration screen on this board; on db5ba463 it passes at 0.04 and fails (1.91) at an assumed 0.16 g2/Hz	enclosure lane		
+MECH-08	UNMEASURED					missing: a finished grip design with tested retention	enclosure lane		
+MECH-09	UNMEASURED					missing: the electronics share of the 100 mph impact	programme owner		
+MECH-10	FAIL	0 fiducials on the board	count	sysml/evidence/r4-inspection.json	this lane (board file)	needs 3 global plus local at both QFN-88; board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)	board lane		
+HAR-01	UNMEASURED					missing: a schema and rule validation record of the committed harness files	harness lane		
+HAR-02	UNMEASURED					missing: an import into the harness.design application	harness lane		
+HAR-03	UNMEASURED					missing: a lock and 40 g retention at both ends of every cable (camera adapter and Orin ends have none)	harness lane		A-LOCK-1
+HAR-04	UNMEASURED					missing: a continuity check of the M5 pinout (core colours are placeholders)	harness lane		
+HAR-05	UNMEASURED					missing: a connection count as the tool counts it, per file	harness lane		
+HAR-06	UNMEASURED					missing: a trigger level analysis at the camera input	harness lane		
+HAR-07	UNMEASURED					missing: built cables measured for equal length (5.0 m is specified)	harness lane		
+HAR-08	PASS	J9 2x2, J10 2x10, J11 2x7	positions	sysml/evidence/r4-inspection.json	this lane (board file)	carried to 49fd5eef: board facts re-read and identical (audit/promotion-49fd5eef/PROMOTION.md); board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json)			
+HAR-09	PASS	3.0 per input contact pair at 900 mA (6.041 A over two pins); -40..+105 includes 30 K rise	A	sim/openfoam/results-r4b-composed/loads.json;sim/openfoam/results-r4/citations/ratings-citations.csv	integration	input current re-computed on e64ade02			
+HAR-10	UNMEASURED			bom.csv	integration	missing: the upstream cable for the connector of the pending change (the downstream C-to-C part is listed); on board 49fd5eef this row was PASS (Newnex U3HLA01C12-010 and U4S5C02C02-010 listed parts)	harness lane		
+PKG-01	UNMEASURED			deliverable/MANIFEST.tsv	r4fix	missing: an owner update of the pin: R4 is a re-routed, named later head	requirements owner		
+PKG-02	PASS	FR-4 set kept and labelled noncompliant	files	deliverable/NONCOMPLIANT-BANNER.txt;stackup/comparison-370HR/README.md	r4fix	does not depend on the board change			
+PKG-03	PASS	board stackup equals rows 22b3a378 (construction R4B)	hash	sim/openems/rogers-R4/integrated/as-built/REQUIREMENTS-R4B.md;stackup/STACKUP.json	integration	stackup/STACKUP.json is the R4B rows file; the tool check passes on e64ade02			
+PKG-04	PASS	0 mm pair copper on In5; planted segment caught	mm	deliverable/checks/in5-rule.txt	r4fix	re-run on e64ade02 by the package build			
+PKG-05	PASS	ERC / DRC / unconnected / parity 0 / 0 / 0 / 0, 0 exclusions; also 0 / 0 / 0 / 0 with the nine default-off check types on	count	audit/promotion-e64ade02/gates.json;deliverable/gates/GATES.txt	integration	re-run on e64ade02; on 49fd5eef the all-types-on run gave 24 warnings			
+PKG-06	PASS	Gerbers, drill, IPC-2581, ODB++, D-356, placement, documents, hashed manifest; 112 files checked against the manifest, 0 problems	files	deliverable/MANIFEST.tsv;audit/promotion-e64ade02/package-check.txt	integration	rebuilt on e64ade02			
+PKG-07	PASS	stackup table, ENIG, tented vias; through vias and 16 blind vias from F.Cu to In2 stated	notes	deliverable/docs/FAB-NOTES.txt	integration	the via line follows the board			
+PKG-08	UNMEASURED			deliverable/pcb_gate-si-ledger.txt	integration	missing: the evidence ledger re-bound to e64ade02 (the ledger in the tree is bound to an earlier board); on board 49fd5eef this row was PASS (ledger 6 pass, 1 fail (G3), 9 unmeasured, bound to board 49fd5eef hash)	board lane		
+PKG-10	UNMEASURED					missing: net, pin, mount, guide and pitch check results for this board	board lane		
+PKG-11	UNMEASURED					missing: a recorded load and re-save comparison in KiCad 10	board lane		
+PKG-12	PASS	495 board parts, 0 without MPN; generator check exit 0	parts	bom.csv;generate_bom.py;audit/promotion-e64ade02/package-check.txt	integration	HD3SS3212IRKSR and TUSB321AIRWBR on ports 3 to 8; stock and lifecycle of the two new parts not checked			
+PKG-13	UNMEASURED			bom.csv	bom lane	missing: dated stock and lifecycle for every part (several lines are unread or not checkable)	parts lane		
+PKG-14	UNMEASURED					missing: the written legal classification named in the requirement	project owner		
+PKG-15	UNMEASURED					missing: a self-contained load check	board lane		
+PKG-16	UNMEASURED					missing: a 3D model completeness check for STEP export	board lane		
+PKG-17	PASS	rev B-PRELIM; PRELIMINARY - NOT FOR FABRICATION	text	sysml/evidence/r4-inspection.json	this lane (board file)	carried to 49fd5eef: board facts re-read and identical (audit/promotion-49fd5eef/PROMOTION.md); board facts re-read on e64ade02 (sysml/evidence/r4-inspection.json); re-run on e64ade02			
+PKG-18	UNMEASURED					missing: a deterministic regeneration run on this board	board lane		
+PKG-20	PASS	no fabrication readiness claimed; gap list says not ready	text	deliverable/FAB-READINESS-GAPS.md	r4fix	does not depend on the board change			
+PKG-21	UNMEASURED			T1004625-Orin-Camera-Connection.kicad_dru	this lane	missing: enforced inner-pair limits (the R4 In2 rule states a preferred value only; the requirement still names 0.11/0.13 mm)	board lane		
+PKG-22	UNMEASURED					missing: decisions on IPC class, bow and twist, cleanliness, marking, test and panel	project owner		
+PKG-23	UNMEASURED					missing: a fabricator DFM review	fabricator step (project owner)		
+PKG-24	UNMEASURED					missing: a test plan and fixture	programme owner		
+PKG-25	UNMEASURED					missing: a coupon measurement or a fabricator answer on +/-0.005 mm (fab notes propose +/-0.010 / 0.008)	fabricator step (project owner)		
+STK-17	FAIL	all-worst 1.344 to 1.921 against 1.44 to 1.76 (root-sum-square 1.562 to 1.741 passes)	mm	sim/openems/rogers-R4/z-centre/R4B.md;stackup/STACKUP.json	integration		project owner with a fabricator		
+STK-18	FAIL	all-worst 77.36 to 109.44 outer, 76.87 to 106.3 inner against 81 to 99 (root-sum-square 84.42 to 97.73 / 83.52 to 96.26 passes)	ohm	sim/openems/rogers-R4/z-centre/R4B.md;stackup/STACKUP.json	integration	R4B target geometry F.Cu 0.28 / 0.19, In2 0.135 / 0.15	project owner with a fabricator		
+STK-19	UNMEASURED			stackup/rogers-R4/census.json	r4stack	missing: a recorded check of RO4450F openings between two plane layers and the In5 copper fraction on this board (the stored census is from an earlier board)	stackup lane		
+STK-20	UNMEASURED				integration	missing: a recount on e64ade02; on board 49fd5eef this row was PASS (24 nets, 14.6 over no In4 copper, counted and reported mm)	stackup lane		
+STK-21	PASS	0.1815 minimum designed (reference standard, not imposed)	mm	stackup/STACKUP.json	integration				
+STK-22	PASS	0.1415 minimum as manufactured, assumed range (reference)	mm	sim/openems/rogers-R4/z-centre/R4B.md	integration				
+STK-23	PASS	two plies in every opening (reference)	sheets	stackup/STACKUP.json;sim/openems/rogers-R4/z-centre/R4B.md	integration	press sequence of R4B			
+STK-24	FAIL	8.3 against 7 (reference standard, not adopted)	ratio	sim/openems/rogers-R4/z-centre/R4B.md	integration		project owner		
+STK-25	FAIL	In2 finishes at 0.040 (0.5 oz foil plus the blind-via plating); the other inner layers are 0.018	mm	stackup/STACKUP.json;sim/openems/rogers-R4/z-centre/R4B.md	integration	the fill margin of the In2 to In3 opening is the open check of STK-03	stackup lane		
+STK-26	UNMEASURED			sim/openems/rogers-R4/z-centre/R4B.md	integration	missing: the CU4000 LoPro case on the R4B rows (R4B is solved with CU4000 only); on board 49fd5eef this row was PASS (CU4000 and CU4000 LoPro both solved cases)	stackup lane		
+SIM-07	UNMEASURED			sim/openems/rogers-R4/z-centre/R4B.md	integration	missing: a second field solver on the R4B rows (the R4 rows agreed within 0.2 and 1.3 percent; R4B is solved with one 2D solver); on board 49fd5eef this row was PASS (solvers within 0.2 and 1.3 percent; mesh halving at most 0.07 percent percent)	stackup lane		
+SIM-08	PASS	largest closure error 5.2e-11	fraction	sim/openfoam/results-r4b-composed/summary.json	integration	11 cases solved on e64ade02			
+SIM-09	UNMEASURED			sim/openems/rogers-R4/3d/README.md		missing: a second mesh for the 3D USB2 / tightest-pair window and its solve on 49fd5eef; six other 3D cases meet 0.1 dB and 2 percent (thermal pairs 0.41 K and 1.36 K); 3D windows were solved on board 49fd5eef or earlier and are UNMEASURED ON THIS BOARD	SI owner		
+SIM-10	PASS	uniform F.Cu line: mask lowers impedance 2.0 ohm and adds 2.3 ps per 12 mm; no outer-layer impedance PASS is issued from 3D alone	ohm	sim/openems/rogers-R4/3d/results/open/results.json;sim/openems/rogers-R4/3d/README.md	3d-si	bias stated; uniform test lines, independent of board copper; the bias was solved on R4 outer rows (0.043 mm copper); R4B outer copper is 0.065 mm and was not re-solved; no outer-layer impedance PASS is issued from 3D			
+SIM-11	UNMEASURED			sim/openems/rogers-R4/results/REQUIREMENTS-R4.md	r4fix	missing: delay at 5 GHz (only quasi-static 5.2990 / 6.2701 ps/mm reported); 3D uniform lines: In2 6.50 ps/mm, F.Cu 5.27 (5.46 masked) against 2D 6.27 and 5.30; not split by 2.5 and 5 GHz	SI lane		
+SIM-12	UNMEASURED			sim/wrapper/results/coupon_results.csv	wrapper	missing: 3D-to-2D comparison on an R4 coupon (the +2.7 to +3.7 percent bias was measured on superseded rows); 3D uniform lines against 2D: F.Cu masked -2.1 percent, In2 -4.5 percent; these are custom windows, not the wrapper, and no bias has been applied	SI lane		
+THM-22	PASS	junction about 89.6 at plate 70 (theta 1.62); 94.9 with the automotive sheet's 6.9 K/W; no PASS given on it	C	sim/openfoam/results-r4b-composed/summary.json;sim/openfoam/results-r4b-composed/README.md	integration	solved on e64ade02			
+THM-23	UNMEASURED			audit/promotion-49fd5eef/thermal36.json;sim/openfoam/results-r4-holes36/candidate-thermal.json	r4therm	missing: +105 C and +125 C plate cases on the 36-hole board (0 and +85 C are solved; the 105 / 125 runs are 16-hole)	thermal lane		A-THERM-1
+THM-24	UNMEASURED			sim/openfoam/results-r4/sweep.csv	r4therm	missing: the conductivity sensitivity sweep on the 36-hole board (values used are stated: 0.71 / 0.65 W/m.K)	thermal lane		
+THM-25	PASS	architecture and watts named per case	W	sim/openfoam/results-r4b-composed/cases.json;sim/openfoam/results-r4b-composed/loads.json	integration	loads on e64ade02 with the six converted ports: bound 4.997 W, design 3.104 W, typical 1.822 W, usb900 5.063 W			
+THM-26	PASS	0.06 / 0.04 percent reported; bare-board bake listed (not done)	percent	sim/openfoam/results-r4/REQUIREMENTS.md;fab-rfq/assembly-outgassing-checklist.md	r4therm	does not depend on the board change			
+THM-27	PASS	RO4003C no UL 94 rating; RO4450F V-0 reported	rating	sim/openfoam/results-r4/REQUIREMENTS.md	r4therm	does not depend on the board change			
+PKG-26	FAIL	tracks differ from PR #4 head bbe2880 (R4 re-route)	nets	deliverable/checks/copper-unchanged.txt	r4fix	superseded by the R4 re-route; the requirement should be retired or re-pinned; on 49fd5eef the hub exposed-pad holes also differ; re-run on e64ade02	requirements owner		
+PKG-27	PASS	all six statements present in the fab notes	text	deliverable/docs/FAB-NOTES.txt;deliverable/docs/STACKUP-TABLE.md	integration	text check only	board lane		
+PKG-28	UNMEASURED					missing: a full document review for readiness or measurement claims; re-audit: two stackup documents in the package name an earlier board	audit lane		
+PKG-29	UNMEASURED			deliverable/FAB-READINESS-GAPS.md	r4fix	missing: an item-by-item check of the gap list	audit lane		
+PKG-30	UNMEASURED					missing: a read-back record for every pushed head with board and rows hashes	integrator		
+SYS-13	PASS	every PASS/FAIL row has a path in the tree and both hashes	rows	sysml/check_trace.py;sysml/trace.csv	this lane	re-run on e64ade02			
+SYS-14	PASS	model accepted, 3 planted errors rejected	exit	sysml/check-result.txt	this lane	re-run on e64ade02			

@@ -1,0 +1,237 @@
+{
+ "sha256": "f0d31c2277ca827fdc319e057875a81455365d6117d5335f9ab84d51554cae80",
+ "leg_mm": {
+  "in": 3333.8,
+  "coupled-out": 410.5,
+  "uncoupled": 383.7
+ },
+ "runs": 1031,
+ "total_mm": 795.0,
+ "hist": {
+  "under 1 mm": 799,
+  "1 to 3 mm": 166,
+  "3 to 7.5 mm": 65,
+  "7.5 mm or more": 1
+ },
+ "mm_in_runs_7p5_or_more": 7.7,
+ "longest": [
+  [
+   7.66,
+   "DS3_DM",
+   "In2.Cu",
+   {
+    "uncoupled": 6.9,
+    "coupled-out": 0.7
+   }
+  ],
+  [
+   5.9,
+   "USA_DP",
+   "F.Cu",
+   {
+    "uncoupled": 5.4,
+    "coupled-out": 0.5
+   }
+  ],
+  [
+   5.9,
+   "DS7_DP",
+   "F.Cu",
+   {
+    "uncoupled": 5.4,
+    "coupled-out": 0.5
+   }
+  ],
+  [
+   5.9,
+   "USB_DP",
+   "F.Cu",
+   {
+    "uncoupled": 5.4,
+    "coupled-out": 0.5
+   }
+  ],
+  [
+   5.9,
+   "DS4_DP",
+   "F.Cu",
+   {
+    "uncoupled": 5.4,
+    "coupled-out": 0.5
+   }
+  ],
+  [
+   5.69,
+   "DS3_DP",
+   "F.Cu",
+   {
+    "coupled-out": 0.4,
+    "uncoupled": 5.2
+   }
+  ],
+  [
+   5.69,
+   "DS6_DP",
+   "F.Cu",
+   {
+    "uncoupled": 5.2,
+    "coupled-out": 0.5
+   }
+  ],
+  [
+   5.69,
+   "DS5_DP",
+   "F.Cu",
+   {
+    "uncoupled": 5.2,
+    "coupled-out": 0.5
+   }
+  ],
+  [
+   5.69,
+   "DS8_DP",
+   "F.Cu",
+   {
+    "uncoupled": 5.2,
+    "coupled-out": 0.5
+   }
+  ],
+  [
+   5.04,
+   "DS6_DM",
+   "B.Cu",
+   {
+    "coupled-out": 0.3,
+    "uncoupled": 4.7
+   }
+  ],
+  [
+   5.04,
+   "DS6_DP",
+   "B.Cu",
+   {
+    "coupled-out": 0.3,
+    "uncoupled": 4.7
+   }
+  ],
+  [
+   4.98,
+   "USB_DP",
+   "In2.Cu",
+   {
+    "uncoupled": 4.8,
+    "coupled-out": 0.2
+   }
+  ],
+  [
+   4.94,
+   "USB_HRX_P",
+   "F.Cu",
+   {
+    "coupled-out": 4.9
+   }
+  ],
+  [
+   4.94,
+   "USB_HRX_N",
+   "F.Cu",
+   {
+    "coupled-out": 4.9
+   }
+  ],
+  [
+   4.94,
+   "USA_HRX_N",
+   "F.Cu",
+   {
+    "coupled-out": 4.9
+   }
+  ],
+  [
+   4.94,
+   "USA_HRX_P",
+   "F.Cu",
+   {
+    "coupled-out": 4.9
+   }
+  ],
+  [
+   4.92,
+   "USB_DP",
+   "In2.Cu",
+   {
+    "uncoupled": 4.7,
+    "coupled-out": 0.2
+   }
+  ],
+  [
+   4.92,
+   "USB_DM",
+   "In2.Cu",
+   {
+    "coupled-out": 0.2,
+    "uncoupled": 4.7
+   }
+  ],
+  [
+   4.91,
+   "DS6_HTX_P",
+   "In2.Cu",
+   {
+    "uncoupled": 4.6,
+    "coupled-out": 0.3
+   }
+  ],
+  [
+   4.91,
+   "DS6_HTX_N",
+   "In2.Cu",
+   {
+    "coupled-out": 0.3,
+    "uncoupled": 4.6
+   }
+  ],
+  [
+   4.89,
+   "DS3_DP",
+   "In2.Cu",
+   {
+    "coupled-out": 0.2,
+    "uncoupled": 4.7
+   }
+  ],
+  [
+   4.87,
+   "USB_HTX_N",
+   "In2.Cu",
+   {
+    "uncoupled": 4.6,
+    "coupled-out": 0.3
+   }
+  ],
+  [
+   4.85,
+   "DS3_DM",
+   "B.Cu",
+   {
+    "uncoupled": 4.8
+   }
+  ],
+  [
+   4.85,
+   "DS6_DM",
+   "B.Cu",
+   {
+    "uncoupled": 4.8
+   }
+  ],
+  [
+   4.85,
+   "DS5_DM",
+   "B.Cu",
+   {
+    "uncoupled": 4.8
+   }
+  ]
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "coarse_XT": {
+  "valid": true,
+  "leg_s21_db_0p1GHz": [
+   -0.08,
+   -0.07
+  ],
+  "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+  "mesh": "coarse",
+  "case": "XT",
+  "cells": 7711872,
+  "voltage_tail_db": {
+   "1": -100.5,
+   "3": -101.5
+  },
+  "sdd21_db": {
+   "1.25": -0.282,
+   "2.5": -0.584,
+   "5": -2.424
+  },
+  "sdd11_db": {
+   "1.25": -16.55,
+   "2.5": -23.5,
+   "5": -35.35
+  },
+  "sdd11_worst_to_2p5": [
+   -16.23,
+   1.42
+  ],
+  "sdd11_worst_to_5": [
+   -16.23,
+   1.42
+  ],
+  "sdd21_worst_to_2p5": [
+   0.58,
+   2.5
+  ],
+  "scd21_worst_to_5": [
+   -5.16,
+   5.0
+  ],
+  "delay_dd_ps": 323.62,
+  "delay_p_ps": 331.42,
+  "delay_n_ps": 292.83,
+  "skew_ps": 38.592,
+  "tdr_min_ohm": 82.9,
+  "tdr_max_ohm": 98.3,
+  "tdr_median_ohm": 83.2,
+  "passivity_max": 0.993,
+  "next_worst_to_0p48": [
+   -43.24,
+   0.48
+  ],
+  "next_worst_to_2p5": [
+   -31.33,
+   2.5
+  ],
+  "next_worst_to_5": [
+   -28.5,
+   5.0
+  ],
+  "fext_worst_to_0p48": [
+   -60.82,
+   0.48
+  ],
+  "fext_worst_to_2p5": [
+   -42.36,
+   2.5
+  ]
+ },
+ "fine_XT": {
+  "valid": true,
+  "leg_s21_db_0p1GHz": [
+   -0.07,
+   -0.07
+  ],
+  "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+  "mesh": "fine",
+  "case": "XT",
+  "cells": 18828576,
+  "voltage_tail_db": {
+   "1": -101.3,
+   "3": -104.1
+  },
+  "sdd21_db": {
+   "1.25": -0.157,
+   "2.5": -0.455,
+   "5": -1.821
+  },
+  "sdd11_db": {
+   "1.25": -28.41,
+   "2.5": -20.26,
+   "5": -25.85
+  },
+  "sdd11_worst_to_2p5": [
+   -18.88,
+   2.16
+  ],
+  "sdd11_worst_to_5": [
+   -17.92,
+   3.75
+  ],
+  "sdd21_worst_to_2p5": [
+   0.46,
+   2.5
+  ],
+  "scd21_worst_to_5": [
+   -6.47,
+   5.0
+  ],
+  "delay_dd_ps": 309.63,
+  "delay_p_ps": 318.01,
+  "delay_n_ps": 287.85,
+  "skew_ps": 30.159,
+  "tdr_min_ohm": 88.4,
+  "tdr_max_ohm": 97.1,
+  "tdr_median_ohm": 89.5,
+  "passivity_max": 0.994,
+  "next_worst_to_0p48": [
+   -43.53,
+   0.48
+  ],
+  "next_worst_to_2p5": [
+   -31.68,
+   2.5
+  ],
+  "next_worst_to_5": [
+   -28.63,
+   5.0
+  ],
+  "fext_worst_to_0p48": [
+   -59.59,
+   0.48
+  ],
+  "fext_worst_to_2p5": [
+   -41.89,
+   2.5
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+parts 519 nets 339 routed items 8416
+replay: SAME    T1004625-Orin-Camera-Connection.kicad_pcb 2e2462a90752efba
+replay: SAME    T1004625-Orin-Camera-Connection.kicad_pro 11b5eb4077138326
+replay: SAME    T1004625-Orin-Camera-Connection.kicad_sch 61401037696549e0
+replay: SAME    T1004625.kicad_sym 7c497713b3a10361
+replay: SAME    sym-lib-table 3c70712d36260f1c
+replay: SAME    fp-lib-table c1b82ceaea98c25d
+replay: SAME    T1004625.pretty
+file	token_in_tree	generator_version	token_written_by_kicad_10.0.9	bytes_changed_by_resave	verdict
+T1004625-Orin-Camera-Connection.kicad_pcb	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625-Orin-Camera-Connection.kicad_sch	20260306	10.0	20260306	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.kicad_sym	20251024	10.0	20251024	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/Infineon_VFBGA-100_6x6mm_P0.5mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/MountingHole_3.4mm_M3.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/TI_DPY0002A_X1SON-2.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/TI_DQA0010A_USON-10_1x2.5mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625.pretty/Texas_RWY0009A_VQFN-HR-9_2x3mm_P0.5mm.kicad_mod	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+# files checked: 9; files not in the running KiCad's format: 0
+REGEN-TREE: PASS (tree == regenerated, all KiCad files in the running KiCad format)

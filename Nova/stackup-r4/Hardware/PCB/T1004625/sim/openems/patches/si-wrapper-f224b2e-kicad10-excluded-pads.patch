@@ -1,0 +1,15 @@
+diff --git a/src/si_wrapper/pcbslicer.py b/src/si_wrapper/pcbslicer.py
+index 25c91a5..407ee38 100644
+--- a/src/si_wrapper/pcbslicer.py
++++ b/src/si_wrapper/pcbslicer.py
+@@ -525,8 +525,8 @@ class PCBSlice:
+                     multi_connected = True
+ 
+             if (
+-                (len(included_pads) and pad.GetParent().GetReference() in included_pads)
+-                or (len(excluded_pads) and pad.GetParent().GetReference() not in excluded_pads)
++                (len(included_pads) and pad.GetParentFootprint().GetReference() in included_pads)
++                or (len(excluded_pads) and pad.GetParentFootprint().GetReference() not in excluded_pads)
+                 or (len(included_pads) == 0 and len(excluded_pads) == 0)
+             ):
+                 pad_ports.append(

@@ -1,0 +1,26 @@
+{'ref': 'H4', 'x': 121.5, 'y': 46.8, 'nearest_fp': 'C5009', 'fp_gap_from_centre_mm': 6.83, 'via_edge_mm': 6.7, 'outer_track_edge_mm': 6.62, 'inner_track_edge_mm': 3.45, 'board_edge_mm': 28.5}
+{'ref': 'H5', 'x': 4.0, 'y': 70.0, 'nearest_fp': 'R2001', 'fp_gap_from_centre_mm': 13.96, 'via_edge_mm': 15.98, 'outer_track_edge_mm': 15.07, 'inner_track_edge_mm': 18.74, 'board_edge_mm': 4.0}
+{'ref': 'H10', 'x': 83.0, 'y': 136.0, 'nearest_fp': 'J11', 'fp_gap_from_centre_mm': 17.92, 'via_edge_mm': 13.84, 'outer_track_edge_mm': 8.25, 'inner_track_edge_mm': 13.99, 'board_edge_mm': 4.0}
+{'ref': 'H3', 'x': 126.0, 'y': 4.0, 'nearest_fp': 'C3009', 'fp_gap_from_centre_mm': 6.82, 'via_edge_mm': 5.84, 'outer_track_edge_mm': 5.62, 'inner_track_edge_mm': 7.13, 'board_edge_mm': 4.0}
+{'ref': 'H6', 'x': 75.0, 'y': 70.0, 'nearest_fp': 'R8006', 'fp_gap_from_centre_mm': 8.57, 'via_edge_mm': 3.65, 'outer_track_edge_mm': 3.47, 'inner_track_edge_mm': 3.47, 'board_edge_mm': 70.0}
+{'ref': 'H9', 'x': 4.0, 'y': 136.0, 'nearest_fp': 'J10', 'fp_gap_from_centre_mm': 13.92, 'via_edge_mm': 26.12, 'outer_track_edge_mm': 20.57, 'inner_track_edge_mm': 35.64, 'board_edge_mm': 4.0}
+{'ref': 'H1', 'x': 4.0, 'y': 4.0, 'nearest_fp': 'R1001', 'fp_gap_from_centre_mm': 23.95, 'via_edge_mm': 25.84, 'outer_track_edge_mm': 25.02, 'inner_track_edge_mm': 28.72, 'board_edge_mm': 4.0}
+{'ref': 'H7', 'x': 127.0, 'y': 70.0, 'nearest_fp': 'R5003', 'fp_gap_from_centre_mm': 6.92, 'via_edge_mm': 5.22, 'outer_track_edge_mm': 5.79, 'inner_track_edge_mm': 5.3, 'board_edge_mm': 23.0}
+{'ref': 'H11', 'x': 146.0, 'y': 136.0, 'nearest_fp': 'C8001', 'fp_gap_from_centre_mm': 6.92, 'via_edge_mm': 7.76, 'outer_track_edge_mm': 6.6, 'inner_track_edge_mm': 8.94, 'board_edge_mm': 4.0}
+{'ref': 'H8', 'x': 121.5, 'y': 113.2, 'nearest_fp': 'C8009', 'fp_gap_from_centre_mm': 6.75, 'via_edge_mm': 6.75, 'outer_track_edge_mm': 6.67, 'inner_track_edge_mm': 3.45, 'board_edge_mm': 26.8}
+{'ref': 'H2', 'x': 75.0, 'y': 4.0, 'nearest_fp': 'R5006', 'fp_gap_from_centre_mm': 18.19, 'via_edge_mm': 16.31, 'outer_track_edge_mm': 17.23, 'inner_track_edge_mm': 16.21, 'board_edge_mm': 4.0}
+overlaps [] 0
+{'J8': 6.95, 'J7': 19.69, 'J9': 27.92, 'J10': 13.92, 'J1': 27.65, 'J2': 17.75, 'J11': 16.83, 'J4': 19.66, 'J5': 15.42, 'J3': 16.17, 'J6': 15.42}
+span 44.74472035894291 Z 0.5748673388994483 0.18373055944675337
+nominal washer 1.5 70214 216.4 [303, 339, 375] defl 0.1634 J4 U1/U2 50 50 peak_ue C5013 438 N 12.4 rand 0.338
+nominal point 1.5 70214 216.4 [214, 264, 288] defl 0.3109 J4 U1/U2 47 40 peak_ue C5013 476 N 15.8 rand 0.541
+conv washer 3 19423 216.4 [296, 331, 361] defl 0.169 J4 U1/U2 51 48 peak_ue C5013 443 N 12.4 rand 0.346
+conv washer 2 40065 216.4 [301, 339, 373] defl 0.1647 J4 U1/U2 51 50 peak_ue C5013 408 N 12.2 rand 0.34
+conv washer 1.25 101891 216.4 [305, 339, 377] defl 0.1611 J4 U1/U2 51 51 peak_ue C5013 423 N 12.1 rand 0.335
+conv point 3 19423 216.4 [219, 268, 289] defl 0.2971 J4 U1/U2 47 39 peak_ue R5003 470 N 15.6 rand 0.522
+conv point 2 40065 216.4 [215, 266, 289] defl 0.3083 J4 U1/U2 47 39 peak_ue C5013 465 N 15.7 rand 0.537
+conv point 1.25 101891 216.4 [213, 261, 286] defl 0.3164 J4 U1/U2 47 39 peak_ue R5003 471 N 15.9 rand 0.549
+E14 washer 1.5 70214 216.4 [257, 288, 318] defl 0.2275 J4 U1/U2 70 70 peak_ue C5013 611 N 12.4 rand 0.433
+E24 washer 1.5 70214 216.4 [336, 376, 416] defl 0.1327 J4 U1/U2 41 41 peak_ue C5013 356 N 12.4 rand 0.289
+heatsink10g washer 1.5 70214 236.4 [303, 337, 375] defl 0.1628 J4 U1/U2 141 120 peak_ue C5013 437 N 12.2 rand 0.337
+DONE

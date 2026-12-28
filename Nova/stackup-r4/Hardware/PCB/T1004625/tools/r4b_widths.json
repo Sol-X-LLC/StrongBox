@@ -1,0 +1,35 @@
+{
+ "stackup": "R4B",
+ "rules": [
+  {
+   "layer": "F.Cu",
+   "width": 0.3,
+   "gap": 0.17,
+   "new_width": 0.28
+  },
+  {
+   "layer": "F.Cu",
+   "width": 0.21,
+   "gap": 0.11,
+   "new_width": 0.195
+  },
+  {
+   "layer": "F.Cu",
+   "width": 0.17,
+   "gap": 0.1,
+   "new_width": 0.16
+  },
+  {
+   "layer": "In2.Cu",
+   "width": 0.16,
+   "gap": 0.125,
+   "new_width": 0.135
+  },
+  {
+   "layer": "In2.Cu",
+   "width": 0.14,
+   "gap": 0.1,
+   "new_width": 0.115
+  }
+ ]
+}

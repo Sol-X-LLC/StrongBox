@@ -1,0 +1,65 @@
+* link_derated
+V1 src 0 AC 1
+Rs src p1 50
+Laca p1 ax 0.4n
+Caca ax t1 33n
+Cpada t1 0 5e-14
+Rda0 t1 a0m 0.5
+Lba0 a0m an0 6e-07
+Rba0 a0m an0 900.0
+Cba0 a0m an0 0.08p
+Rda1 an0 a1m 0.5
+Lba1 a1m an1 6e-07
+Rba1 a1m an1 900.0
+Cba1 a1m an1 0.08p
+Rda2 an1 a2m 0.5
+Lba2 a2m an2 6e-07
+Rba2 a2m an2 900.0
+Cba2 a2m an2 0.08p
+Rl2a an2 am2 0.35
+L2a am2 aq 3.29e-06
+Cl2a am2 aq 0.21p
+Rd2a am2 aq 2k
+Rla aq al 0.288
+L1a al av 7e-06
+Rdampa al av 4.02k
+Cla al av 2.8p
+C1a av ac1 10u
+Resra ac1 0 0.01
+C2a av 0 10n
+Cc1 t1 0 0.2p
+T1 t1 0 t2 0 Z0=50 TD=14.4n
+Cc2 t2 0 0.2p
+Cpadb t2 0 5e-14
+Rdb0 t2 b0m 0.5
+Lbb0 b0m bn0 6e-07
+Rbb0 b0m bn0 900.0
+Cbb0 b0m bn0 0.08p
+Rdb1 bn0 b1m 0.5
+Lbb1 b1m bn1 6e-07
+Rbb1 b1m bn1 900.0
+Cbb1 b1m bn1 0.08p
+Rdb2 bn1 b2m 0.5
+Lbb2 b2m bn2 6e-07
+Rbb2 b2m bn2 900.0
+Cbb2 b2m bn2 0.08p
+Rl2b bn2 bm2 0.35
+L2b bm2 bq 3.29e-06
+Cl2b bm2 bq 0.21p
+Rd2b bm2 bq 2k
+Rlb bq bl 0.288
+L1b bl bv 7e-06
+Rdampb bl bv 4.02k
+Clb bl bv 2.8p
+C1b bv bc1 10u
+Resrb bc1 0 0.01
+C2b bv 0 10n
+Lacb t2 bx 0.4n
+Cacb bx p2 33n
+
+Rload p2 0 50
+.control
+ac lin 20000 1Meg 3G
+wrdata link_derated.dat v(p1) v(p2)
+.endc
+.end

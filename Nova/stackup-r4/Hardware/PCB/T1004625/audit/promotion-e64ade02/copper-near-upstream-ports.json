@@ -1,0 +1,287 @@
+{
+ "radius_mm": 15.0,
+ "parts": [
+  "UM2",
+  "J2",
+  "UM1",
+  "J1"
+ ],
+ "positions_identical": true,
+ "objects_old": 1131,
+ "objects_new": 1123,
+ "unchanged": 933,
+ "changed_by_net_layer": [
+  {
+   "net": "J1_RX1_N",
+   "layer": "F.Cu",
+   "added_mm": 6.38,
+   "added_track": 6,
+   "removed_mm": 6.38,
+   "removed_track": 6
+  },
+  {
+   "net": "J1_RX1_P",
+   "layer": "F.Cu",
+   "added_mm": 6.99,
+   "added_track": 6,
+   "removed_mm": 6.99,
+   "removed_track": 6
+  },
+  {
+   "net": "J1_RX2_N",
+   "layer": "F.Cu",
+   "added_mm": 7.76,
+   "added_track": 9,
+   "removed_mm": 7.74,
+   "removed_track": 9
+  },
+  {
+   "net": "J1_RX2_P",
+   "layer": "F.Cu",
+   "added_mm": 7.52,
+   "added_track": 9,
+   "removed_mm": 7.54,
+   "removed_track": 9
+  },
+  {
+   "net": "J1_TX1_N",
+   "layer": "F.Cu",
+   "added_mm": 4.24,
+   "added_track": 7,
+   "removed_mm": 4.24,
+   "removed_track": 7
+  },
+  {
+   "net": "J1_TX1_P",
+   "layer": "F.Cu",
+   "added_mm": 4.24,
+   "added_track": 7,
+   "removed_mm": 4.24,
+   "removed_track": 7
+  },
+  {
+   "net": "J1_TX2_N",
+   "layer": "F.Cu",
+   "added_mm": 4.66,
+   "added_track": 7,
+   "removed_mm": 4.66,
+   "removed_track": 7
+  },
+  {
+   "net": "J1_TX2_P",
+   "layer": "F.Cu",
+   "added_mm": 5.83,
+   "added_track": 5,
+   "removed_mm": 5.83,
+   "removed_track": 5
+  },
+  {
+   "net": "J2_RX1_N",
+   "layer": "F.Cu",
+   "added_mm": 6.38,
+   "added_track": 6,
+   "removed_mm": 6.38,
+   "removed_track": 6
+  },
+  {
+   "net": "J2_RX1_P",
+   "layer": "F.Cu",
+   "added_mm": 6.99,
+   "added_track": 6,
+   "removed_mm": 6.99,
+   "removed_track": 6
+  },
+  {
+   "net": "J2_RX2_N",
+   "layer": "F.Cu",
+   "added_mm": 7.95,
+   "added_track": 9,
+   "removed_mm": 7.94,
+   "removed_track": 9
+  },
+  {
+   "net": "J2_RX2_P",
+   "layer": "F.Cu",
+   "added_mm": 7.72,
+   "added_track": 9,
+   "removed_mm": 7.73,
+   "removed_track": 9
+  },
+  {
+   "net": "J2_TX1_N",
+   "layer": "F.Cu",
+   "added_mm": 4.24,
+   "added_track": 7,
+   "removed_mm": 4.24,
+   "removed_track": 7
+  },
+  {
+   "net": "J2_TX1_P",
+   "layer": "F.Cu",
+   "added_mm": 4.24,
+   "added_track": 7,
+   "removed_mm": 4.24,
+   "removed_track": 7
+  },
+  {
+   "net": "J2_TX2_N",
+   "layer": "F.Cu",
+   "added_mm": 4.61,
+   "added_track": 7,
+   "removed_mm": 4.61,
+   "removed_track": 7
+  },
+  {
+   "net": "J2_TX2_P",
+   "layer": "F.Cu",
+   "added_mm": 5.83,
+   "added_track": 4,
+   "removed_mm": 5.83,
+   "removed_track": 4
+  },
+  {
+   "net": "USA_DM",
+   "layer": "B.Cu",
+   "added_mm": 1.91,
+   "added_track": 4,
+   "removed_mm": 1.91,
+   "removed_track": 4
+  },
+  {
+   "net": "USA_DM",
+   "layer": "F.Cu",
+   "added_mm": 3.12,
+   "added_track": 4,
+   "removed_mm": 3.12,
+   "removed_track": 4
+  },
+  {
+   "net": "USA_DP",
+   "layer": "B.Cu",
+   "added_mm": 1.32,
+   "added_track": 3,
+   "removed_mm": 1.32,
+   "removed_track": 3
+  },
+  {
+   "net": "USA_DP",
+   "layer": "F.Cu",
+   "added_mm": 1.62,
+   "added_track": 3,
+   "removed_mm": 1.62,
+   "removed_track": 3
+  },
+  {
+   "net": "USA_HRX_N",
+   "layer": "F.Cu",
+   "added_mm": 15.09,
+   "added_track": 2,
+   "removed_mm": 15.09,
+   "removed_track": 2
+  },
+  {
+   "net": "USA_HRX_P",
+   "layer": "F.Cu",
+   "added_mm": 15.64,
+   "added_track": 1,
+   "removed_mm": 15.64,
+   "removed_track": 1
+  },
+  {
+   "net": "USA_HTX_N",
+   "layer": "B.Cu",
+   "added_mm": 18.76,
+   "added_track": 6
+  },
+  {
+   "net": "USA_HTX_N",
+   "layer": "In2.Cu",
+   "removed_mm": 19.72,
+   "removed_track": 9
+  },
+  {
+   "net": "USA_HTX_P",
+   "layer": "B.Cu",
+   "added_mm": 18.57,
+   "added_track": 6
+  },
+  {
+   "net": "USA_HTX_P",
+   "layer": "In2.Cu",
+   "removed_mm": 19.68,
+   "removed_track": 9
+  },
+  {
+   "net": "USB_DM",
+   "layer": "F.Cu",
+   "added_mm": 3.12,
+   "added_track": 4,
+   "removed_mm": 3.12,
+   "removed_track": 4
+  },
+  {
+   "net": "USB_DM",
+   "layer": "In2.Cu",
+   "added_mm": 18.45,
+   "added_track": 14,
+   "removed_mm": 18.45,
+   "removed_track": 14
+  },
+  {
+   "net": "USB_DP",
+   "layer": "F.Cu",
+   "added_mm": 1.62,
+   "added_track": 3,
+   "removed_mm": 1.62,
+   "removed_track": 3
+  },
+  {
+   "net": "USB_DP",
+   "layer": "In2.Cu",
+   "added_mm": 19.56,
+   "added_track": 13,
+   "removed_mm": 19.56,
+   "removed_track": 13
+  },
+  {
+   "net": "USB_HRX_N",
+   "layer": "F.Cu",
+   "added_mm": 18.88,
+   "added_track": 1,
+   "removed_mm": 18.88,
+   "removed_track": 1
+  },
+  {
+   "net": "USB_HRX_P",
+   "layer": "F.Cu",
+   "added_mm": 9.23,
+   "added_track": 1,
+   "removed_mm": 9.23,
+   "removed_track": 1
+  },
+  {
+   "net": "USB_HTX_N",
+   "layer": "B.Cu",
+   "added_mm": 27.13,
+   "added_track": 7
+  },
+  {
+   "net": "USB_HTX_N",
+   "layer": "In2.Cu",
+   "removed_mm": 40.02,
+   "removed_track": 7
+  },
+  {
+   "net": "USB_HTX_P",
+   "layer": "B.Cu",
+   "added_mm": 27.01,
+   "added_track": 7
+  },
+  {
+   "net": "USB_HTX_P",
+   "layer": "In2.Cu",
+   "removed_mm": 40.24,
+   "removed_track": 9
+  }
+ ]
+}

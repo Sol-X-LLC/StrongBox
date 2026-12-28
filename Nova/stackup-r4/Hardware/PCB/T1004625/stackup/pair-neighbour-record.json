@@ -1,0 +1,12 @@
+{
+ "board_sha256": "982745b4e590ded95adc93630333e579daa2bf888bec6a39d7ae4eba553db2da",
+ "leg_mm_inside": {
+  "0.125": 25.4,
+  "0.17": 38.9,
+  "0.3": 141.8,
+  "0.6": 414.0
+ },
+ "lowest_mm": 0.0914,
+ "construction_rule_mm": 0.6,
+ "construction_rule_verdict": "FAIL"
+}

@@ -1,0 +1,1 @@
+zone fill: refill + save in KiCad 10.0.9 changed 0 bytes: the stored copper fills are current

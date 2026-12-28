@@ -1,0 +1,40 @@
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 142x55x21 --> 164010.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 1285 timesteps @7504808627.00 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 14934 timesteps (0.00s)
+Max. number of timesteps: 88385 ( --> 5.92 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Warning: No primitives found in property: Plane!
+Warning: No primitives found in property: Via!
+Warning: No primitives found in property: ViaFilling!
+Warning: No primitives found in property: Plane!
+Warning: No primitives found in property: Via!
+Warning: No primitives found in property: ViaFilling!
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         7062 || Speed:  288.8 MC/s (5.678e-04 s/TS) || Energy: ~1.46e-16 (- 0.00dB)
+[@        8s] Timestep:        15729 || Speed:  355.2 MC/s (4.617e-04 s/TS) || Energy: ~7.51e-24 (-76.15dB)
+RunFDTD: end-criteria of -60.00dB reached after 15729 timesteps (-76.15dB)
+Time for 15729 iterations with 164010.00 cells : 8.01 sec
+Speed: 321.97 MCells/s 
+[23:29:46][INFO] Adding ports
+[23:29:47][INFO] Processing all data from simulation. Calculating S-parameters and impedance
+[23:29:47][INFO] Postprocessing
+[23:29:47][INFO] Processing all data from simulation. Calculating Delay & Impedance
+[23:29:47][INFO] Processing all data from simulation. Calculating differential S-parameters and impedance
+[23:29:47][INFO] Creating and filling SE matrix
+[23:29:47][INFO] Creating and filling SDD matrix
+[23:29:47][INFO] Saved touchstone data_se.s4p
+[23:29:47][INFO] Saved touchstone data_sdd.s2p
+[23:29:47][INFO] Rendering S-parameter plots
+[23:29:47][INFO] Rendering impedance plots
+[23:29:47][INFO] Rendering smith charts
+[23:29:47][INFO] Rendering differential pair S-parameter plots
+[23:29:47][INFO] Rendering differential pair impedance plots
+[23:29:47][INFO] Rendering trace delay plots
+[23:29:47][INFO] Calculate channel response

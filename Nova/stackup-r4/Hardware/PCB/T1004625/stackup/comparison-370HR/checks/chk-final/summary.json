@@ -1,0 +1,13 @@
+{
+ "kicad": "10.0.9",
+ "drc_violations": 0,
+ "unconnected": 0,
+ "schematic_parity": 0,
+ "erc_violations": 0,
+ "drc_types": {},
+ "sha256": [
+  "33113b48322189a1a17e70410711945f62bc3821534142179665d9f22c1f0b35  T1004625-Orin-Camera-Connection.kicad_pcb",
+  "11b5eb40771383267289afad0674ce37c93530dc4b5029594d465cceb4ef3879  T1004625-Orin-Camera-Connection.kicad_pro",
+  "4808e324c9bf9346e652f69cd770fd15deefa9b7d8333a930d8891d35d849f91  T1004625-Orin-Camera-Connection.kicad_sch"
+ ]
+}

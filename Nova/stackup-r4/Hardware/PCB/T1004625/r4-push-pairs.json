@@ -1,0 +1,89 @@
+{
+ "moves": [
+  {
+   "job": "DS4-DS5-usb2",
+   "nets": [
+    "DS4_DM",
+    "DS4_DP"
+   ],
+   "layer": "In2.Cu",
+   "move_mm": -0.3,
+   "length_mm": 36.8,
+   "at": [
+    101.15,
+    39.19
+   ],
+   "gain": 2.66
+  },
+  {
+   "job": "DS4-DS5-usb2",
+   "nets": [
+    "DS4_DM",
+    "DS4_DP"
+   ],
+   "layer": "In2.Cu",
+   "move_mm": -0.35,
+   "length_mm": 3.85,
+   "at": [
+    76.98,
+    39.31
+   ],
+   "gain": 0.61
+  },
+  {
+   "job": "DS8-ss",
+   "nets": [
+    "DS8_HTX_N",
+    "DS8_HTX_P"
+   ],
+   "layer": "F.Cu",
+   "move_mm": -0.2,
+   "length_mm": 16.9,
+   "at": [
+    114.94,
+    121.23
+   ],
+   "gain": 1.39
+  },
+  {
+   "job": "DS5-ss",
+   "nets": [
+    "DS5_HTX_N",
+    "DS5_HTX_P"
+   ],
+   "layer": "F.Cu",
+   "move_mm": -0.2,
+   "length_mm": 29.3,
+   "at": [
+    112.53,
+    44.11
+   ],
+   "gain": 2.41
+  },
+  {
+   "job": "DS5-ss",
+   "nets": [
+    "DS5_HTX_N",
+    "DS5_HTX_P"
+   ],
+   "layer": "F.Cu",
+   "move_mm": -0.15,
+   "length_mm": 12.3,
+   "at": [
+    90.77,
+    39.44
+   ],
+   "gain": 0.68
+  }
+ ],
+ "nets_touched": [
+  "DS4_DM",
+  "DS4_DP",
+  "DS5_HTX_N",
+  "DS5_HTX_P",
+  "DS8_HTX_N",
+  "DS8_HTX_P"
+ ],
+ "clearance_mm": 0.095,
+ "keep_mm": 0.3
+}

@@ -1,0 +1,1708 @@
+{
+ "inputs": {
+  "rows_sha256": {
+   "R4": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "R6": "10c261c6358085190581bc0c90a001f467e93bd9405d74ceba7f27ef9bf831e6"
+  },
+  "cases": {
+   "R4_outer": {
+    "kind": "ms",
+    "nominal": {
+     "w": 0.3,
+     "s": 0.17,
+     "h": 0.2,
+     "t": 0.043,
+     "er": 3.52,
+     "tm": 0.02,
+     "erm": 3.5,
+     "etch": 0.0
+    }
+   },
+   "R4_outer_LoPro": {
+    "kind": "ms",
+    "nominal": {
+     "w": 0.3,
+     "s": 0.17,
+     "h": 0.209,
+     "t": 0.043,
+     "er": 3.52,
+     "tm": 0.02,
+     "erm": 3.5,
+     "etch": 0.0
+    }
+   },
+   "R4_inner": {
+    "kind": "sl",
+    "nominal": {
+     "w": 0.16,
+     "s": 0.125,
+     "below": 0.203,
+     "above": 0.187,
+     "t": 0.018,
+     "er_below": 3.55,
+     "er_above": 3.52,
+     "etch": 0.0
+    }
+   },
+   "R6_outer": {
+    "kind": "ms",
+    "nominal": {
+     "w": 0.3,
+     "s": 0.17,
+     "h": 0.203,
+     "t": 0.043,
+     "er": 3.55,
+     "tm": 0.02,
+     "erm": 3.5,
+     "etch": 0.0
+    }
+   },
+   "R6_inner": {
+    "kind": "sl",
+    "nominal": {
+     "w": 0.16,
+     "s": 0.125,
+     "below": 0.203,
+     "above": 0.183,
+     "t": 0.018,
+     "er_below": 3.55,
+     "er_above": 3.52,
+     "etch": 0.0
+    }
+   }
+  }
+ },
+ "thickness": {
+  "R4": {
+   "nominal_mm": 1.617,
+   "rss_mm": [
+    1.524,
+    1.702
+   ],
+   "all_worst_mm": [
+    1.312,
+    1.872
+   ],
+   "window_mm": [
+    1.44,
+    1.76
+   ]
+  },
+  "R6": {
+   "nominal_mm": 1.613,
+   "rss_mm": [
+    1.524,
+    1.694
+   ],
+   "all_worst_mm": [
+    1.321,
+    1.857
+   ],
+   "window_mm": [
+    1.44,
+    1.76
+   ]
+  }
+ },
+ "R4_outer_A": {
+  "hmin_um": [
+   2,
+   1,
+   0.5
+  ],
+  "zdiff": [
+   89.221,
+   89.29,
+   89.324
+  ],
+  "extrapolated": 89.36,
+  "mesh_1um_to_0p5um_pct": 0.038
+ },
+ "R4_outer_B": {
+  "levels": [
+   {
+    "hmin_um": 2.0,
+    "zdiff": 89.35490543458887,
+    "eeff_odd": 2.522641449676839
+   },
+   {
+    "hmin_um": 1.0,
+    "zdiff": 89.41560269116424,
+    "eeff_odd": 2.522577701323668
+   },
+   {
+    "hmin_um": 0.5,
+    "zdiff": 89.44060272441,
+    "eeff_odd": 2.52258021330925
+   }
+  ],
+  "extrapolated": 89.46
+ },
+ "R4_outer_tol_published": {
+  "nominal_2um": 89.22,
+  "single": {
+   "dielectric thickness": {
+    "param": "h",
+    "range": [
+     0.164,
+     0.236
+    ],
+    "zdiff_at_low": 83.24,
+    "zdiff_at_high": 93.65,
+    "rss_range": [
+     0.1745,
+     0.2255
+    ]
+   },
+   "dielectric Dk": {
+    "param": "er",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 90.12,
+    "zdiff_at_high": 88.35,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "finished copper": {
+    "param": "t",
+    "range": [
+     0.033,
+     0.05
+    ],
+    "zdiff_at_low": 91.3,
+    "zdiff_at_high": 87.88,
+    "rss_range": [
+     0.033,
+     0.05
+    ]
+   },
+   "mask thickness": {
+    "param": "tm",
+    "range": [
+     0.0,
+     0.025
+    ],
+    "zdiff_at_low": 94.5,
+    "zdiff_at_high": 88.24,
+    "rss_range": [
+     0.0,
+     0.025
+    ]
+   },
+   "mask Dk": {
+    "param": "erm",
+    "range": [
+     3.3,
+     3.9
+    ],
+    "zdiff_at_low": 89.53,
+    "zdiff_at_high": 88.64,
+    "rss_range": [
+     3.3,
+     3.9
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.01
+    ],
+    "zdiff_at_low": 89.22,
+    "zdiff_at_high": 91.07,
+    "rss_range": [
+     0.0,
+     0.01
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.286,
+     0.314
+    ],
+    "zdiff_at_low": 92.73,
+    "zdiff_at_high": 85.73,
+    "rss_range": [
+     0.286,
+     0.314
+    ]
+   }
+  },
+  "rss": [
+   83.54,
+   96.93
+  ],
+  "rss_plies_added_linearly": [
+   82.02,
+   97.49
+  ],
+  "all_worst": [
+   76.62,
+   108.76
+  ],
+  "additive": [
+   75.97,
+   107.57
+  ],
+  "all_worst_low_inputs": {
+   "h": 0.164,
+   "er": 3.62,
+   "t": 0.05,
+   "tm": 0.025,
+   "erm": 3.9,
+   "etch": 0.0,
+   "w": 0.314
+  },
+  "all_worst_high_inputs": {
+   "h": 0.236,
+   "er": 3.42,
+   "t": 0.033,
+   "tm": 0.0,
+   "erm": 3.3,
+   "etch": 0.01,
+   "w": 0.286
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R4_outer_tol_fab_note": {
+  "nominal_2um": 89.22,
+  "single": {
+   "dielectric thickness": {
+    "param": "h",
+    "range": [
+     0.185,
+     0.215
+    ],
+    "zdiff_at_low": 86.96,
+    "zdiff_at_high": 91.22,
+    "rss_range": [
+     0.185,
+     0.215
+    ]
+   },
+   "dielectric Dk": {
+    "param": "er",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 90.12,
+    "zdiff_at_high": 88.35,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "finished copper": {
+    "param": "t",
+    "range": [
+     0.038,
+     0.048
+    ],
+    "zdiff_at_low": 90.24,
+    "zdiff_at_high": 88.25,
+    "rss_range": [
+     0.038,
+     0.048
+    ]
+   },
+   "mask thickness": {
+    "param": "tm",
+    "range": [
+     0.01,
+     0.025
+    ],
+    "zdiff_at_low": 91.5,
+    "zdiff_at_high": 88.24,
+    "rss_range": [
+     0.01,
+     0.025
+    ]
+   },
+   "mask Dk": {
+    "param": "erm",
+    "range": [
+     3.3,
+     3.9
+    ],
+    "zdiff_at_low": 89.53,
+    "zdiff_at_high": 88.64,
+    "rss_range": [
+     3.3,
+     3.9
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.01
+    ],
+    "zdiff_at_low": 89.22,
+    "zdiff_at_high": 91.07,
+    "rss_range": [
+     0.0,
+     0.01
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.29,
+     0.31
+    ],
+    "zdiff_at_low": 91.73,
+    "zdiff_at_high": 86.72,
+    "rss_range": [
+     0.29,
+     0.31
+    ]
+   }
+  },
+  "rss": [
+   85.43,
+   93.78
+  ],
+  "rss_plies_added_linearly": [
+   85.43,
+   93.78
+  ],
+  "all_worst": [
+   81.25,
+   100.2
+  ],
+  "additive": [
+   81.06,
+   100.07
+  ],
+  "all_worst_low_inputs": {
+   "h": 0.185,
+   "er": 3.62,
+   "t": 0.048,
+   "tm": 0.025,
+   "erm": 3.9,
+   "etch": 0.0,
+   "w": 0.31
+  },
+  "all_worst_high_inputs": {
+   "h": 0.215,
+   "er": 3.42,
+   "t": 0.038,
+   "tm": 0.01,
+   "erm": 3.3,
+   "etch": 0.01,
+   "w": 0.29
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R4_outer_LoPro_A": {
+  "hmin_um": [
+   2,
+   1,
+   0.5
+  ],
+  "zdiff": [
+   90.45,
+   90.521,
+   90.555
+  ],
+  "extrapolated": 90.59,
+  "mesh_1um_to_0p5um_pct": 0.038
+ },
+ "R4_outer_LoPro_B": {
+  "levels": [
+   {
+    "hmin_um": 2.0,
+    "zdiff": 90.58741672597351,
+    "eeff_odd": 2.5125788298737586
+   },
+   {
+    "hmin_um": 1.0,
+    "zdiff": 90.6499695216646,
+    "eeff_odd": 2.51250772696476
+   },
+   {
+    "hmin_um": 0.5,
+    "zdiff": 90.67574407500378,
+    "eeff_odd": 2.512507271751955
+   }
+  ],
+  "extrapolated": 90.69
+ },
+ "R4_outer_LoPro_tol_published": {
+  "nominal_2um": 90.45,
+  "single": {
+   "dielectric thickness": {
+    "param": "h",
+    "range": [
+     0.173,
+     0.245
+    ],
+    "zdiff_at_low": 84.92,
+    "zdiff_at_high": 94.57,
+    "rss_range": [
+     0.1835,
+     0.2345
+    ]
+   },
+   "dielectric Dk": {
+    "param": "er",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 91.36,
+    "zdiff_at_high": 89.57,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "finished copper": {
+    "param": "t",
+    "range": [
+     0.033,
+     0.05
+    ],
+    "zdiff_at_low": 92.58,
+    "zdiff_at_high": 89.07,
+    "rss_range": [
+     0.033,
+     0.05
+    ]
+   },
+   "mask thickness": {
+    "param": "tm",
+    "range": [
+     0.0,
+     0.025
+    ],
+    "zdiff_at_low": 95.84,
+    "zdiff_at_high": 89.45,
+    "rss_range": [
+     0.0,
+     0.025
+    ]
+   },
+   "mask Dk": {
+    "param": "erm",
+    "range": [
+     3.3,
+     3.9
+    ],
+    "zdiff_at_low": 90.76,
+    "zdiff_at_high": 89.86,
+    "rss_range": [
+     3.3,
+     3.9
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.01
+    ],
+    "zdiff_at_low": 90.45,
+    "zdiff_at_high": 92.33,
+    "rss_range": [
+     0.0,
+     0.01
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.286,
+     0.314
+    ],
+    "zdiff_at_low": 94.01,
+    "zdiff_at_high": 86.9,
+    "rss_range": [
+     0.286,
+     0.314
+    ]
+   }
+  },
+  "rss": [
+   84.92,
+   98.19
+  ],
+  "rss_plies_added_linearly": [
+   83.58,
+   98.68
+  ],
+  "all_worst": [
+   78.13,
+   109.87
+  ],
+  "additive": [
+   77.52,
+   108.75
+  ],
+  "all_worst_low_inputs": {
+   "h": 0.173,
+   "er": 3.62,
+   "t": 0.05,
+   "tm": 0.025,
+   "erm": 3.9,
+   "etch": 0.0,
+   "w": 0.314
+  },
+  "all_worst_high_inputs": {
+   "h": 0.245,
+   "er": 3.42,
+   "t": 0.033,
+   "tm": 0.0,
+   "erm": 3.3,
+   "etch": 0.01,
+   "w": 0.286
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R4_outer_LoPro_tol_fab_note": {
+  "nominal_2um": 90.45,
+  "single": {
+   "dielectric thickness": {
+    "param": "h",
+    "range": [
+     0.194,
+     0.224
+    ],
+    "zdiff_at_low": 88.35,
+    "zdiff_at_high": 92.32,
+    "rss_range": [
+     0.194,
+     0.224
+    ]
+   },
+   "dielectric Dk": {
+    "param": "er",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 91.36,
+    "zdiff_at_high": 89.57,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "finished copper": {
+    "param": "t",
+    "range": [
+     0.038,
+     0.048
+    ],
+    "zdiff_at_low": 91.49,
+    "zdiff_at_high": 89.46,
+    "rss_range": [
+     0.038,
+     0.048
+    ]
+   },
+   "mask thickness": {
+    "param": "tm",
+    "range": [
+     0.01,
+     0.025
+    ],
+    "zdiff_at_low": 92.78,
+    "zdiff_at_high": 89.45,
+    "rss_range": [
+     0.01,
+     0.025
+    ]
+   },
+   "mask Dk": {
+    "param": "erm",
+    "range": [
+     3.3,
+     3.9
+    ],
+    "zdiff_at_low": 90.76,
+    "zdiff_at_high": 89.86,
+    "rss_range": [
+     3.3,
+     3.9
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.01
+    ],
+    "zdiff_at_low": 90.45,
+    "zdiff_at_high": 92.33,
+    "rss_range": [
+     0.0,
+     0.01
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.29,
+     0.31
+    ],
+    "zdiff_at_low": 92.99,
+    "zdiff_at_high": 87.91,
+    "rss_range": [
+     0.29,
+     0.31
+    ]
+   }
+  },
+  "rss": [
+   86.71,
+   95.02
+  ],
+  "rss_plies_added_linearly": [
+   86.71,
+   95.02
+  ],
+  "all_worst": [
+   82.52,
+   101.44
+  ],
+  "additive": [
+   82.35,
+   101.33
+  ],
+  "all_worst_low_inputs": {
+   "h": 0.194,
+   "er": 3.62,
+   "t": 0.048,
+   "tm": 0.025,
+   "erm": 3.9,
+   "etch": 0.0,
+   "w": 0.31
+  },
+  "all_worst_high_inputs": {
+   "h": 0.224,
+   "er": 3.42,
+   "t": 0.038,
+   "tm": 0.01,
+   "erm": 3.3,
+   "etch": 0.01,
+   "w": 0.29
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R4_inner_A": {
+  "hmin_um": [
+   2,
+   1,
+   0.5
+  ],
+  "zdiff": [
+   89.681,
+   89.817,
+   89.87
+  ],
+  "extrapolated": 89.9,
+  "mesh_1um_to_0p5um_pct": 0.059
+ },
+ "R4_inner_B": {
+  "levels": [
+   {
+    "hmin_um": 2.0,
+    "zdiff": 89.81569570603575,
+    "eeff_odd": 3.533358372674508
+   },
+   {
+    "hmin_um": 1.0,
+    "zdiff": 89.93468259882266,
+    "eeff_odd": 3.5333468495371823
+   },
+   {
+    "hmin_um": 0.5,
+    "zdiff": 89.98366485748417,
+    "eeff_odd": 3.533341006251982
+   }
+  ],
+  "extrapolated": 90.02
+ },
+ "R4_inner_tol_published": {
+  "nominal_2um": 89.68,
+  "single": {
+   "pressed bondply": {
+    "param": "above",
+    "range": [
+     0.147,
+     0.223
+    ],
+    "zdiff_at_low": 86.1,
+    "zdiff_at_high": 91.63,
+    "rss_range": [
+     0.1615,
+     0.2125
+    ]
+   },
+   "core thickness": {
+    "param": "below",
+    "range": [
+     0.178,
+     0.228
+    ],
+    "zdiff_at_low": 88.1,
+    "zdiff_at_high": 90.83,
+    "rss_range": [
+     0.178,
+     0.228
+    ]
+   },
+   "core Dk": {
+    "param": "er_below",
+    "range": [
+     3.33,
+     3.55
+    ],
+    "zdiff_at_low": 90.95,
+    "zdiff_at_high": 89.68,
+    "rss_range": [
+     3.33,
+     3.55
+    ]
+   },
+   "bondply Dk": {
+    "param": "er_above",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 90.39,
+    "zdiff_at_high": 88.99,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "inner copper": {
+    "param": "t",
+    "range": [
+     0.015,
+     0.02
+    ],
+    "zdiff_at_low": 91.15,
+    "zdiff_at_high": 88.74,
+    "rss_range": [
+     0.015,
+     0.02
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.005
+    ],
+    "zdiff_at_low": 89.68,
+    "zdiff_at_high": 91.65,
+    "rss_range": [
+     0.0,
+     0.005
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.149,
+     0.171
+    ],
+    "zdiff_at_low": 93.98,
+    "zdiff_at_high": 85.53,
+    "rss_range": [
+     0.149,
+     0.171
+    ]
+   }
+  },
+  "rss": [
+   84.65,
+   95.17
+  ],
+  "rss_plies_added_linearly": [
+   83.86,
+   95.32
+  ],
+  "all_worst": [
+   79.29,
+   103.35
+  ],
+  "additive": [
+   78.74,
+   102.51
+  ],
+  "all_worst_low_inputs": {
+   "above": 0.147,
+   "below": 0.178,
+   "er_below": 3.55,
+   "er_above": 3.62,
+   "t": 0.02,
+   "etch": 0.0,
+   "w": 0.171
+  },
+  "all_worst_high_inputs": {
+   "above": 0.223,
+   "below": 0.228,
+   "er_below": 3.33,
+   "er_above": 3.42,
+   "t": 0.015,
+   "etch": 0.005,
+   "w": 0.149
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R4_inner_tol_fab_note": {
+  "nominal_2um": 89.68,
+  "single": {
+   "pressed bondply": {
+    "param": "above",
+    "range": [
+     0.172,
+     0.202
+    ],
+    "zdiff_at_low": 88.55,
+    "zdiff_at_high": 90.6,
+    "rss_range": [
+     0.172,
+     0.202
+    ]
+   },
+   "core thickness": {
+    "param": "below",
+    "range": [
+     0.178,
+     0.228
+    ],
+    "zdiff_at_low": 88.1,
+    "zdiff_at_high": 90.83,
+    "rss_range": [
+     0.178,
+     0.228
+    ]
+   },
+   "core Dk": {
+    "param": "er_below",
+    "range": [
+     3.33,
+     3.55
+    ],
+    "zdiff_at_low": 90.95,
+    "zdiff_at_high": 89.68,
+    "rss_range": [
+     3.33,
+     3.55
+    ]
+   },
+   "bondply Dk": {
+    "param": "er_above",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 90.39,
+    "zdiff_at_high": 88.99,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "inner copper": {
+    "param": "t",
+    "range": [
+     0.015,
+     0.02
+    ],
+    "zdiff_at_low": 91.15,
+    "zdiff_at_high": 88.74,
+    "rss_range": [
+     0.015,
+     0.02
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.005
+    ],
+    "zdiff_at_low": 89.68,
+    "zdiff_at_high": 91.65,
+    "rss_range": [
+     0.0,
+     0.005
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.152,
+     0.168
+    ],
+    "zdiff_at_low": 92.8,
+    "zdiff_at_high": 86.65,
+    "rss_range": [
+     0.152,
+     0.168
+    ]
+   }
+  },
+  "rss": [
+   85.9,
+   94.16
+  ],
+  "rss_plies_added_linearly": [
+   85.9,
+   94.16
+  ],
+  "all_worst": [
+   82.56,
+   100.87
+  ],
+  "additive": [
+   82.31,
+   100.28
+  ],
+  "all_worst_low_inputs": {
+   "above": 0.172,
+   "below": 0.178,
+   "er_below": 3.55,
+   "er_above": 3.62,
+   "t": 0.02,
+   "etch": 0.0,
+   "w": 0.168
+  },
+  "all_worst_high_inputs": {
+   "above": 0.202,
+   "below": 0.228,
+   "er_below": 3.33,
+   "er_above": 3.42,
+   "t": 0.015,
+   "etch": 0.005,
+   "w": 0.152
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R6_outer_A": {
+  "hmin_um": [
+   2,
+   1,
+   0.5
+  ],
+  "zdiff": [
+   89.375,
+   89.444,
+   89.478
+  ],
+  "extrapolated": 89.51,
+  "mesh_1um_to_0p5um_pct": 0.038
+ },
+ "R6_outer_B": {
+  "levels": [
+   {
+    "hmin_um": 2.0,
+    "zdiff": 89.50973080221495,
+    "eeff_odd": 2.534204753019398
+   },
+   {
+    "hmin_um": 1.0,
+    "zdiff": 89.57098628482112,
+    "eeff_odd": 2.534131437144382
+   },
+   {
+    "hmin_um": 0.5,
+    "zdiff": 89.59622843624015,
+    "eeff_odd": 2.534129706922298
+   }
+  ],
+  "extrapolated": 89.61
+ },
+ "R6_outer_tol_published": {
+  "nominal_2um": 89.38,
+  "single": {
+   "dielectric thickness": {
+    "param": "h",
+    "range": [
+     0.178,
+     0.228
+    ],
+    "zdiff_at_low": 85.54,
+    "zdiff_at_high": 92.5,
+    "rss_range": [
+     0.178,
+     0.228
+    ]
+   },
+   "dielectric Dk": {
+    "param": "er",
+    "range": [
+     3.33,
+     3.55
+    ],
+    "zdiff_at_low": 91.38,
+    "zdiff_at_high": 89.38,
+    "rss_range": [
+     3.33,
+     3.55
+    ]
+   },
+   "finished copper": {
+    "param": "t",
+    "range": [
+     0.033,
+     0.05
+    ],
+    "zdiff_at_low": 91.46,
+    "zdiff_at_high": 88.03,
+    "rss_range": [
+     0.033,
+     0.05
+    ]
+   },
+   "mask thickness": {
+    "param": "tm",
+    "range": [
+     0.0,
+     0.025
+    ],
+    "zdiff_at_low": 94.65,
+    "zdiff_at_high": 88.4,
+    "rss_range": [
+     0.0,
+     0.025
+    ]
+   },
+   "mask Dk": {
+    "param": "erm",
+    "range": [
+     3.3,
+     3.9
+    ],
+    "zdiff_at_low": 89.68,
+    "zdiff_at_high": 88.8,
+    "rss_range": [
+     3.3,
+     3.9
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.01
+    ],
+    "zdiff_at_low": 89.38,
+    "zdiff_at_high": 91.22,
+    "rss_range": [
+     0.0,
+     0.01
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.286,
+     0.314
+    ],
+    "zdiff_at_low": 92.89,
+    "zdiff_at_high": 85.88,
+    "rss_range": [
+     0.286,
+     0.314
+    ]
+   }
+  },
+  "rss": [
+   83.89,
+   97.24
+  ],
+  "rss_plies_added_linearly": [
+   83.89,
+   97.24
+  ],
+  "all_worst": [
+   79.44,
+   108.81
+  ],
+  "additive": [
+   79.13,
+   107.54
+  ],
+  "all_worst_low_inputs": {
+   "h": 0.178,
+   "er": 3.55,
+   "t": 0.05,
+   "tm": 0.025,
+   "erm": 3.9,
+   "etch": 0.0,
+   "w": 0.314
+  },
+  "all_worst_high_inputs": {
+   "h": 0.228,
+   "er": 3.33,
+   "t": 0.033,
+   "tm": 0.0,
+   "erm": 3.3,
+   "etch": 0.01,
+   "w": 0.286
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R6_outer_tol_fab_note": {
+  "nominal_2um": 89.38,
+  "single": {
+   "dielectric thickness": {
+    "param": "h",
+    "range": [
+     0.178,
+     0.228
+    ],
+    "zdiff_at_low": 85.54,
+    "zdiff_at_high": 92.5,
+    "rss_range": [
+     0.178,
+     0.228
+    ]
+   },
+   "dielectric Dk": {
+    "param": "er",
+    "range": [
+     3.33,
+     3.55
+    ],
+    "zdiff_at_low": 91.38,
+    "zdiff_at_high": 89.38,
+    "rss_range": [
+     3.33,
+     3.55
+    ]
+   },
+   "finished copper": {
+    "param": "t",
+    "range": [
+     0.038,
+     0.048
+    ],
+    "zdiff_at_low": 90.39,
+    "zdiff_at_high": 88.4,
+    "rss_range": [
+     0.038,
+     0.048
+    ]
+   },
+   "mask thickness": {
+    "param": "tm",
+    "range": [
+     0.01,
+     0.025
+    ],
+    "zdiff_at_low": 91.65,
+    "zdiff_at_high": 88.4,
+    "rss_range": [
+     0.01,
+     0.025
+    ]
+   },
+   "mask Dk": {
+    "param": "erm",
+    "range": [
+     3.3,
+     3.9
+    ],
+    "zdiff_at_low": 89.68,
+    "zdiff_at_high": 88.8,
+    "rss_range": [
+     3.3,
+     3.9
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.01
+    ],
+    "zdiff_at_low": 89.38,
+    "zdiff_at_high": 91.22,
+    "rss_range": [
+     0.0,
+     0.01
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.29,
+     0.31
+    ],
+    "zdiff_at_low": 91.88,
+    "zdiff_at_high": 86.87,
+    "rss_range": [
+     0.29,
+     0.31
+    ]
+   }
+  },
+  "rss": [
+   84.56,
+   94.84
+  ],
+  "rss_plies_added_linearly": [
+   84.56,
+   94.84
+  ],
+  "all_worst": [
+   80.72,
+   102.95
+  ],
+  "additive": [
+   80.51,
+   102.47
+  ],
+  "all_worst_low_inputs": {
+   "h": 0.178,
+   "er": 3.55,
+   "t": 0.048,
+   "tm": 0.025,
+   "erm": 3.9,
+   "etch": 0.0,
+   "w": 0.31
+  },
+  "all_worst_high_inputs": {
+   "h": 0.228,
+   "er": 3.33,
+   "t": 0.038,
+   "tm": 0.01,
+   "erm": 3.3,
+   "etch": 0.01,
+   "w": 0.29
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R6_inner_A": {
+  "hmin_um": [
+   2,
+   1,
+   0.5
+  ],
+  "zdiff": [
+   89.406,
+   89.532,
+   89.593
+  ],
+  "extrapolated": 89.65,
+  "mesh_1um_to_0p5um_pct": 0.068
+ },
+ "R6_inner_B": {
+  "levels": [
+   {
+    "hmin_um": 2.0,
+    "zdiff": 89.53939990332164,
+    "eeff_odd": 3.533315097886077
+   },
+   {
+    "hmin_um": 1.0,
+    "zdiff": 89.65419765106907,
+    "eeff_odd": 3.53330309395946
+   },
+   {
+    "hmin_um": 0.5,
+    "zdiff": 89.7060892113372,
+    "eeff_odd": 3.5332976494995125
+   }
+  ],
+  "extrapolated": 89.75
+ },
+ "R6_inner_tol_published": {
+  "nominal_2um": 89.41,
+  "single": {
+   "pressed bondply": {
+    "param": "above",
+    "range": [
+     0.143,
+     0.219
+    ],
+    "zdiff_at_low": 85.61,
+    "zdiff_at_high": 91.46,
+    "rss_range": [
+     0.1575,
+     0.2085
+    ]
+   },
+   "core thickness": {
+    "param": "below",
+    "range": [
+     0.178,
+     0.228
+    ],
+    "zdiff_at_low": 87.84,
+    "zdiff_at_high": 90.55,
+    "rss_range": [
+     0.178,
+     0.228
+    ]
+   },
+   "core Dk": {
+    "param": "er_below",
+    "range": [
+     3.33,
+     3.55
+    ],
+    "zdiff_at_low": 90.67,
+    "zdiff_at_high": 89.41,
+    "rss_range": [
+     3.33,
+     3.55
+    ]
+   },
+   "bondply Dk": {
+    "param": "er_above",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 90.12,
+    "zdiff_at_high": 88.71,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "inner copper": {
+    "param": "t",
+    "range": [
+     0.015,
+     0.02
+    ],
+    "zdiff_at_low": 90.87,
+    "zdiff_at_high": 88.47,
+    "rss_range": [
+     0.015,
+     0.02
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.005
+    ],
+    "zdiff_at_low": 89.41,
+    "zdiff_at_high": 91.37,
+    "rss_range": [
+     0.0,
+     0.005
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.149,
+     0.171
+    ],
+    "zdiff_at_low": 93.7,
+    "zdiff_at_high": 85.27,
+    "rss_range": [
+     0.149,
+     0.171
+    ]
+   }
+  },
+  "rss": [
+   84.34,
+   94.9
+  ],
+  "rss_plies_added_linearly": [
+   83.46,
+   95.06
+  ],
+  "all_worst": [
+   78.85,
+   103.15
+  ],
+  "additive": [
+   78.28,
+   102.29
+  ],
+  "all_worst_low_inputs": {
+   "above": 0.143,
+   "below": 0.178,
+   "er_below": 3.55,
+   "er_above": 3.62,
+   "t": 0.02,
+   "etch": 0.0,
+   "w": 0.171
+  },
+  "all_worst_high_inputs": {
+   "above": 0.219,
+   "below": 0.228,
+   "er_below": 3.33,
+   "er_above": 3.42,
+   "t": 0.015,
+   "etch": 0.005,
+   "w": 0.149
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R6_inner_tol_fab_note": {
+  "nominal_2um": 89.41,
+  "single": {
+   "pressed bondply": {
+    "param": "above",
+    "range": [
+     0.168,
+     0.198
+    ],
+    "zdiff_at_low": 88.22,
+    "zdiff_at_high": 90.37,
+    "rss_range": [
+     0.168,
+     0.198
+    ]
+   },
+   "core thickness": {
+    "param": "below",
+    "range": [
+     0.178,
+     0.228
+    ],
+    "zdiff_at_low": 87.84,
+    "zdiff_at_high": 90.55,
+    "rss_range": [
+     0.178,
+     0.228
+    ]
+   },
+   "core Dk": {
+    "param": "er_below",
+    "range": [
+     3.33,
+     3.55
+    ],
+    "zdiff_at_low": 90.67,
+    "zdiff_at_high": 89.41,
+    "rss_range": [
+     3.33,
+     3.55
+    ]
+   },
+   "bondply Dk": {
+    "param": "er_above",
+    "range": [
+     3.42,
+     3.62
+    ],
+    "zdiff_at_low": 90.12,
+    "zdiff_at_high": 88.71,
+    "rss_range": [
+     3.42,
+     3.62
+    ]
+   },
+   "inner copper": {
+    "param": "t",
+    "range": [
+     0.015,
+     0.02
+    ],
+    "zdiff_at_low": 90.87,
+    "zdiff_at_high": 88.47,
+    "rss_range": [
+     0.015,
+     0.02
+    ]
+   },
+   "etch trapezoid per side": {
+    "param": "etch",
+    "range": [
+     0.0,
+     0.005
+    ],
+    "zdiff_at_low": 89.41,
+    "zdiff_at_high": 91.37,
+    "rss_range": [
+     0.0,
+     0.005
+    ]
+   },
+   "etched width": {
+    "param": "w",
+    "range": [
+     0.152,
+     0.168
+    ],
+    "zdiff_at_low": 92.51,
+    "zdiff_at_high": 86.39,
+    "rss_range": [
+     0.152,
+     0.168
+    ]
+   }
+  },
+  "rss": [
+   85.62,
+   93.88
+  ],
+  "rss_plies_added_linearly": [
+   85.62,
+   93.88
+  ],
+  "all_worst": [
+   82.26,
+   100.61
+  ],
+  "additive": [
+   82.0,
+   100.02
+  ],
+  "all_worst_low_inputs": {
+   "above": 0.168,
+   "below": 0.178,
+   "er_below": 3.55,
+   "er_above": 3.62,
+   "t": 0.02,
+   "etch": 0.0,
+   "w": 0.168
+  },
+  "all_worst_high_inputs": {
+   "above": 0.198,
+   "below": 0.228,
+   "er_below": 3.33,
+   "er_above": 3.42,
+   "t": 0.015,
+   "etch": 0.005,
+   "w": 0.152
+  },
+  "rss_verdict": "PASS",
+  "rss_plies_added_linearly_verdict": "PASS",
+  "all_worst_verdict": "FAIL"
+ },
+ "R4_outer_loss_delay": {
+  "eeff_odd": 2.523,
+  "tpd_ps_per_mm": 5.2984,
+  "2.5 GHz": {
+   "dB_per_mm_Rq1": 0.00694,
+   "dB_per_mm_Rq2": 0.00823,
+   "dB_per_mm_Rq2.8": 0.00854
+  },
+  "5.0 GHz": {
+   "dB_per_mm_Rq1": 0.01207,
+   "dB_per_mm_Rq2": 0.0133,
+   "dB_per_mm_Rq2.8": 0.01353
+  }
+ },
+ "R4_outer_LoPro_loss_delay": {
+  "eeff_odd": 2.513,
+  "tpd_ps_per_mm": 5.2878,
+  "2.5 GHz": {
+   "dB_per_mm_Rq1": 0.00687,
+   "dB_per_mm_Rq2": 0.00813,
+   "dB_per_mm_Rq2.8": 0.00844
+  },
+  "5.0 GHz": {
+   "dB_per_mm_Rq1": 0.01195,
+   "dB_per_mm_Rq2": 0.01316,
+   "dB_per_mm_Rq2.8": 0.01339
+  }
+ },
+ "R4_inner_loss_delay": {
+  "eeff_odd": 3.5334,
+  "tpd_ps_per_mm": 6.2701,
+  "2.5 GHz": {
+   "dB_per_mm_Rq1": 0.01049,
+   "dB_per_mm_Rq2": 0.0129,
+   "dB_per_mm_Rq2.8": 0.01349
+  },
+  "5.0 GHz": {
+   "dB_per_mm_Rq1": 0.01765,
+   "dB_per_mm_Rq2": 0.01996,
+   "dB_per_mm_Rq2.8": 0.02039
+  }
+ },
+ "R6_outer_loss_delay": {
+  "eeff_odd": 2.5346,
+  "tpd_ps_per_mm": 5.3105,
+  "2.5 GHz": {
+   "dB_per_mm_Rq1": 0.00645,
+   "dB_per_mm_Rq2": 0.00773,
+   "dB_per_mm_Rq2.8": 0.00805
+  },
+  "5.0 GHz": {
+   "dB_per_mm_Rq1": 0.01119,
+   "dB_per_mm_Rq2": 0.01242,
+   "dB_per_mm_Rq2.8": 0.01265
+  }
+ },
+ "R6_inner_loss_delay": {
+  "eeff_odd": 3.5333,
+  "tpd_ps_per_mm": 6.27,
+  "2.5 GHz": {
+   "dB_per_mm_Rq1": 0.01054,
+   "dB_per_mm_Rq2": 0.01297,
+   "dB_per_mm_Rq2.8": 0.01356
+  },
+  "5.0 GHz": {
+   "dB_per_mm_Rq1": 0.01773,
+   "dB_per_mm_Rq2": 0.02005,
+   "dB_per_mm_Rq2.8": 0.02049
+  }
+ },
+ "R4_outer_pressed_sweep": {
+  "0.164": 83.3,
+  "0.1745": 85.25,
+  "0.185": 87.02,
+  "0.2": 89.29,
+  "0.215": 91.29,
+  "0.2255": 92.56,
+  "0.236": 93.72
+ },
+ "R4_inner_pressed_sweep": {
+  "0.147": 86.23,
+  "0.1615": 87.76,
+  "0.172": 88.69,
+  "0.187": 89.82,
+  "0.202": 90.74,
+  "0.2125": 91.28,
+  "0.223": 91.77
+ },
+ "oneply_0p30_0p17_on_0p099": 66.0,
+ "oneply_0p30_0p17_on_0p101": 66.71,
+ "oneply_0p20_0p20_on_0p099": 83.6,
+ "oneply_0p16_0p17_on_0p099": 90.27,
+ "oneply_0p14_0p11_on_0p099_routed": 86.36,
+ "R4_outer_C_atlc": [
+  {
+   "px_um": 2.0,
+   "zdiff": 89.354,
+   "xs2d_same_geometry": 89.489,
+   "pct": -0.15
+  }
+ ]
+}

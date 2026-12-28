@@ -1,0 +1,280 @@
+{
+ "statement": "Simulation, calculation and file checks only. Nothing built or measured. Not ready for fabrication.",
+ "branch": "fable/stackup-r4-20261227",
+ "merge_commit": "6ab3f47",
+ "merge_kind": "normal merge commit, no history rewrite",
+ "previous_default": {
+  "commit": "534a2fa1d209a6c3beb8b24817fd226e82faa40c",
+  "board_sha256": "49fd5eef1ddced6e050883526c8bb141023b36e6884852bee164ffb441f20cd8"
+ },
+ "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+ "schematic_sha256": "85c5931ebdf107cf7dfb36e522c0fab17d64e1e8a2277bea54c0c23e7eddf9d2",
+ "stackup_rows_file": "stackup/rogers-R4/STACKUP-ROGERS-R4B.json",
+ "stackup_rows_sha256": "1d3d711ddef49948a2a7a5a5d7cb32f024c5c032b27122c01f9391b717f18e82",
+ "package": {
+  "zip": "deliverable/T1004625-kicad10-deliverable.zip",
+  "sha256": "89da3bf09ceca703a6683016a7ead8885c00413634aa3a9224bb249128f8ae04"
+ },
+ "composed": [
+  {
+   "step": "base: six-port multiplexer board",
+   "commit": "cbf1706",
+   "board": "88f9d731"
+  },
+  {
+   "step": "stub transform",
+   "commit": "b63aae5",
+   "board": "d6d2a530"
+  },
+  {
+   "step": "impedance centring",
+   "commit": "4035e18",
+   "board": "887f4b9b"
+  },
+  {
+   "step": "construction R4B and pair widths",
+   "commit": "d51f248",
+   "board": "e936f403"
+  },
+  {
+   "step": "thickness attribute 1.6555 mm, STACKUP.json = R4B",
+   "commit": "2288d2e",
+   "board": "e64ade02"
+  }
+ ],
+ "not_composed": [
+  "upstream multiplexer removal and upstream connector change: pending on another branch (USB 3 Standard-B receptacle, no multiplexer)",
+  "Standard-A upstream option: superseded, carried labelled only"
+ ],
+ "gates": {
+  "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+  "kicad": "10.0.9",
+  "project_settings": {
+   "erc_violations": 0,
+   "drc_violations": 0,
+   "unconnected": 0,
+   "schematic_parity": 0
+  },
+  "all_check_types_on": {
+   "erc_violations": 0,
+   "drc_violations": 0,
+   "unconnected": 0,
+   "schematic_parity": 0,
+   "check_types_switched_on": {
+    "erc": [
+     "single_global_label",
+     "four_way_junction",
+     "simulation_model_issue",
+     "footprint_filter"
+    ],
+    "drc": [
+     "missing_courtyard",
+     "track_not_centered_on_via",
+     "tuning_profile_track_geometries",
+     "footprint_filters_mismatch",
+     "footprint_type_mismatch"
+    ]
+   },
+   "still_ignored": []
+  },
+  "previous_default_board_49fd5eef": {
+   "project_settings": "0 / 0 / 0 / 0",
+   "all_check_types_on_warnings": 24
+  },
+  "planted_defect_proof": "a via moved 1 um off its track end: project settings 0, all types on 2 (track_not_centered_on_via); a blind via on GND: rule R4-BLIND 1"
+ },
+ "cascade": {
+  "as-built": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.31,
+     "RX2_J1_to_USA_HRX"
+    ],
+    "far_worst": [
+     -11.42,
+     "TX2_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.04,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  },
+  "customer": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.41,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -11.78,
+     "TX2_USB_HTX_to_J2"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.41,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -12.14,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  }
+ },
+ "trace": {
+  "rows": 168,
+  "PASS": 41,
+  "FAIL": 24,
+  "UNMEASURED": 103,
+  "pending": 0,
+  "before": "57 PASS / 23 FAIL / 88 UNMEASURED on board 49fd5eef"
+ },
+ "three_d": "UNMEASURED ON THIS BOARD (window re-check: DIFFERENT; see 3d-window-recheck.txt)",
+ "thermal": {
+  "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+  "solved": [
+   "a_boundown_70",
+   "a_design_0",
+   "a_design_105",
+   "a_design_125",
+   "a_design_70",
+   "a_design_85",
+   "a_usb900_5V_70",
+   "a_usb900_5V_85",
+   "g_design_70_u250",
+   "m_design_70_h3_250",
+   "pmax_design_70"
+  ],
+  "not_solved": [],
+  "design_70": {
+   "plate_C": 70,
+   "load": "design",
+   "U1": 86.87,
+   "U2": 87.96,
+   "hottest_switch": [
+    "UM8",
+    77.03
+   ],
+   "hottest_cc_controller": [
+    "UC8",
+    84.89
+   ],
+   "connectors": {
+    "J1": 72.5,
+    "J2": 72.2,
+    "J3": 75.2,
+    "J4": 76.1,
+    "J5": 75.9,
+    "J6": 76.2,
+    "J7": 76.9,
+    "J8": 77.4,
+    "J9": 74.7,
+    "J10": 72.7,
+    "J11": 76.3
+   },
+   "over_rating_hub85": 2,
+   "over_refs_hub85": [
+    "U1",
+    "U2"
+   ],
+   "over_rating_hub105": 0,
+   "plate_limit_hub85": [
+    67.04,
+    "U2"
+   ],
+   "plate_limit_hub105": [
+    70.11,
+    "UC8"
+   ],
+   "hub_junction_est_C": {
+    "U1": {
+     "theta_6.9": 93.8,
+     "theta_1.62": 88.5
+    },
+    "U2": {
+     "theta_6.9": 94.9,
+     "theta_1.62": 89.6
+    }
+   },
+   "energy_closure": 2.968736368e-12,
+   "hottest_cell_C": 85.88,
+   "copper_loss_W": 0.0499
+  }
+ },
+ "assumptions": [
+  "construction R4B (second press cycle, blind vias from the top layer to In2) is not confirmed by any board maker",
+  "no fabrication or vendor step is released"
+ ]
+}

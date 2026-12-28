@@ -1,0 +1,33 @@
+{
+ "board_sha256": "f0d31c2277ca827fdc319e057875a81455365d6117d5335f9ab84d51554cae80",
+ "kicad": "10.0.9",
+ "command": "kicad-cli pcb drc --severity-all --schematic-parity --refill-zones --all-track-errors; kicad-cli sch erc --severity-all",
+ "drc_violations": 0,
+ "unconnected": 0,
+ "schematic_parity": 0,
+ "erc_violations": 0,
+ "drc_ignored_checks": [
+  "missing_courtyard",
+  "track_not_centered_on_via",
+  "tuning_profile_track_geometries",
+  "footprint_filters_mismatch",
+  "footprint_type_mismatch"
+ ],
+ "erc_ignored_checks": [
+  "single_global_label",
+  "four_way_junction",
+  "simulation_model_issue",
+  "footprint_filter"
+ ],
+ "sabotage": {
+  "what": "scratch copy: one DS8_HRX_P segment removed; one DS5_HTX_N segment widened to 0.62 mm",
+  "violations": {
+   "clearance": 1,
+   "diff_pair_gap_out_of_range": 1,
+   "track_dangling": 2
+  },
+  "unconnected": 1,
+  "note": "the scratch copy was discarded; the board file was restored and re-hashed"
+ },
+ "evidence_class": "TOOL (KiCad rule check); nothing built or measured"
+}

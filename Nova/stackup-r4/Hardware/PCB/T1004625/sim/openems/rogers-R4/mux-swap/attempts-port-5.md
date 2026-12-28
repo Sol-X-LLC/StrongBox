@@ -1,0 +1,6 @@
+# Port 5 conversion attempts (applied on top of the ports-3-and-4 board; KiCad 10.0.9 `stackup/checks/kicad_check.sh`; tool evidence only)
+| Attempt | Input | Result | What stopped it |
+|---|---|---|---|
+| 0 | first step only (`--first-step`: parts placed, switch ground and connector side re-landed, nothing else) | 51 items at this port: 8 shorts, 6 clearance, 2 hole clearance, 5 mask bridges, 16 dangling, 14 open connections | the work list for the recipe; also "segment not found J5_RX1_N (2.59, 3.565) (3.382, 3.565)": lane-1 receive is routed differently here than at ports 3 and 4 |
+| 1 | `recipe_5`: controller on the bottom side at local (-5.3, -2.5); ground via at local (-5.9, -4.0) | DRC 2, open 1, parity 0, ERC 0 | "Items shorting two nets (nets GND and +5V_A): Pad 10 [GND] of UC5 on B.Cu; Track [+5V_A] on B.Cu, length 0.4500 mm" and "Missing connection between items: Pad 10 [GND] of UC5; Pad 2 [GND] of C5010": the new ground via sat in the 5 V land of the 22 uF capacitor on the top side |
+| 2 | ground via at local (-6.3, -4.1); ID via at local (-6.3, -3.3) on the remaining top-layer ID track | 0 / 0 / 0 / 0 both ways; pre-pass PASS 172 / FAIL 108 / UNMEASURED 47 | nothing; applied to the tree |

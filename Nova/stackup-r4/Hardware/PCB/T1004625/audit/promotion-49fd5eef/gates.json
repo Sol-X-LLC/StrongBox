@@ -1,0 +1,65 @@
+{
+ "base_982745b4": {
+  "project_settings": {
+   "kicad": "10.0.9",
+   "drc_violations": 0,
+   "unconnected": 0,
+   "schematic_parity": 0,
+   "erc_violations": 0,
+   "drc_types": {},
+   "sha256": [
+    "982745b4e590ded95adc93630333e579daa2bf888bec6a39d7ae4eba553db2da  T1004625-Orin-Camera-Connection.kicad_pcb",
+    "cc3af6badba76a3edceef43f7c16e32d1b1bc52f64bd7231efa8a4c8b37206d1  T1004625-Orin-Camera-Connection.kicad_pro",
+    "c5939feb6a0c5d03e62ed40bbca2727514f65e2c245f8be1ce96fd6bfe5f90f7  T1004625-Orin-Camera-Connection.kicad_sch"
+   ]
+  },
+  "all_check_types_on": {
+   "kicad": "10.0.9",
+   "drc_violations": 24,
+   "unconnected": 0,
+   "schematic_parity": 0,
+   "erc_violations": 0,
+   "drc_types": {
+    "track_not_centered_on_via": 22,
+    "footprint_type_mismatch": 2
+   },
+   "sha256": [
+    "982745b4e590ded95adc93630333e579daa2bf888bec6a39d7ae4eba553db2da  T1004625-Orin-Camera-Connection.kicad_pcb",
+    "9c0503ed5622410217f7d022d113afcbdeca80ebcc87db92045b68cb93f46cb9  T1004625-Orin-Camera-Connection.kicad_pro",
+    "c5939feb6a0c5d03e62ed40bbca2727514f65e2c245f8be1ce96fd6bfe5f90f7  T1004625-Orin-Camera-Connection.kicad_sch"
+   ]
+  }
+ },
+ "board_49fd5eef": {
+  "project_settings": {
+   "kicad": "10.0.9",
+   "drc_violations": 0,
+   "unconnected": 0,
+   "schematic_parity": 0,
+   "erc_violations": 0,
+   "drc_types": {},
+   "sha256": [
+    "49fd5eef1ddced6e050883526c8bb141023b36e6884852bee164ffb441f20cd8  T1004625-Orin-Camera-Connection.kicad_pcb",
+    "cc3af6badba76a3edceef43f7c16e32d1b1bc52f64bd7231efa8a4c8b37206d1  T1004625-Orin-Camera-Connection.kicad_pro",
+    "c5939feb6a0c5d03e62ed40bbca2727514f65e2c245f8be1ce96fd6bfe5f90f7  T1004625-Orin-Camera-Connection.kicad_sch"
+   ]
+  },
+  "all_check_types_on": {
+   "kicad": "10.0.9",
+   "drc_violations": 24,
+   "unconnected": 0,
+   "schematic_parity": 0,
+   "erc_violations": 0,
+   "drc_types": {
+    "track_not_centered_on_via": 22,
+    "footprint_type_mismatch": 2
+   },
+   "sha256": [
+    "49fd5eef1ddced6e050883526c8bb141023b36e6884852bee164ffb441f20cd8  T1004625-Orin-Camera-Connection.kicad_pcb",
+    "9c0503ed5622410217f7d022d113afcbdeca80ebcc87db92045b68cb93f46cb9  T1004625-Orin-Camera-Connection.kicad_pro",
+    "c5939feb6a0c5d03e62ed40bbca2727514f65e2c245f8be1ce96fd6bfe5f90f7  T1004625-Orin-Camera-Connection.kicad_sch"
+   ]
+  }
+ },
+ "all_on_warnings_only_in_one_board": 0
+}

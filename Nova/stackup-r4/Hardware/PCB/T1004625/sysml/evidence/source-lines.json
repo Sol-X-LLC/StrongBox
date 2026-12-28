@@ -1,0 +1,486 @@
+{
+ "commit": "9234c70",
+ "design_dir": "Hardware/PCB/T1004625",
+ "lines": {
+  "COMPLETION-RESULT.md:11": {
+   "line": 11,
+   "text": "| Schematic and PCB pass ERC/DRC | **Met** | Independent re-run, KiCad 10.0.9, on d72f88a: ERC 0, DRC 0, unconnected 0, parity 0, also with zones refilled (`sims/verify/results/`). Rules, severities, exclusions, net classes and `.kicad_dru` are unchanged from d35c658; no exclusion was added. KiCad's five default ignored checks remain ignored |"
+  },
+  "COMPLETION-RESULT.md:17": {
+   "line": 17,
+   "text": "| USB 2.0 intra-pair skew <= 1.25 mm (AN91378), either plug orientation | **Partial** | 8 of 8 connected. Every pair has one receptacle row that matches; the **other row does not** on DS4 (7.8 mm), DS7 (7.8 mm), upstream A and B (8.4 mm) and DS8 (1.27 mm) (own measurement; `skew-report.md` now shows both rows and names the same five, up to 8.19 mm with its pad-to-pad convention). Cause: unequal branch between the two receptacle pad rows. Owner: layout |"
+  },
+  "COMPLETION-RESULT.md:27": {
+   "line": 27,
+   "text": "| ESD protection and test points | **Met (paper)** | ESD arrays at all 8 receptacles, 30 test points; netlist verified, no ESD test |"
+  },
+  "COMPLETION-RESULT.md:28": {
+   "line": 28,
+   "text": "| Mounting holes | **Partial** | 14 holes (one added at (60,136) in pass 3); the project's own 5 mm courtyard-to-hole rule still **fails** (smallest gap 3.86 mm). The rule was not lowered |"
+  },
+  "HARNESS.md:11": {
+   "line": 11,
+   "text": "Check: `python3 thermal-mech/harness-schema-fix/validate_harness.py <file> v1.json`, where `v1.json` is <https://docs.harness.design/files/harness/schema/v1.json>. All three files: 0 schema errors, 0 rule errors, against the schema fetched 2026-12-26."
+  },
+  "HARNESS.md:15": {
+   "line": 15,
+   "text": "| Cable | End A | Locks? | End B | Locks? |"
+  },
+  "HARNESS.md:33": {
+   "line": 33,
+   "text": "- A bare MU051CG-SY has only a board-to-board connector (Hirose DF40). This harness needs the adapter **ADPT-MU-17x17-CX3-TC-V** (USB-C plus M5 I/O)."
+  },
+  "HARNESS.md:39": {
+   "line": 39,
+   "text": "| 3 | INOUT (GPI/GPO index 2), set as input | TRIG1–6 | low < 0.3 V, high > 1.3 V, 24 V maximum |"
+  },
+  "HARNESS.md:5": {
+   "line": 5,
+   "text": "| File | Contents | Connections (limit 100 on the free plan) |"
+  },
+  "HARNESS.md:53": {
+   "line": 53,
+   "text": "| Newnex U3HLA01C12-010 | W01, W02 | not found | not found | – |"
+  },
+  "HARNESS.md:65": {
+   "line": 65,
+   "text": "Temperature: external −40…+125 °C is not met by the camera, cables or connectors (`bom.csv`, `parts-decisions.md`). Before any vendor or fabrication step, export classification (EAR 9A515 / ITAR) must be settled."
+  },
+  "PRD#A-11": {
+   "line": 154,
+   "text": "| A-11 | The 88-QFN hub is an acceptable substitute for the BVXI BGA | Datasheet Rev *W | Medium | Insist on the BGA | Get written supply status; re-capture and re-route |"
+  },
+  "PRD#A-13": {
+   "line": 152,
+   "text": "| A-13 | Hub eFuse 2.0 A typ per hub (UV 4.33 V, OV 5.84 V) | Three ports in limit plus the hub: 1.84 A against a 1.85 A minimum (marginal) | Medium: inrush and fault behaviour unmeasured | Rail voltage, fault policy | Change ILIM and divider resistors |"
+  },
+  "PRD#D-1": {
+   "line": 24,
+   "text": "| D-1 | 6x Ximea MU051CG-SY (Sony IMX568, 5 MP, global shutter, USB-C) | PROMPT | Selected |"
+  },
+  "PRD#D-10": {
+   "line": 33,
+   "text": "| D-10 | SuperSpeed (5 Gbps, 2.5 GHz fundamental) differential impedance 90 ohm, acceptance 81-99 ohm | PROMPT (2.5 GHz); DERIVED (90 ohm) | Cross-section MET-ON-PAPER on all routed layers (`si/README.md`, three solvers). **Routed pairs NOT MET:** only about 45 % of SuperSpeed pair copper is at the solved width and gap (measured on 7d549ee), and 18 of 48 channels are coupled over less than half their length (intra-pair skew is met: 48 of 48, worst 0.083 mm). USB 2.0: 21 % at the solved geometry (7d549ee), and skew is PARTIAL: 8 of 16 orientation measurements are over 0.12 mm, worst 8.188 mm, and 5 are over the 1.25 mm AN91378 limit (upstream A and B, DS4, DS7, DS8) (`skew-report.md`). No S-parameter or coupon result |"
+  },
+  "PRD#D-11": {
+   "line": 34,
+   "text": "| D-11 | Every downstream port works in both plug orientations (CC detect and SuperSpeed mux, TX AC coupling) | DERIVED | Captured and routed (HD3SS3220 on all 8 ports); UNVERIFIED on hardware |"
+  },
+  "PRD#D-2": {
+   "line": 25,
+   "text": "| D-2 | 2x CYUSB3314 hubs in parallel, 3 cameras each | PROMPT | Fitted: CYUSB3314-88LTXI (88-QFN), see D5 |"
+  },
+  "PRD#D-3": {
+   "line": 26,
+   "text": "| D-3 | Hubs connect to 2x Orin USB 3.2 Type-A ports | PROMPT | Captured |"
+  },
+  "PRD#D-4": {
+   "line": 27,
+   "text": "| D-4 | 1.0 m cables | PROMPT | Modelled in `harness.json` |"
+  },
+  "PRD#D-5": {
+   "line": 28,
+   "text": "| D-5 | Camera 5 MP at 60+ fps; reduced resolution at 200+ fps | PROMPT | **Full-res 60 fps NOT MET:** Ximea lists 48 fps for this camera. 200 fps UNVERIFIED |"
+  },
+  "PRD#E-1": {
+   "line": 47,
+   "text": "| E-1 | PCB and harness -40 to +125 C, Grade 1 or better, Grade 0 preferred | PROMPT | **NOT MET:** Grade 1 parts fitted where they exist; hubs and muxes are -40 to +85 C, connectors +105 C or lower, camera 0 to 50 C. No Grade 0 part selected |"
+  },
+  "PRD#E-2": {
+   "line": 48,
+   "text": "| E-2 | Hub is rated -40 to +85 C (no AEC grade); address with heatsinking | PROMPT | A heatsink cannot fix ambient above the rating (D3); cold plate at or below +70 C (`parts-decisions.md` 2.1, calculated) |"
+  },
+  "PRD#E-3": {
+   "line": 49,
+   "text": "| E-3 | -40 to +125 C is the survival range outside a conditioned enclosure | ASSUMED | Not achievable unpowered with these parts (D3) |"
+  },
+  "PRD#E-4": {
+   "line": 50,
+   "text": "| E-4 | Inside the enclosure: hub -20 to +70 C, camera +5 to +40 C | ASSUMED | Targets; no thermal test |"
+  },
+  "PRD#E-5": {
+   "line": 53,
+   "text": "| E-5 | Heat leaves by conduction and radiation only (vacuum) | DERIVED | thetaJA still-air figures do not apply |"
+  },
+  "PRD#E-7": {
+   "line": 55,
+   "text": "| E-7 | Radiation (TID/SEE) and vibration spectrum | BLOCKED-EXTERNAL | No requirement exists |"
+  },
+  "PRD#E-8": {
+   "line": 56,
+   "text": "| E-8 | Outgassing screening of added materials | ASSUMED | Open |"
+  },
+  "PRD#E-9": {
+   "line": 51,
+   "text": "| E-9 | Hub cold-plate sink at or below about 25 C at the design case (20 C allowing for mesh) with external +125 C; without heater at least -25 C; 47 ohm heater on 24 V holds the plate with a -38 C sink | DERIVED from a model (`thermal-mech/DESIGN.md` s9, board 59a26d8) | Sink is undefined by any input; mesh not fully converged |"
+  },
+  "PRD#F-1": {
+   "line": 72,
+   "text": "| F-1 | 8-layer, 1.6 mm, Rogers RO4003C + RO4450F | PROMPT | Stackup captured; fab confirmation BLOCKED-EXTERNAL |"
+  },
+  "PRD#F-2": {
+   "line": 73,
+   "text": "| F-2 | Outline and I/O positions ±0.05 mm | PROMPT | BLOCKED-EXTERNAL: tighter than usual routed-outline capability; needs fab quote |"
+  },
+  "PRD#F-3": {
+   "line": 74,
+   "text": "| F-3 | Trace tolerance ±0.005 mm | PROMPT | BLOCKED-EXTERNAL: much tighter than usual etch capability; needs fab quote. Impedance coupon acceptance (D-10) is our working control |"
+  },
+  "PRD#F-4": {
+   "line": 75,
+   "text": "| F-4 | Locking connectors rated 40 g | PROMPT | **NOT MET:** the fitted USB-C receptacle (Molex 105450-0101) has no screw lock. No g rating found for any connector |"
+  },
+  "PRD#F-6": {
+   "line": 76,
+   "text": "| F-6 | Screw-lock USB-C receptacle (Amphenol MUSBRM1CBQ0); port pitch at least 29 mm; cables clamped near each plug | DERIVED | **Selected, not fitted:** needs a board of about 150 x 182 mm (D5) |"
+  },
+  "PRD#F-7": {
+   "line": 77,
+   "text": "| F-7 | Mounting holes placed to pass the 40 g screen with clamped or point support | DERIVED from simulation | Board carries 14 holes; 40 g simulation 0.12-0.18 mm was run with 13 (the hole at (60,136) is not yet modelled); PARTIAL: Steinberg screen fails at the 26.6 mm median mount spacing and the 5 mm courtyard-to-hole rule fails (3.86 mm) |"
+  },
+  "PRD#M-1": {
+   "line": 14,
+   "text": "| M-1 | Lunar lander that survives a 100 mph (44.7 m/s) impact and navigates by computer vision | PROMPT | System level; see D4 |"
+  },
+  "PRD#M-2": {
+   "line": 15,
+   "text": "| M-2 | Vehicle has 12 cameras and 2 Jetson AGX Orin | PROMPT | Context only |"
+  },
+  "PRD#M-3": {
+   "line": 16,
+   "text": "| M-3 | Design ONE subsystem: 6 cameras, 1 Orin, 2 hubs, harness and PCB | PROMPT | In design |"
+  },
+  "PRD#M-4": {
+   "line": 17,
+   "text": "| M-4 | The other half of the vehicle repeats this subsystem unchanged | ASSUMED | Not designed |"
+  },
+  "PRD#P-1": {
+   "line": 61,
+   "text": "| P-1 | Input \"±4 VDC\" | PROMPT | **OPEN, NOT MET** if it means nominal 4 V or bipolar ±4 V (A-2) |"
+  },
+  "PRD#P-2": {
+   "line": 62,
+   "text": "| P-2 | Current 7.0 ± 0.5 A | PROMPT | Interpreted in D2 |"
+  },
+  "PRD#P-3": {
+   "line": 63,
+   "text": "| P-3 | Parts rated at least 1.4x nominal | PROMPT | MET-ON-PAPER for actual camera loads only |"
+  },
+  "PRD#P-5": {
+   "line": 65,
+   "text": "| P-5 | One eFuse per hub (2.0 A typ, 1.85-2.17 A) and one current-limited switch per camera port (about 0.36 / 0.41 / 0.46 A) | DERIVED | Captured: TPS25940-Q1 with 44.2k, TPS2553-Q1 with 64.9k; UNMEASURED |"
+  },
+  "PRD#P-6": {
+   "line": 66,
+   "text": "| P-6 | Supply 5.15-5.25 V at J9 with low source resistance (about 50 mohm or less), so ports stay at 4.75 V or more | DERIVED (simulation with assumed parasitics) | UNMEASURED. Simulated with the fitted parts: at the 0.364 A limit, six ports need 5.14 V; a 4.75-5.25 V supply (P-4) cannot guarantee 4.75 V at the ports (`COMPLETION-RESULT.md`) |"
+  },
+  "PRD#S-1": {
+   "line": 39,
+   "text": "| S-1 | GPIO sync/trigger to all 6 cameras | PROMPT | Captured in the schematic |"
+  },
+  "PRD#S-2": {
+   "line": 40,
+   "text": "| S-2 | 18 conductors (trigger, strobe, ground per camera), buffered, on a locking connector | DERIVED | Captured; J10 and J11 are latching Micro-Fit |"
+  },
+  "PRD#S-3": {
+   "line": 41,
+   "text": "| S-3 | Differential trigger skew from buffer and cable at most 10 ns | ASSUMED | UNMEASURED. Camera input delay (300-450 ns) dominates absolute latency |"
+  },
+  "PRD#S-4": {
+   "line": 42,
+   "text": "| S-4 | Camera I/O variant accepts 3.3 V logic (needs the USB-C adapter variant, not a bare 1.8 V board) | ASSUMED | BLOCKED-EXTERNAL: confirm ordering code with Ximea |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:14": {
+   "line": 14,
+   "text": "| 34 | **Export classification unresolved** (EAR 9A515.x or ITAR). Gates every vendor step: quote, DFM upload, fab, assembly, and publishing the files | finish2 `DECISIONS-INFERRED.md` (inferred posture, not a classification) | owner + qualified export counsel | Written self-classification or CJ/CCATS before any file leaves the project |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:17": {
+   "line": 17,
+   "text": "| 4 | **Operating case 0..+125 C external is not shown to be met** | thermal lanes: hub self-heating about 23 K; to keep +85 C parts inside rating the sink must stay near +60 C, which a +125 C surrounding cannot provide without active cooling or a conditioned enclosure (SIMULATED / CALCULATED). `thermal-mech/TEMPERATURE.md` (CALCULATED): with surroundings at +125 C the operating case is NOT met, a heat sink cannot cool a part below its surroundings; with the plate strapped to a colder sink the sink must stay at about +25 C or lower as fitted (about +50 C with +105 C substitutes); cameras (0..+50 C) and cables must sit in a cooler zone. Results of this run: `sim/openfoam/` when landed | thermal lane, Blaze | Define the temperature the electronics really see behind the heat sinks; vacuum (no convection) case |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:18": {
+   "line": 18,
+   "text": "| 5 | **Differential-pair coupling gate fails on this head (G3)**, after the round-3 re-route | `pcb_gate.py check si/design-evidence.json` on board `2e2462a9...`: `G3 DIFFPAIR FAIL`. Board geometry (`docs/CONTRACT-CHECK.md`, TOOL): SuperSpeed pair copper at the contract width and gap 84.2 % (was 67.4 % on the superseded routing), USB2 79.6 % (was 21.8 %); 24 short connector-side channels sit at 68 to 80 % against the assumed 80 % screen; USB2 on F.Cu is 0 % at contract geometry (91 mm at the connectors) | routing lane (finish2 `pcb-coupling-r3`, report `FINAL: incomplete`) | Tighten the open runs in the port template and the USB2 serpentines; hub-side re-route for USB2 and DS3_HRX; then re-apply the scripted steps (`BOARD-HASH-MAP.md`) and re-run `make_deliverable.sh` |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:20": {
+   "line": 20,
+   "text": "| 7 | **No routed-channel signal-integrity result of record** | this run's `sim/openems/` (see PR-PACKET.md for what had landed) is SIMULATED only; no eye, no measured S-parameters | openems-si lane; later a test lab | Solve worst channels; build the impedance coupon; TDR/VNA on a real board |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:21": {
+   "line": 21,
+   "text": "| 8 | **Stackup not confirmed by any fabricator** | stackup is this project's definition (`stackup/STACKUP.md`: 8 layers, Isola 370HR high-Tg FR-4, CALCULATED / VENDOR). The stored stackup sums to 1.588 mm with solder mask (1.548 mm without): 0.012 mm under the 1.6 mm nominal, inside +-10 %, not arithmetically 1.6 mm (`docs/STACKUP-TABLE.md`, TOOL). Pressed thicknesses are estimates. +125 C is 5 C under the laminate's published UL maximum operating temperature of 130 C | owner (vendor contact not allowed in this run) | After gap 1: send stackup + impedance table to the chosen fabricator, adopt their adjusted stackup, re-solve widths |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:22": {
+   "line": 22,
+   "text": "| 9 | **Fabricator DFM review not done** | design rules are advanced-capability: 0.09 mm track/space, 0.2 mm drill in 1.6 mm (aspect 8:1), 0.1 mm annular ring, 1529 vias of 0.2 mm drill (TOOL: `gates/rules.txt`, `drill/*-drill-report.txt`) | owner | After gap 1: vendor DFM; expect rule changes and a re-route of tight areas |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:23": {
+   "line": 23,
+   "text": "| 10 | **Via stubs on high-speed nets** | fable-si lanes: 144 through vias with about 1.1 mm stubs on SuperSpeed nets; no back-drill specified (TOOL) | Blaze / routing lane | Decide back-drill or accept; simulate stub resonance |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:27": {
+   "line": 27,
+   "text": "| 14 | **Assembly drawings are plain plots**, no polarity/pin-1 review, no assembly notes, no paste-stencil review, fiducials: none on the board | `docs/*-assembly-*.pdf`; footprint list has no `Fiducial` (TOOL) | Blaze / layout owner | Add 3 global fiducials + local ones at the two QFN-88; review assembly drawing |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:28": {
+   "line": 28,
+   "text": "| 15 | **Test points / test plan** | 30 test-point pads exist; no test plan, no fixture, no boundary of what is tested (TOOL) | Blaze | Write the bring-up and production test plan |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:29": {
+   "line": 29,
+   "text": "| 16 | **3D model is incomplete** | STEP is exported, but 5 stock models do not exist in the KiCad 10 library (USB-C receptacle x8, Micro-Fit x3, WQFN-30 x8) and 38 project parts have no model (2 hubs, 24 ESD arrays, 8 X1SON, 4 regulators): `checks/library-check.md`, `checks/3d-models-fetched.tsv` (TOOL) | layout owner | Add maker STEP models (Molex, TI, Infineon) before any enclosure fit claim from this STEP |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:30": {
+   "line": 30,
+   "text": "| 17 | CLOSED 27 Dec 2026: **the tree itself is KiCad 10 format.** Schematic (token 20260306), symbol library (20251024) and all six project footprints (20260206) are saved by KiCad 10.0.9; 9 of 9 project KiCad files come back byte-identical from a load + re-save (`checks/tree-format-check.tsv`, TOOL; before: 8 of 9 were KiCad 9 format with a \"10.0\" label, `checks/conversion-evidence/format-check-before.tsv`). Schematic netlist identical before and after (441 nets, 519 components). `generate_kicad.py` now saves through kicad-cli 10 and `make_deliverable.sh` refuses to build if a project file regresses. **Still open, small:** the alternate older board kept under `lane1-revb-qfn/` has 7 KiCad 9 format files (not part of this project, not converted) | integrator (done); `lane1-revb-qfn/`: Blaze / owner | Decide whether `lane1-revb-qfn/` is kept; if so, re-save it with KiCad 10 or mark it archived |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:31": {
+   "line": 31,
+   "text": "| 18 | CLOSED 27 Dec 2026: **`bom.csv` refreshed** by `generate_bom.py`; `generate_bom.py --check` exits 0 (was 1): 6 lines changed (hub reset RC 1 uF + 22 k) (`checks/conversion-evidence/bom-check-*.txt`, `bom.diff`, TOOL) | integrator (done) | none |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:33": {
+   "line": 33,
+   "text": "| 20 | CLOSED 27 Dec 2026: **board title block added** (rev B-PRELIM, date, company, \"PRELIMINARY - NOT FOR FABRICATION\") by the scripted, idempotent step `deliverable/tree_tools.py title-block`. It adds 9 lines and changes nothing else: with the title block removed the board hashes to the simulation lanes' copy `20a020b4...` exactly (`BOARD-HASH-MAP.md`, `docs/title-block-old-vs-new.svg`, TOOL) | integrator (done) | Re-run the step on any newer routing head |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:40": {
+   "line": 40,
+   "text": "| 27 | **Electro-thermal and vacuum**: convection results are not valid on the lunar surface; conduction/radiation case and outgassing (material TML/CVCM) not verified for the chosen laminate and mask | `sim/openfoam/` (when landed), `fab-rfq/assembly-outgassing-checklist.md` | thermal lane, Blaze | Vacuum case with the right solver; outgassing data per material |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:43": {
+   "line": 43,
+   "text": "| 30 | **Evidence ledgers and the board hash.** `si/design-evidence.json` is re-bound to board `2e2462a9...` for what was re-run on it (rule check twice, pair-geometry census); its simulated channel claims C4 / C5 were taken on the Rogers stackup and are marked stale, not re-bound. `stackup/design-evidence.json` is still bound to the superseded-routing board `33113b48...`: its stackup, thickness and cross-section claims do not depend on the routing, but the file reads stale until its owner re-binds it | `gates/pcb_gate*.txt` (TOOL) | SI lanes (C4 / C5 on 370HR: `sim/openems/`), stackup ledger owner | Re-run channel results on the 370HR stackup; re-bind the stackup ledger to `2e2462a9` using `BOARD-HASH-MAP.md` |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:44": {
+   "line": 44,
+   "text": "| 31 | **Project rules carry one pair geometry for all layers.** The net classes in `.kicad_pro` say 0.14 / 0.11 mm; the inner-layer contract is 0.11 / 0.13 mm (`si-geometry.json`, `stackup/STACKUP.json`). The routed copper follows the per-layer contract (`docs/CONTRACT-CHECK.md`), but nothing in the project rules enforces the inner geometry: there is no `.kicad_dru` | project file (TOOL) | routing lane / stackup lane | Add per-layer differential-pair rules (`.kicad_dru`) so a rule check sees an off-contract inner pair |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:46": {
+   "line": 46,
+   "text": "| 33 | **52.0 mm of 4091 mm of pair copper (1.27 %) has no copper on its nearest plane directly under it** (plane voids at via and pad fields); 0 mm lies over a net other than GND | `docs/CONTRACT-CHECK.md` (TOOL, stored zone fills) | routing lane, SI lane | Judge the longest void crossings in the channel simulation; close voids where a pair crosses |"
+  },
+  "deliverable/FAB-READINESS-GAPS.md:48": {
+   "line": 48,
+   "text": "What would have to be true before the word \"ready\" applies (gate G10 of the hardware skill): fabricator-confirmed"
+  },
+  "deliverable/docs/FAB-NOTES.txt:10": {
+   "line": 10,
+   "text": "2. Finished thickness 1.6 mm nominal +-10 % (stored stackup sums to 1.588 mm incl. solder mask)."
+  },
+  "deliverable/docs/FAB-NOTES.txt:16": {
+   "line": 16,
+   "text": "   Impedance coupon and TDR report required; coupon is not on this board outline."
+  },
+  "deliverable/docs/FAB-NOTES.txt:17": {
+   "line": 17,
+   "text": "5. Copper finish: ENIG. Solder mask both sides, vias tented. Silkscreen both sides."
+  },
+  "deliverable/docs/FAB-NOTES.txt:23": {
+   "line": 23,
+   "text": "8. IPC class, bow/twist, cleanliness, marking, test (IPC-D-356 netlist supplied), panel: NOT decided."
+  },
+  "design-decisions.md:101": {
+   "line": 101,
+   "text": "**Regulators U5/U6: two AP63201WU-7 per hub** (FPWM for low ripple; 2 A vs 526 / 295 mA loads; VIN 3.8-32 V, so tolerant of eFuse clamp). Values from BK Table 1 (p13): 1.2 V: 30.9k/62k, 2.2 uH; 3.3 V: 196k/62k, 6.8 uH; CIN 10 uF, COUT 2 x 22 uF, CBST 100 nF, CFF 100 pF. TA -40..+85. Inductors Coilcraft XAL4020-222ME (5.6 A class) and XAL4030-682ME (-40..+125 C ambient). Check measured ripple against HX3's 20 mVpp on AVDD12/33; keep AN's ferrite + decoupling at the hub."
+  },
+  "design-decisions.md:103": {
+   "line": 103,
+   "text": "**Crystal Y1/Y2: NDK NX3225GA-26.000M-STD-CRG-2.** 26 MHz, 3225, +-20 ppm, +-30 ppm over -40..+85 C (total well inside +-150), ESR <= 50 ohm, **CL 8 pF, max drive 200 uW** (https://static.chipdip.ru/lib/055/DOC008055794.pdf). HX3 requires >= 200 uW (AN p9; HX crystal section). Load caps 2 x (8 - 5 pF stray) = **6 pF**. AN's kit part NX3225SA-G4 (10 pF) was rejected: distributor data give only -20..+70 C. Many common 26 MHz parts are rated 100 uW and must not be substituted. Have NDK or a bench measurement confirm oscillation margin."
+  },
+  "design-decisions.md:142": {
+   "line": 142,
+   "text": "- Byte-identical rebuild of the committed files: run `python3 generate_kicad.py` with KiCad 10.0.9's Python. `routes.json` holds the copper; UUIDs are uuid5 / seeded KIID."
+  },
+  "design-decisions.md:145": {
+   "line": 145,
+   "text": "- DRC rules are in the generated `.kicad_pro`: clearance and track 0.09 mm, via 0.4 / 0.2 mm (unchanged). The fabricator must confirm them."
+  },
+  "design-decisions.md:152": {
+   "line": 152,
+   "text": "| SuperSpeed on In2 | 0.11 mm trace / 0.13 mm gap, offset stripline (0.305 mm core to In1, about 0.084 mm RO4450F to In3), 90.4 ohm | own 2D finite-difference solver only (mesh-extrapolated); **no full-wave cross-check for this layer**. Sensitivity: width -0.02 mm gives 97.8, +0.02 mm with gap -0.02 gives 81.5 ohm, so a controlled-impedance coupon is required |"
+  },
+  "design-decisions.md:154": {
+   "line": 154,
+   "text": "| Port pitch | J3-J8 at 20.6 mm | the locking plug overmold is 19.4 mm wide |"
+  },
+  "design-decisions.md:155": {
+   "line": 155,
+   "text": "| Mounting | 25 x M3 in 3.4 mm clearance holes plus 15 enclosure edge grips (and 10 bonded support posts, `thermal-mech/GRIPS.md`) | counted on board ffd338fc 2026-12-27; 40 g and random screen is simulation only (`thermal-mech/GRIPS.md`), nothing tested |"
+  },
+  "design-decisions.md:156": {
+   "line": 156,
+   "text": "| Hub pedestal | 18 x 18 mm on the back under each hub (outline on B.Fab): only the 43 0201 decoupling capacitors (0.33 mm) inside, nothing above 0.5 mm, no test pads | the gap pad must conform over the capacitors |"
+  },
+  "design-decisions.md:157": {
+   "line": 157,
+   "text": "| Thermal vias | ground vias within 6 x 6 mm / 18 x 18 mm of centre: U1 8 / 40, U2 10 / 42 (`tools/verify_netlist.py`) | fewer than the 6 % copper fraction over 3 x 3 mm assumed by `thermal-mech/`; thermal result not recomputed; vias in pads must be filled and capped |"
+  },
+  "design-decisions.md:162": {
+   "line": 162,
+   "text": "## j) Temperature baseline (2026-12-27, replaces -40..+125 C)"
+  },
+  "design-decisions.md:22": {
+   "line": 22,
+   "text": "- **No discrete Rp or Rd.** HD3SS3220 has them: PORT high = DFP, presents Rp on both CC; PORT to GND = UFP, presents Rd (MUX 6.3.1, 6.3.2, p14-15). Adding external ones would break detection."
+  },
+  "design-decisions.md:28": {
+   "line": 28,
+   "text": "- At 2.5 GHz: insertion loss -1.07 dB, return loss -9 dB, crosstalk -34 dB; BW 8 GHz; RON 8 ohm (MUX 5.5 p7-8). The -1.07 dB must be added to the channel budget on every link."
+  },
+  "design-decisions.md:32": {
+   "line": 32,
+   "text": "- UFP ports J1/J2: VDD5 from local +5 V, VBUS_DET via 887k to connector VBUS. Keep upstream VBUS capacitance <= 10 uF (TC inrush, 10 uF). The board draws no VBUS power. Hub VBUS_US connection stays per AN Fig. 9."
+  },
+  "design-decisions.md:33": {
+   "line": 33,
+   "text": "- Wiring (MUX Fig. 7-2, p28): hub TX -> TXp/n direct; 100 nF caps between TX1/TX2 and the connector; connector RX -> RX1/RX2 -> RXp/n -> hub RX direct. CC1 = A5 with TX1 (A2/A3) and RX1 (B11/B10); CC2 = B5 with TX2/RX2. D+/D- bypass the mux."
+  },
+  "design-decisions.md:34": {
+   "line": 34,
+   "text": "- GPIO mode (ADDR open), ENn_CC and ENn_MUX to GND, DIR pulled 200k to 3.3 V. Sequencing (MUX 6.3.12): VDD5 must be >= 2 ms ahead of VCC33. Here 3.3 V comes from a buck fed by VDD5; its soft start should cover this but **the margin is UNVERIFIED: scope it**."
+  },
+  "design-decisions.md:35": {
+   "line": 35,
+   "text": "- VCONN bulk 10-200 uF on VDD5 per DFP port (22 uF 10 V; check DC-bias derating keeps >= 10 uF)."
+  },
+  "design-decisions.md:48": {
+   "line": 48,
+   "text": "**Capacitance.** USB requires >= 120 uF low-ESR per hub downstream port (AN p8; SW p1 says per hub; USB 2.0 s7.2.4.1, not fetched). Keep **150 uF per port**: at -20 % it is exactly 120 uF. KEMET T520D157M010ATE055 (150 uF 10 V, 55 mohm polymer, 7343-31; https://content.kemet.com/datasheets/KEM_T2076_T52X-530.pdf). Inrush is handled by the switch's soft start and current limit."
+  },
+  "design-decisions.md:51": {
+   "line": 51,
+   "text": "**Discharge.** TPS2552 has no output discharge. TC Table 4-29: tVBUSOFF <= 650 ms. Bleed 1.5k 1%: t = 1515 x 180 uF x ln(5.25/0.8) = 0.51 s (vSafe0V 0.8 V, value from USB PD, not fetched). Load 3.5 mA, 18 mW (0805)."
+  },
+  "design-decisions.md:59": {
+   "line": 59,
+   "text": "**Orin** (ORIN s3.3, p32-33): 40-pin J30 signals are 3.3 V, mostly via TXB0108 with very weak drive (+-20 uA). A custom carrier may differ."
+  },
+  "design-decisions.md:61": {
+   "line": 61,
+   "text": "**Circuit.** US1 (SN74LVC244A at 3.3 V): one TRIG to six buffers, 68 ohm series each. US2 (same part): six camera OUT (5 V, inputs are 5 V tolerant) to 3.3 V, 100k pull-down on inputs, 1k series toward Orin (limits back-feed when Orin is off). 100k pull-down on TRIG. Cameras must be configured with INOUT as input. Both buffers run from hub A 3.3 V: **single point of failure** for sync."
+  },
+  "design-decisions.md:69": {
+   "line": 69,
+   "text": "| 5 m cable at 5 ns/m = 25 ns; equal untrimmed lengths, +-5 cm | +-0.25 ns |"
+  },
+  "design-decisions.md:74": {
+   "line": 74,
+   "text": "**Connectors.** 6 cameras x 3 wires = 18 conductors + 2 shield drains = 20: **J10 Molex Micro-Fit 2x10 (43045-2012)**, latching. Orin side 1 TRIG + 6 returns + 7 grounds = 14: **J11 Micro-Fit 2x7 (43045-1412)**. The 12-pin header in the old harness cannot carry this. Different sizes prevent cross-mating with J9. Camera wire 0.14 mm2 is about 26 AWG: pick the 43030 terminal for 26 AWG. 40-pin end: 2x20 2.54 mm housing (Harwin M20-1072000, UNVERIFIED PN); that header has no lock, so strain-relieve it. J10 is about 30 mm long, one reason the board outline grew to 150x140 mm."
+  },
+  "design-decisions.md:90": {
+   "line": 90,
+   "text": "**Connector:** Molex 43045-0412 (2x2, latching), mate 43025-0400, **18 AWG**, 2 x +5 V, 2 x GND. MF 4.3, wire-to-board, 18 AWG: 8.5 A (2 ckt), 6.5 A (6 ckt); 4 ckt is not tabulated, use 6.5 A per contact (conservative), 30 C rise."
+  },
+  "design-decisions.md:95": {
+   "line": 95,
+   "text": "- D9 SMBJ6.0A TVS (VWM 6.0 V, VBR 6.67-7.37, VC 10.3 V). Reverse polarity: keyed connector only; a reversed source would forward-bias D9 and needs an upstream fuse or current limit."
+  },
+  "parts-decisions.md:115": {
+   "line": 115,
+   "text": "| VCONN bulk on +5V_x, 3 ports, 5 V | 6x22 uF shared net | 70.8 uF | 30 uF (10 per port, HD3SS3220) | 58 % | passes only counted as a shared net; one local 22 uF alone allows 15 % |"
+  },
+  "parts-decisions.md:116": {
+   "line": 116,
+   "text": "| USB upstream VBUS C102/C202, 5 V | 1x1 uF | 0.70 uF | 1 uF minimum (USB 2.0 CRPB, from memory of the spec) | none | **shortfall in worst case**; option 2.2 uF or 0603, owner decides |"
+  },
+  "parts-decisions.md:25": {
+   "line": 25,
+   "text": "| **HX3 hub** | -40..+85 ambient, TJ -40..+125 | none; no Grade 1 USB 3 hub identified (TI TUSB8041-Q1 is also -40..+85) |"
+  },
+  "parts-decisions.md:48": {
+   "line": 48,
+   "text": "Rules: keep the hub cold plate at or below +70 C and the air or radiative surroundings at or below +85 C. A heatsink only works toward a sink that is colder than that; it cannot fix a +125 C environment. A +125 C external environment needs the conditioned enclosure (`thermal-mech/`), active or radiative cooling, or a different hub. A time-limited excursion is not covered by any rating. At -40 C the hub is at its rating limit and the camera needs heaters."
+  },
+  "parts-decisions.md:51": {
+   "line": 51,
+   "text": "- Selected: **Amphenol MUSBRM1CBQ0**, drawing [P-MUSBR-M1CB-X0 rev C](https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/p-musbr-m1cb-x0.pdf) (read from a web.archive.org copy; the live site refused the fetch): two M2x0.4 threads at 15.00 mm, IP67 flange with two panel screws at 23.50 mm, 30 through-hole pins, 10k cycles. [DigiKey](https://www.digikey.com/en/products/detail/amphenol-cs-commercial-products/MUSBRM1CBQ0/25817149): 571 in stock, USD 17.72 each, 14 weeks."
+  },
+  "parts-decisions.md:69": {
+   "line": 69,
+   "text": "| Option for Blaze / owner | Result | Cost |"
+  },
+  "parts-decisions.md:9": {
+   "line": 9,
+   "text": "| Datasheet Rev *W (2026-08-13) ordering table has 88LTXI and no BVXI; the BGA is gone | [Infineon 001-73643](https://www.infineon.com/assets/row/public/documents/30/49/infineon-hx3-usb-3-0-hub-consumer-industrial-datasheet-en.pdf) |"
+  },
+  "parts-decisions.md:98": {
+   "line": 98,
+   "text": "No 1.5 uF 0402 part rated -40..+125 C was found. Change the reset RC instead of the footprint: **C101/C201 = 1 uF**"
+  },
+  "power-12v.md:31": {
+   "line": 31,
+   "text": "| Port limit, R3006..R8006 (six) | 64.9k -> **26.1k 1 %** | 0.908 / 0.989 / 1.081 A min / nom / max |"
+  },
+  "power-12v.md:38": {
+   "line": 38,
+   "text": "**Why 5.31 V.** The receptacles are USB-C; vSafe5V is 4.75..5.5 V (USB Type-C / PD value recalled, not re-fetched:"
+  },
+  "power-12v.md:60": {
+   "line": 60,
+   "text": "Open part items: U10, D10 and Q1 have no footprint yet (RPH0016A, SOD-123F, PowerPAK SO-8L). The TPS25940 pin"
+  },
+  "power-12v.md:8": {
+   "line": 8,
+   "text": "The direction (12 V in, 900 mA class per port) is **INFERRED, not confirmed by Blaze**. Confidence: medium for 12 V,"
+  },
+  "power-12v.md:84": {
+   "line": 84,
+   "text": "The vehicle is in vacuum, so datasheet theta-JA figures do not apply. About 1 W more than today at camera load and"
+  },
+  "power-12v.md:97": {
+   "line": 97,
+   "text": "cable excluded. **Temperature rise does not pass:** by the IPC-2221 long-trace estimate, the inner 0.6 mm runs (72 mm"
+  },
+  "skew-report.md:3": {
+   "line": 3,
+   "text": "Budget 0.12 mm (AN91378 p.16). Pad to pad, shortest copper path; via barrels not counted. Geometry measurement, not an electrical measurement."
+  },
+  "stackup/STACKUP.md:104": {
+   "line": 104,
+   "text": "| Insertion loss of the on-board SuperSpeed channel at 2.5 GHz, board 23ebad30, 370HR stackup | 10 dB host-side PCB allocation; 2.5 dB device-side allocation (USB-IF channel loss budget as quoted in Glenair AN0001 section 4.2; the USB 3.2 specification section 6 itself was not read: UNVERIFIED first-hand) | worst channel DS3_HRX (64.8 mm): 2.20 dB estimated = 1.67 dB simulated on Rogers (Sonnet lane cascade) + 0.53 dB added dielectric loss (CALCULATED). All 48 SuperSpeed channels are at or under this. | PASS against 10 dB; PASS against 2.5 dB with 0.3 dB margin, on a cross-section and cascade estimate. Not an S-parameter result on this stackup: the openEMS lane owns that. [C5] |"
+  },
+  "stackup/STACKUP.md:110": {
+   "line": 110,
+   "text": "Cross-section results at 2.5 GHz. Target 90 ohm +/-10 % (81 to 99). Primary solver `solver/xs2d.py` (2D finite volume, full cross-section, written by the Fable SI-solver lane and reused with attribution), second method `solver/fd2d_ref.py` (the repository's own 2D finite-difference solver, different author and formulation), third `atlc` 4.6.1. Validation of the primary solver against the exact zero-thickness coupled-stripline solution: -0.73 % and -0.69 % (1 um-class mesh). [C2]"
+  },
+  "stackup/STACKUP.md:219": {
+   "line": 219,
+   "text": "| Minimum track | 0.09 mm rule; pairs 0.11 and 0.14 mm; other nets 0.10 mm | 4 mil (0.102) / 3 mil (0.076) / 3.5 mil inner (0.089) | 0.10 mm tracks are below Sierra's standard 4 mil and at the edge for 0.5 oz plated outer copper: advanced tier or PNC / AdvancedPCB. MARGINAL |"
+  },
+  "stackup/STACKUP.md:221": {
+   "line": 221,
+   "text": "| Drill | 0.2 mm finished-hole class via in 1.588 mm: aspect ratio 7.9 : 1 | min mechanical drill 5.9 / 6 / 5.9 mil (0.15 mm); aspect 10:1 / 12:1 / 10:1 | PASS on paper |"
+  },
+  "stackup/STACKUP.md:222": {
+   "line": 222,
+   "text": "| Annular ring | via pad 0.4 mm on 0.2 mm drill = 0.10 mm ring | Sierra 4 mil (0.10 mm), 6 mil on its standard product page; others not stated | At the limit; IPC Class 3 would need a larger pad or teardrops. MARGINAL |"
+  },
+  "stackup/STACKUP.md:223": {
+   "line": 223,
+   "text": "| Thickness tolerance / impedance tolerance | +/-10 % / +/-10 % | +/-10 % / +/-10 % standard (+/-5 % advanced) at all three | PASS on paper (cross-section) [C2] |"
+  },
+  "stackup/STACKUP.md:244": {
+   "line": 244,
+   "text": "| Glass transition margin | Tg 180 C (DSC) against +125 C: 55 C margin. UL maximum in-use temperature of 370HR is 130 C: 5 C margin, and any self-heating above +125 C ambient (hubs rise about 23 K) puts local board temperature above the UL rating. | Tg PASS (VENDOR); continuous use above 130 C board temperature NOT MET [C6] |"
+  },
+  "stackup/STACKUP.md:245": {
+   "line": 245,
+   "text": "| Via barrel fatigue, 0.2 mm drill in 1.6 mm (8:1) | IPC-TR-579 (Engelmaier) model: barrel strain 0.44 % per -40/+125 C cycle; mean life 25000 cycles for an ideal barrel, 1100 cycles with a strain concentration of 2.5 (20 um plating). Ordinary FR-4 at 70 ppm/C: 2100 / 230 cycles. Unheated lunar surface swing (-173 to +127 C): 2400 / 250 cycles. The model was fitted to 0.25 to 0.5 mm holes and is accurate to a factor of two at best; the copper constants are recalled, not read from the report. | CALCULATED only. No coupon, no IST or thermal-cycle data: cycles to failure UNMEASURED. ECSS-Q-ST-70-60C asks 200 cycles over at least 200 C on test boards. |"
+  },
+  "stackup/STACKUP.md:247": {
+   "line": 247,
+   "text": "| Below -40 C | Isola publishes no CTE, modulus or toughness below room temperature for 370HR. ECSS-Q-ST-70-60C: use below -55 C or above +85 C needs project-specific qualification. | NOT MET / UNMEASURED for unheated lunar night (about -173 C) [C6] |"
+  },
+  "stackup/STACKUP.md:248": {
+   "line": 248,
+   "text": "| Outgassing | No NASA outgassing entry exists for 370HR or any other candidate FR-4 (12,859-row NASA table searched); generic FR-4 rows read TML 0.12 to 0.42 %, CVCM up to 0.02 %. Limit TML 1.0 %, CVCM 0.10 % (ASTM E595). RO4003C does have an entry (0.06 / 0.00). | UNMEASURED for this laminate: an E595 test or a bake-out is owed. This is a real loss against Rogers. |"
+  },
+  "stackup/STACKUP.md:69": {
+   "line": 69,
+   "text": "| Is the bondply real? | Partly. RO4450F exists in one thickness only: each ply bonds to 0.004 in (0.101 mm), so one-ply openings are the only way to get 0.10 mm and nothing between 0.10 and 0.20 mm is available for tuning. One ply fills at most 0.0018 in (46 um) of total copper; the In2/In3 and In4/In5 openings carry 36 um, inside the limit. | VENDOR (Rogers RO4400 fabrication guidelines) |"
+  },
+  "stackup/STACKUP.md:98": {
+   "line": 98,
+   "text": "Other columns of the brief, same for all the FR-4 class materials: CAF resistance is a data-sheet claim only (\"CAF resistant\"; IT-180A states a pass to IPC-TM-650 2.6.25) with no test on this design's 0.2 mm drill at 0.4 mm and 0.5 mm pitch: UNMEASURED. UL maximum in-use temperature is published for 370HR and TU-872 SLK only (130 C). Fabricator availability: Sierra Circuits lists 370HR, FR408HR, Megtron, Rogers RO4000 and Arlon 85NT; PNC names 370HR as its standard high-Tg laminate plus Megtron 6, Rogers and polyimide; AdvancedPCB publishes no laminate list. None of the three lists S1000-2M, IT-180A or I-Speed (public pages read 2026-12-27; no vendor was contacted). [C5]"
+  }
+ }
+}

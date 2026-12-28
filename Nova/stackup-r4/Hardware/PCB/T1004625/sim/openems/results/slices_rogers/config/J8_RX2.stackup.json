@@ -1,0 +1,140 @@
+{
+ "layers": [
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.035,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 1",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.102,
+   "material": "RO4450F",
+   "epsilon": 3.52,
+   "lossTangent": 0.004
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 2",
+   "type": "core",
+   "color": null,
+   "thickness": 0.305,
+   "material": "RO4003C",
+   "epsilon": 3.55,
+   "lossTangent": 0.0027
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 3",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.101,
+   "material": "RO4450F",
+   "epsilon": 3.52,
+   "lossTangent": 0.004
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 4",
+   "type": "core",
+   "color": null,
+   "thickness": 0.406,
+   "material": "RO4003C",
+   "epsilon": 3.55,
+   "lossTangent": 0.0027
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 5",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.101,
+   "material": "RO4450F",
+   "epsilon": 3.52,
+   "lossTangent": 0.004
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 6",
+   "type": "core",
+   "color": null,
+   "thickness": 0.305,
+   "material": "RO4003C",
+   "epsilon": 3.55,
+   "lossTangent": 0.0027
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.018,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  },
+  {
+   "name": "dielectric 7",
+   "type": "prepreg",
+   "color": null,
+   "thickness": 0.102,
+   "material": "RO4450F",
+   "epsilon": 3.52,
+   "lossTangent": 0.004
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "color": null,
+   "thickness": 0.035,
+   "material": null,
+   "epsilon": null,
+   "lossTangent": null
+  }
+ ],
+ "format_version": "1.0"
+}

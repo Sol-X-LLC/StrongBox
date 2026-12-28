@@ -1,0 +1,2 @@
+bom.csv is stale: run generate_bom.py
+generate_bom.py --check before: exit=1

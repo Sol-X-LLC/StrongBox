@@ -1,0 +1,15 @@
+UM4: copper {'rm': 70, 'rmvia': 4, 'trunc': 11, 'seg': 81, 'via': 7}
+UM5: copper {'rm': 77, 'rmvia': 6, 'trunc': 11, 'seg': 66, 'via': 7}
+UM6: copper {'rm': 73, 'rmvia': 5, 'trunc': 12, 'seg': 75, 'via': 9}
+UM7: copper {'rm': 68, 'rmvia': 8, 'trunc': 13, 'seg': 87, 'via': 8}
+UM8: copper {'rm': 79, 'rmvia': 5, 'trunc': 11, 'seg': 70, 'via': 7}
+UM3: HD3SS3212 local (0, 1.15, 0, False), UC3 local (-5.3, -1.1, 90, True)
+UM4: HD3SS3212 local (0, 1.15, 0, False), UC4 local (-5.3, -0.41, 90, True)
+UM5: HD3SS3212 local (0, 1.15, 0, False), UC5 local (-5.3, -2.5, 90, True)
+UM6: HD3SS3212 local (0, 1.15, 0, False), UC6 local (-5.3, -1.55, 90, True)
+UM7: HD3SS3212 local (0, 1.15, 0, False), UC7 local (-5.3, -0.9, 90, True)
+UM8: HD3SS3212 local (0, 1.15, 0, False), UC8 local (-5.3, -2.5, 90, True)
+STD {"kicad": "10.0.9", "drc_violations": 0, "unconnected": 0, "schematic_parity": 0, "erc_violations": 0, "drc_types": {}, "sha256": ["176e085cfeb39a4b40552ad00cf118e9d38455c23e0629f04156e14b4bb88da8
+ALLON {"kicad": "10.0.9", "drc_violations": 0, "unconnected": 0, "schematic_parity": 0, "erc_violations": 0, "drc_types": {}, "sha256": ["176e085cfeb39a4b40552ad00cf118e9d38455c23e0629f04156e14b4bb88d
+ALLON ignored_checks []
+pcb-check precheck: PASS 190  FAIL 108  UNMEASURED 29  INFO 4 -> FAIL

@@ -1,0 +1,91 @@
+{
+ "pair_nets": 144,
+ "total_mm": 4096,
+ "fits_mm": 3756,
+ "rows": [
+  {
+   "layer": "B.Cu",
+   "region": "hub",
+   "pair_copper_mm": 49.9,
+   "fits_mm": 32.0,
+   "fits_pct": 64.2
+  },
+  {
+   "layer": "B.Cu",
+   "region": "mux",
+   "pair_copper_mm": 45.4,
+   "fits_mm": 42.7,
+   "fits_pct": 94.0
+  },
+  {
+   "layer": "B.Cu",
+   "region": "open run",
+   "pair_copper_mm": 188.0,
+   "fits_mm": 185.3,
+   "fits_pct": 98.6
+  },
+  {
+   "layer": "B.Cu",
+   "region": "receptacle",
+   "pair_copper_mm": 53.1,
+   "fits_mm": 51.5,
+   "fits_pct": 96.9
+  },
+  {
+   "layer": "F.Cu",
+   "region": "hub",
+   "pair_copper_mm": 100.5,
+   "fits_mm": 83.9,
+   "fits_pct": 83.4
+  },
+  {
+   "layer": "F.Cu",
+   "region": "mux",
+   "pair_copper_mm": 413.7,
+   "fits_mm": 368.2,
+   "fits_pct": 89.0
+  },
+  {
+   "layer": "F.Cu",
+   "region": "open run",
+   "pair_copper_mm": 1052.0,
+   "fits_mm": 965.0,
+   "fits_pct": 91.7
+  },
+  {
+   "layer": "F.Cu",
+   "region": "receptacle",
+   "pair_copper_mm": 560.5,
+   "fits_mm": 421.7,
+   "fits_pct": 75.3
+  },
+  {
+   "layer": "In2.Cu",
+   "region": "hub",
+   "pair_copper_mm": 197.3,
+   "fits_mm": 178.4,
+   "fits_pct": 90.4
+  },
+  {
+   "layer": "In2.Cu",
+   "region": "mux",
+   "pair_copper_mm": 116.1,
+   "fits_mm": 115.0,
+   "fits_pct": 99.0
+  },
+  {
+   "layer": "In2.Cu",
+   "region": "open run",
+   "pair_copper_mm": 1253.8,
+   "fits_mm": 1248.4,
+   "fits_pct": 99.6
+  },
+  {
+   "layer": "In2.Cu",
+   "region": "receptacle",
+   "pair_copper_mm": 65.7,
+   "fits_mm": 63.9,
+   "fits_pct": 97.3
+  }
+ ]
+}

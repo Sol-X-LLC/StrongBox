@@ -1,0 +1,252 @@
+G0 HEAD PASS
+    board 33113b483221
+G1 PROVENANCE PASS
+    tags: PROMPT 6 DERIVED 0 ASSUMED 2 BLOCKED 0
+    OPEN R1 [ASSUMED] SS/USB2 intra-pair skew <= 0.12 mm; pair copper coupled toward full le
+    OPEN R14 [ASSUMED] SuperSpeed on-board loss at 2.5 GHz within 2.5 dB device-side / 10 dB 
+G2 RULECHECK PASS
+    necessary, not sufficient: a clean rule check says nothing about coupling, skew, temperature or mounts
+G3 DIFFPAIR FAIL
+    over budget: J1_TX2/A P 18.611 N 18.345 skew 0.265 mm (budget 0.12)
+    over budget: J2_TX2/A P 11.807 N 11.961 skew 0.154 mm (budget 0.12)
+    over budget: J4_TX2/A P 35.800 N 35.954 skew 0.154 mm (budget 0.12)
+    over budget: J6_TX2/A P 9.859 N 10.040 skew 0.180 mm (budget 0.12)
+    over budget: J7_TX2/A P 18.526 N 18.388 skew 0.138 mm (budget 0.12)
+    over budget: J1_TX2_M/A P 2.596 N 2.831 skew 0.235 mm (budget 0.12)
+    over budget: J2_TX2_M/A P 2.927 N 2.803 skew 0.124 mm (budget 0.12)
+    over budget: J3_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    over budget: J4_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    over budget: J5_TX2_M/A P 2.927 N 2.803 skew 0.124 mm (budget 0.12)
+    over budget: J6_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    over budget: J8_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    DS4_HRX coupled over 77.8% of its length, below 80%: not a controlled pair there
+    DS7_HTX coupled over 79.7% of its length, below 80%: not a controlled pair there
+    J1_RX1 coupled over 45.6% of its length, below 80%: not a controlled pair there
+    J1_RX2 coupled over 35.9% of its length, below 80%: not a controlled pair there
+    J1_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J1_TX2 coupled over 39.8% of its length, below 80%: not a controlled pair there
+    J2_RX1 coupled over 33.1% of its length, below 80%: not a controlled pair there
+    J2_RX2 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J2_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J2_TX2 coupled over 27.5% of its length, below 80%: not a controlled pair there
+    J3_RX1 coupled over 45.9% of its length, below 80%: not a controlled pair there
+    J3_RX2 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J3_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J3_TX2 coupled over 32.7% of its length, below 80%: not a controlled pair there
+    J4_RX1 coupled over 42.8% of its length, below 80%: not a controlled pair there
+    J4_RX2 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J4_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J4_TX2 coupled over 73.5% of its length, below 80%: not a controlled pair there
+    J5_RX1 coupled over 45.9% of its length, below 80%: not a controlled pair there
+    J5_RX2 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J5_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J5_TX2 coupled over 33.2% of its length, below 80%: not a controlled pair there
+    J6_RX1 coupled over 41.6% of its length, below 80%: not a controlled pair there
+    J6_RX2 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J6_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J6_TX2 coupled over 51.2% of its length, below 80%: not a controlled pair there
+    J7_RX1 coupled over 43.9% of its length, below 80%: not a controlled pair there
+    J7_RX2 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J7_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J7_TX2 coupled over 39.8% of its length, below 80%: not a controlled pair there
+    J8_RX1 coupled over 34.8% of its length, below 80%: not a controlled pair there
+    J8_RX2 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J8_TX1 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J8_TX2 coupled over 73.1% of its length, below 80%: not a controlled pair there
+    USA_HRX coupled over 74.5% of its length, below 80%: not a controlled pair there
+    USA_HTX coupled over 79.3% of its length, below 80%: not a controlled pair there
+    J1_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J1_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J2_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J2_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J3_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J3_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J4_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J4_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J5_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J5_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J6_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J6_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J7_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J7_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J8_TX1_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    J8_TX2_M coupled over 0.0% of its length, below 80%: not a controlled pair there
+    DS3 coupled over 54.2% of its length, below 80%: not a controlled pair there
+    DS4 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    DS5 coupled over 58.2% of its length, below 80%: not a controlled pair there
+    DS6 coupled over 15.6% of its length, below 80%: not a controlled pair there
+    DS7 coupled over 0.0% of its length, below 80%: not a controlled pair there
+    DS8 coupled over 58.2% of its length, below 80%: not a controlled pair there
+    USA coupled over 50.7% of its length, below 80%: not a controlled pair there
+    USB coupled over 0.0% of its length, below 80%: not a controlled pair there
+    board has 56 name-suffix pair candidates; ledger declares 72 channels
+    DS3_HRX/A P 64.926 N 64.926 skew 0.000 mm (budget 0.12)
+    DS3_HRX coupled 83.0% of 64.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS3_HTX/A P 64.767 N 64.767 skew 0.000 mm (budget 0.12)
+    DS3_HTX coupled 89.4% of 64.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS4_HRX/A P 56.441 N 56.471 skew 0.030 mm (budget 0.12)
+    DS4_HRX coupled 77.8% of 56.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS4_HTX/A P 57.461 N 57.461 skew 0.000 mm (budget 0.12)
+    DS4_HTX coupled 90.1% of 57.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS5_HRX/A P 65.497 N 65.497 skew 0.000 mm (budget 0.12)
+    DS5_HRX coupled 94.3% of 65.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS5_HTX/A P 64.586 N 64.586 skew 0.000 mm (budget 0.12)
+    DS5_HTX coupled 94.6% of 64.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS6_HRX/A P 60.816 N 60.816 skew 0.000 mm (budget 0.12)
+    DS6_HRX coupled 91.4% of 60.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS6_HTX/A P 59.868 N 59.868 skew 0.000 mm (budget 0.12)
+    DS6_HTX coupled 85.0% of 59.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS7_HRX/A P 60.568 N 60.568 skew 0.000 mm (budget 0.12)
+    DS7_HRX coupled 89.6% of 60.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS7_HTX/A P 59.743 N 59.661 skew 0.083 mm (budget 0.12)
+    DS7_HTX coupled 79.7% of 59.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS8_HRX/A P 69.132 N 69.132 skew 0.000 mm (budget 0.12)
+    DS8_HRX coupled 94.4% of 69.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS8_HTX/A P 67.609 N 67.609 skew 0.000 mm (budget 0.12)
+    DS8_HTX coupled 94.0% of 67.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_RX1/A P 13.337 N 13.307 skew 0.030 mm (budget 0.12)
+    J1_RX1 coupled 45.6% of 14.0 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_RX2/A P 9.905 N 9.863 skew 0.041 mm (budget 0.12)
+    J1_RX2 coupled 35.9% of 9.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX1/A P 5.737 N 5.820 skew 0.083 mm (budget 0.12)
+    J1_TX1 coupled 0.0% of 5.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX2/A P 18.611 N 18.345 skew 0.265 mm (budget 0.12)
+    J1_TX2 coupled 39.8% of 20.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_RX1/A P 14.431 N 14.401 skew 0.030 mm (budget 0.12)
+    J2_RX1 coupled 33.1% of 15.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_RX2/A P 9.905 N 9.839 skew 0.066 mm (budget 0.12)
+    J2_RX2 coupled 0.0% of 9.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX1/A P 5.737 N 5.820 skew 0.083 mm (budget 0.12)
+    J2_TX1 coupled 0.0% of 5.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX2/A P 11.807 N 11.961 skew 0.154 mm (budget 0.12)
+    J2_TX2 coupled 27.5% of 12.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_RX1/A P 13.461 N 13.431 skew 0.030 mm (budget 0.12)
+    J3_RX1 coupled 45.9% of 14.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_RX2/A P 9.863 N 9.905 skew 0.041 mm (budget 0.12)
+    J3_RX2 coupled 0.0% of 9.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX1/A P 5.779 N 5.861 skew 0.083 mm (budget 0.12)
+    J3_TX1 coupled 0.0% of 5.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX2/A P 16.575 N 16.669 skew 0.094 mm (budget 0.12)
+    J3_TX2 coupled 32.7% of 18.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_RX1/A P 25.049 N 25.019 skew 0.030 mm (budget 0.12)
+    J4_RX1 coupled 42.8% of 25.0 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_RX2/A P 9.863 N 9.822 skew 0.041 mm (budget 0.12)
+    J4_RX2 coupled 0.0% of 9.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX1/A P 5.779 N 5.861 skew 0.083 mm (budget 0.12)
+    J4_TX1 coupled 0.0% of 5.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX2/A P 35.800 N 35.954 skew 0.154 mm (budget 0.12)
+    J4_TX2 coupled 73.5% of 37.2 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_RX1/A P 13.461 N 13.431 skew 0.030 mm (budget 0.12)
+    J5_RX1 coupled 45.9% of 14.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_RX2/A P 9.863 N 9.822 skew 0.041 mm (budget 0.12)
+    J5_RX2 coupled 0.0% of 9.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX1/A P 5.779 N 5.861 skew 0.083 mm (budget 0.12)
+    J5_TX1 coupled 0.0% of 5.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX2/A P 12.028 N 12.123 skew 0.094 mm (budget 0.12)
+    J5_TX2 coupled 33.2% of 12.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_RX1/A P 23.679 N 23.649 skew 0.030 mm (budget 0.12)
+    J6_RX1 coupled 41.6% of 23.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_RX2/A P 10.029 N 9.999 skew 0.030 mm (budget 0.12)
+    J6_RX2 coupled 0.0% of 9.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX1/A P 5.779 N 5.861 skew 0.083 mm (budget 0.12)
+    J6_TX1 coupled 0.0% of 5.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX2/A P 9.859 N 10.040 skew 0.180 mm (budget 0.12)
+    J6_TX2 coupled 51.2% of 10.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_RX1/A P 13.437 N 13.407 skew 0.030 mm (budget 0.12)
+    J7_RX1 coupled 43.9% of 14.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_RX2/A P 9.863 N 9.822 skew 0.041 mm (budget 0.12)
+    J7_RX2 coupled 0.0% of 9.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX1/A P 5.779 N 5.861 skew 0.083 mm (budget 0.12)
+    J7_TX1 coupled 0.0% of 5.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX2/A P 18.526 N 18.388 skew 0.138 mm (budget 0.12)
+    J7_TX2 coupled 39.8% of 20.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_RX1/A P 12.423 N 12.393 skew 0.030 mm (budget 0.12)
+    J8_RX1 coupled 34.8% of 13.1 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_RX2/A P 10.319 N 10.349 skew 0.030 mm (budget 0.12)
+    J8_RX2 coupled 0.0% of 9.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX1/A P 5.779 N 5.861 skew 0.083 mm (budget 0.12)
+    J8_TX1 coupled 0.0% of 5.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX2/A P 31.632 N 31.726 skew 0.094 mm (budget 0.12)
+    J8_TX2 coupled 73.1% of 31.7 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USA_HRX/A P 47.010 N 46.927 skew 0.083 mm (budget 0.12)
+    USA_HRX coupled 74.5% of 47.0 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USA_HTX/A P 46.881 N 46.881 skew 0.000 mm (budget 0.12)
+    USA_HTX coupled 79.3% of 46.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USB_HRX/A P 46.881 N 46.881 skew 0.000 mm (budget 0.12)
+    USB_HRX coupled 85.7% of 46.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USB_HTX/A P 46.441 N 46.471 skew 0.030 mm (budget 0.12)
+    USB_HTX coupled 82.9% of 46.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J1_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J1_TX2_M/A P 2.596 N 2.831 skew 0.235 mm (budget 0.12)
+    J1_TX2_M coupled 0.0% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J2_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J2_TX2_M/A P 2.927 N 2.803 skew 0.124 mm (budget 0.12)
+    J2_TX2_M coupled 0.0% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J3_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J3_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    J3_TX2_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J4_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J4_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    J4_TX2_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J5_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J5_TX2_M/A P 2.927 N 2.803 skew 0.124 mm (budget 0.12)
+    J5_TX2_M coupled 0.0% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J6_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J6_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    J6_TX2_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J7_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J7_TX2_M/A P 2.596 N 2.703 skew 0.108 mm (budget 0.12)
+    J7_TX2_M coupled 0.0% of 2.6 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX1_M/A P 2.492 N 2.492 skew 0.000 mm (budget 0.12)
+    J8_TX1_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    J8_TX2_M/A P 2.596 N 2.471 skew 0.124 mm (budget 0.12)
+    J8_TX2_M coupled 0.0% of 2.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS3/A P 96.538 N 96.482 skew 0.056 mm (budget 0.12)
+    DS3/B P 95.852 N 95.802 skew 0.050 mm (budget 0.12)
+    DS3 coupled 54.2% of 96.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS4/A P 76.505 N 76.535 skew 0.030 mm (budget 0.12)
+    DS4/B P 78.735 N 78.712 skew 0.024 mm (budget 0.12)
+    DS4 coupled 0.0% of 77.9 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS5/A P 114.148 N 114.149 skew 0.000 mm (budget 0.12)
+    DS5/B P 113.891 N 113.779 skew 0.111 mm (budget 0.12)
+    DS5 coupled 58.2% of 116.3 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS6/A P 92.779 N 92.727 skew 0.052 mm (budget 0.12)
+    DS6/B P 92.092 N 92.062 skew 0.030 mm (budget 0.12)
+    DS6 coupled 15.6% of 93.0 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS7/A P 82.210 N 82.240 skew 0.030 mm (budget 0.12)
+    DS7/B P 84.150 N 84.149 skew 0.000 mm (budget 0.12)
+    DS7 coupled 0.0% of 83.3 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    DS8/A P 110.148 N 110.187 skew 0.040 mm (budget 0.12)
+    DS8/B P 109.930 N 109.818 skew 0.111 mm (budget 0.12)
+    DS8 coupled 58.2% of 112.8 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USA/A P 70.472 N 70.442 skew 0.030 mm (budget 0.12)
+    USA/B P 72.352 N 72.352 skew 0.001 mm (budget 0.12)
+    USA coupled 50.7% of 71.4 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    USB/A P 71.781 N 71.751 skew 0.030 mm (budget 0.12)
+    USB/B P 73.660 N 73.660 skew 0.000 mm (budget 0.12)
+    USB coupled 0.0% of 72.5 mm, worse leg (need >= 80%, partner centre within 0.26 mm)
+    skew FAIL, coupling FAIL
+G4 CLAIMS PASS
+G5 MECH UNMEASURED
+    UNMEASURED: ledger has no "mounts" section and no not_applicable reason for G5
+G6 BOM UNMEASURED
+    UNMEASURED: ledger has no "bom" section and no not_applicable reason for G6
+G7 THERMAL UNMEASURED
+    UNMEASURED: ledger has no "thermal" section and no not_applicable reason for G7
+G8 POWER UNMEASURED
+    UNMEASURED: ledger has no "power" section and no not_applicable reason for G8
+G9 HARNESS UNMEASURED
+    UNMEASURED: ledger has no "harness" section and no not_applicable reason for G9
+G10 FAB UNMEASURED
+    UNMEASURED: ledger has no "fab" section and no not_applicable reason for G10
+G11 CHANGE PASS
+G12 LANES UNMEASURED
+    UNMEASURED: ledger has no "lanes" section and no not_applicable reason for G12
+RESULT: 5 PASS, 1 FAIL, 7 UNMEASURED, 0 NA -> exit 2

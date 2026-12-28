@@ -1,0 +1,77 @@
+(footprint "TI_DPY0002A_X1SON-2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TI DPY0002A land pattern 4224561/C")
+	(property "Reference" "REF**"
+		(at 0 -1.15 0)
+		(layer "F.SilkS")
+		(uuid "cafc0faf-c9fa-524c-b46f-66f0930425f6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "TI_DPY0002A_X1SON-2"
+		(at 0 1.15 0)
+		(layer "F.Fab")
+		(uuid "ca9b48bf-4b03-5138-a3de-8bfabbb5b8b4")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "607ac577-9d94-5326-973c-7c447f11d99b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0960c0bf-e3a1-5afd-831b-5d2ac55f2fec")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.7 -0.45)
+		(end 0.7 0.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c6aa84f3-5715-55f3-9ae5-98fcdb8c0415")
+	)
+	(pad "1" smd rect
+		(at -0.35 0)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ced74832-b6fb-5016-a194-45a658e33b1b")
+	)
+	(pad "2" smd rect
+		(at 0.35 0)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f681927a-6b6e-5ea9-9686-84d619a1179d")
+	)
+	(embedded_fonts no)
+)

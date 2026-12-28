@@ -1,0 +1,153 @@
+# straight bottom-layer trials on board aad7a6f3, 0.15/0.10 mm on the In2 centre line, KiCad 10.0.9 DRC with every track error reported
+DS3_HRX total 21
+  3 x solder_mask_bridge | Pad 1 +1V2_A | first at (76.03, 34.88) | Rear solder mask aperture bridges items with different nets
+  3 x shorting_items | Pad 1 +1V2_A | first at (76.2, 34.72) | Items shorting two nets (nets +1V2_A and DS3_HRX_P)
+  2 x tracks_crossing | Track +1V2_A | first at (77.4, 34.7) | Tracks crossing
+  7 x shorting_items | Track +1V2_A | first at (78.7, 35.45) | Items shorting two nets (nets +1V2_A and DS3_HRX_N)
+  2 x clearance | Track +1V2_A | first at (78.74, 35.12) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0027 mm)
+  2 x tracks_crossing | Track DS5_PWREN_N | first at (80.54, 35.03) | Tracks crossing
+  2 x tracks_crossing | Track +5V_A | first at (80.54, 35.03) | Tracks crossing
+DS6_HTX total 23
+  1 x shorting_items | Track +1V2_B | first at (75.0, 92.03) | Items shorting two nets (nets DS6_HTX_P and +1V2_B)
+  2 x shorting_items | Pad 1 +1V2_B | first at (75.0, 92.03) | Items shorting two nets (nets DS6_HTX_P and +1V2_B)
+  1 x shorting_items | Track GND | first at (75.0, 92.03) | Items shorting two nets (nets DS6_HTX_P and GND)
+  2 x tracks_crossing | Track +1V2_B | first at (75.0, 92.03) | Tracks crossing
+  2 x tracks_crossing | Track GND | first at (75.0, 92.03) | Tracks crossing
+  1 x shorting_items | Track DS6_DM | first at (75.0, 92.03) | Items shorting two nets (nets DS6_HTX_P and DS6_DM)
+  2 x solder_mask_bridge | Pad 1 +1V2_B | first at (75.0, 92.03) | Rear solder mask aperture bridges items with different nets
+  2 x solder_mask_bridge | Pad 2 GND | first at (75.0, 92.03) | Rear solder mask aperture bridges items with different nets
+  2 x tracks_crossing | Track DS8_PWREN_N | first at (75.14, 92.23) | Tracks crossing
+  2 x shorting_items | Pad 2 GND | first at (75.14, 92.23) | Items shorting two nets (nets DS6_HTX_N and GND)
+  2 x tracks_crossing | Track VBUS_J8 | first at (75.14, 92.23) | Tracks crossing
+  2 x tracks_crossing | Track DS6_DP | first at (75.14, 92.23) | Tracks crossing
+  2 x tracks_crossing | Track DS6_DM | first at (75.14, 92.23) | Tracks crossing
+DS4_HRX total 49
+  3 x clearance | Track USA_DP | first at (74.2, 37.2) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0181 mm)
+  2 x tracks_crossing | Track USA_DM | first at (74.2, 37.2) | Tracks crossing
+  2 x tracks_crossing | Track USA_DP | first at (74.61, 37.49) | Tracks crossing
+  2 x shorting_items | Track USA_DM | first at (74.61, 37.49) | Items shorting two nets (nets DS4_HRX_N and USA_DM)
+  1 x clearance | Track USA_DM | first at (74.8, 37.27) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0799 mm)
+  3 x shorting_items | Track USA_DP | first at (74.84, 37.53) | Items shorting two nets (nets DS4_HRX_N and USA_DP)
+  3 x clearance | Track +1V2_A | first at (75.66, 36.48) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0241 mm)
+  3 x shorting_items | Pad 2 GND | first at (75.66, 36.48) | Items shorting two nets (nets DS4_HRX_P and GND)
+  3 x tracks_crossing | Track +1V2_A | first at (75.76, 36.73) | Tracks crossing
+  6 x shorting_items | Track +1V2_A | first at (75.76, 36.73) | Items shorting two nets (nets DS4_HRX_N and +1V2_A)
+  3 x solder_mask_bridge | Pad 1 +1V2_A | first at (75.76, 36.73) | Rear solder mask aperture bridges items with different nets
+  3 x solder_mask_bridge | Pad 2 GND | first at (75.76, 36.73) | Rear solder mask aperture bridges items with different nets
+  1 x shorting_items | Track GND | first at (76.2, 36.4) | Items shorting two nets (nets GND and DS4_HRX_P)
+  1 x clearance | Track GND | first at (77.2, 36.2) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0758 mm)
+  2 x clearance | Pad 1 +1V2_A | first at (77.25, 36.87) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0892 mm)
+  3 x shorting_items | Pad 1 +1V2_A | first at (78.35, 36.67) | Items shorting two nets (nets +1V2_A and DS4_HRX_N)
+  1 x shorting_items | Track VBUS_J5 | first at (82.7, 37.7) | Items shorting two nets (nets VBUS_J5 and DS4_HRX_N)
+  2 x tracks_crossing | Track J5_ID_N | first at (85.44, 37.72) | Tracks crossing
+  2 x shorting_items | Track J5_ID_N | first at (85.67, 37.83) | Items shorting two nets (nets DS4_HRX_N and J5_ID_N)
+  3 x clearance | Track J5_ID_N | first at (86.0, 38.2) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0672 mm)
+DS7_HTX total 61
+  21 x shorting_items | Track +1V2_B | first at (74.92, 94.41) | Items shorting two nets (nets DS7_HTX_P and +1V2_B)
+  7 x clearance | Track +1V2_B | first at (75.06, 94.61) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0664 mm)
+  4 x tracks_crossing | Track +1V2_B | first at (75.06, 94.61) | Tracks crossing
+  1 x clearance | Pad 2 GND | first at (76.79, 92.53) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0782 mm)
+  2 x clearance | Track GND | first at (76.92, 92.48) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0748 mm)
+  5 x solder_mask_bridge | Pad 1 +1V2_B | first at (76.92, 92.48) | Rear solder mask aperture bridges items with different nets
+  1 x solder_mask_bridge | Pad 2 GND | first at (76.92, 92.48) | Rear solder mask aperture bridges items with different nets
+  1 x shorting_items | Pad 2 GND | first at (77.25, 92.23) | Items shorting two nets (nets GND and DS7_HTX_P)
+  2 x clearance | Pad 1 +1V2_B | first at (77.25, 92.87) | Clearance violation (netclass 'USB3_SS_90R' clearance 0.0900 mm; actual 0.0408 mm)
+  5 x shorting_items | Pad 1 +1V2_B | first at (78.35, 92.67) | Items shorting two nets (nets +1V2_B and DS7_HTX_P)
+  2 x tracks_crossing | Track VBUS_J7 | first at (79.35, 92.47) | Tracks crossing
+  6 x shorting_items | Track VBUS_J7 | first at (80.68, 93.8) | Items shorting two nets (nets DS7_HTX_P and VBUS_J7)
+  2 x tracks_crossing | Track VBUS_J8 | first at (80.74, 94.12) | Tracks crossing
+  2 x tracks_crossing | Track J8_ID_N | first at (80.81, 93.88) | Tracks crossing
+== DS3_HRX: copper on the bottom layer and all vias within 0.29 mm of the present In2 centre line (0.15/0.10 pair plus 0.09 clearance); columns: mm along the line, kind, net, where, gap to centre line
+(0.02, 'trk', '+1V2_A', '76.1,34.7>76.0,34.6 w0.25', 0.175)
+(0.17, 'pad', '+1V2_A', 'C113.1', 0.05)
+(0.67, 'trk', '+1V2_A', '76.7,34.4>76.7,34.7 w0.3', 0.15)
+(0.72, 'trk', '+1V2_A', '77.4,34.7>76.1,34.7 w0.25', 0.175)
+(1.37, 'pad', '+1V2_A', 'C123.1', 0.05)
+(1.75, 'trk', '+1V2_A', '77.4,34.7>78.15,35.45 w0.5', 0.0)
+(2.4, 'trk', '+1V2_A', '78.15,35.45>78.7,35.45 w0.5', 0.2)
+(3.42, 'trk', '+1V2_A', '78.7,35.45>80.15,36.9 w0.5', 0.2)
+(5.15, 'trk', 'DS5_PWREN_N', '78.5,34.5>83.5,34.5 w0.1', 0.0)
+(10.95, 'trk', '+5V_A', '92.25,30.55>78.25,30.55 w0.5', 0.0)
+n 10
+== DS4_HRX: copper on the bottom layer and all vias within 0.29 mm of the present In2 centre line (0.15/0.10 pair plus 0.09 clearance); columns: mm along the line, kind, net, where, gap to centre line
+(0.0, 'trk', 'USA_DM', '74.575,37.8482>74.575,36.7047 w0.15', 0.0)
+(0.22, 'trk', 'USA_DP', '74.825,37.9518>74.825,36.7047 w0.15', 0.0)
+(1.88, 'pad', '+1V2_A', 'C111.1', 0.289)
+(1.88, 'pad', 'GND', 'C111.2', 0.0)
+(1.88, 'trk', 'GND', '76.2,36.4>76.2,35.6 w0.25', 0.076)
+(2.23, 'trk', '+1V2_A', '76.4,37.1>76.7,36.8 w0.25', 0.074)
+(2.38, 'trk', '+1V2_A', '76.7,37.5>76.7,36.8 w0.25', 0.074)
+(2.43, 'trk', '+1V2_A', '76.8,36.7>76.7,36.8 w0.25', 0.0)
+(2.48, 'trk', '+1V2_A', '76.9,37.0>76.7,36.8 w0.25', 0.074)
+(2.58, 'trk', '+1V2_A', '76.9,38.1>76.9,37.0 w0.25', 0.274)
+(2.63, 'trk', '+1V2_A', '77.2,36.8>76.7,36.8 w0.25', 0.074)
+(2.63, 'trk', 'GND', '77.2,36.2>76.7,35.7 w0.25', 0.276)
+(2.93, 'pad', '+1V2_A', 'C121.1', 0.039)
+(2.93, 'pad', 'GND', 'C121.2', 0.141)
+(3.23, 'trk', '+1V2_A', '78.3,36.7>76.8,36.7 w0.25', 0.0)
+(4.03, 'pad', '+1V2_A', 'C124.1', 0.0)
+(5.11, 'trk', '+1V2_A', '78.7,35.45>80.15,36.9 w0.5', 0.0)
+(5.83, 'trk', '+1V2_A', '80.15,36.9>80.15,38.15 w0.5', 0.05)
+(8.08, 'trk', 'VBUS_J5', '82.7,37.7>82.1,37.1 w0.6', 0.2)
+(10.39, 'trk', 'J5_ID_N', '84.9,37.1>83.7,37.1 w0.1', 0.017)
+(11.59, 'trk', 'J5_ID_N', '86.0,38.2>84.9,37.1 w0.1', 0.017)
+n 21
+== DS6_HTX: copper on the bottom layer and all vias within 0.29 mm of the present In2 centre line (0.15/0.10 pair plus 0.09 clearance); columns: mm along the line, kind, net, where, gap to centre line
+(0.08, 'trk', 'DS8_PWREN_N', '73.4,91.6>76.1,91.6 w0.1', 0.0)
+(1.06, 'trk', '+1V2_B', '76.2,90.7>73.0,90.7 w0.25', 0.091)
+(2.18, 'pad', '+1V2_B', 'C213.1', 0.0)
+(2.62, 'trk', '+1V2_B', '77.4,90.7>76.2,90.7 w0.25', 0.0)
+(3.18, 'trk', 'GND', '76.9,90.0>76.7,89.8 w0.25', 0.093)
+(3.36, 'trk', 'GND', '77.4,90.0>76.9,90.0 w0.25', 0.0)
+(3.48, 'pad', 'GND', 'C223.2', 0.0)
+(5.32, 'trk', 'VBUS_J8', '87.0,97.1>78.1,88.2 w0.6', 0.0)
+(6.27, 'trk', 'DS6_DM', '79.0027,87.735>77.6732,86.4056 w0.3', 0.19)
+(18.04, 'trk', 'DS6_DP', '98.6331,87.265>79.1973,87.265 w0.3', 0.0)
+(27.99, 'trk', 'DS6_DM', '118.7335,87.735>79.0027,87.735 w0.3', 0.0)
+n 11
+== DS7_HTX: copper on the bottom layer and all vias within 0.29 mm of the present In2 centre line (0.15/0.10 pair plus 0.09 clearance); columns: mm along the line, kind, net, where, gap to centre line
+(1.07, 'trk', '+1V2_B', '76.7,93.7>73.6,93.7 w0.25', 0.0)
+(1.1, 'trk', '+1V2_B', '76.2,93.1>73.0,93.1 w0.25', 0.016)
+(1.32, 'trk', '+1V2_B', '76.5,93.0>73.1,93.0 w0.25', 0.0)
+(2.22, 'pad', '+1V2_B', 'C211.1', 0.0)
+(2.66, 'trk', '+1V2_B', '76.7,92.8>76.5,93.0 w0.25', 0.0)
+(2.67, 'pad', 'GND', 'C211.2', 0.276)
+(2.87, 'trk', '+1V2_B', '76.8,92.7>76.7,92.8 w0.25', 0.0)
+(2.98, 'trk', '+1V2_B', '77.2,92.8>76.7,92.8 w0.25', 0.0)
+(3.13, 'trk', 'GND', '77.2,92.2>76.6,91.6 w0.25', 0.275)
+(3.38, 'trk', '+1V2_B', '77.6,92.7>76.8,92.7 w0.25', 0.0)
+(3.38, 'trk', 'GND', '77.2,92.2>77.2,91.6 w0.25', 0.275)
+(3.43, 'pad', '+1V2_B', 'C221.1', 0.04)
+(3.43, 'pad', 'GND', 'C221.2', 0.14)
+(3.83, 'trk', '+1V2_B', '77.7,92.6>77.6,92.7 w0.25', 0.0)
+(4.18, 'trk', '+1V2_B', '78.3,92.6>77.7,92.6 w0.25', 0.0)
+(4.53, 'pad', '+1V2_B', 'C224.1', 0.0)
+(6.04, 'trk', 'VBUS_J7', '79.9,93.1>79.9,92.5 w0.6', 0.0)
+(8.59, 'trk', 'VBUS_J7', '83.8,97.0>79.9,93.1 w0.6', 0.0)
+(9.29, 'trk', 'VBUS_J8', '87.0,97.1>78.1,88.2 w0.6', 0.0)
+(12.29, 'trk', 'J8_ID_N', '87.8,97.0>83.3,92.5 w0.1', 0.0)
+n 20
+
+== DS7_HTX southern path (74.7,94.55) (75.6,94.55) (79.0,97.95) (89.0,97.95): bottom-layer copper and all vias within 0.5 mm of the line
+(1.2, 'pad', 'GND', 'C212.2', 0.495)
+(1.47, 'trk', 'GND', '76.3,94.2>76.3,95.1 w0.25', 0.0)
+(1.85, 'trk', 'GND', '76.3,95.1>76.4,95.2 w0.25', 0.0)
+(1.93, 'via', 'GND', '76.4,95.2', 0.0)
+(1.96, 'trk', 'GND', '76.4,95.3>76.4,95.2 w0.25', 0.0)
+(2.0, 'trk', 'GND', '76.2,95.5>76.4,95.3 w0.25', 0.0)
+(2.1, 'trk', 'GND', '76.2,95.8>76.2,95.5 w0.25', 0.122)
+(2.19, 'pad', 'GND', 'C219.2', 0.212)
+(2.35, 'via', 'STRAP_B_US_OVRCURR', '77.0,95.2', 0.33)
+(2.63, 'trk', '+1V2_B', '77.4,96.7>74.4,96.7 w0.25', 0.122)
+(2.84, 'trk', 'GND', '77.4,95.5>77.6,95.3 w0.25', 0.476)
+(3.02, 'trk', 'GND', '77.4,96.0>77.4,95.5 w0.25', 0.122)
+(3.25, 'pad', 'GND', 'C220.2', 0.0)
+(3.71, 'pad', '+1V2_B', 'C220.1', 0.0)
+(5.39, 'via', 'STRAP_B_I2C_CLK', '79.2,97.3', 0.401)
+(5.81, 'via', '+3V3_B', '79.1,97.9', 0.0)
+(5.81, 'via', '+3V3_B', '79.1,98.4', 0.25)
+(6.91, 'trk', 'RESET_B_N', '80.2,101.0>80.2,96.6 w0.1', 0.0)
+(7.31, 'via', 'STRAP_B_I2C_CLK', '80.6,97.9', 0.0)
+(7.61, 'via', 'DS6_OVRCURR_N', '80.9,97.5', 0.25)
+(9.01, 'via', '+3V3_B', '82.3,98.3', 0.15)
+n 21

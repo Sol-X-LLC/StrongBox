@@ -1,0 +1,3 @@
+[{"name":"DS4-DS5-usb2","kind":"pair","a":"DS4_D","b":"DS5_D","want":0.40,"layers":["In2.Cu"],"dmax":0.35,"min_gain":0.5},
+ {"name":"DS8-ss","kind":"pair","a":"DS8_HRX","b":"DS8_HTX","want":0.50,"layers":["F.Cu"],"dmax":0.2,"min_gain":0.5},
+ {"name":"DS5-ss","kind":"pair","a":"DS5_HRX","b":"DS5_HTX","want":0.55,"layers":["F.Cu"],"dmax":0.2,"min_gain":0.5}]

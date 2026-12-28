@@ -1,0 +1,22 @@
+[
+ {
+  "id": "w0.28_g0.27_odd_L2_mask",
+  "name": "odd w=0.28 gap=0.27 L2 mask",
+  "w": 0.28,
+  "gap": 0.27,
+  "mode": "odd",
+  "level": "L2",
+  "res": 0.0125,
+  "mask": true
+ },
+ {
+  "id": "w0.28_g0.27_odd_L0_mask",
+  "name": "odd w=0.28 gap=0.27 L0 mask",
+  "w": 0.28,
+  "gap": 0.27,
+  "mode": "odd",
+  "level": "L0",
+  "res": 0.025,
+  "mask": true
+ }
+]

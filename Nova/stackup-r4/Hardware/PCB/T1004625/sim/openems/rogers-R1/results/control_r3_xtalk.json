@@ -1,0 +1,80 @@
+{
+ "purpose": "positive control for the crosstalk and census code: r3 routing (board branch 8e3adff, 370HR NONCOMPLIANT comparison-only)",
+ "board_sha256": "2e2462a90752efbad97190b6aa7bc2139cb4c488c27bf5f369b841785b45bf8a",
+ "crosstalk": {
+  "method": "same-layer parallel runs, edge gap < 0.70 mm, total >= 3.0 mm, solved as one uniform run at the median gap (2D 4-conductor)",
+  "limit_db": -34.0,
+  "n_cases": 4,
+  "n_fail": 3,
+  "cases": [
+   {
+    "a": "DS5_HRX",
+    "b": "DS5_HTX",
+    "layer": "F.Cu",
+    "parallel_mm": 23.1,
+    "median_edge_gap_mm": 0.105,
+    "min_edge_gap_mm": 0.105,
+    "dirs": [
+     "rx",
+     "tx"
+    ],
+    "next_worst_db_to_2p5GHz": -22.2,
+    "fext_worst_db_to_2p5GHz": -40.3,
+    "judged": "NEXT",
+    "judged_db": -22.2,
+    "pass_minus34": false
+   },
+   {
+    "a": "DS8_HRX",
+    "b": "DS8_HTX",
+    "layer": "F.Cu",
+    "parallel_mm": 18.3,
+    "median_edge_gap_mm": 0.11,
+    "min_edge_gap_mm": 0.11,
+    "dirs": [
+     "rx",
+     "tx"
+    ],
+    "next_worst_db_to_2p5GHz": -22.6,
+    "fext_worst_db_to_2p5GHz": -42.7,
+    "judged": "NEXT",
+    "judged_db": -22.6,
+    "pass_minus34": false
+   },
+   {
+    "a": "DS4",
+    "b": "DS5",
+    "layer": "In2.Cu",
+    "parallel_mm": 50.5,
+    "median_edge_gap_mm": 0.15,
+    "min_edge_gap_mm": 0.15,
+    "dirs": [
+     "usb2",
+     "usb2"
+    ],
+    "next_worst_db_to_2p5GHz": -27.9,
+    "fext_worst_db_to_2p5GHz": -52.2,
+    "judged": "both",
+    "judged_db": -27.9,
+    "pass_minus34": false
+   },
+   {
+    "a": "DS3",
+    "b": "DS3_HRX",
+    "layer": "In2.Cu",
+    "parallel_mm": 32.6,
+    "median_edge_gap_mm": 0.45,
+    "min_edge_gap_mm": 0.32,
+    "dirs": [
+     "usb2",
+     "rx"
+    ],
+    "next_worst_db_to_2p5GHz": -51.0,
+    "fext_worst_db_to_2p5GHz": -83.5,
+    "judged": "both",
+    "judged_db": -51.0,
+    "pass_minus34": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "px_um": 2.0,
+  "zdiff": 90.253,
+  "raw": "/tmp/tmp7ll9frq9/x.bmp 3 Er_odd=   3.531 Er_even=   3.528 Zodd=  45.126 Zeven=  57.072 Zo=  50.749 Zdiff=  90.253 Zcomm=  28.536 Ohms VERSION=4.6.1",
+  "kind": "sl",
+  "quantised_geometry": {
+   "w": 0.11,
+   "s": 0.13,
+   "t": 0.018,
+   "below": 0.304,
+   "above": 0.086
+  },
+  "xs2d_same_geometry": 90.664,
+  "atlc_vs_xs2d_pct": -0.45
+ },
+ {
+  "px_um": 2.0,
+  "zdiff": 86.971,
+  "raw": "/tmp/tmpdryq6qk8/x.bmp 3 Er_odd=   2.651 Er_even=   2.949 Zodd=  43.486 Zeven=  64.971 Zo=  53.154 Zdiff=  86.971 Zcomm=  32.485 Ohms VERSION=4.6.1",
+  "kind": "ms",
+  "quantised_geometry": {
+   "w": 0.14,
+   "s": 0.11,
+   "t": 0.042,
+   "h": 0.1,
+   "tm": 0.02
+  },
+  "xs2d_same_geometry": 86.935,
+  "atlc_vs_xs2d_pct": 0.04
+ },
+ {
+  "px_um": 1.0,
+  "zdiff": 91.36,
+  "raw": "/tmp/tmpufn0t65q/x.bmp 3 Er_odd=   3.531 Er_even=   3.529 Zodd=  45.680 Zeven=  57.882 Zo=  51.420 Zdiff=  91.360 Zcomm=  28.941 Ohms VERSION=4.6.1",
+  "kind": "sl",
+  "quantised_geometry": {
+   "w": 0.11,
+   "s": 0.13,
+   "t": 0.018,
+   "below": 0.305,
+   "above": 0.086
+  },
+  "xs2d_same_geometry": 90.672,
+  "atlc_vs_xs2d_pct": 0.76
+ },
+ {
+  "px_um": 1.0,
+  "zdiff": 85.937,
+  "raw": "/tmp/tmpuzykk34z/x.bmp 3 Er_odd=   2.642 Er_even=   2.941 Zodd=  42.969 Zeven=  64.171 Zo=  52.510 Zdiff=  85.937 Zcomm=  32.085 Ohms VERSION=4.6.1",
+  "kind": "ms",
+  "quantised_geometry": {
+   "w": 0.14,
+   "s": 0.11,
+   "t": 0.043,
+   "h": 0.099,
+   "tm": 0.02
+  },
+  "xs2d_same_geometry": 86.363,
+  "atlc_vs_xs2d_pct": -0.49
+ }
+]

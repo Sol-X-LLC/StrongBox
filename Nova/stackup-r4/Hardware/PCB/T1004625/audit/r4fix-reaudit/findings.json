@@ -1,0 +1,102 @@
+{
+ "board_sha256": "982745b4e590ded95adc93630333e579daa2bf888bec6a39d7ae4eba553db2da",
+ "stackup_rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "package_zip_sha256": "b82806c88c28b07c2eb0eada0089837090ae4cb98224db4a2f987f82b907f237",
+ "kicad": "10.0.9",
+ "evidence_class": "TOOL / CALCULATED; nothing built or measured",
+ "rule_check": {
+  "erc": 0,
+  "drc": 0,
+  "unconnected": 0,
+  "parity": 0,
+  "exclusions": 0,
+  "drc_types_off": [
+   "missing_courtyard",
+   "track_not_centered_on_via",
+   "tuning_profile_track_geometries",
+   "footprint_filters_mismatch",
+   "footprint_type_mismatch"
+  ],
+  "erc_types_off": [
+   "single_global_label",
+   "four_way_junction",
+   "simulation_model_issue",
+   "footprint_filter"
+  ],
+  "with_all_types_on": {
+   "drc_warnings": 24,
+   "track_not_centered_on_via": 22,
+   "footprint_type_mismatch": 2,
+   "erc": 0
+  }
+ },
+ "crosstalk_db": {
+  "limit": -34.0,
+  "limit_source": "WORKING",
+  "DS8_HRX|DS8_HTX": -37.3,
+  "DS5_HRX|DS5_HTX": -38.0,
+  "DS4|DS5": -40.2,
+  "cases_at_3mm": 7,
+  "cases_at_1mm": 47,
+  "fail_at_1mm": 0,
+  "worst_unlisted": -41.5,
+  "auditor_scan_couples_3mm": 34
+ },
+ "si_table": {
+  "this_board": {
+   "PASS": 11,
+   "FAIL": 9,
+   "UNMEASURED": 6
+  },
+  "earlier_board_f0d31c22_current_method": {
+   "PASS": 9,
+   "FAIL": 11,
+   "UNMEASURED": 6
+  }
+ },
+ "ledger_gate": {
+  "PASS": 6,
+  "FAIL": 1,
+  "UNMEASURED": 9,
+  "without_unpacked_package": {
+   "PASS": 4,
+   "FAIL": 2,
+   "UNMEASURED": 10
+  }
+ },
+ "precheck": {
+  "PASS": 0,
+  "FAIL": 0,
+  "UNMEASURED": 121,
+  "exit": 3,
+  "reason": "no precheck configuration in the repository"
+ },
+ "package": {
+  "manifest_lines": 118,
+  "matching": 118,
+  "zip_files": 120,
+  "not_in_manifest": [
+   "MANIFEST.tsv",
+   "MANIFEST.sha256"
+  ],
+  "regenerated_identical": 11,
+  "stale": [
+   "docs/STACKUP.json",
+   "docs/STACKUP-TABLE.md"
+  ]
+ },
+ "vias": {
+  "before": 1451,
+  "after": 1451
+ },
+ "mux_exposed_pad_ground_vias": {
+  "UM1": 0,
+  "UM2": 1,
+  "UM3": 1,
+  "UM4": 0,
+  "UM5": 1,
+  "UM6": 1,
+  "UM7": 4,
+  "UM8": 1
+ }
+}

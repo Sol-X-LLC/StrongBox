@@ -1,0 +1,12 @@
+== CIB as built 190x140x2.4 mm, 20 mounts, GEVS qual
+  mass 0.35 kg, E 18 GPa                           f1=  561 Hz   57.8 grms  margin 1.57 PASS
+  mass 0.35 kg, E 18 GPa, chassis amp x2           f1=  561 Hz  115.6 grms  margin 0.79 FAIL
+  mass 0.55 kg, E 18 GPa                           f1=  448 Hz   48.8 grms  margin 1.19 PASS
+  mass 0.55 kg, E 18 GPa, chassis amp x2           f1=  448 Hz   97.6 grms  margin 0.59 FAIL
+  0.55 kg, one mount lost (worst, #0)              f1=  262 Hz   32.7 grms  margin 0.61 FAIL
+== camera head as built 56x62x1.6 mm, 4 mounts
+  mass 0.04 kg                                     f1=  415 Hz   46.1 grms  margin 0.99 FAIL
+  mass 0.04 kg, amp x2                             f1=  415 Hz   92.2 grms  margin 0.49 FAIL
+== CIB thermal, as-built placement; chassis +70 C; limits Tj<=110, board<=105
+  nominal                                            P=4.04 W board max  76.9 C worst Tj UB954 U20  80.7 C PASS
+  pessimistic (R 8 K/W, half copper, no radiation)   P=4.04 W board max  86.6 C worst Tj UB954 U20  90.3 C PASS

@@ -1,0 +1,45 @@
+== SuperSpeed differential impedance (target 90 ohm +-10% = 81..99) ==
+ANALYTIC  Rev A as-routed: w=0.28 s=0.27 h=0.203 Dk=3.55: Z0=66.4 Zdiff~115.0 ohm
+ANALYTIC  Rev B in use (si-geometry.json): w=0.3 s=0.17 h=0.203 Dk=3.55: Z0=64.0 Zdiff~100.5 ohm
+SIMULATED Rev A routed cur_bare_t55: w=0.28 s=0.27 mask=False Zdiff=104.6 ohm (fd2d SIMULATED)
+SIMULATED Rev A routed cur_bare_t35: w=0.28 s=0.27 mask=False Zdiff=108.4 ohm (fd2d SIMULATED)
+SIMULATED Rev A routed cur_mask20_t35: w=0.28 s=0.27 mask=True Zdiff=102.9 ohm (fd2d SIMULATED)
+SIMULATED Rev A routed cur_mask20_t55: w=0.28 s=0.27 mask=True Zdiff=99.3 ohm (fd2d SIMULATED)
+SIMULATED Rev B F.Cu/B.Cu in use: w=0.3 s=0.17 mask=True Zdiff=90.8 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_bare_t35_S0.17: w=0.349 s=0.17 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_bare_t35_S0.15: w=0.331 s=0.15 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_mask20_t35_S0.15: w=0.285 s=0.15 mask=True Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_mask20_t35_S0.17: w=0.306 s=0.17 mask=True Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_bare_t35_S0.2: w=0.371 s=0.2 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_mask20_t35_S0.2: w=0.332 s=0.2 mask=True Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_bare_t35_S0.27: w=0.406 s=0.27 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm sl_In2_S0.1: w=0.109 s=0.1 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm sl_In2_S0.127: w=0.125 s=0.127 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm sl_In2_S0.15: w=0.135 s=0.15 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm sl_In2_S0.2: w=0.149 s=0.2 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_mask20_t35_S0.27: w=0.373 s=0.27 mask=True Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_mask20_t55_S0.2: w=0.304 s=0.2 mask=True Zdiff=90.0 ohm (fd2d SIMULATED)
+SIMULATED solved 90 ohm ms_bare_t55_S0.2: w=0.344 s=0.2 mask=False Zdiff=90.0 ohm (fd2d SIMULATED)
+
+== Hub thermal, CYUSB3314-88LTXI (88-QFN) ==
+ANALYTIC Tamb= -40C TJ(still air)= -22.8C TJ(EP at Tamb, ideal plate)= -38.8C hub_ambient_rating_ok=True
+ANALYTIC Tamb=  25C TJ(still air)=  42.2C TJ(EP at Tamb, ideal plate)=  26.2C hub_ambient_rating_ok=True
+ANALYTIC Tamb=  60C TJ(still air)=  77.2C TJ(EP at Tamb, ideal plate)=  61.2C hub_ambient_rating_ok=True
+ANALYTIC Tamb=  85C TJ(still air)= 102.2C TJ(EP at Tamb, ideal plate)=  86.2C hub_ambient_rating_ok=True
+ANALYTIC Tamb= 105C TJ(still air)= 122.2C TJ(EP at Tamb, ideal plate)= 106.2C hub_ambient_rating_ok=False
+ANALYTIC Tamb= 125C TJ(still air)= 142.2C TJ(EP at Tamb, ideal plate)= 126.2C hub_ambient_rating_ok=False
+NOTE thetaJA is a JEDEC still-air figure; it does not apply in lunar vacuum (conduction to cold plate governs).
+
+== Power at 5 V ==
+ANALYTIC load 6cam+2hub=7.20W; at 85% eff=1.69A; 1.4x derate=2.37A vs 7A spec
+ANALYTIC eFuse TPS25940-Q1 RILIM 59.0k -> 1.39-1.63A/hub; TPS2553-Q1 RILIM 64.9k -> 360-459mA/port (lane D, TI datasheet equations)
+
+== Sync skew ==
+ANALYTIC SN74LVC244A-Q1 tpd max 7.2ns (-40..125C, SCAS790D p8); board TRIG/STROBE skew bound <=8.7ns (lane D) vs camera input delay up to 300ns
+
+== Bandwidth ==
+ANALYTIC 8-bit: 40.82Mbit/frame; 3 cams on 5Gbps -> 40.8 fps/cam @100%, 32.7 @80%
+ANALYTIC 10-bit: 51.02Mbit/frame; 3 cams on 5Gbps -> 32.7 fps/cam @100%, 26.1 @80%
+ANALYTIC 12-bit: 61.23Mbit/frame; 3 cams on 5Gbps -> 27.2 fps/cam @100%, 21.8 @80%
+
+ANALYTIC 100mph=44.7m/s; constant 40g stop distance=2.55m

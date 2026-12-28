@@ -1,0 +1,310 @@
+{
+ "schema": "t1004625-stackup/1",
+ "status": "final",
+ "name": "8L Isola 370HR high-Tg FR-4, 1.59 mm (1.6 nominal), foil-laminated outer, single lamination",
+ "kicad_stackup_property": "8L Isola 370HR high-Tg FR-4 1.588 mm (1.6 nom +/-10 %), foil-laminated outer, single lamination",
+ "evidence_class": "CALCULATED (2D quasi-static field solvers); VENDOR (Isola construction table); nothing built or measured; pressed thicknesses need fabricator confirmation",
+ "board_sha256_solved_against": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "replaces": "8L RO4003C/RO4450F 1.600 mm, foil-laminated outer",
+ "material_family": "High-Tg FR-4, Isola 370HR (IPC-4101 /126 class; Tg 180 C DSC, Td 340 C, z-CTE 45/230 ppm/C, 2.8 % 50-260 C)",
+ "f_GHz": 2.5,
+ "kicad_board_thickness_mm": 1.588,
+ "thickness_mm": {
+  "sum_copper_dielectric": 1.548,
+  "sum_with_mask": 1.588,
+  "target": 1.6,
+  "tolerance_pct": 10
+ },
+ "layers": [
+  {
+   "name": "F.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "er": 3.5,
+   "df": 0.025,
+   "material": "LPI solder mask",
+   "note": "20 um over copper, Dk 3.5, Df 0.025: ASSUMED (no mask datasheet selected)"
+  },
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t_mm": 0.043,
+   "function": "signal + components: SuperSpeed/USB2 pairs as masked microstrip over In1",
+   "weight": "0.5 oz (17.5 um) foil + ~25 um plating = 43 um finished nominal (33-50)"
+  },
+  {
+   "name": "dielectric 1",
+   "type": "prepreg",
+   "t_mm": 0.127,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "1 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "table 0.130 mm; 0.127 after fill of the In1 plane",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for F.Cu; NEAR reference (0.102 mm) for In2",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 2",
+   "type": "core",
+   "t_mm": 0.102,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 3.97,
+   "df": 0.022,
+   "er_df_freq_GHz": 2,
+   "construction": "0.004 in core, 1 x 106 + 1 x 1080",
+   "resin_content_pct": 60,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "In2 traces sit on this core",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "signal: SuperSpeed/USB2 pairs as offset stripline (near In1 GND, far In3 GND)",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 3",
+   "type": "prepreg",
+   "t_mm": 0.245,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "2 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "table 2 x 0.130 mm; 0.245 = In2 trace top to In3 plane after resin fill",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: far reference for In2; return plane for the In4 power islands",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 4",
+   "type": "core",
+   "t_mm": 0.406,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.25,
+   "df": 0.019,
+   "er_df_freq_GHz": 2,
+   "construction": "0.016 in core, 2 x 7628",
+   "resin_content_pct": 46,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "POWER, split islands (+5V/+3V3/+1V2 A/B): now the FAR plane (0.245 mm) for In5, never its near reference",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 5",
+   "type": "prepreg",
+   "t_mm": 0.245,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "2 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "as dielectric 3",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "signal: USB2/SuperSpeed pairs as offset stripline (near In6 GND 0.102 mm, far In4 POWER 0.245 mm)",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 6",
+   "type": "core",
+   "t_mm": 0.102,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 3.97,
+   "df": 0.022,
+   "er_df_freq_GHz": 2,
+   "construction": "0.004 in core, 1 x 106 + 1 x 1080",
+   "resin_content_pct": 60,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "In5 traces sit on this core",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "t_mm": 0.018,
+   "function": "GND plane, solid: reference for B.Cu; NEAR reference (0.102 mm) for In5",
+   "weight": "0.5 oz"
+  },
+  {
+   "name": "dielectric 7",
+   "type": "prepreg",
+   "t_mm": 0.127,
+   "material": "Isola 370HR",
+   "kicad_material": "Isola 370HR",
+   "er": 4.04,
+   "df": 0.021,
+   "er_df_freq_GHz": 2,
+   "construction": "1 x 2116",
+   "resin_content_pct": 56,
+   "thermal_conductivity_W_mK": 0.4,
+   "note": "as dielectric 1",
+   "source": "https://www.isola-group.com/?p=5218 (construction table, accessed 2026-12-27)"
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t_mm": 0.043,
+   "function": "signal + components: SuperSpeed/USB2 pairs as masked microstrip over In6",
+   "weight": "0.5 oz foil + plating, 43 um finished nominal"
+  },
+  {
+   "name": "B.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "er": 3.5,
+   "df": 0.025,
+   "material": "LPI solder mask",
+   "note": "20 um over copper, Dk 3.5, Df 0.025: ASSUMED (no mask datasheet selected)"
+  }
+ ],
+ "geometry_90ohm": {
+  "note": "EXISTING routed width/gap kept (no re-route). Zdiff below is that geometry solved on this stackup, cross-section only.",
+  "target_ohm": 90,
+  "tolerance_pct": 10,
+  "window_ohm": [
+   81,
+   99
+  ],
+  "outer": {
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "type": "edge-coupled masked microstrip",
+   "width_mm": 0.14,
+   "gap_mm": 0.11,
+   "h_mm": 0.127,
+   "t_mm": 0.043,
+   "mask_mm": 0.02,
+   "zdiff_ohm": 88.84,
+   "zdiff_by_solver": {
+    "xs2d_extrap": 88.84,
+    "fd2d_0p5um": 88.92
+   },
+   "zcomm_ohm": 36.2,
+   "z_se_ohm": 55.0,
+   "eeff_odd": 2.78,
+   "eeff_even": 3.254,
+   "tpd_ps_per_mm": 5.562,
+   "width_for_exact_90_at_same_pitch_mm": 0.137,
+   "loss_dB_per_inch_2p5GHz": 0.381
+  },
+  "inner": {
+   "layers": [
+    "In2.Cu",
+    "In5.Cu"
+   ],
+   "type": "edge-coupled offset stripline; trace on the 0.102 mm core; near plane In1/In6 GND; far plane In3 GND / In4 POWER at 0.245 mm",
+   "width_mm": 0.11,
+   "gap_mm": 0.13,
+   "near_mm": 0.102,
+   "far_mm": 0.245,
+   "t_mm": 0.018,
+   "zdiff_ohm": 88.81,
+   "zdiff_by_solver": {
+    "xs2d_extrap": 88.81,
+    "fd2d_0p5um": 88.89
+   },
+   "zcomm_ohm": 28.6,
+   "z_se_ohm": 49.9,
+   "eeff_odd": 4.005,
+   "tpd_ps_per_mm": 6.675,
+   "width_for_exact_90_at_same_pitch_mm": 0.107,
+   "loss_dB_per_inch_2p5GHz": 0.557
+  },
+  "single_ended": {
+   "outer": {
+    "z_se at w=0.10": 67.49,
+    "z_se at w=0.11": 65.27,
+    "z_se at w=0.14": 59.51,
+    "z_se at w=0.25": 45.38,
+    "w for 50 ohm": 0.207,
+    "eeff at 50 ohm": 3.15
+   },
+   "inner": {
+    "z_se at w=0.10": 53.16,
+    "z_se at w=0.11": 51.04,
+    "z_se at w=0.14": 45.67,
+    "z_se at w=0.25": 33.19,
+    "w for 50 ohm": 0.115,
+    "eeff at 50 ohm": 4.0
+   }
+  },
+  "solver": "xs2d.py (bt100fs-si-solver lane, 2D finite volume, Richardson 2/1/0.5 um) cross-checked with fd2d.py (repo si/, 2D finite difference) and atlc 4.6.1; see stackup/solver/"
+ },
+ "changes_vs_rogers": [
+  "In5 pairs: nearest plane was split In4 POWER at 0.101 mm; it is now solid In6 GND at 0.102 mm (In4 is 0.245 mm away). A slot of any width in In4 under a pair now moves the cross-section Zdiff by at most +1.6 ohm (was +13 to +22 ohm).",
+  "Pair delay: outer 5.53 -> 5.562 ps/mm, inner 6.27 -> 6.675 ps/mm. Layer-velocity skew of pairs whose legs are on different layers grows about 1.5x (USB2 DS4 44.2 -> 66.8 ps).",
+  "Loss at 2.5 GHz on the routed geometry: outer 0.23 -> 0.38 dB/inch, inner 0.33 -> 0.56 dB/inch (CALCULATED).",
+  "Through-plane thermal conductivity of the dielectric 0.71 (RO4003C) -> 0.4 W/m.K (370HR): thermal models must be re-run.",
+  "Dielectric Df 0.0027-0.004 -> 0.019-0.022; Dk 3.52-3.55 -> 3.97-4.25."
+ ],
+ "thermal": {
+  "dielectric_k_W_mK": 0.4,
+  "source": "Isola 370HR data sheet (ASTM E1952)",
+  "xy_cte_ppm_C": [
+   13,
+   14
+  ],
+  "z_cte_ppm_C_below_Tg": 45,
+  "z_cte_ppm_C_above_Tg": 230,
+  "Tg_C_DSC": 180,
+  "Td_C": 340,
+  "UL_MOT_C": 130
+ },
+ "alternatives": {
+  "drop_in_lower_loss": "Isola FR408HR (Dk 3.68, Df 0.0092): same construction solves about 4 ohm higher; re-solve thicknesses before use",
+  "equivalents_need_resolve": "Shengyi S1000-2M, ITEQ IT-180A (Dk 4.3-4.6 at 1 GHz): existing geometry solves 84.6-86.3 ohm on these thicknesses"
+ },
+ "applied_board_sha256": "33113b48322189a1a17e70410711945f62bc3821534142179665d9f22c1f0b35",
+ "rule_check_after_apply": {
+  "kicad": "10.0.9",
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_violations": 0,
+  "zones_refilled": true,
+  "rules_changed": false,
+  "evidence": "stackup/checks/chk-final/",
+  "evidence_class": "TOOL"
+ }
+}

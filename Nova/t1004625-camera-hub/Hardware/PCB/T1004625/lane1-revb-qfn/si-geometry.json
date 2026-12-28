@@ -1,0 +1,7 @@
+{
+  "status": "SIMULATED (lane C fd2d 2D field solver, cross-checked openEMS 0.0.35 + atlc 4.6.1 within ~1.5%); fab solver + coupon remain the arbiter",
+  "F.Cu_microstrip": {"width": 0.30, "gap": 0.17, "zdiff_masked_ohm": 90.8, "zdiff_bare_ohm": 96.5, "ref": "In1 GND, RO4003C 0.203 mm, design Dk 3.55, Cu 35 um, mask 20 um Dk 3.8"},
+  "B.Cu_microstrip": {"width": 0.30, "gap": 0.17, "note": "mirror of F.Cu over In6 GND (symmetric stackup)"},
+  "In2_stripline": {"width": 0.135, "gap": 0.15, "zdiff_ohm": 90.0, "note": "not used for routing: 1.24 mm F.Cu->In2 via stub fails TI 15 mil rule"},
+  "rev_a_as_routed": {"width": 0.28, "gap": 0.27, "zdiff_masked_ohm": 102.9, "zdiff_bare_ohm": 108.4}
+}

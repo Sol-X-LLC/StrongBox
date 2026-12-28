@@ -1,0 +1,5358 @@
+{
+ "evidence": "CALCULATED (2D lossy quasi-TEM lines + behavioural HD3SS3220 + 0.25 pF ESD + lumped coax vias); nothing measured",
+ "board_sha256": "db5ba4634317fa20df7ccc6e82698ca82eb3f72e2d5cae1a7019237d1e4448f2",
+ "rows_sha256": "37776ac2fa7e7f9aa32cef0050eac3d958d2da029026a5e61ee4f959c6563144",
+ "stackup": "8L Rogers RO4003C core + RO4450F bondply, construction R1, 1.620 mm (1.6 nom +/-10 %), foil-bonded outer, single lamination; pressed thickness ASSUMED, fabricator confirmation owed [as in board file]",
+ "mux_model": {
+  "R_ohm": 4.57,
+  "C_total_pF": 1.126
+ },
+ "via_model": {
+  "z_ohm": 60.0,
+  "er": 3.533
+ },
+ "roughness_rq_um": 1.0,
+ "freq": "10 MHz..10 GHz step 10 MHz",
+ "channels": [
+  {
+   "channel": "RX1_J1_to_USA_HRX",
+   "description": "J1 RX1 -> ESD -> UM1 -> USA -> hub U1",
+   "usb2": false,
+   "length_p_mm": 63.1,
+   "length_n_mm": 63.179,
+   "coupled_pct": 82.9,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 341.25,
+   "delay_n_ps": 341.7,
+   "tdt_p_ps": 390.11,
+   "tdt_n_ps": 390.58,
+   "sdd21_db": {
+    "0.24GHz": -0.567,
+    "1.25GHz": -0.904,
+    "2.5GHz": -1.373,
+    "5GHz": -5.072
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -13.02,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.0,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -14.03,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -49.57,
+    2.49
+   ],
+   "sections": [
+    {
+     "p_mm": 14.020056990767413,
+     "n_mm": 14.099812466803812,
+     "coupled_mm": 9.717746937005186,
+     "p_delay_ps": 76.15963008320475,
+     "n_delay_ps": 76.60266032232656,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.02
+     },
+     "by_layer_n": {
+      "F.Cu": 14.1
+     },
+     "net": "J1_RX1",
+     "from_to": [
+      "J1",
+      "UM1"
+     ]
+    },
+    {
+     "p_mm": 49.079519896890304,
+     "n_mm": 49.079520189780965,
+     "coupled_mm": 42.589895419738696,
+     "p_delay_ps": 265.0924447176052,
+     "n_delay_ps": 265.0924463445709,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 49.08
+     },
+     "by_layer_n": {
+      "F.Cu": 49.08
+     },
+     "net": "USA_HRX",
+     "from_to": [
+      "UM1",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.45,
+   "skew_ps_tdt_p_minus_n": -0.47,
+   "eye_board_only": {
+    "mV": 395.3,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 119.2,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX1_USA_HTX_to_J1",
+   "description": "hub U1 -> USA HTX -> UM1 -> AC cap (ideal) -> ESD -> J1 TX1",
+   "usb2": false,
+   "length_p_mm": 56.911,
+   "length_n_mm": 56.994,
+   "coupled_pct": 80.8,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 352.73,
+   "delay_n_ps": 353.22,
+   "tdt_p_ps": 397.53,
+   "tdt_n_ps": 398.03,
+   "sdd21_db": {
+    "0.24GHz": -0.587,
+    "1.25GHz": -1.012,
+    "2.5GHz": -1.678,
+    "5GHz": -3.937
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.59,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -6.46,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -10.14,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -49.92,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 47.72974850817378,
+     "n_mm": 47.81259280643613,
+     "coupled_mm": 39.55204087653743,
+     "p_delay_ps": 302.8686536559698,
+     "n_delay_ps": 303.3583324612285,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 2.221,
+      "In2.Cu": 45.509
+     },
+     "by_layer_n": {
+      "F.Cu": 2.262,
+      "In2.Cu": 45.55
+     },
+     "net": "USA_HTX",
+     "from_to": [
+      "U1",
+      "UM1"
+     ]
+    },
+    {
+     "p_mm": 2.6163961030678893,
+     "n_mm": 2.6163961030678946,
+     "coupled_mm": 2.0699543343559608,
+     "p_delay_ps": 14.167379699309711,
+     "n_delay_ps": 14.167379699309741,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J1_TX1_M",
+     "from_to": [
+      "UM1",
+      [
+       "C1003",
+       "C1004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.564924240491752,
+     "n_mm": 6.564924240491753,
+     "coupled_mm": 4.383946850288218,
+     "p_delay_ps": 35.69137380507184,
+     "n_delay_ps": 35.69137380507185,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.565
+     },
+     "by_layer_n": {
+      "F.Cu": 6.565
+     },
+     "net": "J1_TX1",
+     "from_to": [
+      [
+       "C1003",
+       "C1004"
+      ],
+      "J1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.49,
+   "skew_ps_tdt_p_minus_n": -0.5,
+   "eye_board_only": {
+    "mV": 395.4,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.0,
+    "UI": 0.594
+   }
+  },
+  {
+   "channel": "RX2_J1_to_USA_HRX",
+   "description": "J1 RX2 -> ESD -> UM1 -> USA -> hub U1",
+   "usb2": false,
+   "length_p_mm": 61.015,
+   "length_n_mm": 61.015,
+   "coupled_pct": 85.8,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 329.67,
+   "delay_n_ps": 329.67,
+   "tdt_p_ps": 377.72,
+   "tdt_n_ps": 377.72,
+   "sdd21_db": {
+    "0.24GHz": -0.563,
+    "1.25GHz": -0.927,
+    "2.5GHz": -1.486,
+    "5GHz": -4.455
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -10.96,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.66,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.86,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -85.51,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 11.935965004500316,
+     "n_mm": 11.935965004500325,
+     "coupled_mm": 9.761667323359235,
+     "p_delay_ps": 64.57502506869758,
+     "n_delay_ps": 64.57502506869763,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.936
+     },
+     "by_layer_n": {
+      "F.Cu": 11.936
+     },
+     "net": "J1_RX2",
+     "from_to": [
+      "J1",
+      "UM1"
+     ]
+    },
+    {
+     "p_mm": 49.079519896890304,
+     "n_mm": 49.079520189780965,
+     "coupled_mm": 42.589895419738696,
+     "p_delay_ps": 265.0924447176052,
+     "n_delay_ps": 265.0924463445709,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 49.08
+     },
+     "by_layer_n": {
+      "F.Cu": 49.08
+     },
+     "net": "USA_HRX",
+     "from_to": [
+      "UM1",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 393.6,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.8,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_USA_HTX_to_J1",
+   "description": "hub U1 -> USA HTX -> UM1 -> AC cap (ideal) -> ESD -> J1 TX2",
+   "usb2": false,
+   "length_p_mm": 62.408,
+   "length_n_mm": 62.581,
+   "coupled_pct": 81.0,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 382.46,
+   "delay_n_ps": 383.45,
+   "tdt_p_ps": 428.44,
+   "tdt_n_ps": 429.46,
+   "sdd21_db": {
+    "0.24GHz": -0.598,
+    "1.25GHz": -1.025,
+    "2.5GHz": -1.699,
+    "5GHz": -5.174
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.54,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.4,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -10.92,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -43.57,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 47.72974850817378,
+     "n_mm": 47.81259280643613,
+     "coupled_mm": 39.55204087653743,
+     "p_delay_ps": 302.8686536559698,
+     "n_delay_ps": 303.3583324612285,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 2.221,
+      "In2.Cu": 45.509
+     },
+     "by_layer_n": {
+      "F.Cu": 2.262,
+      "In2.Cu": 45.55
+     },
+     "net": "USA_HTX",
+     "from_to": [
+      "U1",
+      "UM1"
+     ]
+    },
+    {
+     "p_mm": 2.5956854249492416,
+     "n_mm": 2.5956854249492425,
+     "coupled_mm": 2.061132469257088,
+     "p_delay_ps": 14.053896080990071,
+     "n_delay_ps": 14.053896080990075,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J1_TX2_M",
+     "from_to": [
+      "UM1",
+      [
+       "C1005",
+       "C1006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 12.082899524750934,
+     "n_mm": 12.172655301592341,
+     "coupled_mm": 8.91992112879044,
+     "p_delay_ps": 65.5401914785933,
+     "n_delay_ps": 66.03877195548075,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 12.083
+     },
+     "by_layer_n": {
+      "F.Cu": 12.173
+     },
+     "net": "J1_TX2",
+     "from_to": [
+      [
+       "C1005",
+       "C1006"
+      ],
+      "J1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.99,
+   "skew_ps_tdt_p_minus_n": -1.02,
+   "eye_board_only": {
+    "mV": 396.9,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.3,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX1_J2_to_USB_HRX",
+   "description": "J2 RX1 -> ESD -> UM2 -> USB -> hub U2",
+   "usb2": false,
+   "length_p_mm": 60.901,
+   "length_n_mm": 60.981,
+   "coupled_pct": 81.4,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 329.53,
+   "delay_n_ps": 329.97,
+   "tdt_p_ps": 377.81,
+   "tdt_n_ps": 378.27,
+   "sdd21_db": {
+    "0.24GHz": -0.562,
+    "1.25GHz": -0.903,
+    "2.5GHz": -1.369,
+    "5GHz": -5.282
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.41,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -2.85,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -13.54,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -49.29,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 14.02005699076741,
+     "n_mm": 14.099812466803815,
+     "coupled_mm": 9.717746937005177,
+     "p_delay_ps": 76.15963008320473,
+     "n_delay_ps": 76.60266032232657,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.02
+     },
+     "by_layer_n": {
+      "F.Cu": 14.1
+     },
+     "net": "J2_RX1",
+     "from_to": [
+      "J2",
+      "UM2"
+     ]
+    },
+    {
+     "p_mm": 46.881244876947136,
+     "n_mm": 46.881244291160705,
+     "coupled_mm": 39.84259483731161,
+     "p_delay_ps": 253.36753959536048,
+     "n_delay_ps": 253.36753634140078,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 46.881
+     },
+     "by_layer_n": {
+      "F.Cu": 46.881
+     },
+     "net": "USB_HRX",
+     "from_to": [
+      "UM2",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.44,
+   "skew_ps_tdt_p_minus_n": -0.46,
+   "eye_board_only": {
+    "mV": 395.5,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 119.6,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX1_USB_HTX_to_J2",
+   "description": "hub U2 -> USB HTX -> UM2 -> AC cap (ideal) -> ESD -> J2 TX1",
+   "usb2": false,
+   "length_p_mm": 55.622,
+   "length_n_mm": 55.652,
+   "coupled_pct": 79.9,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 344.86,
+   "delay_n_ps": 344.99,
+   "tdt_p_ps": 389.51,
+   "tdt_n_ps": 389.64,
+   "sdd21_db": {
+    "0.24GHz": -0.584,
+    "1.25GHz": -0.998,
+    "2.5GHz": -1.661,
+    "5GHz": -4.349
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.71,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.51,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -9.95,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -60.98,
+    2.26
+   ],
+   "sections": [
+    {
+     "p_mm": 46.44117286136863,
+     "n_mm": 46.47117374309092,
+     "coupled_mm": 37.97488257795838,
+     "p_delay_ps": 295.0021440855462,
+     "n_delay_ps": 295.1311724374065,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 1.925,
+      "In2.Cu": 44.516
+     },
+     "by_layer_n": {
+      "F.Cu": 2.008,
+      "In2.Cu": 44.463
+     },
+     "net": "USB_HTX",
+     "from_to": [
+      "U2",
+      "UM2"
+     ]
+    },
+    {
+     "p_mm": 2.616396103067894,
+     "n_mm": 2.6163961030678844,
+     "coupled_mm": 2.069954334355968,
+     "p_delay_ps": 14.167379699309736,
+     "n_delay_ps": 14.167379699309684,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J2_TX1_M",
+     "from_to": [
+      "UM2",
+      [
+       "C2003",
+       "C2004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.564924240491747,
+     "n_mm": 6.564924240491748,
+     "coupled_mm": 4.383946850288218,
+     "p_delay_ps": 35.69137380507181,
+     "n_delay_ps": 35.69137380507182,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.565
+     },
+     "by_layer_n": {
+      "F.Cu": 6.565
+     },
+     "net": "J2_TX1",
+     "from_to": [
+      [
+       "C2003",
+       "C2004"
+      ],
+      "J2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.13,
+   "skew_ps_tdt_p_minus_n": -0.13,
+   "eye_board_only": {
+    "mV": 396.2,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.2,
+    "UI": 0.594
+   }
+  },
+  {
+   "channel": "RX2_J2_to_USB_HRX",
+   "description": "J2 RX2 -> ESD -> UM2 -> USB -> hub U2",
+   "usb2": false,
+   "length_p_mm": 58.817,
+   "length_n_mm": 58.817,
+   "coupled_pct": 84.3,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 317.94,
+   "delay_n_ps": 317.94,
+   "tdt_p_ps": 365.41,
+   "tdt_n_ps": 365.41,
+   "sdd21_db": {
+    "0.24GHz": -0.558,
+    "1.25GHz": -0.926,
+    "2.5GHz": -1.501,
+    "5GHz": -4.655
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -10.37,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.45,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.18,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -87.03,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 11.935965004500321,
+     "n_mm": 11.935965004500325,
+     "coupled_mm": 9.761667323359235,
+     "p_delay_ps": 64.57502506869761,
+     "n_delay_ps": 64.57502506869763,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.936
+     },
+     "by_layer_n": {
+      "F.Cu": 11.936
+     },
+     "net": "J2_RX2",
+     "from_to": [
+      "J2",
+      "UM2"
+     ]
+    },
+    {
+     "p_mm": 46.881244876947136,
+     "n_mm": 46.881244291160705,
+     "coupled_mm": 39.84259483731161,
+     "p_delay_ps": 253.36753959536048,
+     "n_delay_ps": 253.36753634140078,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 46.881
+     },
+     "by_layer_n": {
+      "F.Cu": 46.881
+     },
+     "net": "USB_HRX",
+     "from_to": [
+      "UM2",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 391.1,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 119.0,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_USB_HTX_to_J2",
+   "description": "hub U2 -> USB HTX -> UM2 -> AC cap (ideal) -> ESD -> J2 TX2",
+   "usb2": false,
+   "length_p_mm": 61.12,
+   "length_n_mm": 61.24,
+   "coupled_pct": 80.1,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 374.6,
+   "delay_n_ps": 375.22,
+   "tdt_p_ps": 420.46,
+   "tdt_n_ps": 421.12,
+   "sdd21_db": {
+    "0.24GHz": -0.595,
+    "1.25GHz": -1.009,
+    "2.5GHz": -1.67,
+    "5GHz": -5.605
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.8,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -4.68,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -10.85,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -46.96,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 46.44117286136863,
+     "n_mm": 46.47117374309092,
+     "coupled_mm": 37.97488257795838,
+     "p_delay_ps": 295.0021440855462,
+     "n_delay_ps": 295.1311724374065,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 1.925,
+      "In2.Cu": 44.516
+     },
+     "by_layer_n": {
+      "F.Cu": 2.008,
+      "In2.Cu": 44.463
+     },
+     "net": "USB_HTX",
+     "from_to": [
+      "U2",
+      "UM2"
+     ]
+    },
+    {
+     "p_mm": 2.5956854249492416,
+     "n_mm": 2.5956854249492323,
+     "coupled_mm": 2.0611324692570863,
+     "p_delay_ps": 14.053896080990075,
+     "n_delay_ps": 14.053896080990022,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J2_TX2_M",
+     "from_to": [
+      "UM2",
+      [
+       "C2005",
+       "C2006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 12.082899524750934,
+     "n_mm": 12.172655301592338,
+     "coupled_mm": 8.919921128790431,
+     "p_delay_ps": 65.5401914785933,
+     "n_delay_ps": 66.03877195548073,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 12.083
+     },
+     "by_layer_n": {
+      "F.Cu": 12.173
+     },
+     "net": "J2_TX2",
+     "from_to": [
+      [
+       "C2005",
+       "C2006"
+      ],
+      "J2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.62,
+   "skew_ps_tdt_p_minus_n": -0.66,
+   "eye_board_only": {
+    "mV": 399.6,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.6,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX1_J3_to_DS3_HRX",
+   "description": "J3 RX1 -> ESD -> UM3 -> DS3 -> hub U1",
+   "usb2": false,
+   "length_p_mm": 77.219,
+   "length_n_mm": 77.298,
+   "coupled_pct": 81.6,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 476.52,
+   "delay_n_ps": 476.96,
+   "tdt_p_ps": 523.91,
+   "tdt_n_ps": 524.36,
+   "sdd21_db": {
+    "0.24GHz": -0.64,
+    "1.25GHz": -1.099,
+    "2.5GHz": -1.691,
+    "5GHz": -5.467
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.8,
+    1.91
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.16,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -13.4,
+    2.06
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -50.78,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 14.12005699076741,
+     "n_mm": 14.199812466803825,
+     "coupled_mm": 9.817424395338511,
+     "p_delay_ps": 76.69747554946969,
+     "n_delay_ps": 77.1405057885916,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.12
+     },
+     "by_layer_n": {
+      "F.Cu": 14.2
+     },
+     "net": "J3_RX1",
+     "from_to": [
+      "J3",
+      "UM3"
+     ]
+    },
+    {
+     "p_mm": 63.09859015527118,
+     "n_mm": 63.09859015527117,
+     "coupled_mm": 53.17437308948975,
+     "p_delay_ps": 399.8237293986191,
+     "n_delay_ps": 399.823729398619,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 1.341,
+      "In2.Cu": 61.757
+     },
+     "by_layer_n": {
+      "F.Cu": 1.341,
+      "In2.Cu": 61.757
+     },
+     "net": "DS3_HRX",
+     "from_to": [
+      "UM3",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.44,
+   "skew_ps_tdt_p_minus_n": -0.45,
+   "eye_board_only": {
+    "mV": 377.9,
+    "UI": 0.844
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.5,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX1_DS3_HTX_to_J3",
+   "description": "hub U1 -> DS3 HTX -> UM3 -> AC cap (ideal) -> ESD -> J3 TX1",
+   "usb2": false,
+   "length_p_mm": 73.99,
+   "length_n_mm": 73.99,
+   "coupled_pct": 86.3,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 399.7,
+   "delay_n_ps": 399.7,
+   "tdt_p_ps": 451.4,
+   "tdt_n_ps": 451.4,
+   "sdd21_db": {
+    "0.24GHz": -0.59,
+    "1.25GHz": -0.969,
+    "2.5GHz": -1.463,
+    "5GHz": -4.316
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -14.11,
+    2.1
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.75,
+    4.89
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.05,
+    2.01
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -88.42,
+    1.45
+   ],
+   "sections": [
+    {
+     "p_mm": 64.76724093289256,
+     "n_mm": 64.76724022578311,
+     "coupled_mm": 57.37906344411599,
+     "p_delay_ps": 349.61820581570424,
+     "n_delay_ps": 349.6182018878126,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 64.767
+     },
+     "by_layer_n": {
+      "F.Cu": 64.767
+     },
+     "net": "DS3_HTX",
+     "from_to": [
+      "U1",
+      "UM3"
+     ]
+    },
+    {
+     "p_mm": 2.6163961030679115,
+     "n_mm": 2.616396103067909,
+     "coupled_mm": 2.0699543343559825,
+     "p_delay_ps": 14.167379699309828,
+     "n_delay_ps": 14.167379699309816,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J3_TX1_M",
+     "from_to": [
+      "UM3",
+      [
+       "C3003",
+       "C3004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.606345596729054,
+     "n_mm": 6.606345596729052,
+     "coupled_mm": 4.426087929065943,
+     "p_delay_ps": 35.914005676552435,
+     "n_delay_ps": 35.91400567655242,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.606
+     },
+     "by_layer_n": {
+      "F.Cu": 6.606
+     },
+     "net": "J3_TX1",
+     "from_to": [
+      [
+       "C3003",
+       "C3004"
+      ],
+      "J3"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 386.7,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.9,
+    "UI": 0.594
+   }
+  },
+  {
+   "channel": "RX2_J3_to_DS3_HRX",
+   "description": "J3 RX2 -> ESD -> UM3 -> DS3 -> hub U1",
+   "usb2": false,
+   "length_p_mm": 74.935,
+   "length_n_mm": 74.935,
+   "coupled_pct": 83.9,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 463.86,
+   "delay_n_ps": 463.86,
+   "tdt_p_ps": 510.4,
+   "tdt_n_ps": 510.39,
+   "sdd21_db": {
+    "0.24GHz": -0.636,
+    "1.25GHz": -1.129,
+    "2.5GHz": -1.774,
+    "5GHz": -4.836
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -10.97,
+    1.9
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.87,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.51,
+    2.0
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -80.32,
+    1.63
+   ],
+   "sections": [
+    {
+     "p_mm": 11.83596500450029,
+     "n_mm": 11.835965004500297,
+     "coupled_mm": 9.664077311744794,
+     "p_delay_ps": 64.03681018107463,
+     "n_delay_ps": 64.03681018107467,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.836
+     },
+     "by_layer_n": {
+      "F.Cu": 11.836
+     },
+     "net": "J3_RX2",
+     "from_to": [
+      "J3",
+      "UM3"
+     ]
+    },
+    {
+     "p_mm": 63.09859015527118,
+     "n_mm": 63.09859015527117,
+     "coupled_mm": 53.17437308948975,
+     "p_delay_ps": 399.8237293986191,
+     "n_delay_ps": 399.823729398619,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 1.341,
+      "In2.Cu": 61.757
+     },
+     "by_layer_n": {
+      "F.Cu": 1.341,
+      "In2.Cu": 61.757
+     },
+     "net": "DS3_HRX",
+     "from_to": [
+      "UM3",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.01,
+   "eye_board_only": {
+    "mV": 380.2,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 115.5,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_DS3_HTX_to_J3",
+   "description": "hub U1 -> DS3 HTX -> UM3 -> AC cap (ideal) -> ESD -> J3 TX2",
+   "usb2": false,
+   "length_p_mm": 79.346,
+   "length_n_mm": 79.436,
+   "coupled_pct": 86.0,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 428.67,
+   "delay_n_ps": 429.17,
+   "tdt_p_ps": 481.62,
+   "tdt_n_ps": 482.15,
+   "sdd21_db": {
+    "0.24GHz": -0.601,
+    "1.25GHz": -0.99,
+    "2.5GHz": -1.487,
+    "5GHz": -5.644
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -14.53,
+    2.17
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -4.7,
+    4.83
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -13.66,
+    2.01
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -48.77,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 64.76724093289256,
+     "n_mm": 64.76724022578311,
+     "coupled_mm": 57.37906344411599,
+     "p_delay_ps": 349.61820581570424,
+     "n_delay_ps": 349.6182018878126,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 64.767
+     },
+     "by_layer_n": {
+      "F.Cu": 64.767
+     },
+     "net": "DS3_HTX",
+     "from_to": [
+      "U1",
+      "UM3"
+     ]
+    },
+    {
+     "p_mm": 2.5956854249492514,
+     "n_mm": 2.5956854249492483,
+     "coupled_mm": 2.0611324692570956,
+     "p_delay_ps": 14.053896080990125,
+     "n_delay_ps": 14.053896080990109,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J3_TX2_M",
+     "from_to": [
+      "UM3",
+      [
+       "C3005",
+       "C3006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 11.98289952475094,
+     "n_mm": 12.072655301592354,
+     "coupled_mm": 8.819921128790423,
+     "p_delay_ps": 65.0024030934406,
+     "n_delay_ps": 65.50098357032809,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.983
+     },
+     "by_layer_n": {
+      "F.Cu": 12.073
+     },
+     "net": "J3_TX2",
+     "from_to": [
+      [
+       "C3005",
+       "C3006"
+      ],
+      "J3"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.5,
+   "skew_ps_tdt_p_minus_n": -0.53,
+   "eye_board_only": {
+    "mV": 392.7,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.0,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX1_J4_to_DS4_HRX",
+   "description": "J4 RX1 -> ESD -> UM4 -> DS4 -> hub U1",
+   "usb2": false,
+   "length_p_mm": 72.674,
+   "length_n_mm": 72.784,
+   "coupled_pct": 85.2,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 447.37,
+   "delay_n_ps": 447.95,
+   "tdt_p_ps": 494.24,
+   "tdt_n_ps": 494.86,
+   "sdd21_db": {
+    "0.24GHz": -0.627,
+    "1.25GHz": -1.084,
+    "2.5GHz": -1.711,
+    "5GHz": -5.378
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.49,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.14,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.73,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -48.76,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 14.120056990767415,
+     "n_mm": 14.199812466803833,
+     "coupled_mm": 9.817424395338513,
+     "p_delay_ps": 76.69747554946971,
+     "n_delay_ps": 77.14050578859164,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.12
+     },
+     "by_layer_n": {
+      "F.Cu": 14.2
+     },
+     "net": "J4_RX1",
+     "from_to": [
+      "J4",
+      "UM4"
+     ]
+    },
+    {
+     "p_mm": 58.55391561141894,
+     "n_mm": 58.583914564205905,
+     "coupled_mm": 52.09065288108454,
+     "p_delay_ps": 370.67719126986367,
+     "n_delay_ps": 370.80620845392883,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 2.275,
+      "In2.Cu": 56.279
+     },
+     "by_layer_n": {
+      "F.Cu": 2.358,
+      "In2.Cu": 56.226
+     },
+     "net": "DS4_HRX",
+     "from_to": [
+      "UM4",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.58,
+   "skew_ps_tdt_p_minus_n": -0.62,
+   "eye_board_only": {
+    "mV": 394.7,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.2,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX1_DS4_HTX_to_J4",
+   "description": "hub U1 -> DS4 HTX -> UM4 -> AC cap (ideal) -> ESD -> J4 TX1",
+   "usb2": false,
+   "length_p_mm": 66.684,
+   "length_n_mm": 66.684,
+   "coupled_pct": 87.0,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 360.15,
+   "delay_n_ps": 360.15,
+   "tdt_p_ps": 409.75,
+   "tdt_n_ps": 409.75,
+   "sdd21_db": {
+    "0.24GHz": -0.575,
+    "1.25GHz": -0.954,
+    "2.5GHz": -1.555,
+    "5GHz": -3.662
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.5,
+    2.39
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -6.88,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -11.22,
+    2.28
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -89.21,
+    1.74
+   ],
+   "sections": [
+    {
+     "p_mm": 57.46114357137399,
+     "n_mm": 57.46114357137403,
+     "coupled_mm": 51.51868531899249,
+     "p_delay_ps": 310.07100976972765,
+     "n_delay_ps": 310.0710097697279,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 57.461
+     },
+     "by_layer_n": {
+      "F.Cu": 57.461
+     },
+     "net": "DS4_HTX",
+     "from_to": [
+      "U1",
+      "UM4"
+     ]
+    },
+    {
+     "p_mm": 2.616396103067914,
+     "n_mm": 2.616396103067904,
+     "coupled_mm": 2.069954334355985,
+     "p_delay_ps": 14.167379699309842,
+     "n_delay_ps": 14.167379699309787,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J4_TX1_M",
+     "from_to": [
+      "UM4",
+      [
+       "C4003",
+       "C4004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.606345596729057,
+     "n_mm": 6.606345596729052,
+     "coupled_mm": 4.426087929065946,
+     "p_delay_ps": 35.91400567655245,
+     "n_delay_ps": 35.91400567655242,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.606
+     },
+     "by_layer_n": {
+      "F.Cu": 6.606
+     },
+     "net": "J4_TX1",
+     "from_to": [
+      [
+       "C4003",
+       "C4004"
+      ],
+      "J4"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 395.8,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.0,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX2_J4_to_DS4_HRX",
+   "description": "J4 RX2 -> ESD -> UM4 -> DS4 -> hub U1",
+   "usb2": false,
+   "length_p_mm": 70.39,
+   "length_n_mm": 70.42,
+   "coupled_pct": 87.7,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 434.71,
+   "delay_n_ps": 434.84,
+   "tdt_p_ps": 480.68,
+   "tdt_n_ps": 480.83,
+   "sdd21_db": {
+    "0.24GHz": -0.623,
+    "1.25GHz": -1.118,
+    "2.5GHz": -1.784,
+    "5GHz": -4.749
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.03,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.84,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.31,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -61.77,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 11.835965004500293,
+     "n_mm": 11.8359650045003,
+     "coupled_mm": 9.661607799549675,
+     "p_delay_ps": 64.03724721764188,
+     "n_delay_ps": 64.03724721764192,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.836
+     },
+     "by_layer_n": {
+      "F.Cu": 11.836
+     },
+     "net": "J4_RX2",
+     "from_to": [
+      "J4",
+      "UM4"
+     ]
+    },
+    {
+     "p_mm": 58.55391561141894,
+     "n_mm": 58.583914564205905,
+     "coupled_mm": 52.09065288108454,
+     "p_delay_ps": 370.67719126986367,
+     "n_delay_ps": 370.80620845392883,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 2.275,
+      "In2.Cu": 56.279
+     },
+     "by_layer_n": {
+      "F.Cu": 2.358,
+      "In2.Cu": 56.226
+     },
+     "net": "DS4_HRX",
+     "from_to": [
+      "UM4",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.13,
+   "skew_ps_tdt_p_minus_n": -0.15,
+   "eye_board_only": {
+    "mV": 393.8,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.6,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_DS4_HTX_to_J4",
+   "description": "hub U1 -> DS4 HTX -> UM4 -> AC cap (ideal) -> ESD -> J4 TX2",
+   "usb2": false,
+   "length_p_mm": 72.04,
+   "length_n_mm": 72.129,
+   "coupled_pct": 86.6,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 389.13,
+   "delay_n_ps": 389.63,
+   "tdt_p_ps": 439.9,
+   "tdt_n_ps": 440.42,
+   "sdd21_db": {
+    "0.24GHz": -0.586,
+    "1.25GHz": -0.974,
+    "2.5GHz": -1.594,
+    "5GHz": -5.037
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.27,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.39,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.37,
+    2.42
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -48.37,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 57.46114357137399,
+     "n_mm": 57.46114357137403,
+     "coupled_mm": 51.51868531899249,
+     "p_delay_ps": 310.07100976972765,
+     "n_delay_ps": 310.0710097697279,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 57.461
+     },
+     "by_layer_n": {
+      "F.Cu": 57.461
+     },
+     "net": "DS4_HTX",
+     "from_to": [
+      "U1",
+      "UM4"
+     ]
+    },
+    {
+     "p_mm": 2.595685424949246,
+     "n_mm": 2.5956854249492456,
+     "coupled_mm": 2.0611324692570916,
+     "p_delay_ps": 14.053896080990095,
+     "n_delay_ps": 14.053896080990093,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J4_TX2_M",
+     "from_to": [
+      "UM4",
+      [
+       "C4005",
+       "C4006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 11.982899524750941,
+     "n_mm": 12.072655301592354,
+     "coupled_mm": 8.819921128790428,
+     "p_delay_ps": 65.00240309344062,
+     "n_delay_ps": 65.50098357032809,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.983
+     },
+     "by_layer_n": {
+      "F.Cu": 12.073
+     },
+     "net": "J4_TX2",
+     "from_to": [
+      [
+       "C4005",
+       "C4006"
+      ],
+      "J4"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.5,
+   "skew_ps_tdt_p_minus_n": -0.52,
+   "eye_board_only": {
+    "mV": 398.9,
+    "UI": 0.844
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.6,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX1_J5_to_DS5_HRX",
+   "description": "J5 RX1 -> ESD -> UM5 -> DS5 -> hub U1",
+   "usb2": false,
+   "length_p_mm": 79.617,
+   "length_n_mm": 79.697,
+   "coupled_pct": 88.9,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 429.74,
+   "delay_n_ps": 430.18,
+   "tdt_p_ps": 482.26,
+   "tdt_n_ps": 482.73,
+   "sdd21_db": {
+    "0.24GHz": -0.604,
+    "1.25GHz": -1.008,
+    "2.5GHz": -1.534,
+    "5GHz": -4.995
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -14.4,
+    2.05
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.41,
+    4.96
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -14.44,
+    2.2
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -50.62,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 14.120056990767415,
+     "n_mm": 14.199812466803829,
+     "coupled_mm": 9.817424395338517,
+     "p_delay_ps": 76.69747554946973,
+     "n_delay_ps": 77.14050578859162,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.12
+     },
+     "by_layer_n": {
+      "F.Cu": 14.2
+     },
+     "net": "J5_RX1",
+     "from_to": [
+      "J5",
+      "UM5"
+     ]
+    },
+    {
+     "p_mm": 65.49693368141189,
+     "n_mm": 65.49683968141193,
+     "coupled_mm": 60.959356571454286,
+     "p_delay_ps": 353.03792984213413,
+     "n_delay_ps": 353.03740768560607,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 65.497
+     },
+     "by_layer_n": {
+      "F.Cu": 65.497
+     },
+     "net": "DS5_HRX",
+     "from_to": [
+      "UM5",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.44,
+   "skew_ps_tdt_p_minus_n": -0.47,
+   "eye_board_only": {
+    "mV": 393.8,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.3,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX1_DS5_HTX_to_J5",
+   "description": "hub U1 -> DS5 HTX -> UM5 -> AC cap (ideal) -> ESD -> J5 TX1",
+   "usb2": false,
+   "length_p_mm": 73.808,
+   "length_n_mm": 73.808,
+   "coupled_pct": 90.8,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 398.13,
+   "delay_n_ps": 398.13,
+   "tdt_p_ps": 448.95,
+   "tdt_n_ps": 448.95,
+   "sdd21_db": {
+    "0.24GHz": -0.592,
+    "1.25GHz": -1.016,
+    "2.5GHz": -1.603,
+    "5GHz": -4.208
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.91,
+    2.16
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.72,
+    4.98
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -11.2,
+    2.06
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -88.1,
+    1.59
+   ],
+   "sections": [
+    {
+     "p_mm": 64.58566384419082,
+     "n_mm": 64.58556984419172,
+     "coupled_mm": 60.54415721660746,
+     "p_delay_ps": 348.04943550194,
+     "n_delay_ps": 348.0489133454168,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 64.586
+     },
+     "by_layer_n": {
+      "F.Cu": 64.586
+     },
+     "net": "DS5_HTX",
+     "from_to": [
+      "U1",
+      "UM5"
+     ]
+    },
+    {
+     "p_mm": 2.616396103067914,
+     "n_mm": 2.6163961030679137,
+     "coupled_mm": 2.069954334355985,
+     "p_delay_ps": 14.167379699309842,
+     "n_delay_ps": 14.167379699309842,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J5_TX1_M",
+     "from_to": [
+      "UM5",
+      [
+       "C5003",
+       "C5004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.606345596729057,
+     "n_mm": 6.606345596729057,
+     "coupled_mm": 4.426087929065946,
+     "p_delay_ps": 35.91400567655245,
+     "n_delay_ps": 35.914005676552456,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.606
+     },
+     "by_layer_n": {
+      "F.Cu": 6.606
+     },
+     "net": "J5_TX1",
+     "from_to": [
+      [
+       "C5003",
+       "C5004"
+      ],
+      "J5"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 389.6,
+    "UI": 0.844
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.9,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX2_J5_to_DS5_HRX",
+   "description": "J5 RX2 -> ESD -> UM5 -> DS5 -> hub U1",
+   "usb2": false,
+   "length_p_mm": 77.333,
+   "length_n_mm": 77.333,
+   "coupled_pct": 91.3,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 417.08,
+   "delay_n_ps": 417.07,
+   "tdt_p_ps": 468.72,
+   "tdt_n_ps": 468.71,
+   "sdd21_db": {
+    "0.24GHz": -0.6,
+    "1.25GHz": -1.033,
+    "2.5GHz": -1.583,
+    "5GHz": -4.385
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.24,
+    2.0
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -4.19,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -13.73,
+    2.09
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -84.27,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 11.835965004500293,
+     "n_mm": 11.835965004500295,
+     "coupled_mm": 9.661607799549675,
+     "p_delay_ps": 64.03724721764188,
+     "n_delay_ps": 64.03724721764189,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.836
+     },
+     "by_layer_n": {
+      "F.Cu": 11.836
+     },
+     "net": "J5_RX2",
+     "from_to": [
+      "J5",
+      "UM5"
+     ]
+    },
+    {
+     "p_mm": 65.49693368141189,
+     "n_mm": 65.49683968141193,
+     "coupled_mm": 60.959356571454286,
+     "p_delay_ps": 353.03792984213413,
+     "n_delay_ps": 353.03740768560607,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 65.497
+     },
+     "by_layer_n": {
+      "F.Cu": 65.497
+     },
+     "net": "DS5_HRX",
+     "from_to": [
+      "UM5",
+      "U1"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.01,
+   "skew_ps_tdt_p_minus_n": 0.01,
+   "eye_board_only": {
+    "mV": 392.7,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.4,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_DS5_HTX_to_J5",
+   "description": "hub U1 -> DS5 HTX -> UM5 -> AC cap (ideal) -> ESD -> J5 TX2",
+   "usb2": false,
+   "length_p_mm": 79.164,
+   "length_n_mm": 79.254,
+   "coupled_pct": 90.2,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 427.11,
+   "delay_n_ps": 427.6,
+   "tdt_p_ps": 479.16,
+   "tdt_n_ps": 479.68,
+   "sdd21_db": {
+    "0.24GHz": -0.603,
+    "1.25GHz": -1.033,
+    "2.5GHz": -1.67,
+    "5GHz": -5.323
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.84,
+    2.24
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -4.89,
+    4.9
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.27,
+    2.13
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -48.91,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 64.58566384419082,
+     "n_mm": 64.58556984419172,
+     "coupled_mm": 60.54415721660746,
+     "p_delay_ps": 348.04943550194,
+     "n_delay_ps": 348.0489133454168,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 64.586
+     },
+     "by_layer_n": {
+      "F.Cu": 64.586
+     },
+     "net": "DS5_HTX",
+     "from_to": [
+      "U1",
+      "UM5"
+     ]
+    },
+    {
+     "p_mm": 2.595685424949246,
+     "n_mm": 2.595685424949256,
+     "coupled_mm": 2.0611324692570934,
+     "p_delay_ps": 14.053896080990096,
+     "n_delay_ps": 14.053896080990151,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J5_TX2_M",
+     "from_to": [
+      "UM5",
+      [
+       "C5005",
+       "C5006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 11.982899524750943,
+     "n_mm": 12.072655301592354,
+     "coupled_mm": 8.819921128790435,
+     "p_delay_ps": 65.00240309344062,
+     "n_delay_ps": 65.50098357032809,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.983
+     },
+     "by_layer_n": {
+      "F.Cu": 12.073
+     },
+     "net": "J5_TX2",
+     "from_to": [
+      [
+       "C5005",
+       "C5006"
+      ],
+      "J5"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.49,
+   "skew_ps_tdt_p_minus_n": -0.52,
+   "eye_board_only": {
+    "mV": 392.5,
+    "UI": 0.844
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.3,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX1_J6_to_DS6_HRX",
+   "description": "J6 RX1 -> ESD -> UM6 -> DS6 -> hub U2",
+   "usb2": false,
+   "length_p_mm": 73.777,
+   "length_n_mm": 73.856,
+   "coupled_pct": 86.2,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 398.57,
+   "delay_n_ps": 399.01,
+   "tdt_p_ps": 449.87,
+   "tdt_n_ps": 450.33,
+   "sdd21_db": {
+    "0.24GHz": -0.59,
+    "1.25GHz": -0.967,
+    "2.5GHz": -1.523,
+    "5GHz": -5.324
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -13.6,
+    2.36
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -2.93,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -13.53,
+    2.48
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -50.68,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 14.120056990767406,
+     "n_mm": 14.199812466803815,
+     "coupled_mm": 9.81742439533851,
+     "p_delay_ps": 76.69747554946967,
+     "n_delay_ps": 77.14050578859154,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.12
+     },
+     "by_layer_n": {
+      "F.Cu": 14.2
+     },
+     "net": "J6_RX1",
+     "from_to": [
+      "J6",
+      "UM6"
+     ]
+    },
+    {
+     "p_mm": 59.65647545195099,
+     "n_mm": 59.65647574484661,
+     "coupled_mm": 53.76806418736921,
+     "p_delay_ps": 321.86768479052495,
+     "n_delay_ps": 321.86768641751814,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 59.656
+     },
+     "by_layer_n": {
+      "F.Cu": 59.656
+     },
+     "net": "DS6_HRX",
+     "from_to": [
+      "UM6",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.44,
+   "skew_ps_tdt_p_minus_n": -0.46,
+   "eye_board_only": {
+    "mV": 398.3,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.8,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX1_DS6_HTX_to_J6",
+   "description": "hub U2 -> DS6 HTX -> UM6 -> AC cap (ideal) -> ESD -> J6 TX1",
+   "usb2": false,
+   "length_p_mm": 70.39,
+   "length_n_mm": 70.39,
+   "coupled_pct": 84.8,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 437.15,
+   "delay_n_ps": 437.15,
+   "tdt_p_ps": 483.35,
+   "tdt_n_ps": 483.34,
+   "sdd21_db": {
+    "0.24GHz": -0.625,
+    "1.25GHz": -1.094,
+    "2.5GHz": -1.772,
+    "5GHz": -4.577
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.59,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -6.25,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -10.68,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -81.17,
+    1.55
+   ],
+   "sections": [
+    {
+     "p_mm": 61.167724368761384,
+     "n_mm": 61.16772436876115,
+     "coupled_mm": 53.20216987163354,
+     "p_delay_ps": 387.06786654463065,
+     "n_delay_ps": 387.06786654462917,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 2.262,
+      "In2.Cu": 58.906
+     },
+     "by_layer_n": {
+      "F.Cu": 2.262,
+      "In2.Cu": 58.906
+     },
+     "net": "DS6_HTX",
+     "from_to": [
+      "U2",
+      "UM6"
+     ]
+    },
+    {
+     "p_mm": 2.616396103067914,
+     "n_mm": 2.616396103067904,
+     "coupled_mm": 2.069954334355988,
+     "p_delay_ps": 14.167379699309844,
+     "n_delay_ps": 14.16737969930979,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J6_TX1_M",
+     "from_to": [
+      "UM6",
+      [
+       "C6003",
+       "C6004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.606345596729046,
+     "n_mm": 6.606345596729047,
+     "coupled_mm": 4.4260879290659405,
+     "p_delay_ps": 35.91400567655239,
+     "n_delay_ps": 35.91400567655239,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.606
+     },
+     "by_layer_n": {
+      "F.Cu": 6.606
+     },
+     "net": "J6_TX1",
+     "from_to": [
+      [
+       "C6003",
+       "C6004"
+      ],
+      "J6"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.01,
+   "eye_board_only": {
+    "mV": 392.1,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.0,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX2_J6_to_DS6_HRX",
+   "description": "J6 RX2 -> ESD -> UM6 -> DS6 -> hub U2",
+   "usb2": false,
+   "length_p_mm": 71.492,
+   "length_n_mm": 71.492,
+   "coupled_pct": 88.7,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 385.9,
+   "delay_n_ps": 385.9,
+   "tdt_p_ps": 436.39,
+   "tdt_n_ps": 436.39,
+   "sdd21_db": {
+    "0.24GHz": -0.586,
+    "1.25GHz": -0.986,
+    "2.5GHz": -1.58,
+    "5GHz": -4.661
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.59,
+    2.22
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.62,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -13.05,
+    2.33
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -83.64,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 11.835965004500308,
+     "n_mm": 11.83596500450031,
+     "coupled_mm": 9.66407731174481,
+     "p_delay_ps": 64.03681018107473,
+     "n_delay_ps": 64.03681018107473,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.836
+     },
+     "by_layer_n": {
+      "F.Cu": 11.836
+     },
+     "net": "J6_RX2",
+     "from_to": [
+      "J6",
+      "UM6"
+     ]
+    },
+    {
+     "p_mm": 59.65647545195099,
+     "n_mm": 59.65647574484661,
+     "coupled_mm": 53.76806418736921,
+     "p_delay_ps": 321.86768479052495,
+     "n_delay_ps": 321.86768641751814,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 59.656
+     },
+     "by_layer_n": {
+      "F.Cu": 59.656
+     },
+     "net": "DS6_HRX",
+     "from_to": [
+      "UM6",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 396.1,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.6,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_DS6_HTX_to_J6",
+   "description": "hub U2 -> DS6 HTX -> UM6 -> AC cap (ideal) -> ESD -> J6 TX2",
+   "usb2": false,
+   "length_p_mm": 75.746,
+   "length_n_mm": 75.836,
+   "coupled_pct": 84.6,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 466.12,
+   "delay_n_ps": 466.62,
+   "tdt_p_ps": 513.54,
+   "tdt_n_ps": 514.05,
+   "sdd21_db": {
+    "0.24GHz": -0.636,
+    "1.25GHz": -1.106,
+    "2.5GHz": -1.78,
+    "5GHz": -5.823
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.62,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.38,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -11.71,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -49.34,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 61.167724368761384,
+     "n_mm": 61.16772436876115,
+     "coupled_mm": 53.20216987163354,
+     "p_delay_ps": 387.06786654463065,
+     "n_delay_ps": 387.06786654462917,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 2.262,
+      "In2.Cu": 58.906
+     },
+     "by_layer_n": {
+      "F.Cu": 2.262,
+      "In2.Cu": 58.906
+     },
+     "net": "DS6_HTX",
+     "from_to": [
+      "U2",
+      "UM6"
+     ]
+    },
+    {
+     "p_mm": 2.5956854249492562,
+     "n_mm": 2.5956854249492456,
+     "coupled_mm": 2.061132469257097,
+     "p_delay_ps": 14.053896080990153,
+     "n_delay_ps": 14.053896080990093,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J6_TX2_M",
+     "from_to": [
+      "UM6",
+      [
+       "C6005",
+       "C6006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 11.982899524750962,
+     "n_mm": 12.072655301592354,
+     "coupled_mm": 8.819921128790437,
+     "p_delay_ps": 65.00240309344073,
+     "n_delay_ps": 65.50098357032809,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.983
+     },
+     "by_layer_n": {
+      "F.Cu": 12.073
+     },
+     "net": "J6_TX2",
+     "from_to": [
+      [
+       "C6005",
+       "C6006"
+      ],
+      "J6"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.5,
+   "skew_ps_tdt_p_minus_n": -0.51,
+   "eye_board_only": {
+    "mV": 395.1,
+    "UI": 0.844
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 115.2,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX1_J7_to_DS7_HRX",
+   "description": "J7 RX1 -> ESD -> UM7 -> DS7 -> hub U2",
+   "usb2": false,
+   "length_p_mm": 74.688,
+   "length_n_mm": 74.768,
+   "coupled_pct": 85.6,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 403.57,
+   "delay_n_ps": 404.01,
+   "tdt_p_ps": 454.74,
+   "tdt_n_ps": 455.2,
+   "sdd21_db": {
+    "0.24GHz": -0.59,
+    "1.25GHz": -0.998,
+    "2.5GHz": -1.729,
+    "5GHz": -5.533
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.64,
+    2.3
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -2.84,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -10.69,
+    2.42
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -50.6,
+    2.25
+   ],
+   "sections": [
+    {
+     "p_mm": 14.12005699076742,
+     "n_mm": 14.199812466803845,
+     "coupled_mm": 9.817424395338513,
+     "p_delay_ps": 76.69747554946974,
+     "n_delay_ps": 77.14050578859171,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.12
+     },
+     "by_layer_n": {
+      "F.Cu": 14.2
+     },
+     "net": "J7_RX1",
+     "from_to": [
+      "J7",
+      "UM7"
+     ]
+    },
+    {
+     "p_mm": 60.567745289171405,
+     "n_mm": 60.56774528917195,
+     "coupled_mm": 54.08191764024312,
+     "p_delay_ps": 326.8741146020159,
+     "n_delay_ps": 326.87411460201884,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 60.568
+     },
+     "by_layer_n": {
+      "F.Cu": 60.568
+     },
+     "net": "DS7_HRX",
+     "from_to": [
+      "UM7",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.44,
+   "skew_ps_tdt_p_minus_n": -0.46,
+   "eye_board_only": {
+    "mV": 396.3,
+    "UI": 0.844
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.4,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX1_DS7_HTX_to_J7",
+   "description": "hub U2 -> DS7 HTX -> UM7 -> AC cap (ideal) -> ESD -> J7 TX1",
+   "usb2": false,
+   "length_p_mm": 72.073,
+   "length_n_mm": 72.085,
+   "coupled_pct": 88.6,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 447.92,
+   "delay_n_ps": 448.02,
+   "tdt_p_ps": 494.05,
+   "tdt_n_ps": 494.15,
+   "sdd21_db": {
+    "0.24GHz": -0.63,
+    "1.25GHz": -1.136,
+    "2.5GHz": -1.799,
+    "5GHz": -4.211
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.67,
+    2.29
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -6.99,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -11.2,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -64.96,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 62.850314842436866,
+     "n_mm": 62.862612550212056,
+     "coupled_mm": 57.345275377959055,
+     "p_delay_ps": 397.83365814121595,
+     "n_delay_ps": 397.94021602737007,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 1.958,
+      "In2.Cu": 60.892
+     },
+     "by_layer_n": {
+      "F.Cu": 1.916,
+      "In2.Cu": 60.946
+     },
+     "net": "DS7_HTX",
+     "from_to": [
+      "U2",
+      "UM7"
+     ]
+    },
+    {
+     "p_mm": 2.616396103067914,
+     "n_mm": 2.616396103067904,
+     "coupled_mm": 2.069954334355983,
+     "p_delay_ps": 14.167379699309848,
+     "n_delay_ps": 14.16737969930979,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J7_TX1_M",
+     "from_to": [
+      "UM7",
+      [
+       "C7003",
+       "C7004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.606345596729066,
+     "n_mm": 6.606345596729057,
+     "coupled_mm": 4.426087929065949,
+     "p_delay_ps": 35.914005676552506,
+     "n_delay_ps": 35.914005676552456,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.606
+     },
+     "by_layer_n": {
+      "F.Cu": 6.606
+     },
+     "net": "J7_TX1",
+     "from_to": [
+      [
+       "C7003",
+       "C7004"
+      ],
+      "J7"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.1,
+   "skew_ps_tdt_p_minus_n": -0.1,
+   "eye_board_only": {
+    "mV": 392.2,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.3,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX2_J7_to_DS7_HRX",
+   "description": "J7 RX2 -> ESD -> UM7 -> DS7 -> hub U2",
+   "usb2": false,
+   "length_p_mm": 72.404,
+   "length_n_mm": 72.404,
+   "coupled_pct": 88.0,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 390.91,
+   "delay_n_ps": 390.91,
+   "tdt_p_ps": 441.25,
+   "tdt_n_ps": 441.24,
+   "sdd21_db": {
+    "0.24GHz": -0.587,
+    "1.25GHz": -1.011,
+    "2.5GHz": -1.744,
+    "5GHz": -4.863
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -10.21,
+    2.19
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.5,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -10.54,
+    2.32
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -83.26,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 11.835965004500283,
+     "n_mm": 11.835965004500276,
+     "coupled_mm": 9.661607799549664,
+     "p_delay_ps": 64.03724721764182,
+     "n_delay_ps": 64.03724721764178,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.836
+     },
+     "by_layer_n": {
+      "F.Cu": 11.836
+     },
+     "net": "J7_RX2",
+     "from_to": [
+      "J7",
+      "UM7"
+     ]
+    },
+    {
+     "p_mm": 60.567745289171405,
+     "n_mm": 60.56774528917195,
+     "coupled_mm": 54.08191764024312,
+     "p_delay_ps": 326.8741146020159,
+     "n_delay_ps": 326.87411460201884,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 60.568
+     },
+     "by_layer_n": {
+      "F.Cu": 60.568
+     },
+     "net": "DS7_HRX",
+     "from_to": [
+      "UM7",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.01,
+   "eye_board_only": {
+    "mV": 396.9,
+    "UI": 0.844
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 117.4,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_DS7_HTX_to_J7",
+   "description": "hub U2 -> DS7 HTX -> UM7 -> AC cap (ideal) -> ESD -> J7 TX2",
+   "usb2": false,
+   "length_p_mm": 77.429,
+   "length_n_mm": 77.531,
+   "coupled_pct": 88.1,
+   "vias_p": 2,
+   "vias_n": 2,
+   "delay_p_ps": 476.89,
+   "delay_n_ps": 477.5,
+   "tdt_p_ps": 524.2,
+   "tdt_n_ps": 524.81,
+   "sdd21_db": {
+    "0.24GHz": -0.641,
+    "1.25GHz": -1.147,
+    "2.5GHz": -1.836,
+    "5GHz": -5.397
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.37,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.99,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -11.89,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -48.0,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 62.850314842436866,
+     "n_mm": 62.862612550212056,
+     "coupled_mm": 57.345275377959055,
+     "p_delay_ps": 397.83365814121595,
+     "n_delay_ps": 397.94021602737007,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 1.958,
+      "In2.Cu": 60.892
+     },
+     "by_layer_n": {
+      "F.Cu": 1.916,
+      "In2.Cu": 60.946
+     },
+     "net": "DS7_HTX",
+     "from_to": [
+      "U2",
+      "UM7"
+     ]
+    },
+    {
+     "p_mm": 2.595685424949236,
+     "n_mm": 2.5956854249492456,
+     "coupled_mm": 2.0611324692570867,
+     "p_delay_ps": 14.053896080990043,
+     "n_delay_ps": 14.053896080990096,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J7_TX2_M",
+     "from_to": [
+      "UM7",
+      [
+       "C7005",
+       "C7006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 11.982899524750941,
+     "n_mm": 12.072655301592345,
+     "coupled_mm": 8.819921128790432,
+     "p_delay_ps": 65.0024030934406,
+     "n_delay_ps": 65.50098357032803,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.983
+     },
+     "by_layer_n": {
+      "F.Cu": 12.073
+     },
+     "net": "J7_TX2",
+     "from_to": [
+      [
+       "C7005",
+       "C7006"
+      ],
+      "J7"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.61,
+   "skew_ps_tdt_p_minus_n": -0.61,
+   "eye_board_only": {
+    "mV": 393.4,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 116.6,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "RX1_J8_to_DS8_HRX",
+   "description": "J8 RX1 -> ESD -> UM8 -> DS8 -> hub U2",
+   "usb2": false,
+   "length_p_mm": 83.252,
+   "length_n_mm": 83.332,
+   "coupled_pct": 89.4,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 449.29,
+   "delay_n_ps": 449.73,
+   "tdt_p_ps": 502.77,
+   "tdt_n_ps": 503.23,
+   "sdd21_db": {
+    "0.24GHz": -0.611,
+    "1.25GHz": -1.027,
+    "2.5GHz": -1.554,
+    "5GHz": -4.883
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -14.5,
+    1.94
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.56,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -14.69,
+    2.11
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -50.31,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 14.12005699076741,
+     "n_mm": 14.199812466803815,
+     "coupled_mm": 9.81742439533852,
+     "p_delay_ps": 76.6974755494697,
+     "n_delay_ps": 77.14050578859154,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 14.12
+     },
+     "by_layer_n": {
+      "F.Cu": 14.2
+     },
+     "net": "J8_RX1",
+     "from_to": [
+      "J8",
+      "UM8"
+     ]
+    },
+    {
+     "p_mm": 69.13242058734374,
+     "n_mm": 69.13242058734522,
+     "coupled_mm": 64.59283063538588,
+     "p_delay_ps": 372.5895123843335,
+     "n_delay_ps": 372.5895123843417,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 69.132
+     },
+     "by_layer_n": {
+      "F.Cu": 69.132
+     },
+     "net": "DS8_HRX",
+     "from_to": [
+      "UM8",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.44,
+   "skew_ps_tdt_p_minus_n": -0.46,
+   "eye_board_only": {
+    "mV": 386.7,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 115.3,
+    "UI": 0.594
+   }
+  },
+  {
+   "channel": "TX1_DS8_HTX_to_J8",
+   "description": "hub U2 -> DS8 HTX -> UM8 -> AC cap (ideal) -> ESD -> J8 TX1",
+   "usb2": false,
+   "length_p_mm": 76.832,
+   "length_n_mm": 76.832,
+   "coupled_pct": 90.6,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 414.47,
+   "delay_n_ps": 414.47,
+   "tdt_p_ps": 466.06,
+   "tdt_n_ps": 466.06,
+   "sdd21_db": {
+    "0.24GHz": -0.598,
+    "1.25GHz": -1.021,
+    "2.5GHz": -1.575,
+    "5GHz": -4.091
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.6,
+    2.08
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -5.6,
+    4.79
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -11.0,
+    1.98
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -88.45,
+    1.53
+   ],
+   "sections": [
+    {
+     "p_mm": 67.60937555662245,
+     "n_mm": 67.60937584951428,
+     "coupled_mm": 63.12244009663918,
+     "p_delay_ps": 364.38943469389767,
+     "n_delay_ps": 364.3894363208698,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 67.609
+     },
+     "by_layer_n": {
+      "F.Cu": 67.609
+     },
+     "net": "DS8_HTX",
+     "from_to": [
+      "U2",
+      "UM8"
+     ]
+    },
+    {
+     "p_mm": 2.616396103067914,
+     "n_mm": 2.616396103067924,
+     "coupled_mm": 2.069954334355988,
+     "p_delay_ps": 14.167379699309844,
+     "n_delay_ps": 14.167379699309901,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.616
+     },
+     "by_layer_n": {
+      "F.Cu": 2.616
+     },
+     "net": "J8_TX1_M",
+     "from_to": [
+      "UM8",
+      [
+       "C8003",
+       "C8004"
+      ]
+     ]
+    },
+    {
+     "p_mm": 6.606345596729046,
+     "n_mm": 6.606345596729057,
+     "coupled_mm": 4.4260879290659405,
+     "p_delay_ps": 35.91400567655239,
+     "n_delay_ps": 35.914005676552456,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 6.606
+     },
+     "by_layer_n": {
+      "F.Cu": 6.606
+     },
+     "net": "J8_TX1",
+     "from_to": [
+      [
+       "C8003",
+       "C8004"
+      ],
+      "J8"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 380.8,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 115.8,
+    "UI": 0.594
+   }
+  },
+  {
+   "channel": "RX2_J8_to_DS8_HRX",
+   "description": "J8 RX2 -> ESD -> UM8 -> DS8 -> hub U2",
+   "usb2": false,
+   "length_p_mm": 80.968,
+   "length_n_mm": 80.968,
+   "coupled_pct": 91.7,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 436.63,
+   "delay_n_ps": 436.63,
+   "tdt_p_ps": 489.24,
+   "tdt_n_ps": 489.24,
+   "sdd21_db": {
+    "0.24GHz": -0.608,
+    "1.25GHz": -1.051,
+    "2.5GHz": -1.611,
+    "5GHz": -4.279
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -12.31,
+    1.93
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -4.38,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -13.87,
+    2.02
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -85.57,
+    2.43
+   ],
+   "sections": [
+    {
+     "p_mm": 11.835965004500308,
+     "n_mm": 11.83596500450031,
+     "coupled_mm": 9.66407731174481,
+     "p_delay_ps": 64.03681018107473,
+     "n_delay_ps": 64.03681018107473,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.836
+     },
+     "by_layer_n": {
+      "F.Cu": 11.836
+     },
+     "net": "J8_RX2",
+     "from_to": [
+      "J8",
+      "UM8"
+     ]
+    },
+    {
+     "p_mm": 69.13242058734374,
+     "n_mm": 69.13242058734522,
+     "coupled_mm": 64.59283063538588,
+     "p_delay_ps": 372.5895123843335,
+     "n_delay_ps": 372.5895123843417,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 69.132
+     },
+     "by_layer_n": {
+      "F.Cu": 69.132
+     },
+     "net": "DS8_HRX",
+     "from_to": [
+      "UM8",
+      "U2"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 386.8,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 118.0,
+    "UI": 0.562
+   }
+  },
+  {
+   "channel": "TX2_DS8_HTX_to_J8",
+   "description": "hub U2 -> DS8 HTX -> UM8 -> AC cap (ideal) -> ESD -> J8 TX2",
+   "usb2": false,
+   "length_p_mm": 82.188,
+   "length_n_mm": 82.278,
+   "coupled_pct": 90.0,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 443.45,
+   "delay_n_ps": 443.94,
+   "tdt_p_ps": 496.31,
+   "tdt_n_ps": 496.83,
+   "sdd21_db": {
+    "0.24GHz": -0.609,
+    "1.25GHz": -1.039,
+    "2.5GHz": -1.638,
+    "5GHz": -5.107
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -11.63,
+    2.14
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -4.67,
+    4.73
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -12.09,
+    2.02
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -49.04,
+    2.5
+   ],
+   "sections": [
+    {
+     "p_mm": 67.60937555662245,
+     "n_mm": 67.60937584951428,
+     "coupled_mm": 63.12244009663918,
+     "p_delay_ps": 364.38943469389767,
+     "n_delay_ps": 364.3894363208698,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 67.609
+     },
+     "by_layer_n": {
+      "F.Cu": 67.609
+     },
+     "net": "DS8_HTX",
+     "from_to": [
+      "U2",
+      "UM8"
+     ]
+    },
+    {
+     "p_mm": 2.5956854249492562,
+     "n_mm": 2.595685424949266,
+     "coupled_mm": 2.0611324692571005,
+     "p_delay_ps": 14.053896080990153,
+     "n_delay_ps": 14.053896080990206,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 2.596
+     },
+     "by_layer_n": {
+      "F.Cu": 2.596
+     },
+     "net": "J8_TX2_M",
+     "from_to": [
+      "UM8",
+      [
+       "C8005",
+       "C8006"
+      ]
+     ]
+    },
+    {
+     "p_mm": 11.982899524750945,
+     "n_mm": 12.072655301592354,
+     "coupled_mm": 8.81992112879044,
+     "p_delay_ps": 65.00240309344065,
+     "n_delay_ps": 65.50098357032809,
+     "p_vias": [],
+     "n_vias": [],
+     "by_layer_p": {
+      "F.Cu": 11.983
+     },
+     "by_layer_n": {
+      "F.Cu": 12.073
+     },
+     "net": "J8_TX2",
+     "from_to": [
+      [
+       "C8005",
+       "C8006"
+      ],
+      "J8"
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.49,
+   "skew_ps_tdt_p_minus_n": -0.52,
+   "eye_board_only": {
+    "mV": 383.8,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 114.8,
+    "UI": 0.594
+   }
+  },
+  {
+   "channel": "USB2_DS3_U1_to_J3_rowA",
+   "description": "hub U1 -> J3 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 81.144,
+   "length_n_mm": 81.19,
+   "coupled_pct": 74.0,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 528.05,
+   "delay_n_ps": 527.95,
+   "tdt_p_ps": 555.82,
+   "tdt_n_ps": 547.88,
+   "sdd21_db": {
+    "0.24GHz": -0.252,
+    "1.25GHz": -0.701,
+    "2.5GHz": -1.181,
+    "5GHz": -2.198
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -21.73,
+    0.43
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -21.73,
+    0.43
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -23.72,
+    0.37
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.51,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 81.14375155545196,
+     "n_mm": 81.18967945271282,
+     "coupled_mm": 60.06324068245516,
+     "p_delay_ps": 528.0452844228894,
+     "n_delay_ps": 527.9475358135063,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 5.289,
+      "B.Cu": 0.8,
+      "In2.Cu": 75.055
+     },
+     "by_layer_n": {
+      "F.Cu": 4.107,
+      "B.Cu": 2.84,
+      "In2.Cu": 74.242
+     },
+     "net": "DS3",
+     "from_to": [
+      "U1",
+      [
+       "J3:A6",
+       "J3:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.1,
+   "skew_ps_tdt_p_minus_n": 7.94,
+   "eye_board_only": {
+    "mV": 778.8,
+    "UI": 0.969
+   }
+  },
+  {
+   "channel": "USB2_DS3_U1_to_J3_rowB",
+   "description": "hub U1 -> J3 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 83.018,
+   "length_n_mm": 83.064,
+   "coupled_pct": 72.3,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 538.46,
+   "delay_n_ps": 538.36,
+   "tdt_p_ps": 566.77,
+   "tdt_n_ps": 558.7,
+   "sdd21_db": {
+    "0.24GHz": -0.258,
+    "1.25GHz": -0.718,
+    "2.5GHz": -1.193,
+    "5GHz": -2.449
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -21.08,
+    0.43
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -21.08,
+    0.43
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -22.98,
+    0.38
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.5,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 83.0180156241639,
+     "n_mm": 83.06394341317716,
+     "coupled_mm": 60.06324068245516,
+     "p_delay_ps": 538.4565527119772,
+     "n_delay_ps": 538.3588035012942,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 7.163,
+      "B.Cu": 0.8,
+      "In2.Cu": 75.055
+     },
+     "by_layer_n": {
+      "F.Cu": 3.975,
+      "B.Cu": 4.847,
+      "In2.Cu": 74.242
+     },
+     "net": "DS3",
+     "from_to": [
+      "U1",
+      [
+       "J3:B6",
+       "J3:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.1,
+   "skew_ps_tdt_p_minus_n": 8.07,
+   "eye_board_only": {
+    "mV": 778.3,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS4_U1_to_J4_rowA",
+   "description": "hub U1 -> J4 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 85.39,
+   "length_n_mm": 85.436,
+   "coupled_pct": 82.5,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 554.52,
+   "delay_n_ps": 554.93,
+   "tdt_p_ps": 582.96,
+   "tdt_n_ps": 575.36,
+   "sdd21_db": {
+    "0.24GHz": -0.259,
+    "1.25GHz": -0.693,
+    "2.5GHz": -1.388,
+    "5GHz": -2.273
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -22.06,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -22.06,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -24.88,
+    0.4
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.3,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 85.39021441243239,
+     "n_mm": 85.43613904031,
+     "coupled_mm": 70.42234100373398,
+     "p_delay_ps": 554.5213121770034,
+     "n_delay_ps": 554.9269608995728,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 5.496,
+      "B.Cu": 0.8,
+      "In2.Cu": 79.094
+     },
+     "by_layer_n": {
+      "F.Cu": 4.107,
+      "B.Cu": 2.34,
+      "In2.Cu": 78.989
+     },
+     "net": "DS4",
+     "from_to": [
+      "U1",
+      [
+       "J4:A6",
+       "J4:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.41,
+   "skew_ps_tdt_p_minus_n": 7.6,
+   "eye_board_only": {
+    "mV": 778.0,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS4_U1_to_J4_rowB",
+   "description": "hub U1 -> J4 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 87.264,
+   "length_n_mm": 87.31,
+   "coupled_pct": 80.7,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 564.93,
+   "delay_n_ps": 565.34,
+   "tdt_p_ps": 593.96,
+   "tdt_n_ps": 586.19,
+   "sdd21_db": {
+    "0.24GHz": -0.266,
+    "1.25GHz": -0.705,
+    "2.5GHz": -1.528,
+    "5GHz": -2.549
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -21.23,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -21.23,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -23.99,
+    0.44
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.12,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 87.26447848114432,
+     "n_mm": 87.31040300077431,
+     "coupled_mm": 70.42234100373398,
+     "p_delay_ps": 564.9325804660914,
+     "n_delay_ps": 565.3382285873607,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 7.37,
+      "B.Cu": 0.8,
+      "In2.Cu": 79.094
+     },
+     "by_layer_n": {
+      "F.Cu": 3.975,
+      "B.Cu": 4.347,
+      "In2.Cu": 78.989
+     },
+     "net": "DS4",
+     "from_to": [
+      "U1",
+      [
+       "J4:B6",
+       "J4:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.41,
+   "skew_ps_tdt_p_minus_n": 7.77,
+   "eye_board_only": {
+    "mV": 777.5,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS5_U1_to_J5_rowA",
+   "description": "hub U1 -> J5 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 95.775,
+   "length_n_mm": 95.821,
+   "coupled_pct": 78.6,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 619.76,
+   "delay_n_ps": 619.66,
+   "tdt_p_ps": 650.09,
+   "tdt_n_ps": 641.96,
+   "sdd21_db": {
+    "0.24GHz": -0.294,
+    "1.25GHz": -0.785,
+    "2.5GHz": -1.583,
+    "5GHz": -2.265
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -21.68,
+    0.41
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -21.68,
+    0.41
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -23.36,
+    0.37
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -37.8,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 95.77541543833904,
+     "n_mm": 95.82134651858861,
+     "coupled_mm": 75.28032284306363,
+     "p_delay_ps": 619.7563922186366,
+     "n_delay_ps": 619.6586488813554,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 5.289,
+      "B.Cu": 0.8,
+      "In2.Cu": 89.687
+     },
+     "by_layer_n": {
+      "F.Cu": 4.107,
+      "B.Cu": 2.84,
+      "In2.Cu": 88.874
+     },
+     "net": "DS5",
+     "from_to": [
+      "U1",
+      [
+       "J5:A6",
+       "J5:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.1,
+   "skew_ps_tdt_p_minus_n": 8.13,
+   "eye_board_only": {
+    "mV": 775.0,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS5_U1_to_J5_rowB",
+   "description": "hub U1 -> J5 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 97.65,
+   "length_n_mm": 97.696,
+   "coupled_pct": 77.1,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 630.17,
+   "delay_n_ps": 630.07,
+   "tdt_p_ps": 661.11,
+   "tdt_n_ps": 652.81,
+   "sdd21_db": {
+    "0.24GHz": -0.3,
+    "1.25GHz": -0.801,
+    "2.5GHz": -1.645,
+    "5GHz": -2.366
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -21.07,
+    0.41
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -21.07,
+    0.41
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -22.82,
+    0.37
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -37.56,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 97.64967950705098,
+     "n_mm": 97.69561047905293,
+     "coupled_mm": 75.28032284306363,
+     "p_delay_ps": 630.1676605077245,
+     "n_delay_ps": 630.0699165691433,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 7.163,
+      "B.Cu": 0.8,
+      "In2.Cu": 89.687
+     },
+     "by_layer_n": {
+      "F.Cu": 3.975,
+      "B.Cu": 4.847,
+      "In2.Cu": 88.874
+     },
+     "net": "DS5",
+     "from_to": [
+      "U1",
+      [
+       "J5:B6",
+       "J5:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.1,
+   "skew_ps_tdt_p_minus_n": 8.3,
+   "eye_board_only": {
+    "mV": 774.5,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS6_U2_to_J6_rowA",
+   "description": "hub U2 -> J6 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 78.747,
+   "length_n_mm": 78.793,
+   "coupled_pct": 73.9,
+   "vias_p": 4,
+   "vias_n": 4,
+   "delay_p_ps": 464.6,
+   "delay_n_ps": 464.85,
+   "tdt_p_ps": 489.94,
+   "tdt_n_ps": 490.15,
+   "sdd21_db": {
+    "0.24GHz": -0.191,
+    "1.25GHz": -0.802,
+    "2.5GHz": -0.933,
+    "5GHz": -3.261
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -19.74,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -19.74,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -21.2,
+    0.48
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -71.51,
+    0.46
+   ],
+   "sections": [
+    {
+     "p_mm": 78.74663353347637,
+     "n_mm": 78.79255987056621,
+     "coupled_mm": 58.17766294721925,
+     "p_delay_ps": 464.597743228112,
+     "n_delay_ps": 464.852857448653,
+     "p_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 6.634,
+      "B.Cu": 72.112
+     },
+     "by_layer_n": {
+      "F.Cu": 5.412,
+      "B.Cu": 73.381
+     },
+     "net": "DS6",
+     "from_to": [
+      "U2",
+      [
+       "J6:A6",
+       "J6:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.25,
+   "skew_ps_tdt_p_minus_n": -0.21,
+   "eye_board_only": {
+    "mV": 784.3,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS6_U2_to_J6_rowB",
+   "description": "hub U2 -> J6 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 80.621,
+   "length_n_mm": 80.667,
+   "coupled_pct": 72.2,
+   "vias_p": 4,
+   "vias_n": 4,
+   "delay_p_ps": 475.01,
+   "delay_n_ps": 475.26,
+   "tdt_p_ps": 500.63,
+   "tdt_n_ps": 500.79,
+   "sdd21_db": {
+    "0.24GHz": -0.199,
+    "1.25GHz": -0.82,
+    "2.5GHz": -1.009,
+    "5GHz": -2.749
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -18.95,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -18.95,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -20.27,
+    0.48
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -70.96,
+    0.44
+   ],
+   "sections": [
+    {
+     "p_mm": 80.62089760218831,
+     "n_mm": 80.66682383103054,
+     "coupled_mm": 58.17766294721925,
+     "p_delay_ps": 475.00901151719995,
+     "n_delay_ps": 475.26412513644095,
+     "p_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 8.509,
+      "B.Cu": 72.112
+     },
+     "by_layer_n": {
+      "F.Cu": 5.279,
+      "B.Cu": 75.388
+     },
+     "net": "DS6",
+     "from_to": [
+      "U2",
+      [
+       "J6:B6",
+       "J6:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.25,
+   "skew_ps_tdt_p_minus_n": -0.16,
+   "eye_board_only": {
+    "mV": 783.8,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS7_U2_to_J7_rowA",
+   "description": "hub U2 -> J7 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 90.138,
+   "length_n_mm": 90.184,
+   "coupled_pct": 83.3,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 584.28,
+   "delay_n_ps": 584.68,
+   "tdt_p_ps": 613.23,
+   "tdt_n_ps": 605.82,
+   "sdd21_db": {
+    "0.24GHz": -0.273,
+    "1.25GHz": -0.738,
+    "2.5GHz": -1.339,
+    "5GHz": -2.448
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -22.33,
+    0.43
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -22.33,
+    0.43
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -25.54,
+    0.33
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.24,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 90.13772583007245,
+     "n_mm": 90.18365705095812,
+     "coupled_mm": 75.0699740371447,
+     "p_delay_ps": 584.2783011405324,
+     "n_delay_ps": 584.6840205304983,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 5.496,
+      "B.Cu": 0.8,
+      "In2.Cu": 83.842
+     },
+     "by_layer_n": {
+      "F.Cu": 4.107,
+      "B.Cu": 2.34,
+      "In2.Cu": 83.736
+     },
+     "net": "DS7",
+     "from_to": [
+      "U2",
+      [
+       "J7:A6",
+       "J7:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.4,
+   "skew_ps_tdt_p_minus_n": 7.41,
+   "eye_board_only": {
+    "mV": 776.8,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS7_U2_to_J7_rowB",
+   "description": "hub U2 -> J7 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 92.012,
+   "length_n_mm": 92.058,
+   "coupled_pct": 81.6,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 594.69,
+   "delay_n_ps": 595.1,
+   "tdt_p_ps": 624.27,
+   "tdt_n_ps": 616.71,
+   "sdd21_db": {
+    "0.24GHz": -0.279,
+    "1.25GHz": -0.761,
+    "2.5GHz": -1.382,
+    "5GHz": -2.581
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -21.51,
+    0.44
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -21.51,
+    0.44
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -24.85,
+    0.34
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.08,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 92.0119898987844,
+     "n_mm": 92.05792101142244,
+     "coupled_mm": 75.0699740371447,
+     "p_delay_ps": 594.6895694296204,
+     "n_delay_ps": 595.0952882182862,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 7.37,
+      "B.Cu": 0.8,
+      "In2.Cu": 83.842
+     },
+     "by_layer_n": {
+      "F.Cu": 3.975,
+      "B.Cu": 4.347,
+      "In2.Cu": 83.736
+     },
+     "net": "DS7",
+     "from_to": [
+      "U2",
+      [
+       "J7:B6",
+       "J7:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.41,
+   "skew_ps_tdt_p_minus_n": 7.56,
+   "eye_board_only": {
+    "mV": 776.3,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS8_U2_to_J8_rowA",
+   "description": "hub U2 -> J8 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 100.632,
+   "length_n_mm": 100.678,
+   "coupled_pct": 78.4,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 650.19,
+   "delay_n_ps": 650.1,
+   "tdt_p_ps": 681.04,
+   "tdt_n_ps": 673.01,
+   "sdd21_db": {
+    "0.24GHz": -0.307,
+    "1.25GHz": -0.838,
+    "2.5GHz": -1.465,
+    "5GHz": -2.835
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -21.53,
+    0.38
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -21.53,
+    0.38
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -24.37,
+    0.3
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -37.62,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 100.63176545811707,
+     "n_mm": 100.67768881880478,
+     "coupled_mm": 78.8854044560209,
+     "p_delay_ps": 650.1943951501906,
+     "n_delay_ps": 650.0965176329622,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 5.289,
+      "B.Cu": 0.8,
+      "In2.Cu": 94.543
+     },
+     "by_layer_n": {
+      "F.Cu": 4.107,
+      "B.Cu": 2.84,
+      "In2.Cu": 93.73
+     },
+     "net": "DS8",
+     "from_to": [
+      "U2",
+      [
+       "J8:A6",
+       "J8:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.09,
+   "skew_ps_tdt_p_minus_n": 8.03,
+   "eye_board_only": {
+    "mV": 773.6,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_DS8_U2_to_J8_rowB",
+   "description": "hub U2 -> J8 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 102.506,
+   "length_n_mm": 102.552,
+   "coupled_pct": 77.0,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 660.61,
+   "delay_n_ps": 660.51,
+   "tdt_p_ps": 692.08,
+   "tdt_n_ps": 683.87,
+   "sdd21_db": {
+    "0.24GHz": -0.314,
+    "1.25GHz": -0.851,
+    "2.5GHz": -1.488,
+    "5GHz": -3.256
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -20.94,
+    0.38
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -20.94,
+    0.38
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -23.7,
+    0.31
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -37.34,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 102.50602952682901,
+     "n_mm": 102.5519527792691,
+     "coupled_mm": 78.8854044560209,
+     "p_delay_ps": 660.6056634392785,
+     "n_delay_ps": 660.5077853207501,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 7.163,
+      "B.Cu": 0.8,
+      "In2.Cu": 94.543
+     },
+     "by_layer_n": {
+      "F.Cu": 3.975,
+      "B.Cu": 4.847,
+      "In2.Cu": 93.73
+     },
+     "net": "DS8",
+     "from_to": [
+      "U2",
+      [
+       "J8:B6",
+       "J8:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": 0.1,
+   "skew_ps_tdt_p_minus_n": 8.21,
+   "eye_board_only": {
+    "mV": 773.0,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_USA_U1_to_J1_rowA",
+   "description": "hub U1 -> J1 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 82.058,
+   "length_n_mm": 82.104,
+   "coupled_pct": 86.5,
+   "vias_p": 4,
+   "vias_n": 4,
+   "delay_p_ps": 480.72,
+   "delay_n_ps": 480.98,
+   "tdt_p_ps": 507.41,
+   "tdt_n_ps": 507.66,
+   "sdd21_db": {
+    "0.24GHz": -0.182,
+    "1.25GHz": -0.749,
+    "2.5GHz": -1.214,
+    "5GHz": -1.856
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -23.51,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -23.51,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -27.39,
+    0.48
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -67.43,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 82.057840543438,
+     "n_mm": 82.10376789323628,
+     "coupled_mm": 71.00737540955431,
+     "p_delay_ps": 480.7205130681689,
+     "n_delay_ps": 480.97563291416014,
+     "p_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 5.495,
+      "B.Cu": 76.563
+     },
+     "by_layer_n": {
+      "F.Cu": 4.106,
+      "B.Cu": 77.997
+     },
+     "net": "USA",
+     "from_to": [
+      "U1",
+      [
+       "J1:A6",
+       "J1:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.26,
+   "skew_ps_tdt_p_minus_n": -0.25,
+   "eye_board_only": {
+    "mV": 784.4,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_USA_U1_to_J1_rowB",
+   "description": "hub U1 -> J1 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 83.932,
+   "length_n_mm": 83.978,
+   "coupled_pct": 84.6,
+   "vias_p": 4,
+   "vias_n": 4,
+   "delay_p_ps": 491.13,
+   "delay_n_ps": 491.39,
+   "tdt_p_ps": 518.18,
+   "tdt_n_ps": 518.44,
+   "sdd21_db": {
+    "0.24GHz": -0.188,
+    "1.25GHz": -0.798,
+    "2.5GHz": -1.215,
+    "5GHz": -2.145
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -22.46,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -22.46,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -25.69,
+    0.48
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -64.0,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 83.93210461214993,
+     "n_mm": 83.9780318537006,
+     "coupled_mm": 71.00737540955431,
+     "p_delay_ps": 491.1317813572568,
+     "n_delay_ps": 491.386900601948,
+     "p_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 7.369,
+      "B.Cu": 76.563
+     },
+     "by_layer_n": {
+      "F.Cu": 3.974,
+      "B.Cu": 80.004
+     },
+     "net": "USA",
+     "from_to": [
+      "U1",
+      [
+       "J1:B6",
+       "J1:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.26,
+   "skew_ps_tdt_p_minus_n": -0.26,
+   "eye_board_only": {
+    "mV": 783.9,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_USB_U2_to_J2_rowA",
+   "description": "hub U2 -> J2 row A D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 71.373,
+   "length_n_mm": 71.419,
+   "coupled_pct": 73.7,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 466.66,
+   "delay_n_ps": 467.06,
+   "tdt_p_ps": 493.24,
+   "tdt_n_ps": 485.82,
+   "sdd21_db": {
+    "0.24GHz": -0.222,
+    "1.25GHz": -0.62,
+    "2.5GHz": -1.044,
+    "5GHz": -2.096
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -20.86,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -20.86,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -23.36,
+    0.48
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.44,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 71.37271135958716,
+     "n_mm": 71.4186107621631,
+     "coupled_mm": 52.58601548033569,
+     "p_delay_ps": 466.6568535044921,
+     "n_delay_ps": 467.0623084787774,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 5.495,
+      "B.Cu": 0.8,
+      "In2.Cu": 65.078
+     },
+     "by_layer_n": {
+      "F.Cu": 4.106,
+      "B.Cu": 2.34,
+      "In2.Cu": 64.972
+     },
+     "net": "USB",
+     "from_to": [
+      "U2",
+      [
+       "J2:A6",
+       "J2:A7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.4,
+   "skew_ps_tdt_p_minus_n": 7.42,
+   "eye_board_only": {
+    "mV": 781.5,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "USB2_USB_U2_to_J2_rowB",
+   "description": "hub U2 -> J2 row B D+/D-; the other row's branch is not modelled",
+   "usb2": true,
+   "length_p_mm": 73.247,
+   "length_n_mm": 73.293,
+   "coupled_pct": 71.8,
+   "vias_p": 6,
+   "vias_n": 4,
+   "delay_p_ps": 477.07,
+   "delay_n_ps": 477.47,
+   "tdt_p_ps": 504.14,
+   "tdt_n_ps": 496.57,
+   "sdd21_db": {
+    "0.24GHz": -0.229,
+    "1.25GHz": -0.647,
+    "2.5GHz": -1.081,
+    "5GHz": -2.525
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -20.04,
+    0.48
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -20.04,
+    0.48
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -22.42,
+    0.48
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -38.33,
+    0.48
+   ],
+   "sections": [
+    {
+     "p_mm": 73.2469754282991,
+     "n_mm": 73.2928747226274,
+     "coupled_mm": 52.58601548033569,
+     "p_delay_ps": 477.0681217935801,
+     "n_delay_ps": 477.4735761665653,
+     "p_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ]
+     ],
+     "n_vias": [
+      [
+       "F.Cu",
+       "In2.Cu"
+      ],
+      [
+       "In2.Cu",
+       "F.Cu"
+      ],
+      [
+       "F.Cu",
+       "B.Cu"
+      ],
+      [
+       "B.Cu",
+       "F.Cu"
+      ]
+     ],
+     "by_layer_p": {
+      "F.Cu": 7.369,
+      "B.Cu": 0.8,
+      "In2.Cu": 65.078
+     },
+     "by_layer_n": {
+      "F.Cu": 3.974,
+      "B.Cu": 4.347,
+      "In2.Cu": 64.972
+     },
+     "net": "USB",
+     "from_to": [
+      "U2",
+      [
+       "J2:B6",
+       "J2:B7"
+      ]
+     ]
+    }
+   ],
+   "skew_ps_sum_of_delays_p_minus_n": -0.4,
+   "skew_ps_tdt_p_minus_n": 7.57,
+   "eye_board_only": {
+    "mV": 781.0,
+    "UI": 1.0
+   }
+  },
+  {
+   "channel": "CHECK_MUX_ALONE",
+   "description": "HD3SS3220 behavioural model alone (no copper)",
+   "usb2": false,
+   "length_p_mm": 0,
+   "length_n_mm": 0,
+   "coupled_pct": 0.0,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 0,
+   "delay_n_ps": 0,
+   "tdt_p_ps": 31.93,
+   "tdt_n_ps": 31.93,
+   "sdd21_db": {
+    "0.24GHz": -0.436,
+    "1.25GHz": -0.599,
+    "2.5GHz": -1.07,
+    "5GHz": -2.567
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -8.98,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -4.5,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -8.98,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -240.0,
+    0.1
+   ],
+   "sections": [],
+   "skew_ps_sum_of_delays_p_minus_n": 0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 408.5,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 124.4,
+    "UI": 0.594
+   }
+  },
+  {
+   "channel": "CHECK_MUX_PLUS_ESD_ALONE",
+   "description": "mux + ESD models alone (no copper)",
+   "usb2": false,
+   "length_p_mm": 0,
+   "length_n_mm": 0,
+   "coupled_pct": 0.0,
+   "vias_p": 0,
+   "vias_n": 0,
+   "delay_p_ps": 0,
+   "delay_n_ps": 0,
+   "tdt_p_ps": 35.83,
+   "tdt_n_ps": 35.83,
+   "sdd21_db": {
+    "0.24GHz": -0.44,
+    "1.25GHz": -0.681,
+    "2.5GHz": -1.357,
+    "5GHz": -3.337
+   },
+   "sdd11_worst_db_to_2p5GHz": [
+    -7.71,
+    2.5
+   ],
+   "sdd11_worst_db_to_5GHz": [
+    -3.7,
+    5.0
+   ],
+   "sdd22_worst_db_to_2p5GHz": [
+    -7.39,
+    2.5
+   ],
+   "scd21_worst_db_to_2p5GHz": [
+    -240.0,
+    0.1
+   ],
+   "sections": [],
+   "skew_ps_sum_of_delays_p_minus_n": 0,
+   "skew_ps_tdt_p_minus_n": 0.0,
+   "eye_board_only": {
+    "mV": 407.5,
+    "UI": 0.875
+   },
+   "eye_full_link_7dB_cable_6p5dB_far": {
+    "mV": 123.3,
+    "UI": 0.562
+   }
+  }
+ ],
+ "touchstone": [
+  "RX2_J7_to_DS7_HRX",
+  "TX2_DS7_HTX_to_J7",
+  "USB2_DS4_U1_to_J4_rowA"
+ ],
+ "stackup_status": "final"
+}

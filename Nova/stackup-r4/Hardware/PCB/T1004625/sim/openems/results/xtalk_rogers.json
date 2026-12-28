@@ -1,0 +1,86 @@
+{
+ "tag": "rogers",
+ "stackup": "8L RO4003C/RO4450F 1.600 mm, foil-laminated outer [as in board file]",
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "evidence": "CALCULATED (2D 4-conductor quasi-TEM MTL, mtl2d.py); nothing measured",
+ "cases": {
+  "DS5_HTX-HRX F.Cu gap 0.105 mm, 21.5 mm": {
+   "gap_mm": 0.105,
+   "length_mm": 21.5,
+   "next_dd_db": {
+    "1.25GHz": -25.3,
+    "2.5GHz": -23.7,
+    "5GHz": -29.5
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -23.4,
+    2.12
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -23.4,
+    2.12
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -44.0,
+    "5GHz": -40.2
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -40.2,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.3
+  },
+  "DS8_HTX-HRX F.Cu gap 0.110 mm, 16.5 mm": {
+   "gap_mm": 0.11,
+   "length_mm": 16.5,
+   "next_dd_db": {
+    "1.25GHz": -27.4,
+    "2.5GHz": -23.9,
+    "5GHz": -33.7
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -23.9,
+    2.5
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -23.8,
+    2.77
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -47.2,
+    "5GHz": -40.1
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -40.1,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.2
+  },
+  "same 21.5 mm run at 5W spacing (0.70 mm)": {
+   "gap_mm": 0.7,
+   "length_mm": 21.5,
+   "next_dd_db": {
+    "1.25GHz": -56.9,
+    "2.5GHz": -55.5,
+    "5GHz": -60.9
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -55.1,
+    2.1
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -55.1,
+    2.1
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -55.9,
+    "5GHz": -50.0
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -50.0,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.2
+  }
+ }
+}

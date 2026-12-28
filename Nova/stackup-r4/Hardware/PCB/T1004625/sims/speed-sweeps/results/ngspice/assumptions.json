@@ -1,0 +1,28 @@
+{
+ "source_V": 5.0,
+ "source_L_H": 5e-07,
+ "Rsrc_nominal_ohm": 0.05,
+ "Rsrc_note": "source + input cable resistance (swept 0.02-0.2)",
+ "input_bulk_F": 0.0001,
+ "input_bulk_ESR": 0.01,
+ "base_current_A_at_5V": 1.46,
+ "base_load_model": "constant power (I=P/V, V floor 3 V) = 1.2/3.3 V bucks at 85% lumped",
+ "buck_ripple": "0.2 A peak sine at 1 MHz on the 5 V rail (assumed)",
+ "trace_ohm": {
+  "plane": 0.0027,
+  "track": 0.022
+ },
+ "trace_note": "applied on input run and on every port branch",
+ "efuse": "one per hub (2), 4 ports each, Ron nominal 50 mOhm, behavioural current limit 4.0 A",
+ "efuse_limit_A": 4.0,
+ "port_bulk_ESR": 0.025,
+ "cable_R_roundtrip_ohm": 0.25,
+ "device_C_F": 1e-05,
+ "port_load": "0 -> 0.9 A current step, 1 us edge",
+ "dropout_V": 4.5,
+ "criterion": "every port board-side VBUS within 4.75..5.25 V for all t; device end reported separately",
+ "si_half_circuit": "odd-mode half circuit: Z0=Zdiff/2, Rs=45, Rt=Rterm/2, Thevenin 0..0.8 V (matched differential swing 0.8 Vpp)",
+ "si_loss": "R'=rho/(skin_depth*w) at 2.5 GHz, frequency independent. Eye (PRBS7): lumped RLGC ladder, 2.5 ps per section, with G=2*pi*2.5e9*C*0.0027. Step metrics (overshoot, settling, reflection): ngspice LTRA RLC without G (lossless cases: ideal T line)",
+ "si_cable": "1 m, Zdiff 90, 4.5 ns/m, R' = 30 ohm/m per conductor (assumed, frequency independent, so it also attenuates DC)",
+ "si_edges": "linear 0-100% edges of the stated rise time"
+}

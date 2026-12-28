@@ -1,0 +1,28 @@
+{
+ "board_before_sha256": "af6aa5d33fb6d2dd240091eb27bb0c45e253a8c05d939a17f3b31047e487cba9",
+ "board_after_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+ "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "outer_ladder": "0.30,0.17;0.21,0.11;0.15,0.10;0.145,0.10",
+ "inner_ladder": "0.16,0.125;0.14,0.10;0.125,0.10",
+ "kicad": "10.0.9",
+ "gate": {
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_violations": 0
+ },
+ "coupled_mm": 3483.2,
+ "target_mm": 2668.6,
+ "compact_mm": 757.2,
+ "neck_mm": 57.4,
+ "evidence_class": "TOOL (KiCad rule check, board geometry); nothing built or measured",
+ "board_r4_apply_sha256": "f0d31c2277ca827fdc319e057875a81455365d6117d5335f9ab84d51554cae80",
+ "post_steps": [
+  "tools/r4_push.py --jobs tools/r4_push_jobs_pairs.json",
+  "tools/r4_push.py --jobs tools/r4_push_jobs_other.json",
+  "tools/r4_snap_ends.py",
+  "tools/r4_hub_holes.py (36 thermal holes per hub)",
+  "tools/r4_widen.py limited to the DS4, DS5 and DS8 USB 2.0 pairs",
+  "tools/r4_warnfix.py (track ends on via centres, heatsink pad property on U1/U2 thermal holes, ground vias under UM1/UM4)"
+ ]
+}

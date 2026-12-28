@@ -1,0 +1,5 @@
+ATLC 0.002 /tmp/tmp1kfy37kt/a.bmp 3 Er_odd=   2.685 Er_even=   2.963 Zodd=  45.081 Zeven=  66.414 Zo=  54.717 Zdiff=  90.162 Zcomm=  33.207 Ohms VERSION=4.6.1
+ATLC 0.001 /tmp/tmp1kfy37kt/a.bmp 3 Er_odd=   2.675 Er_even=   2.949 Zodd=  44.663 Zeven=  66.039 Zo=  54.309 Zdiff=  89.326 Zcomm=  33.019 Ohms VERSION=4.6.1
+RESULT {"kind": "ms", "mesh_um": 16.0, "w_um": 140.0, "s_um": 110.0, "zdiff_re": 91.7, "zdiff_im": -0.004, "eps_eff": 2.658, "cells": 113120, "seconds": 22}
+RESULT {"kind": "ms", "mesh_um": 10.0, "w_um": 140.0, "s_um": 110.0, "zdiff_re": 90.986, "zdiff_im": -0.011, "eps_eff": 2.646, "cells": 148470, "seconds": 50}
+RESULT {"kind": "ms", "mesh_um": 6.0, "w_um": 140.0, "s_um": 110.0, "zdiff_re": 90.508, "zdiff_im": 0.001, "eps_eff": 2.642, "cells": 193011, "seconds": 114}

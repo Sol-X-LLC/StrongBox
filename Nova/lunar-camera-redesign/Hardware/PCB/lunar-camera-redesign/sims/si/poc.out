@@ -1,0 +1,15 @@
+[nom] PoC |Z| min over 25 MHz-2.1 GHz = 1033 ohm at 2099 MHz -> PASS (>=1k)
+   board BC 2-30MHz: IL max 0.06 dB, RL min 21.6 dB | FC 0.1-2.1GHz: IL max 0.05 dB, RL min 28.2 dB | around 2.1GHz: IL max 0.04 dB, RL min 27.8 dB
+   link  BC 2-30MHz: IL max 0.18 dB, RL min 15.9 dB | FC 0.1-2.1GHz: IL max 0.10 dB, RL min 22.4 dB | around 2.1GHz: IL max 0.09 dB, RL min 22.0 dB
+[derated] PoC |Z| min over 25 MHz-2.1 GHz = 995 ohm at 2099 MHz -> FAIL (>=1k)
+   board BC 2-30MHz: IL max 0.13 dB, RL min 17.3 dB | FC 0.1-2.1GHz: IL max 0.08 dB, RL min 28.0 dB | around 2.1GHz: IL max 0.07 dB, RL min 27.6 dB
+   link  BC 2-30MHz: IL max 0.41 dB, RL min 11.6 dB | FC 0.1-2.1GHz: IL max 0.16 dB, RL min 22.3 dB | around 2.1GHz: IL max 0.15 dB, RL min 21.9 dB
+[onebead] PoC |Z| min over 25 MHz-2.1 GHz = 699 ohm at 2099 MHz -> FAIL (>=1k)
+   board BC 2-30MHz: IL max 0.08 dB, RL min 20.1 dB | FC 0.1-2.1GHz: IL max 0.09 dB, RL min 26.0 dB | around 2.1GHz: IL max 0.08 dB, RL min 25.6 dB
+   link  BC 2-30MHz: IL max 0.24 dB, RL min 14.4 dB | FC 0.1-2.1GHz: IL max 0.18 dB, RL min 20.3 dB | around 2.1GHz: IL max 0.18 dB, RL min 19.8 dB
+[cpad03] PoC |Z| min over 25 MHz-2.1 GHz = 235 ohm at 2099 MHz -> FAIL (>=1k)
+   board BC 2-30MHz: IL max 0.06 dB, RL min 21.6 dB | FC 0.1-2.1GHz: IL max 0.10 dB, RL min 18.4 dB | around 2.1GHz: IL max 0.10 dB, RL min 18.0 dB
+   link  BC 2-30MHz: IL max 0.18 dB, RL min 15.9 dB | FC 0.1-2.1GHz: IL max 0.31 dB, RL min 12.6 dB | around 2.1GHz: IL max 0.34 dB, RL min 12.2 dB
+[noL2derated] PoC |Z| min over 25 MHz-2.1 GHz = 468 ohm at 81 MHz -> FAIL (>=1k)
+   board BC 2-30MHz: IL max 0.24 dB, RL min 14.2 dB | FC 0.1-2.1GHz: IL max 0.29 dB, RL min 27.8 dB | around 2.1GHz: IL max 0.09 dB, RL min 27.4 dB
+   link  BC 2-30MHz: IL max 0.77 dB, RL min 8.7 dB | FC 0.1-2.1GHz: IL max 0.57 dB, RL min 22.2 dB | around 2.1GHz: IL max 0.19 dB, RL min 21.8 dB

@@ -1,0 +1,12 @@
+case,board_heat_W,hub_rise_max_K,plate_limited_by,plate_max_C,sink_max_C_at_external_125C,plate_rise_over_sink_K_at_external_125C,plate_rise_over_sink_K_board_heat_only
+a_typical_70,1.95,12.99,HX3 hub U2 rise 13.0 K rated 85 C,62.0,41.3,20.7,5.6
+a_design_70,3.232,20.18,HX3 hub U2 rise 20.2 K rated 85 C,54.8,28.7,26.1,9.2
+a_design_70_k1,3.232,11.43,HX3 hub U2 rise 11.4 K rated 85 C,63.6,39.6,24.0,9.2
+c_design_70_condonly,3.232,20.27,HX3 hub U2 rise 20.3 K rated 85 C,54.7,28.6,26.1,9.2
+c_usb900_5V_70,6.177,21.64,Micro-Fit header J9 rise 47.5 K rated 105 C,47.5,11.3,36.3,17.6
+c_usb900_12V_70,9.172,23.61,TVS D9 rise 131.1 K rated 150 C,8.9,-45.2,54.1,26.2
+c_usb900_12V_70_ped,9.172,22.3,Micro-Fit header J9 rise 47.2 K rated 105 C,47.8,3.1,44.7,26.2
+c_design_12V_70,4.217,20.5,HX3 hub U1 rise 20.5 K rated 85 C,54.5,25.5,29.0,12.0
+c_design_12V_70_ped,4.217,20.19,HX3 hub U2 rise 20.2 K rated 85 C,54.8,25.9,28.9,12.0
+r_rogers_design_70,3.232,19.4,HX3 hub U2 rise 19.4 K rated 85 C,55.6,29.7,25.9,9.2
+r_rogers_design_70_k1,3.232,11.0,HX3 hub U2 rise 11.0 K rated 85 C,64.0,40.1,23.9,9.2

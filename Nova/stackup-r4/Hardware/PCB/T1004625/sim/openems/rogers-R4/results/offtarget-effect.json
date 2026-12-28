@@ -1,0 +1,343 @@
+{
+ "board_sha256": "49fd5eef1ddced6e050883526c8bb141023b36e6884852bee164ffb441f20cd8",
+ "superspeed_channels_over_minus10_as_routed": 11,
+ "superspeed_channels_over_minus10_all_target": 19,
+ "channels": [
+  {
+   "channel": "RX1_J1_to_USA_HRX",
+   "rl_worst_db_as_routed": -10.65,
+   "rl_worst_db_all_target": -9.11,
+   "il_2p5GHz_db_as_routed": -1.419,
+   "il_2p5GHz_db_all_target": -1.661
+  },
+  {
+   "channel": "TX1_USA_HTX_to_J1",
+   "rl_worst_db_as_routed": -12.09,
+   "rl_worst_db_all_target": -11.4,
+   "il_2p5GHz_db_as_routed": -1.468,
+   "il_2p5GHz_db_all_target": -1.547
+  },
+  {
+   "channel": "RX2_J1_to_USA_HRX",
+   "rl_worst_db_as_routed": -10.66,
+   "rl_worst_db_all_target": -9.12,
+   "il_2p5GHz_db_as_routed": -1.405,
+   "il_2p5GHz_db_all_target": -1.628
+  },
+  {
+   "channel": "TX2_USA_HTX_to_J1",
+   "rl_worst_db_as_routed": -9.33,
+   "rl_worst_db_all_target": -9.15,
+   "il_2p5GHz_db_as_routed": -1.867,
+   "il_2p5GHz_db_all_target": -1.9
+  },
+  {
+   "channel": "RX1_J2_to_USB_HRX",
+   "rl_worst_db_as_routed": -12.64,
+   "rl_worst_db_all_target": -9.69,
+   "il_2p5GHz_db_as_routed": -1.228,
+   "il_2p5GHz_db_all_target": -1.563
+  },
+  {
+   "channel": "TX1_USB_HTX_to_J2",
+   "rl_worst_db_as_routed": -13.12,
+   "rl_worst_db_all_target": -13.0,
+   "il_2p5GHz_db_as_routed": -1.393,
+   "il_2p5GHz_db_all_target": -1.416
+  },
+  {
+   "channel": "RX2_J2_to_USB_HRX",
+   "rl_worst_db_as_routed": -12.4,
+   "rl_worst_db_all_target": -9.97,
+   "il_2p5GHz_db_as_routed": -1.229,
+   "il_2p5GHz_db_all_target": -1.499
+  },
+  {
+   "channel": "TX2_USB_HTX_to_J2",
+   "rl_worst_db_as_routed": -10.53,
+   "rl_worst_db_all_target": -10.85,
+   "il_2p5GHz_db_as_routed": -1.699,
+   "il_2p5GHz_db_all_target": -1.662
+  },
+  {
+   "channel": "RX1_J3_to_DS3_HRX",
+   "rl_worst_db_as_routed": -13.05,
+   "rl_worst_db_all_target": -12.54,
+   "il_2p5GHz_db_as_routed": -1.613,
+   "il_2p5GHz_db_all_target": -1.643
+  },
+  {
+   "channel": "TX1_DS3_HTX_to_J3",
+   "rl_worst_db_as_routed": -9.71,
+   "rl_worst_db_all_target": -10.35,
+   "il_2p5GHz_db_as_routed": -1.626,
+   "il_2p5GHz_db_all_target": -1.514
+  },
+  {
+   "channel": "RX2_J3_to_DS3_HRX",
+   "rl_worst_db_as_routed": -12.98,
+   "rl_worst_db_all_target": -11.48,
+   "il_2p5GHz_db_as_routed": -1.6,
+   "il_2p5GHz_db_all_target": -1.683
+  },
+  {
+   "channel": "TX2_DS3_HTX_to_J3",
+   "rl_worst_db_as_routed": -7.31,
+   "rl_worst_db_all_target": -7.93,
+   "il_2p5GHz_db_as_routed": -2.162,
+   "il_2p5GHz_db_all_target": -1.957
+  },
+  {
+   "channel": "RX1_J4_to_DS4_HRX",
+   "rl_worst_db_as_routed": -10.03,
+   "rl_worst_db_all_target": -9.06,
+   "il_2p5GHz_db_as_routed": -1.853,
+   "il_2p5GHz_db_all_target": -2.007
+  },
+  {
+   "channel": "TX1_DS4_HTX_to_J4",
+   "rl_worst_db_as_routed": -9.84,
+   "rl_worst_db_all_target": -9.57,
+   "il_2p5GHz_db_as_routed": -1.586,
+   "il_2p5GHz_db_all_target": -1.552
+  },
+  {
+   "channel": "RX2_J4_to_DS4_HRX",
+   "rl_worst_db_as_routed": -11.03,
+   "rl_worst_db_all_target": -9.07,
+   "il_2p5GHz_db_as_routed": -1.747,
+   "il_2p5GHz_db_all_target": -1.973
+  },
+  {
+   "channel": "TX2_DS4_HTX_to_J4",
+   "rl_worst_db_as_routed": -7.66,
+   "rl_worst_db_all_target": -7.6,
+   "il_2p5GHz_db_as_routed": -2.061,
+   "il_2p5GHz_db_all_target": -1.972
+  },
+  {
+   "channel": "RX1_J5_to_DS5_HRX",
+   "rl_worst_db_as_routed": -9.43,
+   "rl_worst_db_all_target": -9.81,
+   "il_2p5GHz_db_as_routed": -1.846,
+   "il_2p5GHz_db_all_target": -1.682
+  },
+  {
+   "channel": "TX1_DS5_HTX_to_J5",
+   "rl_worst_db_as_routed": -11.46,
+   "rl_worst_db_all_target": -10.83,
+   "il_2p5GHz_db_as_routed": -1.437,
+   "il_2p5GHz_db_all_target": -1.474
+  },
+  {
+   "channel": "RX2_J5_to_DS5_HRX",
+   "rl_worst_db_as_routed": -10.59,
+   "rl_worst_db_all_target": -9.94,
+   "il_2p5GHz_db_as_routed": -1.683,
+   "il_2p5GHz_db_all_target": -1.636
+  },
+  {
+   "channel": "TX2_DS5_HTX_to_J5",
+   "rl_worst_db_as_routed": -8.45,
+   "rl_worst_db_all_target": -8.37,
+   "il_2p5GHz_db_as_routed": -1.907,
+   "il_2p5GHz_db_all_target": -1.879
+  },
+  {
+   "channel": "RX1_J6_to_DS6_HRX",
+   "rl_worst_db_as_routed": -9.39,
+   "rl_worst_db_all_target": -10.4,
+   "il_2p5GHz_db_as_routed": -1.747,
+   "il_2p5GHz_db_all_target": -1.54
+  },
+  {
+   "channel": "TX1_DS6_HTX_to_J6",
+   "rl_worst_db_as_routed": -12.77,
+   "rl_worst_db_all_target": -10.93,
+   "il_2p5GHz_db_as_routed": -1.573,
+   "il_2p5GHz_db_all_target": -1.725
+  },
+  {
+   "channel": "RX2_J6_to_DS6_HRX",
+   "rl_worst_db_as_routed": -10.27,
+   "rl_worst_db_all_target": -10.27,
+   "il_2p5GHz_db_as_routed": -1.645,
+   "il_2p5GHz_db_all_target": -1.524
+  },
+  {
+   "channel": "TX2_DS6_HTX_to_J6",
+   "rl_worst_db_as_routed": -10.39,
+   "rl_worst_db_all_target": -9.31,
+   "il_2p5GHz_db_as_routed": -1.871,
+   "il_2p5GHz_db_all_target": -1.998
+  },
+  {
+   "channel": "RX1_J7_to_DS7_HRX",
+   "rl_worst_db_as_routed": -8.97,
+   "rl_worst_db_all_target": -9.26,
+   "il_2p5GHz_db_as_routed": -1.871,
+   "il_2p5GHz_db_all_target": -1.766
+  },
+  {
+   "channel": "TX1_DS7_HTX_to_J7",
+   "rl_worst_db_as_routed": -11.91,
+   "rl_worst_db_all_target": -10.6,
+   "il_2p5GHz_db_as_routed": -1.675,
+   "il_2p5GHz_db_all_target": -1.799
+  },
+  {
+   "channel": "RX2_J7_to_DS7_HRX",
+   "rl_worst_db_as_routed": -10.3,
+   "rl_worst_db_all_target": -9.93,
+   "il_2p5GHz_db_as_routed": -1.689,
+   "il_2p5GHz_db_all_target": -1.648
+  },
+  {
+   "channel": "TX2_DS7_HTX_to_J7",
+   "rl_worst_db_as_routed": -9.6,
+   "rl_worst_db_all_target": -8.94,
+   "il_2p5GHz_db_as_routed": -2.028,
+   "il_2p5GHz_db_all_target": -2.108
+  },
+  {
+   "channel": "RX1_J8_to_DS8_HRX",
+   "rl_worst_db_as_routed": -10.18,
+   "rl_worst_db_all_target": -10.69,
+   "il_2p5GHz_db_as_routed": -1.723,
+   "il_2p5GHz_db_all_target": -1.614
+  },
+  {
+   "channel": "TX1_DS8_HTX_to_J8",
+   "rl_worst_db_as_routed": -10.08,
+   "rl_worst_db_all_target": -9.45,
+   "il_2p5GHz_db_as_routed": -1.545,
+   "il_2p5GHz_db_all_target": -1.636
+  },
+  {
+   "channel": "RX2_J8_to_DS8_HRX",
+   "rl_worst_db_as_routed": -11.54,
+   "rl_worst_db_all_target": -11.35,
+   "il_2p5GHz_db_as_routed": -1.511,
+   "il_2p5GHz_db_all_target": -1.512
+  },
+  {
+   "channel": "TX2_DS8_HTX_to_J8",
+   "rl_worst_db_as_routed": -8.01,
+   "rl_worst_db_all_target": -7.73,
+   "il_2p5GHz_db_as_routed": -1.969,
+   "il_2p5GHz_db_all_target": -2.021
+  },
+  {
+   "channel": "USB2_DS3_U1_to_J3_rowA",
+   "rl_worst_db_as_routed": -18.19,
+   "rl_worst_db_all_target": -17.82,
+   "il_2p5GHz_db_as_routed": -1.352,
+   "il_2p5GHz_db_all_target": -1.377
+  },
+  {
+   "channel": "USB2_DS3_U1_to_J3_rowB",
+   "rl_worst_db_as_routed": -17.53,
+   "rl_worst_db_all_target": -17.19,
+   "il_2p5GHz_db_as_routed": -1.359,
+   "il_2p5GHz_db_all_target": -1.379
+  },
+  {
+   "channel": "USB2_DS4_U1_to_J4_rowA",
+   "rl_worst_db_as_routed": -19.29,
+   "rl_worst_db_all_target": -18.95,
+   "il_2p5GHz_db_as_routed": -1.623,
+   "il_2p5GHz_db_all_target": -1.57
+  },
+  {
+   "channel": "USB2_DS4_U1_to_J4_rowB",
+   "rl_worst_db_as_routed": -18.16,
+   "rl_worst_db_all_target": -17.83,
+   "il_2p5GHz_db_as_routed": -1.929,
+   "il_2p5GHz_db_all_target": -1.874
+  },
+  {
+   "channel": "USB2_DS5_U1_to_J5_rowA",
+   "rl_worst_db_as_routed": -18.74,
+   "rl_worst_db_all_target": -18.5,
+   "il_2p5GHz_db_as_routed": -2.064,
+   "il_2p5GHz_db_all_target": -2.082
+  },
+  {
+   "channel": "USB2_DS5_U1_to_J5_rowB",
+   "rl_worst_db_as_routed": -17.9,
+   "rl_worst_db_all_target": -17.66,
+   "il_2p5GHz_db_as_routed": -2.167,
+   "il_2p5GHz_db_all_target": -2.191
+  },
+  {
+   "channel": "USB2_DS6_U2_to_J6_rowA",
+   "rl_worst_db_as_routed": -15.08,
+   "rl_worst_db_all_target": -14.82,
+   "il_2p5GHz_db_as_routed": -0.782,
+   "il_2p5GHz_db_all_target": -0.751
+  },
+  {
+   "channel": "USB2_DS6_U2_to_J6_rowB",
+   "rl_worst_db_as_routed": -14.44,
+   "rl_worst_db_all_target": -14.17,
+   "il_2p5GHz_db_as_routed": -0.832,
+   "il_2p5GHz_db_all_target": -0.848
+  },
+  {
+   "channel": "USB2_DS7_U2_to_J7_rowA",
+   "rl_worst_db_as_routed": -19.65,
+   "rl_worst_db_all_target": -19.63,
+   "il_2p5GHz_db_as_routed": -1.644,
+   "il_2p5GHz_db_all_target": -1.62
+  },
+  {
+   "channel": "USB2_DS7_U2_to_J7_rowB",
+   "rl_worst_db_as_routed": -18.4,
+   "rl_worst_db_all_target": -18.37,
+   "il_2p5GHz_db_as_routed": -1.661,
+   "il_2p5GHz_db_all_target": -1.638
+  },
+  {
+   "channel": "USB2_DS8_U2_to_J8_rowA",
+   "rl_worst_db_as_routed": -17.69,
+   "rl_worst_db_all_target": -18.16,
+   "il_2p5GHz_db_as_routed": -1.485,
+   "il_2p5GHz_db_all_target": -1.404
+  },
+  {
+   "channel": "USB2_DS8_U2_to_J8_rowB",
+   "rl_worst_db_as_routed": -17.03,
+   "rl_worst_db_all_target": -17.46,
+   "il_2p5GHz_db_as_routed": -1.549,
+   "il_2p5GHz_db_all_target": -1.471
+  },
+  {
+   "channel": "USB2_USA_U1_to_J1_rowA",
+   "rl_worst_db_as_routed": -20.56,
+   "rl_worst_db_all_target": -20.94,
+   "il_2p5GHz_db_as_routed": -1.306,
+   "il_2p5GHz_db_all_target": -1.207
+  },
+  {
+   "channel": "USB2_USA_U1_to_J1_rowB",
+   "rl_worst_db_as_routed": -19.59,
+   "rl_worst_db_all_target": -19.85,
+   "il_2p5GHz_db_as_routed": -1.409,
+   "il_2p5GHz_db_all_target": -1.32
+  },
+  {
+   "channel": "USB2_USB_U2_to_J2_rowA",
+   "rl_worst_db_as_routed": -17.69,
+   "rl_worst_db_all_target": -17.76,
+   "il_2p5GHz_db_as_routed": -1.562,
+   "il_2p5GHz_db_all_target": -1.616
+  },
+  {
+   "channel": "USB2_USB_U2_to_J2_rowB",
+   "rl_worst_db_as_routed": -16.6,
+   "rl_worst_db_all_target": -16.64,
+   "il_2p5GHz_db_as_routed": -1.62,
+   "il_2p5GHz_db_all_target": -1.67
+  }
+ ]
+}

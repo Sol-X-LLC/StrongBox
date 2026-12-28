@@ -1,0 +1,221 @@
+diff -ruN b/src/gerber2ems/config.py d/src/gerber2ems/config.py
+--- b/src/gerber2ems/config.py	2026-12-27 03:20:21.848192335 +0000
++++ d/src/gerber2ems/config.py	2026-12-27 04:01:04.689158023 +0000
+@@ -293,6 +293,8 @@
+     def __init__(self, config: Any) -> None:
+         """Initialize LayerConfig based on passed json object."""
+         self.kind = self.parse_kind(config["type"])
++        self.type = config["type"]
++        self.extrude = 0.0
+         self.thickness = 0
+         self.name = config["name"]
+         if config["thickness"] is not None:
+@@ -400,6 +402,8 @@
+     grid: Grid = field(default_factory=Grid)
+     loss: Loss = field(default_factory=Loss)
+     boundary: str = field(default="mur")
++    copper_3d: bool = field(default=False)
++    """Extrude gerber copper to its stackup thickness (PEC volume) instead of a zero-thickness sheet."""
+     traces: list[SingleEndedConfig] = field(default_factory=list)
+     diff_pairs: list[DifferentialPairConfig] = field(default_factory=list, rename="differential_pairs")
+ 
+@@ -654,6 +658,41 @@
+                 layers,
+             )
+         )
++        cls._instance.place_copper_3d()
++
++    def place_copper_3d(self) -> None:
++        """Give every metal layer its signed extrusion height (copper_3d) and keep dielectric spacings face to face.
++
++        Outer layers grow outwards. Inner layers grow into the neighbouring prepreg (the foil sits on its core);
++        when both neighbours are the same kind, into the thicker one. Stackup dielectric thicknesses are distances
++        between copper faces, so the dielectric that receives the copper is made thicker by the copper thickness:
++        the copper is then embedded in it and the face to face spacing stays what the stackup says.
++        """
++        layers = self._config.layers
++        for layer in layers:
++            layer.extrude = 0.0
++        if not self._config.copper_3d:
++            return
++        metals = [i for i, layer in enumerate(layers) if layer.kind == LayerKind.METAL]
++        grow: dict[int, int] = {}
++        for n, i in enumerate(metals):
++            thickness = round(layers[i].thickness)
++            if thickness <= 0:
++                continue
++            if n == 0:
++                layers[i].extrude = float(thickness)
++            elif n == len(metals) - 1:
++                layers[i].extrude = float(-thickness)
++            else:
++                above, below = layers[i - 1], layers[i + 1]
++                if (above.type == "prepreg") != (below.type == "prepreg"):
++                    up = above.type == "prepreg"
++                else:
++                    up = above.thickness > below.thickness
++                layers[i].extrude = float(thickness if up else -thickness)
++                grow[i - 1 if up else i + 1] = grow.get(i - 1 if up else i + 1, 0) + thickness
++        for i, extra in grow.items():
++            layers[i].thickness += extra
+ 
+     def get_substrates(self) -> list[LayerConfig]:
+         """Return substrate layers configs."""
+diff -ruN b/src/gerber2ems/grid_gen.py d/src/gerber2ems/grid_gen.py
+--- b/src/gerber2ems/grid_gen.py	2026-12-27 03:26:02.333304408 +0000
++++ d/src/gerber2ems/grid_gen.py	2026-12-27 04:10:15.198901388 +0000
+@@ -39,6 +39,35 @@
+     return grid
+ 
+ 
++def grade_lines(lines: List[int], ratio: float, min_cell: float, max_cell: float) -> List[int]:
++    """Insert grid lines until every cell is at most `ratio` times its smaller neighbour (and at most max_cell)."""
++    lines = sorted(lines)
++    changed = True
++    while changed:
++        changed = False
++        for i in range(len(lines) - 1):
++            size = lines[i + 1] - lines[i]
++            left = lines[i] - lines[i - 1] if i > 0 else None
++            right = lines[i + 2] - lines[i + 1] if i + 2 < len(lines) else None
++            neighbours = [n for n in (left, right) if n]
++            if not neighbours:
++                continue
++            limit = min(max(min(neighbours), min_cell) * ratio, max_cell)
++            if size <= limit * 1.05:
++                continue
++            if size <= 2 * limit:
++                new = round((lines[i] + lines[i + 1]) / 2)
++            elif left is not None and (right is None or left <= right):
++                new = round(lines[i] + limit)
++            else:
++                new = round(lines[i + 1] - limit)
++            if lines[i] < new < lines[i + 1]:
++                lines.insert(i + 1, new)
++                changed = True
++                break
++    return lines
++
++
+ class GridGenerator:
+     """Class that manages grid generation."""
+ 
+@@ -70,7 +99,9 @@
+ 
+         z_lines_np = np.array([0])
+         offset = 0
++        fixed = {0}
+         for layer in cfg.get_substrates():
++            fixed.add(round(offset - layer.thickness))
+             z_lines_np = np.concatenate(
+                 (
+                     z_lines_np,
+@@ -89,7 +120,17 @@
+         z_lines = Region(offset - margin, zmin).densify_region_grid(z_lines, grid_max, grid_min, cell_ratio)
+         # round, not int(): layer offsets are floats (0.102 mm -> 1019.9999999999999) and truncation moves the grid
+         # line 0.1 um off the copper polygon, which openEMS then drops from the mesh (the plane disappears)
+-        return [round(x) for x in dedup_grid(z_lines, grid_min, [])]
++        # copper layer planes and copper faces (add_z_lines) must stay exactly on a mesh line: dedup_grid() averages
++        # close lines, which moves them off the copper and openEMS then drops or mis-snaps the metal.  Keep those
++        # lines fixed and drop the helper lines that come too close to them instead.
++        fixed |= {round(x) for x in self.add_z_lines}
++        free = [x for x in z_lines if all(abs(x - f) >= grid_min / 2 for f in fixed)]
++        lines = sorted({round(x) for x in dedup_grid(free, grid_min, [])} | fixed)
++        if cfg.copper_3d:
++            # thin copper cells sit next to much larger ones (and the densify pass can leave the air above the
++            # board ungraded): insert lines until no cell is larger than cell_ratio x its smaller neighbour
++            lines = grade_lines(lines, cell_ratio, grid_min, grid_max)
++        return lines
+ 
+     def generate(self, grid: CSRectGrid) -> CSRectGrid:
+         """Generate complete dynamic grid."""
+diff -ruN b/src/gerber2ems/simulation.py d/src/gerber2ems/simulation.py
+--- b/src/gerber2ems/simulation.py	2026-12-27 03:20:21.849071260 +0000
++++ d/src/gerber2ems/simulation.py	2026-12-27 04:01:04.691125195 +0000
+@@ -97,7 +97,9 @@
+     def create_materials(self) -> None:
+         """Create materials required for simulation."""
+         for i, layer in enumerate(cfg.get_metals()):
+-            if cfg.loss.conductor and layer.thickness > 0:
++            if cfg.loss.conductor and cfg.copper_3d:
++                logger.warning("copper_3d: extruded copper is PEC, loss.conductor is ignored (sheet model is 2D only)")
++            if cfg.loss.conductor and layer.thickness > 0 and not cfg.copper_3d:
+                 thickness_m = layer.thickness * BASE_UNIT / UNIT_MULTIPLIER
+                 logger.info("Gerber_%d: conducting sheet, %.3g S/m, %.1f um", i, cfg.loss.conductivity, thickness_m * 1e6)
+                 self.gerber_materials.append(
+@@ -155,10 +157,17 @@
+         logger.info("Minimal cell size, x: %f, y: %f z: %f [um]", sx[0], sy[0], sz[0])
+         logger.info("Max cell size ratio, x: %f, y: %f z: %f ", sx[1], sy[1], sz[1])
+ 
++    def copper_extrusions(self) -> List[float]:
++        """Signed extrusion height of every metal layer (0 = flat sheet); set by Config.place_copper_3d()."""
++        return [float(layer.extrude) for layer in cfg.get_metals()]
++
+     def add_grid(self) -> None:
+         """Add grid to simulation."""
+         self.grid_gen = GridGenerator()
+         self.add_port_grid()
++        for index, height in enumerate(self.copper_extrusions()):
++            if height:
++                self.grid_gen.add_z_lines.append(round(self.get_metal_layer_offset(index) + height))
+         logger.info("Compiling grid")
+         self.grid = self.grid_gen.generate(self.grid)
+ 
+@@ -195,7 +204,13 @@
+                 points[0].append((point.y))
+                 points[1].append(cfg.pcb_height - point.x)
+ 
+-            self.gerber_materials[layer_index].AddPolygon(points, "z", z_height, priority=ObjectPriority.COOPER)
++            height = self.copper_extrusions()[layer_index]
++            if height:
++                self.gerber_materials[layer_index].AddLinPoly(
++                    points, "z", round(z_height), height, priority=ObjectPriority.COOPER
++                )
++            else:
++                self.gerber_materials[layer_index].AddPolygon(points, "z", z_height, priority=ObjectPriority.COOPER)
+ 
+     def get_metal_layer_offset(self, index: int) -> float:
+         """Get z offset of nth metal layer."""
+@@ -217,15 +232,22 @@
+             return port_config.vertical_height()
+         return self.get_metal_layer_offset(len(cfg.get_metals()) - 1) - port_config.vertical_height()
+ 
++    def get_layer_face(self, index: int, towards: float) -> float:
++        """Z of the face of metal layer `index` that looks towards z=`towards` (differs from the offset if extruded)."""
++        base = self.get_metal_layer_offset(index)
++        other = round(base) + self.copper_extrusions()[index]
++        if other == round(base):
++            return base
++        return min((round(base), other), key=lambda z: abs(z - towards))
++
+     def get_lumped_port_z_span(self, port_config: PortConfig) -> tuple[float, float]:
+-        """Get Z coordinates that limit port."""
+-        start_z = self.get_metal_layer_offset(port_config.layer)
+-        stop_z = (
+-            self.get_metal_layer_offset(port_config.plane)
+-            if port_config.plane
+-            else self.get_virt_ref_plane_offset(port_config)
+-        )
+-        return start_z, stop_z
++        """Get Z coordinates that limit port (between the facing copper surfaces when copper is extruded)."""
++        if not port_config.plane:
++            virt_z = self.get_virt_ref_plane_offset(port_config)
++            return self.get_layer_face(port_config.layer, virt_z), virt_z
++        z_layer = self.get_metal_layer_offset(port_config.layer)
++        z_plane = self.get_metal_layer_offset(port_config.plane)
++        return self.get_layer_face(port_config.layer, z_plane), self.get_layer_face(port_config.plane, z_layer)
+ 
+     def add_port_grid(self) -> None:
+         """Add grid around ports for simulation."""
+@@ -261,8 +283,9 @@
+             logger.error("Ports rotation is not a multiple of 90 degrees which is not supported, skipping")
+             return
+ 
+-        start_z = self.get_metal_layer_offset(port_config.layer)
+-        stop_z = self.get_metal_layer_offset(port_config.plane or port_config.default_plane_idx())
++        plane_idx = port_config.plane or port_config.default_plane_idx()
++        start_z = self.get_layer_face(port_config.layer, self.get_metal_layer_offset(plane_idx))
++        stop_z = self.get_layer_face(plane_idx, self.get_metal_layer_offset(port_config.layer))
+ 
+         start = [pp.position.x - pp.size.x / 2, pp.position.y - pp.size.y / 2, round(start_z)]
+         stop = [pp.position.x + pp.size.x / 2, pp.position.y + pp.size.y / 2, round(stop_z)]

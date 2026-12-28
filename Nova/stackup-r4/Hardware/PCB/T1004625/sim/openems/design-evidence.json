@@ -1,0 +1,272 @@
+{
+ "board": {
+  "file": "T1004625-Orin-Camera-Connection.kicad_pcb (r3 routing 6174776 + stackup/apply_stackup.py; the branch board 2e2462a9 is this plus a title block)",
+  "sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+  "kicad_version": "10.0.9",
+  "stackup_sha256": "e785a9deb4b4b0d9aef4d467c720aed447029d1df73c6091eab797854c21ca75",
+  "local_only": "simulation copy made in this lane: board of PR head 6174776 (blob unchanged at d023507) + stackup/apply_stackup.py of 41df8b4; the board committed on fable/stackup-sim-20261226 at 8e3adff (sha256 2e2462a9) equals it outside the title block (deliverable/tree_tools.py same-except-title PASS); branch heads re-read in REPORT.md"
+ },
+ "build": {
+  "built": false,
+  "measured": false
+ },
+ "requirements_source": {
+  "prd_accessible": false,
+  "access_evidence": "parent run brief: codimango/blazesanders-cua-tasks returns 404 (2026-12-26); Blaze stated he cannot share the PRD; requirements here come from the lane brief and public vendor notes"
+ },
+ "requirements": [
+  {
+   "id": "R1",
+   "text": "pair geometry 90 ohm +/- 10 % on the line; 75 to 105 ohm through breakouts with a 50 ps edge",
+   "tag": "DERIVED",
+   "status": "NOT-MET",
+   "derived_from": "Cypress AN91378 p.15; TI SPRAAR7J; USB 3.x connector 90 +/- 15 ohm"
+  },
+  {
+   "id": "R2",
+   "text": "on-board share of the Gen 1 end budget at 2.5 GHz: 5.0 dB modelled part of 6.5 dB",
+   "tag": "DERIVED",
+   "status": "UNVERIFIED",
+   "derived_from": "USB 3.1 Channel Loss Budget Rev 1.0 (second-hand)"
+  },
+  {
+   "id": "R3",
+   "text": "differential reflection of the on-board channel <= -10 dB to 2.5 GHz, <= -6 dB to 5 GHz",
+   "tag": "DERIVED",
+   "status": "NOT-MET",
+   "derived_from": "own derivation, TI SLLSES1E mux figure"
+  },
+  {
+   "id": "R4",
+   "text": "SS intra-pair match 0.12 mm; electrical skew <= 15 ps",
+   "tag": "DERIVED",
+   "status": "MET-ON-PAPER",
+   "derived_from": "Cypress AN91378 p.16; USB cable skew 15 ps/m"
+  },
+  {
+   "id": "R5",
+   "text": "SS pair spacing 5W; pair-to-pair NEXT <= -34 dB to 2.5 GHz",
+   "tag": "DERIVED",
+   "status": "NOT-MET",
+   "derived_from": "TI SLLSES1E sec. 9.1.3; SPRAAR7J"
+  },
+  {
+   "id": "R6",
+   "text": "via stub < 0.38 mm; stub resonance above 7.5 GHz",
+   "tag": "DERIVED",
+   "status": "NOT-MET",
+   "derived_from": "TI SLLSES1E sec. 9.1"
+  },
+  {
+   "id": "R7",
+   "text": "SS pairs over unbroken ground",
+   "tag": "DERIVED",
+   "status": "MET-ON-PAPER",
+   "derived_from": "Cypress AN91378 p.15"
+  },
+  {
+   "id": "R8",
+   "text": "USB2 pair 90 ohm +/- 10 %; match 1.25 mm; skew <= 100 ps",
+   "tag": "DERIVED",
+   "status": "MET-ON-PAPER",
+   "derived_from": "TI SPRAAR7J; Cypress AN91378 p.16"
+  },
+  {
+   "id": "R9",
+   "text": "5 Gbit/s eye after reference equaliser >= 100 mV, 0.34 UI",
+   "tag": "DERIVED",
+   "status": "UNVERIFIED",
+   "derived_from": "USB 3.x Gen 1 receiver eye (recalled)"
+  }
+ ],
+ "sims": [
+  {
+   "id": "S1",
+   "kind": "em",
+   "tool": "openEMS",
+   "tool_version": "v0.37.0",
+   "wrapper": "si-wrapper@f224b2e + gerber2ems@61136c9",
+   "wrapper_patches": [
+    "si-wrapper KiCad 10 GetParentFootprint (excluded_pads)"
+   ],
+   "model": {
+    "copper": "pec",
+    "dielectric_loss": false,
+    "copper_layers_in_mesh_checked": true
+   },
+   "mesh_convergence": true,
+   "port_ref_ohm": 45,
+   "claims": [
+    "impedance",
+    "return_loss",
+    "mode conversion",
+    "skew"
+   ],
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "stackup_sha256": "e785a9deb4b4b0d9aef4d467c720aed447029d1df73c6091eab797854c21ca75",
+   "artifact": "results/slices_r3/J1_RX1.s4p"
+  },
+  {
+   "id": "S2",
+   "kind": "em",
+   "tool": "openEMS",
+   "tool_version": "v0.37.0",
+   "wrapper": "si-wrapper@f224b2e + gerber2ems@61136c9",
+   "wrapper_patches": [
+    "si-wrapper KiCad 10 GetParentFootprint (excluded_pads)"
+   ],
+   "model": {
+    "copper": "pec",
+    "dielectric_loss": false,
+    "copper_layers_in_mesh_checked": true
+   },
+   "mesh_convergence": false,
+   "port_ref_ohm": 45,
+   "claims": [
+    "impedance",
+    "return_loss",
+    "mode conversion",
+    "skew"
+   ],
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "stackup_sha256": "e785a9deb4b4b0d9aef4d467c720aed447029d1df73c6091eab797854c21ca75",
+   "artifact": "results/slices_r3/J1_TX2.s4p"
+  },
+  {
+   "id": "S3",
+   "kind": "em",
+   "tool": "openEMS",
+   "tool_version": "v0.37.0",
+   "wrapper": "si-wrapper@f224b2e + gerber2ems@61136c9",
+   "wrapper_patches": [
+    "si-wrapper KiCad 10 GetParentFootprint (excluded_pads)"
+   ],
+   "model": {
+    "copper": "pec",
+    "dielectric_loss": false,
+    "copper_layers_in_mesh_checked": true
+   },
+   "mesh_convergence": false,
+   "port_ref_ohm": 45,
+   "claims": [
+    "impedance",
+    "return_loss",
+    "via stub resonance"
+   ],
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "stackup_sha256": "e785a9deb4b4b0d9aef4d467c720aed447029d1df73c6091eab797854c21ca75",
+   "artifact": "results/slices_r3/USA_HTX.s4p"
+  },
+  {
+   "id": "S4",
+   "kind": "em",
+   "tool": "mtl2d.py 2D quasi-TEM lossy solver + channel.py cascade (this lane)",
+   "tool_version": "sim/openems/scripts at this commit",
+   "wrapper": "none (own solver; conductor loss with roughness + dielectric loss; 3D slices S1-S3 enter as loss-free blocks with their copper loss added from the 2D solver)",
+   "wrapper_patches": [],
+   "model": {
+    "copper": "lossy",
+    "dielectric_loss": true,
+    "copper_layers_in_mesh_checked": true
+   },
+   "mesh_convergence": true,
+   "port_ref_ohm": 45,
+   "claims": [
+    "insertion loss",
+    "return_loss",
+    "eye estimate"
+   ],
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "stackup_sha256": "e785a9deb4b4b0d9aef4d467c720aed447029d1df73c6091eab797854c21ca75",
+   "artifact": "results/channels/channels_r3.json"
+  },
+  {
+   "id": "S5",
+   "kind": "em",
+   "tool": "mtl2d.py 2D 4-conductor quasi-TEM lossy solver (this lane)",
+   "tool_version": "sim/openems/scripts at this commit",
+   "wrapper": "none",
+   "wrapper_patches": [],
+   "model": {
+    "copper": "lossy",
+    "dielectric_loss": true,
+    "copper_layers_in_mesh_checked": true
+   },
+   "mesh_convergence": true,
+   "port_ref_ohm": 45,
+   "claims": [
+    "coupling"
+   ],
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "stackup_sha256": "e785a9deb4b4b0d9aef4d467c720aed447029d1df73c6091eab797854c21ca75",
+   "artifact": "results/xtalk_r3.json"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "3D slices of the r3 connector breakouts and of the USA_HTX inner-layer net with its two vias were simulated; reflection, mode conversion and TDR numbers are in the slice files (loss-free model).",
+   "class": "SIMULATED",
+   "artifact": "results/slices_r3/J1_RX1.json",
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "depends_on": []
+  },
+  {
+   "id": "C2",
+   "text": "Channel loss and eye numbers come from the lossy 2D solver cascade, not from the loss-free 3D slices; they are estimates in simulation.",
+   "class": "SIMULATED",
+   "artifact": "results/channels/channels_r3.json",
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "depends_on": [
+    "G14.loss"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The cross-section solves to the nominal pair values listed in lines_r3.json; no etch or press tolerance is included.",
+   "class": "CALCULATED",
+   "artifact": "results/lines_r3.json",
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "depends_on": []
+  },
+  {
+   "id": "C4",
+   "text": "Pair-to-pair coupling of the DS5 and DS8 side-by-side runs was calculated on the cross-section with a 4-conductor model.",
+   "class": "CALCULATED",
+   "artifact": "results/xtalk_r3.json",
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "depends_on": []
+  },
+  {
+   "id": "C5",
+   "text": "Geometry facts (lengths, vias, layers, zones) are read from the board file.",
+   "class": "TOOL",
+   "artifact": "results/geometry_r3.json",
+   "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "depends_on": []
+  },
+  {
+   "id": "C6",
+   "text": "Results on the routing before round 3 are superseded and kept for the record.",
+   "class": "SIMULATED",
+   "artifact": "results/slices_rogers/J8_RX2.json",
+   "board_sha256": "33113b48322189a1a17e70410711945f62bc3821534142179665d9f22c1f0b35",
+   "superseded_by": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+   "depends_on": []
+  }
+ ],
+ "not_applicable": {
+  "G2": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G3": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G5": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G6": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G7": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G8": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G9": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G10": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G11": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G12": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G13": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item",
+  "G15": "owned by another lane of run blaze-t100-stackup-sim-20261226 (see its ledger); lane openems-si changes no board, BOM, mount, harness, power or thermal item"
+ }
+}

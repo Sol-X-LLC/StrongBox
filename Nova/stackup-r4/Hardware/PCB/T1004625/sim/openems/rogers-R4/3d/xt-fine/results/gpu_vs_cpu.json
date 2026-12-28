@@ -1,0 +1,72 @@
+{
+ "tolerance": 0.001,
+ "coarse_full_S": {
+  "coarse_XT_e1": {
+   "max_diff_le_2p5GHz": 3.69e-05,
+   "passed": true
+  },
+  "coarse_XT_e3": {
+   "max_diff_le_2p5GHz": 2.53e-05,
+   "passed": true
+  }
+ },
+ "fine_time_domain_partial": {
+  "e1": {
+   "ut": {
+    "max_diff_over_excited_peak": 0.013622135384808857,
+    "common_time_ns": 1.82277701583
+   },
+   "it": {
+    "max_diff_over_excited_peak": 0.017224260576816815,
+    "common_time_ns": 1.82279327204
+   }
+  },
+  "e3": {
+   "ut": {
+    "max_diff_over_excited_peak": 0.004607299448252811,
+    "common_time_ns": 1.84774656399
+   },
+   "it": {
+    "max_diff_over_excited_peak": 0.005808218971504432,
+    "common_time_ns": 1.8477628202
+   }
+  }
+ },
+ "coarse_time_domain_control": {
+  "e1": {
+   "ut": {
+    "max_diff_over_excited_peak": 0.0001644327014416865,
+    "common_time_ns": 4.23483113613
+   },
+   "it": {
+    "max_diff_over_excited_peak": 0.0001887951223369065,
+    "common_time_ns": 4.234854997019999
+   }
+  },
+  "e3": {
+   "ut": {
+    "max_diff_over_excited_peak": 0.00013311065161074456,
+    "common_time_ns": 4.23483113613
+   },
+   "it": {
+    "max_diff_over_excited_peak": 0.0001523507849029783,
+    "common_time_ns": 4.234854997019999
+   }
+  }
+ },
+ "fine_S_estimate_from_spliced_record": {
+  "fine_XT_e1": {
+   "max_diff_le_2p5GHz": 0.006659980872125674,
+   "max_diff_to_10GHz": 0.04279333298645429,
+   "tol": 0.001,
+   "pass": false
+  },
+  "fine_XT_e3": {
+   "max_diff_le_2p5GHz": 0.0006658894557209225,
+   "max_diff_to_10GHz": 0.019903392480653353,
+   "tol": 0.001,
+   "pass": true
+  }
+ },
+ "note": "The CPU fine-mesh runs were stopped at about 1.8 ns of signal time (about 56000 of about 134000 timesteps). The splice estimate is not a CPU result."
+}

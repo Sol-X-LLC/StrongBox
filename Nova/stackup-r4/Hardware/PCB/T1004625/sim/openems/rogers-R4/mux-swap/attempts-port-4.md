@@ -1,0 +1,5 @@
+# Port 4 conversion attempts (applied on top of the port-3 board; KiCad 10.0.9 `stackup/checks/kicad_check.sh`; tool evidence only)
+| Attempt | Input | Result | What stopped it |
+|---|---|---|---|
+| 1 | `recipe_4`: switch at +1.15 mm; controller on the bottom side at local (-5.3, -0.41); 5 V via at local (-4.6, -2.0) on the existing 5 V track; hub receive N leg leaving its via with a 0.07 mm diagonal | standard: DRC 0, open 0, parity 0, ERC 0. Nine extra checks on: 5 x "Track endpoint not centered on via" | "Track [+5V_A] on F.Cu, length 1.6971 mm; Via [+5V_A]" and "Track [+5V_A] on F.Cu, length 0.8000 mm" (the via sat 0.2 mm from the joint of two existing tracks); "Track [DS4_HRX_P] on F.Cu, length 0.8000 mm" (the tool wrote the track start 1 nm off the via centre: float truncation); "Track [DS4_HRX_N] on F.Cu, length 0.0707 mm" and "length 0.4000 mm" (joint inside the via land) |
+| 2 | tool writes exact nanometres; 5 V via at (-4.5, -2.0), on the existing track and 0.3 mm clear of its joint; N leg leaves its via straight for 0.3 mm, same length as before | 0 / 0 / 0 / 0 both ways; pre-pass PASS 166 / FAIL 108 / UNMEASURED 53 | nothing; applied to the tree |

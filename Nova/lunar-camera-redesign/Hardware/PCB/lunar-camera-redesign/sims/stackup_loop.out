@@ -1,0 +1,5 @@
+widths: SE ms 349, SE sl 203, diff ms 226/200, diff sl 129/200 um
+SE microstrip: worst 46.1..54.0 (8.0%)  RSS 5.2%  PASS worst-case vs +-10%
+SE stripline: worst 45.7..54.4 (8.9%)  RSS 5.5%  PASS worst-case vs +-10%
+diff microstrip: worst 92.5..107.6 (7.6%)  RSS 5.0%  PASS worst-case vs +-10%
+diff stripline: worst 91.7..108.7 (8.7%)  RSS 5.9%  PASS worst-case vs +-10%

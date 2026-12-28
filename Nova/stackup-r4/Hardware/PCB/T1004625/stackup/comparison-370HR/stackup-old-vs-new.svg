@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" font-family="sans-serif">
+<rect width="900" height="780" fill="white"/>
+<text x="20" y="30" font-size="15" font-weight="bold">OLD: 8L RO4003C / RO4450F (board 23ebad30)</text>
+<rect x="20" y="60.0" width="170" height="14.7" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="70.8" font-size="10">F.Cu  0.035 mm</text>
+<rect x="20" y="74.7" width="170" height="42.8" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="99.6" font-size="10">RO4450F 1 ply  0.102 mm</text>
+<rect x="20" y="117.5" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="124.8" font-size="10">In1 GND  0.018 mm</text>
+<rect x="20" y="125.1" width="170" height="128.1" fill="#9fc5a8" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="192.6" font-size="10">RO4003C core  0.305 mm</text>
+<rect x="20" y="253.2" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="260.5" font-size="10">In2 pairs  0.018 mm</text>
+<rect x="20" y="260.8" width="170" height="42.4" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="285.5" font-size="10">RO4450F 1 ply  0.101 mm</text>
+<rect x="20" y="303.2" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="310.5" font-size="10">In3 GND  0.018 mm</text>
+<rect x="20" y="310.7" width="170" height="170.5" fill="#9fc5a8" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="399.5" font-size="10">RO4003C core  0.406 mm</text>
+<rect x="20" y="481.3" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="488.5" font-size="10">In4 POWER split  0.018 mm</text>
+<rect x="20" y="488.8" width="170" height="42.4" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="513.5" font-size="10">RO4450F 1 ply  0.101 mm</text>
+<rect x="20" y="531.2" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="538.5" font-size="10">In5 pairs  0.018 mm</text>
+<rect x="20" y="538.8" width="170" height="128.1" fill="#9fc5a8" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="606.3" font-size="10">RO4003C core  0.305 mm</text>
+<rect x="20" y="666.9" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="674.2" font-size="10">In6 GND  0.018 mm</text>
+<rect x="20" y="674.5" width="170" height="42.8" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="699.4" font-size="10">RO4450F 1 ply  0.102 mm</text>
+<rect x="20" y="717.3" width="170" height="14.7" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="198" y="728.1" font-size="10">B.Cu  0.035 mm</text>
+<text x="20" y="750.0" font-size="12">sum 1.600 mm (no mask)</text>
+<text x="460" y="30" font-size="15" font-weight="bold">NEW: 8L Isola 370HR (board 33113b48)</text>
+<rect x="460" y="60.0" width="170" height="18.1" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="72.5" font-size="10">F.Cu  0.043 mm</text>
+<rect x="460" y="78.1" width="170" height="53.3" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="108.2" font-size="10">370HR prepreg 1 x 2116  0.127 mm</text>
+<rect x="460" y="131.4" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="138.7" font-size="10">In1 GND  0.018 mm</text>
+<rect x="460" y="139.0" width="170" height="42.8" fill="#9fc5a8" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="163.9" font-size="10">370HR core 0.004 in core, 1 x 106 + 1 x 1080  0.102 mm</text>
+<rect x="460" y="181.8" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="189.1" font-size="10">In2 pairs  0.018 mm</text>
+<rect x="460" y="189.4" width="170" height="102.9" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="244.3" font-size="10">370HR prepreg 2 x 2116  0.245 mm</text>
+<rect x="460" y="292.3" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="299.5" font-size="10">In3 GND  0.018 mm</text>
+<rect x="460" y="299.8" width="170" height="170.5" fill="#9fc5a8" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="388.6" font-size="10">370HR core 0.016 in core, 2 x 7628  0.406 mm</text>
+<rect x="460" y="470.3" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="477.6" font-size="10">In4 POWER split  0.018 mm</text>
+<rect x="460" y="477.9" width="170" height="102.9" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="532.9" font-size="10">370HR prepreg 2 x 2116  0.245 mm</text>
+<rect x="460" y="580.8" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="588.1" font-size="10">In5 pairs  0.018 mm</text>
+<rect x="460" y="588.4" width="170" height="42.8" fill="#9fc5a8" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="613.3" font-size="10">370HR core 0.004 in core, 1 x 106 + 1 x 1080  0.102 mm</text>
+<rect x="460" y="631.2" width="170" height="7.6" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="638.5" font-size="10">In6 GND  0.018 mm</text>
+<rect x="460" y="638.8" width="170" height="53.3" fill="#dfe8b0" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="668.9" font-size="10">370HR prepreg 1 x 2116  0.127 mm</text>
+<rect x="460" y="692.1" width="170" height="18.1" fill="#b5651d" stroke="#333" stroke-width="0.4"/>
+<text x="638" y="704.6" font-size="10">B.Cu  0.043 mm</text>
+<text x="460" y="728.2" font-size="12">sum 1.548 mm (no mask)</text>
+<text x="20" y="760" font-size="11">Same vertical scale (420 px per mm), same orientation (F.Cu on top). Changed: every dielectric row; thin dielectric moved from In2-In3 / In4-In5 to In1-In2 / In5-In6. Copper pattern unchanged.</text>
+</svg>

@@ -1,0 +1,130 @@
+
+######## bbe28808 -> e90516c
+A c9da2fddd851 B f0d31c2277ca
+tracks 7150 -> 8972 removed 1040 added 2862
+nets with changed tracks 144 ; non-pair nets: {}
+vias 1434 -> 1451 removed 15 added 32
+  via removed by net {'GND': 3, 'DS3_DP': 2, 'DS5_DP': 2, 'DS7_DP': 2, 'USB_DP': 2, 'DS4_DP': 2, 'DS8_DP': 2} added by net {'GND': 32}
+  via moves (net, x, y, distance to nearest added same-net via): [('GND', 114.08, 103.24, 0.15), ('GND', 78.0, 87.29, 0.075), ('GND', 119.364, 86.655, 0.025), ('DS3_DP', 83.1381, 17.6225, None), ('DS3_DP', 83.7038, 17.0568, None), ('DS5_DP', 113.1556, 39.94, None), ('DS5_DP', 113.9556, 39.94, None), ('DS7_DP', 135.7298, 97.4904, None), ('DS7_DP', 136.2955, 98.0561, None), ('USB_DP', 25.5203, 87.36, None), ('USB_DP', 24.7203, 87.36, None), ('DS4_DP', 119.9352, 38.96, None), ('DS4_DP', 119.1352, 38.96, None), ('DS8_DP', 132.8136, 115.853, None), ('DS8_DP', 132.248, 115.2874, None)]
+pads 2365 -> 2365 differ 0
+pad-net map identical: True pads 2130 nets 442 ; differing: []
+footprints 544 -> 544 differ [('U1', ['U1', 'CYUSB3314-88LTXI Hub A', 70.0, 37.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm'], ['U1', 'CYUSB3314-88LTXS Hub A', 70.0, 37.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm']), ('U2', ['U2', 'CYUSB3314-88LTXI Hub B', 70.0, 93.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm'], ['U2', 'CYUSB3314-88LTXS Hub B', 70.0, 93.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm'])]
+zones+rule areas 37 -> 57 removed 0 added 20
+   added  R4_LAND_UM2 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST3 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST8 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST6 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST7 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST10 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_U2 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM1 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST4 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM5 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM3 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM7 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST2 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM8 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST1 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM4 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM6 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_U1 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST9 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST5 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+  fill F.Cu polys 3 -> 4 area mm2 {'GND': 33.84} -> {'GND': 32.55}
+  fill In1.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> {'GND': 19306.51}
+  fill In3.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> {'GND': 19306.51}
+  fill In4.Cu polys 25 -> 25 area mm2 {'+5V_B': 5723.38, '+5V_A': 5389.53, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3168.4} -> {'+5V_B': 5721.67, '+5V_A': 5384.68, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3170.06}
+  fill In5.Cu polys 1 -> 1 area mm2 {'+5V_IN': 1743.92} -> same
+  fill In6.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> {'GND': 19306.51}
+
+######## bbe28808 -> d7bcd52
+A c9da2fddd851 B db5ba4634317
+tracks 7150 -> 7150 removed 0 added 0
+nets with changed tracks 0 ; non-pair nets: {}
+vias 1434 -> 1434 removed 0 added 0
+  via removed by net {} added by net {}
+  via moves (net, x, y, distance to nearest added same-net via): []
+pads 2365 -> 2365 differ 0
+pad-net map identical: True pads 2130 nets 442 ; differing: []
+footprints 544 -> 544 differ []
+zones+rule areas 37 -> 37 removed 0 added 0
+  fill F.Cu polys 3 -> 3 area mm2 {'GND': 33.84} -> same
+  fill In1.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> same
+  fill In3.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> same
+  fill In4.Cu polys 25 -> 25 area mm2 {'+5V_B': 5723.38, '+5V_A': 5389.53, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3168.4} -> same
+  fill In5.Cu polys 1 -> 1 area mm2 {'+5V_IN': 1743.92} -> same
+  fill In6.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> same
+
+######## d7bcd52 -> f06059e
+A db5ba4634317 B 6fa12f9905a3
+tracks 7150 -> 7258 removed 33 added 141
+nets with changed tracks 25 ; non-pair nets: {}
+vias 1434 -> 1422 removed 12 added 0
+  via removed by net {'DS3_DP': 2, 'DS5_DP': 2, 'DS7_DP': 2, 'USB_DP': 2, 'DS4_DP': 2, 'DS8_DP': 2} added by net {}
+  via moves (net, x, y, distance to nearest added same-net via): [('DS3_DP', 83.1381, 17.6225, None), ('DS3_DP', 83.7038, 17.0568, None), ('DS5_DP', 113.1556, 39.94, None), ('DS5_DP', 113.9556, 39.94, None), ('DS7_DP', 135.7298, 97.4904, None), ('DS7_DP', 136.2955, 98.0561, None), ('USB_DP', 25.5203, 87.36, None), ('USB_DP', 24.7203, 87.36, None), ('DS4_DP', 119.9352, 38.96, None), ('DS4_DP', 119.1352, 38.96, None), ('DS8_DP', 132.8136, 115.853, None), ('DS8_DP', 132.248, 115.2874, None)]
+pads 2365 -> 2365 differ 0
+pad-net map identical: True pads 2130 nets 442 ; differing: []
+footprints 544 -> 544 differ []
+zones+rule areas 37 -> 37 removed 0 added 0
+  fill F.Cu polys 3 -> 3 area mm2 {'GND': 33.84} -> same
+  fill In1.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> {'GND': 19306.51}
+  fill In3.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> {'GND': 19306.51}
+  fill In4.Cu polys 25 -> 25 area mm2 {'+5V_B': 5723.38, '+5V_A': 5389.53, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3168.4} -> {'+5V_B': 5725.08, '+5V_A': 5389.53, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3170.06}
+  fill In5.Cu polys 1 -> 1 area mm2 {'+5V_IN': 1743.92} -> same
+  fill In6.Cu polys 1 -> 1 area mm2 {'GND': 19303.16} -> {'GND': 19306.51}
+
+######## f06059e -> 22495b6
+A 6fa12f9905a3 B af6aa5d33fb6
+tracks 7258 -> 7258 removed 0 added 0
+nets with changed tracks 0 ; non-pair nets: {}
+vias 1422 -> 1451 removed 0 added 29
+  via removed by net {} added by net {'GND': 29}
+  via moves (net, x, y, distance to nearest added same-net via): []
+pads 2365 -> 2365 differ 0
+pad-net map identical: True pads 2130 nets 442 ; differing: []
+footprints 544 -> 544 differ [('U1', ['U1', 'CYUSB3314-88LTXI Hub A', 70.0, 37.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm'], ['U1', 'CYUSB3314-88LTXS Hub A', 70.0, 37.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm']), ('U2', ['U2', 'CYUSB3314-88LTXI Hub B', 70.0, 93.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm'], ['U2', 'CYUSB3314-88LTXS Hub B', 70.0, 93.0, 0.0, 'F.Cu', 'T1004625:QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm'])]
+zones+rule areas 37 -> 57 removed 0 added 20
+   added  R4_LAND_UM2 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST3 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST8 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST6 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST7 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST10 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_U2 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM1 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST4 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM5 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM3 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM7 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST2 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM8 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST1 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM4 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_UM6 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_U1 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST9 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+   added  R4_LAND_POST5 ['B.Cu'] rule_area True no_tracks False no_pour False no_fp True
+  fill F.Cu polys 3 -> 3 area mm2 {'GND': 33.84} -> same
+  fill In1.Cu polys 1 -> 1 area mm2 {'GND': 19306.51} -> same
+  fill In3.Cu polys 1 -> 1 area mm2 {'GND': 19306.51} -> same
+  fill In4.Cu polys 25 -> 25 area mm2 {'+5V_B': 5725.08, '+5V_A': 5389.53, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3170.06} -> {'+5V_B': 5721.67, '+5V_A': 5384.68, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3170.06}
+  fill In5.Cu polys 1 -> 1 area mm2 {'+5V_IN': 1743.92} -> same
+  fill In6.Cu polys 1 -> 1 area mm2 {'GND': 19306.51} -> same
+
+######## 22495b6 -> e90516c
+A af6aa5d33fb6 B f0d31c2277ca
+tracks 7258 -> 8972 removed 1051 added 2765
+nets with changed tracks 144 ; non-pair nets: {}
+vias 1451 -> 1451 removed 12 added 12
+  via removed by net {'GND': 12} added by net {'GND': 12}
+  via moves (net, x, y, distance to nearest added same-net via): [('GND', 134.75, 15.45, 0.05), ('GND', 133.25, 84.75, 0.025), ('GND', 134.75, 81.75, 0.05), ('GND', 114.08, 103.24, 0.15), ('GND', 133.25, 59.65, 0.025), ('GND', 133.25, 18.45, 0.025), ('GND', 129.25, 15.95, 0.05), ('GND', 16.75, 90.75, 0.025), ('GND', 78.0, 87.29, 0.075), ('GND', 133.25, 39.05, 0.025), ('GND', 133.25, 125.95, 0.025), ('GND', 119.364, 86.655, 0.025)]
+pads 2365 -> 2365 differ 0
+pad-net map identical: True pads 2130 nets 442 ; differing: []
+footprints 544 -> 544 differ []
+zones+rule areas 57 -> 57 removed 0 added 0
+  fill F.Cu polys 3 -> 4 area mm2 {'GND': 33.84} -> {'GND': 32.55}
+  fill In1.Cu polys 1 -> 1 area mm2 {'GND': 19306.51} -> same
+  fill In3.Cu polys 1 -> 1 area mm2 {'GND': 19306.51} -> same
+  fill In4.Cu polys 25 -> 25 area mm2 {'+5V_B': 5721.67, '+5V_A': 5384.68, '+1V2_B': 947.14, '+1V2_A': 949.44, '+3V3_B': 2967.09, '+3V3_A': 3170.06} -> same
+  fill In5.Cu polys 1 -> 1 area mm2 {'+5V_IN': 1743.92} -> same
+  fill In6.Cu polys 1 -> 1 area mm2 {'GND': 19306.51} -> same

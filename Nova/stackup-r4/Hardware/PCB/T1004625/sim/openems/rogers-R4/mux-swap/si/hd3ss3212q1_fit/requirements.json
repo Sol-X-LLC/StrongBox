@@ -1,0 +1,975 @@
+{
+ "label": "mux-model-hd3ss3212q1_fit",
+ "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+ "skew_limit_ps": {
+  "outer": 0.636,
+  "in2": 0.752
+ },
+ "rows": [
+  {
+   "marginal": false,
+   "id": "SI-01a",
+   "check": "Zdiff of the target geometry, nominal (outer 0.30/0.17, In2 0.16/0.125 mm)",
+   "value": "F.Cu/B.Cu 89.08 ohm; In2 89.55 ohm",
+   "limit": "81 to 99 ohm",
+   "limit_source": "OWN-PRD D-10",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json target_lines; stackup/rogers-R4/solve_results.json (three solvers)",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-01b",
+   "check": "Zdiff of the target geometry, tolerance corners, outer layers",
+   "value": "published tolerances: root-sum-square 83.5 to 96.9 ohm, all-worst 76.6 to 108.8 ohm; proposed fab-note tolerances: root-sum-square 85.4 to 93.8, all-worst 81.2 to 100.2 ohm",
+   "limit": "81 to 99 ohm",
+   "limit_source": "OWN-PRD D-10; corners per STK-07",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "stackup/rogers-R4/solve_results.json (stackup work, not re-solved here)",
+   "note": "FAIL (corner): nominal and root-sum-square meet the limit, the all-worst corner does not"
+  },
+  {
+   "marginal": false,
+   "id": "SI-01c",
+   "check": "Zdiff of the target geometry, tolerance corners, In2",
+   "value": "published tolerances: root-sum-square 84.7 to 95.2 ohm, all-worst 79.3 to 103.3 ohm; proposed fab-note tolerances: root-sum-square 85.9 to 94.2, all-worst 82.6 to 100.9 ohm",
+   "limit": "81 to 99 ohm",
+   "limit_source": "OWN-PRD D-10; corners per STK-07",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "stackup/rogers-R4/solve_results.json (stackup work, not re-solved here)",
+   "note": "FAIL (corner): nominal and root-sum-square meet the limit, the all-worst corner does not"
+  },
+  {
+   "marginal": false,
+   "id": "SI-01f",
+   "check": "Zdiff of the other coupled geometries on the board (compact stretches and routed necks), nominal and ply corners",
+   "value": "F.Cu 0.150/0.100: 95.5 ohm (thin/thick ply 92.5/97.5), 273 mm; F.Cu 0.210/0.110: 89.6 ohm (thin/thick ply 85.7/92.2), 105 mm; In2.Cu 0.140/0.100: 89.1 ohm (thin/thick ply 86.2/90.6), 89 mm; F.Cu 0.140/0.260: 130.1 ohm (thin/thick ply 123.1/135.1), 83 mm; B.Cu 0.150/0.100: 95.5 ohm (thin/thick ply 92.5/97.5), 42 mm; F.Cu 0.140/0.110: 100.8 ohm (thin/thick ply 97.6/102.9), 27 mm; In2.Cu 0.125/0.100: 92.6 ohm (thin/thick ply 89.9/94.0), 15 mm; B.Cu 0.210/0.110: 89.6 ohm (thin/thick ply 85.7/92.2), 14 mm",
+   "limit": "81 to 99 ohm",
+   "limit_source": "OWN-PRD D-10",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json classes; corner_thin, corner_thick",
+   "note": "only the ply-thickness corner is solved for these geometries: width, copper, mask and Dk corners are UNMEASURED, so no geometry here can be PASS; mm = P-leg length summed over the modelled channels (shared stretches counted once per channel)"
+  },
+  {
+   "marginal": false,
+   "id": "SI-01d",
+   "check": "Length of each SuperSpeed channel outside 81 to 99 ohm (coupled out-of-band geometry + uncoupled legs)",
+   "value": "10.3 to 24.4 % of each channel; of which coupled out of band 1.0 to 16.5 %, uncoupled 6.8 to 20.2 %",
+   "limit": "0 %",
+   "limit_source": "OWN-PRD D-10",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json share_pct",
+   "note": "uncoupled legs are modelled as two isolated 0.10 mm traces (173 ohm differential on F.Cu, 132 on In2), as in the R1 run"
+  },
+  {
+   "marginal": false,
+   "id": "SI-02",
+   "check": "SuperSpeed copper coupled at the solved target width/gap, per channel (guideline limit)",
+   "value": "target geometry 47.4 to 82.4 %; other geometry inside 81 to 99 ohm nominal 2.8 to 29.6 %; coupled out of band 1.0 to 16.5 %; uncoupled 6.8 to 20.2 % (32 channels)",
+   "limit": "100 %",
+   "limit_source": "OWN-PRD D-10 wording",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json share_pct (table below)",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-02e",
+   "check": "Same, earlier-run limit (coupled at the target geometry)",
+   "value": "minimum 47.4 %",
+   "limit": "80 %",
+   "limit_source": "earlier run, acceptance v1.2 section 2a",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": "coupled at any geometry: minimum 79.8 %"
+  },
+  {
+   "marginal": false,
+   "id": "SI-03",
+   "check": "SuperSpeed insertion loss at 2.5 GHz, conductor + dielectric + vias + mux model (guideline limit)",
+   "value": "1.12 to 2.04 dB at Rq 2.0 um, worst over ply-corner and via sweeps 2.11 dB; worst channel TX2_DS3_HTX_to_J3",
+   "limit": "<= 2.5 dB",
+   "limit_source": "USB 3.0 budget device-side allocation (secondary source)",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal, corner_*, zvia*/nets.json",
+   "note": "mux loss is a datasheet-typical model (1.07 dB), not a maximum; roughness is an assumption; one roughness value run"
+  },
+  {
+   "marginal": false,
+   "id": "SI-03e",
+   "check": "Same, earlier-run limit",
+   "value": "worst 2.11 dB",
+   "limit": "<= 5.0 dB",
+   "limit_source": "earlier run, acceptance v1.2 section 2a",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-04",
+   "check": "Same at 5 GHz",
+   "value": "3.79 to 6.27 dB",
+   "limit": "none",
+   "limit_source": "none",
+   "verdict": "UNMEASURED",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": "reported only"
+  },
+  {
+   "marginal": false,
+   "id": "SI-05",
+   "check": "Differential return loss 0.1 to 2.5 GHz per channel",
+   "value": "nominal worst -8.07 dB (TX2_DS3_HTX_to_J3); 4 of 32 channels above -10 dB; worst over ply-corner and via sweeps -7.55 dB",
+   "limit": "<= -10 dB",
+   "limit_source": "WORKING (no board-only USB limit exists)",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal, corner_*, zvia*/nets.json",
+   "note": "model-bound: the mux model alone is -11.01 dB and mux + ESD -9.42 dB, so this limit cannot be met by copper changes alone"
+  },
+  {
+   "marginal": false,
+   "id": "SI-06",
+   "check": "SuperSpeed intra-pair skew in time, per channel (vias and layers included)",
+   "value": "worst 0.49 ps; 0 of 32 over limit (none); 0 more within 10 % of it",
+   "limit": "<= 0.636 ps (mostly outer) / 0.752 ps (mostly In2)",
+   "limit_source": "TI SLLU149E 5 mil (0.12 mm) x the solved R4 delay 5.2990 / 6.2701 ps/mm",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": "larger of the sum-of-delays and the time-domain (TDT) figure per channel; copper length mismatch over 0.12 mm by net: none"
+  },
+  {
+   "marginal": false,
+   "id": "SI-06e",
+   "check": "Same, earlier-run limit",
+   "value": "worst 0.49 ps",
+   "limit": "<= 15 ps",
+   "limit_source": "earlier run, acceptance v1.2 section 2a",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-07",
+   "check": "USB 2.0 intra-pair skew, including extra vias and their stubs",
+   "value": "worst 5.1 ps; 0 of 8 pairs over (none); copper + barrel length only: 0.08 to 5.07 ps",
+   "limit": "<= 6.62 ps (legs on two layers) / 7.84 ps (inner)",
+   "limit_source": "50 mil (1.25 mm), AN91378 as quoted in OWN-PRD D-10, x the solved R4 delay",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": "USB 2.0 unit interval is 2083 ps (context only)"
+  },
+  {
+   "marginal": false,
+   "id": "SI-08",
+   "check": "Delay per mm",
+   "value": "target pair F.Cu/B.Cu 5.2990, In2 6.2701 ps/mm",
+   "limit": "none",
+   "limit_source": "none",
+   "verdict": "UNMEASURED",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json target_lines",
+   "note": "reported only; 5 GHz value not separately solved (quasi-static)"
+  },
+  {
+   "marginal": false,
+   "id": "SI-09a",
+   "check": "Crosstalk onto SuperSpeed pairs (same-layer runs closer than 0.70 mm edge to edge, 3 mm or longer)",
+   "value": "DS8_HRX beside DS8_HTX, 19.1 mm on F.Cu, edge gap min 0.33 / median 0.53 mm: -37.3 dB; DS5_HRX beside DS5_HTX, 42.7 mm on F.Cu, edge gap min 0.33 / median 0.57 mm: -38.0 dB; DS3 beside DS3_HRX, 32.3 mm on In2.Cu, edge gap min 0.27 / median 0.35 mm: -39.0 dB; DS4 beside DS4_HRX, 29.6 mm on In2.Cu, edge gap min 0.22 / median 0.60 mm: -43.8 dB; DS7_HRX beside DS8_HTX, 9.4 mm on F.Cu, edge gap min 0.64 / median 0.64 mm: -44.0 dB; J1_RX2 beside J1_TX2, 3.2 mm on F.Cu, edge gap min 0.25 / median 0.53 mm: -45.1 dB",
+   "limit": "<= -34 dB",
+   "limit_source": "WORKING (limit of the earlier run, no sourced value)",
+   "verdict": "PASS (working limit)",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json crosstalk",
+   "note": "both pairs solved at the target geometry, cascaded over the routed gap profile (2D, ordered along the run's long axis)"
+  },
+  {
+   "marginal": false,
+   "id": "SI-09b",
+   "check": "Crosstalk between USB2 pairs",
+   "value": "DS4 beside DS5, 48.7 mm on In2.Cu, edge gap min 0.10 / median 0.60 mm: -40.0 dB",
+   "limit": "<= -34 dB",
+   "limit_source": "WORKING, borrowed from the SuperSpeed limit",
+   "verdict": "PASS (working limit)",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json crosstalk",
+   "note": "judged to 0.48 GHz"
+  },
+  {
+   "marginal": false,
+   "id": "SI-10",
+   "check": "3D mesh convergence on each headline slice",
+   "value": "no 3D slice has been run on this board",
+   "limit": "loss <= 0.1 dB and Z <= 2 %",
+   "limit_source": "WORKING",
+   "verdict": "UNMEASURED",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "none",
+   "note": "the R1 slices describe another board and other rows"
+  },
+  {
+   "marginal": false,
+   "id": "SI-11",
+   "check": "Solid ground as the nearest plane under every pair segment",
+   "value": "0.00 mm over plane splits or open gaps; B.Cu 17.2, F.Cu 25.1, In2.Cu 18.1 mm (summed over all pair nets) inside via or pad anti-pads",
+   "limit": "0 mm",
+   "limit_source": "stackup rule / OWN-PRD D-10",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json census (TOOL: KiCad zone fills, 0.1 mm samples)",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-12",
+   "check": "Dielectric constants used",
+   "value": "RO4003C 3.55 / Df 0.0027; RO4450F 3.52 / Df 0.004 (10 GHz values; 2.5 GHz RO4450F UNMEASURED, bracketed 3.42 to 3.62 in the stackup corner solve)",
+   "limit": "as stated",
+   "limit_source": "Rogers data sheets via stackup/rogers-R4/STACKUP-ROGERS-R4.json",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "board stackup block = published rows (checked by nets_r4.py before it writes the hash)",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-13",
+   "check": "Solder mask in the 3D model",
+   "value": "no 3D model on this board",
+   "limit": "bias stated",
+   "limit_source": "3D tool limit",
+   "verdict": "UNMEASURED",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "none",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-14",
+   "check": "Eye, jitter, BER, compliance",
+   "value": "ISI-only ESTIMATE, full link: 110 to 120 mV, 0.53 to 0.59 UI",
+   "limit": "needs hardware",
+   "limit_source": "none",
+   "verdict": "UNMEASURED",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": ""
+  },
+  {
+   "marginal": false,
+   "id": "SI-15",
+   "check": "Test coupon specification",
+   "value": "the coupon in sim/openems/rogers-R1/coupon is drawn for construction R1 widths and rows",
+   "limit": "layer, width, gap, reference, 90 ohm +/-10 %, pressed thickness",
+   "limit_source": "WORKING",
+   "verdict": "UNMEASURED",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "none",
+   "note": "an R4 coupon (0.30/0.17 outer, 0.16/0.125 In2) is owed"
+  },
+  {
+   "marginal": false,
+   "id": "SI-16",
+   "check": "Via stub length, vendor layout rule",
+   "value": "SuperSpeed: 24 of 24 signal vias over 0.38 mm (max 1.052 mm); USB2: 36 of 72",
+   "limit": "< 0.38 mm",
+   "limit_source": "TI SLLSES1E 9.1 / SPRAAR7J (15 mil)",
+   "verdict": "FAIL",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json census",
+   "note": "nets: DS3_HRX_N, DS3_HRX_P, DS4_HRX_N, DS4_HRX_P, DS6_HTX_N, DS6_HTX_P, DS7_HTX_N, DS7_HTX_P, USA_HTX_N, USA_HTX_P, USB_HTX_N, USB_HTX_P"
+  },
+  {
+   "marginal": false,
+   "id": "STK-11",
+   "check": "Via stub quarter-wave resonance, SuperSpeed nets",
+   "value": "38 GHz (bare stub, 1.052 mm)",
+   "limit": ">= 12.5 GHz",
+   "limit_source": "WORKING",
+   "verdict": "PASS (working limit)",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json",
+   "note": "pad capacitance lowers the real resonance"
+  },
+  {
+   "marginal": false,
+   "id": "STK-09",
+   "check": "Pair copper on In5",
+   "value": "0.000 mm",
+   "limit": "0.000 mm",
+   "limit_source": "rule R1-IN5 (kept for R4)",
+   "verdict": "PASS",
+   "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+   "board_sha256": "266763e364b84d68cd8e97555f7f2db035a111df92b1a4cfa9f7f90b070b81c3",
+   "evidence": "nominal/nets.json census",
+   "note": ""
+  }
+ ],
+ "channels": [
+  {
+   "channel": "RX1_J1_to_USA_HRX",
+   "mm": 63.749,
+   "share_pct": {
+    "target": 58.6,
+    "other_in_band": 20.5,
+    "coupled_out_of_band": 9.1,
+    "uncoupled": 11.8
+   },
+   "il_2p5_db": 1.233,
+   "rl_worst_db": -15.08,
+   "skew_ps": 0.0
+  },
+  {
+   "channel": "TX1_USA_HTX_to_J1",
+   "mm": 57.406,
+   "share_pct": {
+    "target": 72.8,
+    "other_in_band": 4.0,
+    "coupled_out_of_band": 3.9,
+    "uncoupled": 19.4
+   },
+   "il_2p5_db": 1.391,
+   "rl_worst_db": -15.34,
+   "skew_ps": 0.14
+  },
+  {
+   "channel": "RX2_J1_to_USA_HRX",
+   "mm": 61.529,
+   "share_pct": {
+    "target": 55.9,
+    "other_in_band": 21.0,
+    "coupled_out_of_band": 14.5,
+    "uncoupled": 8.6
+   },
+   "il_2p5_db": 1.271,
+   "rl_worst_db": -13.72,
+   "skew_ps": 0.1
+  },
+  {
+   "channel": "TX2_USA_HTX_to_J1",
+   "mm": 63.086,
+   "share_pct": {
+    "target": 65.8,
+    "other_in_band": 10.5,
+    "coupled_out_of_band": 3.5,
+    "uncoupled": 20.2
+   },
+   "il_2p5_db": 1.662,
+   "rl_worst_db": -11.36,
+   "skew_ps": 0.25
+  },
+  {
+   "channel": "RX1_J2_to_USB_HRX",
+   "mm": 61.565,
+   "share_pct": {
+    "target": 50.5,
+    "other_in_band": 27.4,
+    "coupled_out_of_band": 10.8,
+    "uncoupled": 11.2
+   },
+   "il_2p5_db": 1.125,
+   "rl_worst_db": -18.85,
+   "skew_ps": 0.18
+  },
+  {
+   "channel": "TX1_USB_HTX_to_J2",
+   "mm": 55.915,
+   "share_pct": {
+    "target": 74.4,
+    "other_in_band": 2.8,
+    "coupled_out_of_band": 3.7,
+    "uncoupled": 19.0
+   },
+   "il_2p5_db": 1.301,
+   "rl_worst_db": -18.23,
+   "skew_ps": 0.12
+  },
+  {
+   "channel": "RX2_J2_to_USB_HRX",
+   "mm": 59.345,
+   "share_pct": {
+    "target": 47.4,
+    "other_in_band": 28.2,
+    "coupled_out_of_band": 16.5,
+    "uncoupled": 7.9
+   },
+   "il_2p5_db": 1.164,
+   "rl_worst_db": -16.04,
+   "skew_ps": 0.1
+  },
+  {
+   "channel": "TX2_USB_HTX_to_J2",
+   "mm": 61.594,
+   "share_pct": {
+    "target": 69.0,
+    "other_in_band": 7.6,
+    "coupled_out_of_band": 3.7,
+    "uncoupled": 19.7
+   },
+   "il_2p5_db": 1.47,
+   "rl_worst_db": -13.91,
+   "skew_ps": 0.04
+  },
+  {
+   "channel": "RX1_J3_to_DS3_HRX",
+   "mm": 77.62,
+   "share_pct": {
+    "target": 70.1,
+    "other_in_band": 9.1,
+    "coupled_out_of_band": 2.1,
+    "uncoupled": 18.6
+   },
+   "il_2p5_db": 1.549,
+   "rl_worst_db": -16.81,
+   "skew_ps": 0.2
+  },
+  {
+   "channel": "TX1_DS3_HTX_to_J3",
+   "mm": 74.81,
+   "share_pct": {
+    "target": 71.2,
+    "other_in_band": 18.5,
+    "coupled_out_of_band": 1.1,
+    "uncoupled": 9.2
+   },
+   "il_2p5_db": 1.61,
+   "rl_worst_db": -10.8,
+   "skew_ps": 0.01
+  },
+  {
+   "channel": "RX2_J3_to_DS3_HRX",
+   "mm": 75.121,
+   "share_pct": {
+    "target": 67.1,
+    "other_in_band": 11.7,
+    "coupled_out_of_band": 6.3,
+    "uncoupled": 14.9
+   },
+   "il_2p5_db": 1.559,
+   "rl_worst_db": -15.85,
+   "skew_ps": 0.02
+  },
+  {
+   "channel": "TX2_DS3_HTX_to_J3",
+   "mm": 80.35,
+   "share_pct": {
+    "target": 66.7,
+    "other_in_band": 21.4,
+    "coupled_out_of_band": 1.0,
+    "uncoupled": 11.0
+   },
+   "il_2p5_db": 2.038,
+   "rl_worst_db": -8.07,
+   "skew_ps": 0.1
+  },
+  {
+   "channel": "RX1_J4_to_DS4_HRX",
+   "mm": 73.15,
+   "share_pct": {
+    "target": 71.0,
+    "other_in_band": 11.5,
+    "coupled_out_of_band": 3.7,
+    "uncoupled": 13.8
+   },
+   "il_2p5_db": 1.698,
+   "rl_worst_db": -13.49,
+   "skew_ps": 0.28
+  },
+  {
+   "channel": "TX1_DS4_HTX_to_J4",
+   "mm": 67.595,
+   "share_pct": {
+    "target": 62.7,
+    "other_in_band": 26.2,
+    "coupled_out_of_band": 1.2,
+    "uncoupled": 9.9
+   },
+   "il_2p5_db": 1.45,
+   "rl_worst_db": -12.27,
+   "skew_ps": 0.0
+  },
+  {
+   "channel": "RX2_J4_to_DS4_HRX",
+   "mm": 70.651,
+   "share_pct": {
+    "target": 69.1,
+    "other_in_band": 12.9,
+    "coupled_out_of_band": 8.3,
+    "uncoupled": 9.7
+   },
+   "il_2p5_db": 1.644,
+   "rl_worst_db": -14.62,
+   "skew_ps": 0.11
+  },
+  {
+   "channel": "TX2_DS4_HTX_to_J4",
+   "mm": 73.135,
+   "share_pct": {
+    "target": 58.8,
+    "other_in_band": 28.8,
+    "coupled_out_of_band": 1.1,
+    "uncoupled": 11.3
+   },
+   "il_2p5_db": 1.788,
+   "rl_worst_db": -9.37,
+   "skew_ps": 0.09
+  },
+  {
+   "channel": "RX1_J5_to_DS5_HRX",
+   "mm": 80.452,
+   "share_pct": {
+    "target": 58.1,
+    "other_in_band": 29.6,
+    "coupled_out_of_band": 1.9,
+    "uncoupled": 10.5
+   },
+   "il_2p5_db": 1.693,
+   "rl_worst_db": -12.33,
+   "skew_ps": 0.13
+  },
+  {
+   "channel": "TX1_DS5_HTX_to_J5",
+   "mm": 75.047,
+   "share_pct": {
+    "target": 68.6,
+    "other_in_band": 17.6,
+    "coupled_out_of_band": 2.2,
+    "uncoupled": 11.5
+   },
+   "il_2p5_db": 1.407,
+   "rl_worst_db": -13.48,
+   "skew_ps": 0.4
+  },
+  {
+   "channel": "RX2_J5_to_DS5_HRX",
+   "mm": 78.149,
+   "share_pct": {
+    "target": 60.2,
+    "other_in_band": 25.5,
+    "coupled_out_of_band": 5.9,
+    "uncoupled": 8.3
+   },
+   "il_2p5_db": 1.583,
+   "rl_worst_db": -13.79,
+   "skew_ps": 0.1
+  },
+  {
+   "channel": "TX2_DS5_HTX_to_J5",
+   "mm": 80.587,
+   "share_pct": {
+    "target": 63.1,
+    "other_in_band": 21.7,
+    "coupled_out_of_band": 2.1,
+    "uncoupled": 13.1
+   },
+   "il_2p5_db": 1.754,
+   "rl_worst_db": -9.69,
+   "skew_ps": 0.49
+  },
+  {
+   "channel": "RX1_J6_to_DS6_HRX",
+   "mm": 74.76,
+   "share_pct": {
+    "target": 58.3,
+    "other_in_band": 26.4,
+    "coupled_out_of_band": 2.5,
+    "uncoupled": 12.8
+   },
+   "il_2p5_db": 1.562,
+   "rl_worst_db": -12.58,
+   "skew_ps": 0.09
+  },
+  {
+   "channel": "TX1_DS6_HTX_to_J6",
+   "mm": 70.732,
+   "share_pct": {
+    "target": 79.4,
+    "other_in_band": 3.3,
+    "coupled_out_of_band": 3.2,
+    "uncoupled": 14.1
+   },
+   "il_2p5_db": 1.492,
+   "rl_worst_db": -16.92,
+   "skew_ps": 0.35
+  },
+  {
+   "channel": "RX2_J6_to_DS6_HRX",
+   "mm": 72.26,
+   "share_pct": {
+    "target": 54.7,
+    "other_in_band": 29.6,
+    "coupled_out_of_band": 6.9,
+    "uncoupled": 8.7
+   },
+   "il_2p5_db": 1.513,
+   "rl_worst_db": -13.48,
+   "skew_ps": 0.09
+  },
+  {
+   "channel": "TX2_DS6_HTX_to_J6",
+   "mm": 76.263,
+   "share_pct": {
+    "target": 74.3,
+    "other_in_band": 8.4,
+    "coupled_out_of_band": 3.0,
+    "uncoupled": 14.3
+   },
+   "il_2p5_db": 1.674,
+   "rl_worst_db": -13.21,
+   "skew_ps": 0.26
+  },
+  {
+   "channel": "RX1_J7_to_DS7_HRX",
+   "mm": 75.576,
+   "share_pct": {
+    "target": 66.5,
+    "other_in_band": 21.7,
+    "coupled_out_of_band": 1.5,
+    "uncoupled": 10.4
+   },
+   "il_2p5_db": 1.718,
+   "rl_worst_db": -11.58,
+   "skew_ps": 0.33
+  },
+  {
+   "channel": "TX1_DS7_HTX_to_J7",
+   "mm": 72.44,
+   "share_pct": {
+    "target": 82.4,
+    "other_in_band": 4.0,
+    "coupled_out_of_band": 3.2,
+    "uncoupled": 10.4
+   },
+   "il_2p5_db": 1.64,
+   "rl_worst_db": -13.87,
+   "skew_ps": 0.35
+  },
+  {
+   "channel": "RX2_J7_to_DS7_HRX",
+   "mm": 73.209,
+   "share_pct": {
+    "target": 64.6,
+    "other_in_band": 21.6,
+    "coupled_out_of_band": 5.8,
+    "uncoupled": 8.0
+   },
+   "il_2p5_db": 1.59,
+   "rl_worst_db": -13.4,
+   "skew_ps": 0.09
+  },
+  {
+   "channel": "TX2_DS7_HTX_to_J7",
+   "mm": 77.968,
+   "share_pct": {
+    "target": 77.1,
+    "other_in_band": 9.1,
+    "coupled_out_of_band": 2.9,
+    "uncoupled": 10.8
+   },
+   "il_2p5_db": 1.898,
+   "rl_worst_db": -11.02,
+   "skew_ps": 0.43
+  },
+  {
+   "channel": "RX1_J8_to_DS8_HRX",
+   "mm": 84.118,
+   "share_pct": {
+    "target": 65.4,
+    "other_in_band": 22.4,
+    "coupled_out_of_band": 1.8,
+    "uncoupled": 10.5
+   },
+   "il_2p5_db": 1.706,
+   "rl_worst_db": -12.47,
+   "skew_ps": 0.09
+  },
+  {
+   "channel": "TX1_DS8_HTX_to_J8",
+   "mm": 77.532,
+   "share_pct": {
+    "target": 73.6,
+    "other_in_band": 14.5,
+    "coupled_out_of_band": 2.2,
+    "uncoupled": 9.7
+   },
+   "il_2p5_db": 1.557,
+   "rl_worst_db": -11.27,
+   "skew_ps": 0.14
+  },
+  {
+   "channel": "RX2_J8_to_DS8_HRX",
+   "mm": 81.616,
+   "share_pct": {
+    "target": 64.3,
+    "other_in_band": 23.3,
+    "coupled_out_of_band": 5.7,
+    "uncoupled": 6.8
+   },
+   "il_2p5_db": 1.526,
+   "rl_worst_db": -14.63,
+   "skew_ps": 0.09
+  },
+  {
+   "channel": "TX2_DS8_HTX_to_J8",
+   "mm": 83.07,
+   "share_pct": {
+    "target": 69.6,
+    "other_in_band": 17.3,
+    "coupled_out_of_band": 2.3,
+    "uncoupled": 10.8
+   },
+   "il_2p5_db": 1.89,
+   "rl_worst_db": -8.82,
+   "skew_ps": 0.05
+  },
+  {
+   "channel": "USB2_DS3_U1_to_J3_rowA",
+   "mm": 81.237,
+   "share_pct": {
+    "target": 72.4,
+    "other_in_band": 1.1,
+    "coupled_out_of_band": 1.8,
+    "uncoupled": 24.7
+   },
+   "il_2p5_db": 1.352,
+   "rl_worst_db": -18.19,
+   "skew_ps": 4.56
+  },
+  {
+   "channel": "USB2_DS3_U1_to_J3_rowB",
+   "mm": 83.111,
+   "share_pct": {
+    "target": 70.8,
+    "other_in_band": 1.0,
+    "coupled_out_of_band": 1.8,
+    "uncoupled": 26.4
+   },
+   "il_2p5_db": 1.359,
+   "rl_worst_db": -17.53,
+   "skew_ps": 4.56
+  },
+  {
+   "channel": "USB2_DS4_U1_to_J4_rowA",
+   "mm": 86.355,
+   "share_pct": {
+    "target": 64.5,
+    "other_in_band": 16.1,
+    "coupled_out_of_band": 1.8,
+    "uncoupled": 17.6
+   },
+   "il_2p5_db": 1.623,
+   "rl_worst_db": -19.29,
+   "skew_ps": 4.64
+  },
+  {
+   "channel": "USB2_DS4_U1_to_J4_rowB",
+   "mm": 88.229,
+   "share_pct": {
+    "target": 63.1,
+    "other_in_band": 15.8,
+    "coupled_out_of_band": 1.8,
+    "uncoupled": 19.3
+   },
+   "il_2p5_db": 1.929,
+   "rl_worst_db": -18.16,
+   "skew_ps": 4.64
+  },
+  {
+   "channel": "USB2_DS5_U1_to_J5_rowA",
+   "mm": 96.042,
+   "share_pct": {
+    "target": 71.2,
+    "other_in_band": 6.8,
+    "coupled_out_of_band": 2.3,
+    "uncoupled": 19.7
+   },
+   "il_2p5_db": 2.064,
+   "rl_worst_db": -18.74,
+   "skew_ps": 4.06
+  },
+  {
+   "channel": "USB2_DS5_U1_to_J5_rowB",
+   "mm": 97.916,
+   "share_pct": {
+    "target": 69.8,
+    "other_in_band": 6.7,
+    "coupled_out_of_band": 2.3,
+    "uncoupled": 21.2
+   },
+   "il_2p5_db": 2.167,
+   "rl_worst_db": -17.9,
+   "skew_ps": 4.06
+  },
+  {
+   "channel": "USB2_DS6_U2_to_J6_rowA",
+   "mm": 79.295,
+   "share_pct": {
+    "target": 64.4,
+    "other_in_band": 6.9,
+    "coupled_out_of_band": 2.9,
+    "uncoupled": 25.8
+   },
+   "il_2p5_db": 0.782,
+   "rl_worst_db": -15.08,
+   "skew_ps": 0.09
+  },
+  {
+   "channel": "USB2_DS6_U2_to_J6_rowB",
+   "mm": 81.17,
+   "share_pct": {
+    "target": 62.9,
+    "other_in_band": 6.8,
+    "coupled_out_of_band": 2.9,
+    "uncoupled": 27.5
+   },
+   "il_2p5_db": 0.832,
+   "rl_worst_db": -14.44,
+   "skew_ps": 0.08
+  },
+  {
+   "channel": "USB2_DS7_U2_to_J7_rowA",
+   "mm": 90.324,
+   "share_pct": {
+    "target": 76.1,
+    "other_in_band": 6.7,
+    "coupled_out_of_band": 2.0,
+    "uncoupled": 15.3
+   },
+   "il_2p5_db": 1.644,
+   "rl_worst_db": -19.65,
+   "skew_ps": 4.8
+  },
+  {
+   "channel": "USB2_DS7_U2_to_J7_rowB",
+   "mm": 92.198,
+   "share_pct": {
+    "target": 74.5,
+    "other_in_band": 6.5,
+    "coupled_out_of_band": 1.9,
+    "uncoupled": 17.0
+   },
+   "il_2p5_db": 1.661,
+   "rl_worst_db": -18.4,
+   "skew_ps": 4.8
+  },
+  {
+   "channel": "USB2_DS8_U2_to_J8_rowA",
+   "mm": 100.775,
+   "share_pct": {
+    "target": 69.8,
+    "other_in_band": 8.6,
+    "coupled_out_of_band": 2.9,
+    "uncoupled": 18.6
+   },
+   "il_2p5_db": 1.485,
+   "rl_worst_db": -17.69,
+   "skew_ps": 4.32
+  },
+  {
+   "channel": "USB2_DS8_U2_to_J8_rowB",
+   "mm": 102.649,
+   "share_pct": {
+    "target": 68.5,
+    "other_in_band": 8.5,
+    "coupled_out_of_band": 2.9,
+    "uncoupled": 20.1
+   },
+   "il_2p5_db": 1.549,
+   "rl_worst_db": -17.03,
+   "skew_ps": 4.32
+  },
+  {
+   "channel": "USB2_USA_U1_to_J1_rowA",
+   "mm": 82.802,
+   "share_pct": {
+    "target": 56.4,
+    "other_in_band": 27.4,
+    "coupled_out_of_band": 0.8,
+    "uncoupled": 15.4
+   },
+   "il_2p5_db": 1.306,
+   "rl_worst_db": -20.56,
+   "skew_ps": 0.28
+  },
+  {
+   "channel": "USB2_USA_U1_to_J1_rowB",
+   "mm": 84.676,
+   "share_pct": {
+    "target": 55.1,
+    "other_in_band": 26.8,
+    "coupled_out_of_band": 0.8,
+    "uncoupled": 17.2
+   },
+   "il_2p5_db": 1.409,
+   "rl_worst_db": -19.59,
+   "skew_ps": 0.4
+  },
+  {
+   "channel": "USB2_USB_U2_to_J2_rowA",
+   "mm": 71.528,
+   "share_pct": {
+    "target": 67.4,
+    "other_in_band": 6.0,
+    "coupled_out_of_band": 2.1,
+    "uncoupled": 24.5
+   },
+   "il_2p5_db": 1.562,
+   "rl_worst_db": -17.69,
+   "skew_ps": 5.07
+  },
+  {
+   "channel": "USB2_USB_U2_to_J2_rowB",
+   "mm": 73.402,
+   "share_pct": {
+    "target": 65.7,
+    "other_in_band": 5.9,
+    "coupled_out_of_band": 2.0,
+    "uncoupled": 26.4
+   },
+   "il_2p5_db": 1.62,
+   "rl_worst_db": -16.6,
+   "skew_ps": 5.07
+  }
+ ]
+}

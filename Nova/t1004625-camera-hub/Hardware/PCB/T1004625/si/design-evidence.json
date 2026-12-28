@@ -1,0 +1,1965 @@
+{
+ "board": {
+  "file": "../T1004625-Orin-Camera-Connection.kicad_pcb",
+  "sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+  "stackup_sha256": "0f3e77e66f8e28c1a1b2d1e6300b3f9d3a8d29c9562727ebef3827d3bea50e81",
+  "kicad_version": "10.0.9",
+  "previous_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+  "upstream": {
+   "remote": "https://github.com/barkleesanders/StrongBox",
+   "branch": "Xmas-Token-Maxxing",
+   "bound_sha": "ef2b370ccc65d9a71eb2ce835b0edb6abbc69fa7",
+   "reread_sha": "ef2b370ccc65d9a71eb2ce835b0edb6abbc69fa7",
+   "reread_at": "2026-12-27T04:19Z"
+  }
+ },
+ "build": {
+  "built": false,
+  "measured": false
+ },
+ "requirements_source": {
+  "prd_accessible": false,
+  "access_evidence": "parent run brief: codimango/blazesanders-cua-tasks returns 404 for barkleesanders (2026-12-26)"
+ },
+ "requirements": [
+  {
+   "id": "R1",
+   "text": "SS/USB2 intra-pair skew <= 0.12 mm; pair copper coupled toward full length (80 % at <= 0.26 mm pitch is an assumed screen)",
+   "tag": "ASSUMED",
+   "status": "NOT-MET",
+   "owner": "Barklee / Blaze",
+   "source": "lane brief pcb-coupling-r3"
+  }
+ ],
+ "rule_runs": [
+  {
+   "kicad_version": "10.0.9",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+   "zones_refilled": true,
+   "drc": 0,
+   "unconnected": 0,
+   "erc": 0,
+   "parity": 0,
+   "rules_sha256": "bf4ef59c7db7884d9363bdaf7af35ef7b80101ae9e77f40e73a5cb819a02f0e3",
+   "by": "author sandbox",
+   "independent": false
+  },
+  {
+   "kicad_version": "10.0.9",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+   "zones_refilled": true,
+   "drc": 0,
+   "unconnected": 0,
+   "erc": 0,
+   "parity": 0,
+   "rules_sha256": "bf4ef59c7db7884d9363bdaf7af35ef7b80101ae9e77f40e73a5cb819a02f0e3",
+   "by": "fresh clone of ef2b370ccc65d9a71eb2ce835b0edb6abbc69fa7",
+   "independent": true
+  }
+ ],
+ "diff_pairs": {
+  "not_pairs": [],
+  "channels": [
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS3_HRX",
+    "net_p": "DS3_HRX_P",
+    "net_n": "DS3_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.61",
+       "UM3.9"
+      ],
+      "n": [
+       "U1.60",
+       "UM3.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS3_HTX",
+    "net_p": "DS3_HTX_P",
+    "net_n": "DS3_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.58",
+       "UM3.6"
+      ],
+      "n": [
+       "U1.57",
+       "UM3.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS4_HRX",
+    "net_p": "DS4_HRX_P",
+    "net_n": "DS4_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.55",
+       "UM4.9"
+      ],
+      "n": [
+       "U1.54",
+       "UM4.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS4_HTX",
+    "net_p": "DS4_HTX_P",
+    "net_n": "DS4_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.52",
+       "UM4.6"
+      ],
+      "n": [
+       "U1.51",
+       "UM4.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS5_HRX",
+    "net_p": "DS5_HRX_P",
+    "net_n": "DS5_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.46",
+       "UM5.9"
+      ],
+      "n": [
+       "U1.45",
+       "UM5.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS5_HTX",
+    "net_p": "DS5_HTX_P",
+    "net_n": "DS5_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.49",
+       "UM5.6"
+      ],
+      "n": [
+       "U1.48",
+       "UM5.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS6_HRX",
+    "net_p": "DS6_HRX_P",
+    "net_n": "DS6_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.61",
+       "UM6.9"
+      ],
+      "n": [
+       "U2.60",
+       "UM6.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS6_HTX",
+    "net_p": "DS6_HTX_P",
+    "net_n": "DS6_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.58",
+       "UM6.6"
+      ],
+      "n": [
+       "U2.57",
+       "UM6.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS7_HRX",
+    "net_p": "DS7_HRX_P",
+    "net_n": "DS7_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.55",
+       "UM7.9"
+      ],
+      "n": [
+       "U2.54",
+       "UM7.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS7_HTX",
+    "net_p": "DS7_HTX_P",
+    "net_n": "DS7_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.52",
+       "UM7.6"
+      ],
+      "n": [
+       "U2.51",
+       "UM7.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS8_HRX",
+    "net_p": "DS8_HRX_P",
+    "net_n": "DS8_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.46",
+       "UM8.9"
+      ],
+      "n": [
+       "U2.45",
+       "UM8.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS8_HTX",
+    "net_p": "DS8_HTX_P",
+    "net_n": "DS8_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.49",
+       "UM8.6"
+      ],
+      "n": [
+       "U2.48",
+       "UM8.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J1_RX1",
+    "net_p": "J1_RX1_P",
+    "net_n": "J1_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J1.B11",
+       "UM1.14"
+      ],
+      "n": [
+       "J1.B10",
+       "UM1.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J1_RX2",
+    "net_p": "J1_RX2_P",
+    "net_n": "J1_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J1.A11",
+       "UM1.19"
+      ],
+      "n": [
+       "J1.A10",
+       "UM1.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J1_TX1",
+    "net_p": "J1_TX1_P",
+    "net_n": "J1_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J1.A2",
+       "C1003.2"
+      ],
+      "n": [
+       "J1.A3",
+       "C1004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J1_TX2",
+    "net_p": "J1_TX2_P",
+    "net_n": "J1_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J1.B2",
+       "C1005.2"
+      ],
+      "n": [
+       "J1.B3",
+       "C1006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J2_RX1",
+    "net_p": "J2_RX1_P",
+    "net_n": "J2_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J2.B11",
+       "UM2.14"
+      ],
+      "n": [
+       "J2.B10",
+       "UM2.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J2_RX2",
+    "net_p": "J2_RX2_P",
+    "net_n": "J2_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J2.A11",
+       "UM2.19"
+      ],
+      "n": [
+       "J2.A10",
+       "UM2.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J2_TX1",
+    "net_p": "J2_TX1_P",
+    "net_n": "J2_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J2.A2",
+       "C2003.2"
+      ],
+      "n": [
+       "J2.A3",
+       "C2004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J2_TX2",
+    "net_p": "J2_TX2_P",
+    "net_n": "J2_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J2.B2",
+       "C2005.2"
+      ],
+      "n": [
+       "J2.B3",
+       "C2006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J3_RX1",
+    "net_p": "J3_RX1_P",
+    "net_n": "J3_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J3.B11",
+       "UM3.14"
+      ],
+      "n": [
+       "J3.B10",
+       "UM3.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J3_RX2",
+    "net_p": "J3_RX2_P",
+    "net_n": "J3_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J3.A11",
+       "UM3.19"
+      ],
+      "n": [
+       "J3.A10",
+       "UM3.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J3_TX1",
+    "net_p": "J3_TX1_P",
+    "net_n": "J3_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J3.A2",
+       "C3003.2"
+      ],
+      "n": [
+       "J3.A3",
+       "C3004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J3_TX2",
+    "net_p": "J3_TX2_P",
+    "net_n": "J3_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J3.B2",
+       "C3005.2"
+      ],
+      "n": [
+       "J3.B3",
+       "C3006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J4_RX1",
+    "net_p": "J4_RX1_P",
+    "net_n": "J4_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J4.B11",
+       "UM4.14"
+      ],
+      "n": [
+       "J4.B10",
+       "UM4.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J4_RX2",
+    "net_p": "J4_RX2_P",
+    "net_n": "J4_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J4.A11",
+       "UM4.19"
+      ],
+      "n": [
+       "J4.A10",
+       "UM4.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J4_TX1",
+    "net_p": "J4_TX1_P",
+    "net_n": "J4_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J4.A2",
+       "C4003.2"
+      ],
+      "n": [
+       "J4.A3",
+       "C4004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J4_TX2",
+    "net_p": "J4_TX2_P",
+    "net_n": "J4_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J4.B2",
+       "C4005.2"
+      ],
+      "n": [
+       "J4.B3",
+       "C4006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J5_RX1",
+    "net_p": "J5_RX1_P",
+    "net_n": "J5_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J5.B11",
+       "UM5.14"
+      ],
+      "n": [
+       "J5.B10",
+       "UM5.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J5_RX2",
+    "net_p": "J5_RX2_P",
+    "net_n": "J5_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J5.A11",
+       "UM5.19"
+      ],
+      "n": [
+       "J5.A10",
+       "UM5.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J5_TX1",
+    "net_p": "J5_TX1_P",
+    "net_n": "J5_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J5.A2",
+       "C5003.2"
+      ],
+      "n": [
+       "J5.A3",
+       "C5004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J5_TX2",
+    "net_p": "J5_TX2_P",
+    "net_n": "J5_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J5.B2",
+       "C5005.2"
+      ],
+      "n": [
+       "J5.B3",
+       "C5006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J6_RX1",
+    "net_p": "J6_RX1_P",
+    "net_n": "J6_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J6.B11",
+       "UM6.14"
+      ],
+      "n": [
+       "J6.B10",
+       "UM6.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J6_RX2",
+    "net_p": "J6_RX2_P",
+    "net_n": "J6_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J6.A11",
+       "UM6.19"
+      ],
+      "n": [
+       "J6.A10",
+       "UM6.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J6_TX1",
+    "net_p": "J6_TX1_P",
+    "net_n": "J6_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J6.A2",
+       "C6003.2"
+      ],
+      "n": [
+       "J6.A3",
+       "C6004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J6_TX2",
+    "net_p": "J6_TX2_P",
+    "net_n": "J6_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J6.B2",
+       "C6005.2"
+      ],
+      "n": [
+       "J6.B3",
+       "C6006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J7_RX1",
+    "net_p": "J7_RX1_P",
+    "net_n": "J7_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J7.B11",
+       "UM7.14"
+      ],
+      "n": [
+       "J7.B10",
+       "UM7.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J7_RX2",
+    "net_p": "J7_RX2_P",
+    "net_n": "J7_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J7.A11",
+       "UM7.19"
+      ],
+      "n": [
+       "J7.A10",
+       "UM7.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J7_TX1",
+    "net_p": "J7_TX1_P",
+    "net_n": "J7_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J7.A2",
+       "C7003.2"
+      ],
+      "n": [
+       "J7.A3",
+       "C7004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J7_TX2",
+    "net_p": "J7_TX2_P",
+    "net_n": "J7_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J7.B2",
+       "C7005.2"
+      ],
+      "n": [
+       "J7.B3",
+       "C7006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J8_RX1",
+    "net_p": "J8_RX1_P",
+    "net_n": "J8_RX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J8.B11",
+       "UM8.14"
+      ],
+      "n": [
+       "J8.B10",
+       "UM8.15"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J8_RX2",
+    "net_p": "J8_RX2_P",
+    "net_n": "J8_RX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J8.A11",
+       "UM8.19"
+      ],
+      "n": [
+       "J8.A10",
+       "UM8.18"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J8_TX1",
+    "net_p": "J8_TX1_P",
+    "net_n": "J8_TX1_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J8.A2",
+       "C8003.2"
+      ],
+      "n": [
+       "J8.A3",
+       "C8004.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J8_TX2",
+    "net_p": "J8_TX2_P",
+    "net_n": "J8_TX2_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J8.B2",
+       "C8005.2"
+      ],
+      "n": [
+       "J8.B3",
+       "C8006.2"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "USA_HRX",
+    "net_p": "USA_HRX_P",
+    "net_n": "USA_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.14",
+       "UM1.9"
+      ],
+      "n": [
+       "U1.13",
+       "UM1.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "USA_HTX",
+    "net_p": "USA_HTX_P",
+    "net_n": "USA_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U1.11",
+       "UM1.6"
+      ],
+      "n": [
+       "U1.10",
+       "UM1.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "USB_HRX",
+    "net_p": "USB_HRX_P",
+    "net_n": "USB_HRX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.14",
+       "UM2.9"
+      ],
+      "n": [
+       "U2.13",
+       "UM2.10"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "USB_HTX",
+    "net_p": "USB_HTX_P",
+    "net_n": "USB_HTX_N",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "U2.11",
+       "UM2.6"
+      ],
+      "n": [
+       "U2.10",
+       "UM2.7"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J1_TX1_M",
+    "net_p": "J1_TX1_P_M",
+    "net_n": "J1_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C1003.1",
+       "UM1.16"
+      ],
+      "n": [
+       "C1004.1",
+       "UM1.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J1_TX2_M",
+    "net_p": "J1_TX2_P_M",
+    "net_n": "J1_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C1005.1",
+       "UM1.21"
+      ],
+      "n": [
+       "C1006.1",
+       "UM1.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J2_TX1_M",
+    "net_p": "J2_TX1_P_M",
+    "net_n": "J2_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C2003.1",
+       "UM2.16"
+      ],
+      "n": [
+       "C2004.1",
+       "UM2.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J2_TX2_M",
+    "net_p": "J2_TX2_P_M",
+    "net_n": "J2_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C2005.1",
+       "UM2.21"
+      ],
+      "n": [
+       "C2006.1",
+       "UM2.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J3_TX1_M",
+    "net_p": "J3_TX1_P_M",
+    "net_n": "J3_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C3003.1",
+       "UM3.16"
+      ],
+      "n": [
+       "C3004.1",
+       "UM3.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J3_TX2_M",
+    "net_p": "J3_TX2_P_M",
+    "net_n": "J3_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C3005.1",
+       "UM3.21"
+      ],
+      "n": [
+       "C3006.1",
+       "UM3.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J4_TX1_M",
+    "net_p": "J4_TX1_P_M",
+    "net_n": "J4_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C4003.1",
+       "UM4.16"
+      ],
+      "n": [
+       "C4004.1",
+       "UM4.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J4_TX2_M",
+    "net_p": "J4_TX2_P_M",
+    "net_n": "J4_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C4005.1",
+       "UM4.21"
+      ],
+      "n": [
+       "C4006.1",
+       "UM4.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J5_TX1_M",
+    "net_p": "J5_TX1_P_M",
+    "net_n": "J5_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C5003.1",
+       "UM5.16"
+      ],
+      "n": [
+       "C5004.1",
+       "UM5.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J5_TX2_M",
+    "net_p": "J5_TX2_P_M",
+    "net_n": "J5_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C5005.1",
+       "UM5.21"
+      ],
+      "n": [
+       "C5006.1",
+       "UM5.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J6_TX1_M",
+    "net_p": "J6_TX1_P_M",
+    "net_n": "J6_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C6003.1",
+       "UM6.16"
+      ],
+      "n": [
+       "C6004.1",
+       "UM6.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J6_TX2_M",
+    "net_p": "J6_TX2_P_M",
+    "net_n": "J6_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C6005.1",
+       "UM6.21"
+      ],
+      "n": [
+       "C6006.1",
+       "UM6.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J7_TX1_M",
+    "net_p": "J7_TX1_P_M",
+    "net_n": "J7_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C7003.1",
+       "UM7.16"
+      ],
+      "n": [
+       "C7004.1",
+       "UM7.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J7_TX2_M",
+    "net_p": "J7_TX2_P_M",
+    "net_n": "J7_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C7005.1",
+       "UM7.21"
+      ],
+      "n": [
+       "C7006.1",
+       "UM7.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J8_TX1_M",
+    "net_p": "J8_TX1_P_M",
+    "net_n": "J8_TX1_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C8003.1",
+       "UM8.16"
+      ],
+      "n": [
+       "C8004.1",
+       "UM8.17"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "J8_TX2_M",
+    "net_p": "J8_TX2_P_M",
+    "net_n": "J8_TX2_N_M",
+    "reversible": false,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "C8005.1",
+       "UM8.21"
+      ],
+      "n": [
+       "C8006.1",
+       "UM8.20"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS3",
+    "net_p": "DS3_DP",
+    "net_n": "DS3_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J3.A6",
+       "U1.74"
+      ],
+      "n": [
+       "J3.A7",
+       "U1.73"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J3.B6",
+       "U1.74"
+      ],
+      "n": [
+       "J3.B7",
+       "U1.73"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS4",
+    "net_p": "DS4_DP",
+    "net_n": "DS4_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J4.A6",
+       "U1.76"
+      ],
+      "n": [
+       "J4.A7",
+       "U1.77"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J4.B6",
+       "U1.76"
+      ],
+      "n": [
+       "J4.B7",
+       "U1.77"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS5",
+    "net_p": "DS5_DP",
+    "net_n": "DS5_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J5.A6",
+       "U1.79"
+      ],
+      "n": [
+       "J5.A7",
+       "U1.78"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J5.B6",
+       "U1.79"
+      ],
+      "n": [
+       "J5.B7",
+       "U1.78"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS6",
+    "net_p": "DS6_DP",
+    "net_n": "DS6_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J6.A6",
+       "U2.74"
+      ],
+      "n": [
+       "J6.A7",
+       "U2.73"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J6.B6",
+       "U2.74"
+      ],
+      "n": [
+       "J6.B7",
+       "U2.73"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS7",
+    "net_p": "DS7_DP",
+    "net_n": "DS7_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J7.A6",
+       "U2.76"
+      ],
+      "n": [
+       "J7.A7",
+       "U2.77"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J7.B6",
+       "U2.76"
+      ],
+      "n": [
+       "J7.B7",
+       "U2.77"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "DS8",
+    "net_p": "DS8_DP",
+    "net_n": "DS8_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J8.A6",
+       "U2.79"
+      ],
+      "n": [
+       "J8.A7",
+       "U2.78"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J8.B6",
+       "U2.79"
+      ],
+      "n": [
+       "J8.B7",
+       "U2.78"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "USA",
+    "net_p": "USA_DP",
+    "net_n": "USA_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J1.A6",
+       "U1.71"
+      ],
+      "n": [
+       "J1.A7",
+       "U1.72"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J1.B6",
+       "U1.71"
+      ],
+      "n": [
+       "J1.B7",
+       "U1.72"
+      ]
+     }
+    ]
+   },
+   {
+    "budget_mm": 0.12,
+    "budget_ps": 0.66,
+    "pitch_max_mm": 0.26,
+    "coupled_min_pct": 80,
+    "req": "R1",
+    "channel": "USB",
+    "net_p": "USB_DP",
+    "net_n": "USB_DM",
+    "reversible": true,
+    "orientations": [
+     {
+      "name": "A",
+      "p": [
+       "J2.A6",
+       "U2.71"
+      ],
+      "n": [
+       "J2.A7",
+       "U2.72"
+      ]
+     },
+     {
+      "name": "B",
+      "p": [
+       "J2.B6",
+       "U2.71"
+      ],
+      "n": [
+       "J2.B7",
+       "U2.72"
+      ]
+     }
+    ]
+   }
+  ],
+  "delay_ps_per_mm": {
+   "F.Cu": 5.53,
+   "B.Cu": 5.53,
+   "In2.Cu": 6.27,
+   "In5.Cu": 6.27
+  },
+  "via_ps_per_mm": 6.27,
+  "delay_stackup_sha256": "0f3e77e66f8e28c1a1b2d1e6300b3f9d3a8d29c9562727ebef3827d3bea50e81"
+ },
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Rule check clean: DRC, unconnected, ERC and parity 0",
+   "class": "TOOL",
+   "artifact": "results/rulecheck-drc.json",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+   "depends_on": [
+    "G2"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Board geometry shows the share of pair copper at the solved width and gap",
+   "class": "TOOL",
+   "artifact": "coupled_copper.py",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+   "depends_on": [
+    "G0"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Simulated cross-section and cascade values per channel; coupon designed, not built",
+   "class": "SIMULATED",
+   "artifact": "results/channels_r4.csv",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+   "depends_on": [
+    "G0"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Calculated delay skew per channel from layer velocity and via barrels",
+   "class": "CALCULATED",
+   "artifact": "results/gates_r4.csv",
+   "board_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+   "depends_on": [
+    "G0"
+   ]
+  }
+ ],
+ "change": {
+  "old_sha256": "ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4",
+  "new_sha256": "7974242461b93a2fc7a00c24dff523bd1105d49a177f2d04896bf5a79ace2e8b",
+  "image": "results/board-old-vs-new.png",
+  "same_scale": true,
+  "same_orientation": true,
+  "annotated": true,
+  "counts": [
+   {
+    "what": "USB2 channel-orientations with delay skew over 0.66 ps (of 16)",
+    "before": 16,
+    "after": 0,
+    "source": "si/results/gates_r3.json, gates_r4.json"
+   },
+   {
+    "what": "pair copper, mm per leg, within 0.28 mm of a power track",
+    "before": 188.0,
+    "after": 101.2,
+    "source": "si/results/gates_r*.json neighbours_mm"
+   },
+   {
+    "what": "pair copper, mm per leg, TX within 0.42 mm of RX",
+    "before": 222.7,
+    "after": 70.2,
+    "source": "si/results/gates_r*.json neighbours_mm"
+   },
+   {
+    "what": "USB2 pair copper at solved geometry, percent",
+    "before": 79.6,
+    "after": 76.9,
+    "source": "si/coupled_copper.py"
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "note": "Final stub solution on this branch: the pair vias of the four SuperSpeed pairs that keep an inner-layer run become blind vias F.Cu to In2.Cu, so no barrel hangs below In2. Apply after tools/r4_stub_replan.py. Objects are found by net name only. Needs a second press cycle; no fabricator has confirmed it.",
+ "pairs": [
+  "DS3_HRX",
+  "DS4_HRX",
+  "DS6_HTX",
+  "DS7_HTX"
+ ],
+ "top": "F.Cu",
+ "bottom": "In2.Cu",
+ "expect_vias_per_net": 2
+}

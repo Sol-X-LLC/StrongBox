@@ -1,0 +1,43 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _45e7c4a0-20241224 OPENFOAM=2412 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : electroThermalFoam
+Date   : Dec 27 2026
+Time   : 05:59:59
+Host   : 68a186dc-53ae-4f10-bb93-d2bd00146184
+PID    : 2336
+--> FOAM Warning : 
+    From Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 552
+    PWD is not the cwd() - reverting to physical description
+I/O    : uncollated
+--> FOAM Warning : 
+    From Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 552
+    PWD is not the cwd() - reverting to physical description
+Case   : /work/rg/w1/base_STACKUP_ROGERS_json
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+=== outer 0 ===
+GAMG:  Solving for T, Initial residual = 1, Final residual = 9.165381006e-12, No Iterations 80
+THERMAL outer 0 newton 0 max|dT| 9.986638925
+GAMG:  Solving for T, Initial residual = 1.132048263e-11, Final residual = 9.630978233e-12, No Iterations 3
+THERMAL outer 0 newton 1 max|dT| 1.946887096e-10
+ENERGY outer 0 Q_parts_W 3.234895863 Q_joule_W 0 out_plate_W 3.234895863 out_gas_W 0 out_rad_W 0 closure 1.520561455e-12 Tmax_K 375.8949844 Tmin_K 358.1633611
+End
+

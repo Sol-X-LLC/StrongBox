@@ -1,0 +1,4 @@
+w,gap,Zdiff_L0,Zdiff_L1,Zdiff_L2,Zdiff_L3,delta_L2_L3_pct,pass_lt_1pct,richardson_order,Zdiff_richardson,L3_vs_richardson_pct,richardson_status
+0.28,0.14,90.289,90.3488,89.5425,89.3663,0.197155,pass,invalid,invalid,,"order outside (0.3,4)"
+0.28,0.27,103.442,103.847,102.381,103.01,-0.610047,pass,invalid,invalid,,non-monotonic
+0.34,0.2,89.7359,89.9417,89.3054,89.1449,0.180067,pass,invalid,invalid,,"order outside (0.3,4)"

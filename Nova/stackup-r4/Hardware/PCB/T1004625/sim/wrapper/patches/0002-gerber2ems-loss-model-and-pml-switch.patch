@@ -1,0 +1,86 @@
+diff -ruN a/src/gerber2ems/config.py b/src/gerber2ems/config.py
+--- a/src/gerber2ems/config.py	2026-12-27 03:26:02.376270340 +0000
++++ b/src/gerber2ems/config.py	2026-12-27 03:20:21.848192335 +0000
+@@ -301,6 +301,7 @@
+             self.file = config["name"].replace(".", "_")
+         elif self.kind == LayerKind.SUBSTRATE:
+             self.epsilon = config["epsilon"]
++            self.loss_tangent = float(config.get("lossTangent") or 0.0)
+ 
+     def __repr__(self) -> str:
+         """Get human-readable string describing layer."""
+@@ -341,6 +342,21 @@
+ 
+ 
+ @serde(type_check=coerce)
++class Loss:
++    """Loss model config (off by default: stock behaviour is PEC copper in lossless dielectric).
++
++    dielectric: substrates get conductivity kappa = 2*pi*ref_frequency*eps0*epsilon*lossTangent, i.e. the
++        stackup.json loss tangent is exact at `ref_frequency` and scales as ref_frequency/f elsewhere.
++    conductor: gerber copper becomes an openEMS conducting sheet (finite conductivity, stackup thickness).
++    """
++
++    dielectric: bool = field(default=False)
++    conductor: bool = field(default=False)
++    ref_frequency: float | None = field(default=None)
++    conductivity: float = field(default=5.8e7)
++
++
++@serde(type_check=coerce)
+ class Margin:
+     """Margin config (how far outside area of interest should grid span)."""
+ 
+@@ -382,6 +398,8 @@
+     pixel_size: int = field(default=5.0)
+     via: Via = field(default_factory=Via)
+     grid: Grid = field(default_factory=Grid)
++    loss: Loss = field(default_factory=Loss)
++    boundary: str = field(default="mur")
+     traces: list[SingleEndedConfig] = field(default_factory=list)
+     diff_pairs: list[DifferentialPairConfig] = field(default_factory=list, rename="differential_pairs")
+ 
+diff -ruN a/src/gerber2ems/main.py b/src/gerber2ems/main.py
+--- a/src/gerber2ems/main.py	2026-12-27 03:26:02.376468701 +0000
++++ b/src/gerber2ems/main.py	2026-12-27 03:20:21.849798904 +0000
+@@ -80,7 +80,7 @@
+     sim.add_substrates()
+     if cfg.arguments.export_field is not None:
+         sim.add_dump_boxes()
+-    sim.set_boundary_conditions(pml=False)
++    sim.set_boundary_conditions(pml=str(cfg.boundary).lower() == "pml")
+     sim.add_vias()
+     sim.add_ports()
+     sim.save_geometry()
+diff -ruN a/src/gerber2ems/simulation.py b/src/gerber2ems/simulation.py
+--- a/src/gerber2ems/simulation.py	2026-12-27 03:26:02.376569582 +0000
++++ b/src/gerber2ems/simulation.py	2026-12-27 03:20:21.849071260 +0000
+@@ -96,10 +96,25 @@
+ 
+     def create_materials(self) -> None:
+         """Create materials required for simulation."""
+-        for i, _ in enumerate(cfg.get_metals()):
+-            self.gerber_materials.append(self.csx.AddMetal(f"Gerber_{i}"))
++        for i, layer in enumerate(cfg.get_metals()):
++            if cfg.loss.conductor and layer.thickness > 0:
++                thickness_m = layer.thickness * BASE_UNIT / UNIT_MULTIPLIER
++                logger.info("Gerber_%d: conducting sheet, %.3g S/m, %.1f um", i, cfg.loss.conductivity, thickness_m * 1e6)
++                self.gerber_materials.append(
++                    self.csx.AddConductingSheet(f"Gerber_{i}", conductivity=cfg.loss.conductivity, thickness=thickness_m)
++                )
++            else:
++                self.gerber_materials.append(self.csx.AddMetal(f"Gerber_{i}"))
++        ref_freq = cfg.loss.ref_frequency or (cfg.frequency.start + cfg.frequency.stop) / 2
+         for i, layer in enumerate(cfg.get_substrates()):
+-            self.substrate_materials.append(self.csx.AddMaterial(f"Substrate_{i}", epsilon=layer.epsilon))
++            kappa = 0.0
++            if cfg.loss.dielectric and layer.loss_tangent > 0:
++                kappa = 2 * math.pi * ref_freq * 8.8541878128e-12 * layer.epsilon * layer.loss_tangent
++                logger.info(
++                    "Substrate_%d: eps %.3f tand %.4f at %.3g Hz -> kappa %.4g S/m",
++                    i, layer.epsilon, layer.loss_tangent, ref_freq, kappa,
++                )
++            self.substrate_materials.append(self.csx.AddMaterial(f"Substrate_{i}", epsilon=layer.epsilon, kappa=kappa))
+ 
+     def print_grid_stats(self) -> None:
+         """Print stats about grid: line count, minimal spacing, positions."""

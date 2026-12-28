@@ -1,0 +1,60 @@
+{
+ "slice": "J1_RX1_Diff",
+ "copper_layers": 8,
+ "all_copper_heights_are_mesh_lines": true,
+ "tolerance_um": 0.5,
+ "z_lines": 65,
+ "x_lines": 255,
+ "y_lines": 188,
+ "z_lines_inside_board": 49,
+ "rows": [
+  {
+   "layer": "F.Cu",
+   "expected_depth_um": 0.0,
+   "nearest_mesh_line_um": 0.0,
+   "miss_um": 0.0
+  },
+  {
+   "layer": "In1.Cu",
+   "expected_depth_um": 127.0,
+   "nearest_mesh_line_um": -127.0,
+   "miss_um": 0.0
+  },
+  {
+   "layer": "In2.Cu",
+   "expected_depth_um": 229.0,
+   "nearest_mesh_line_um": -229.0,
+   "miss_um": 0.0
+  },
+  {
+   "layer": "In3.Cu",
+   "expected_depth_um": 474.0,
+   "nearest_mesh_line_um": -474.0,
+   "miss_um": 0.0
+  },
+  {
+   "layer": "In4.Cu",
+   "expected_depth_um": 880.0,
+   "nearest_mesh_line_um": -880.0,
+   "miss_um": 0.0
+  },
+  {
+   "layer": "In5.Cu",
+   "expected_depth_um": 1125.0,
+   "nearest_mesh_line_um": -1125.0,
+   "miss_um": 0.0
+  },
+  {
+   "layer": "In6.Cu",
+   "expected_depth_um": 1227.0,
+   "nearest_mesh_line_um": -1227.0,
+   "miss_um": 0.0
+  },
+  {
+   "layer": "B.Cu",
+   "expected_depth_um": 1354.0,
+   "nearest_mesh_line_um": -1354.0,
+   "miss_um": 0.0
+  }
+ ]
+}

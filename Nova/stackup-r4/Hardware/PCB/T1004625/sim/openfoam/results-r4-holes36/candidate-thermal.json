@@ -1,0 +1,236 @@
+{
+ "hub_mesh_correction_K": 2.08,
+ "board_sha256": "f774f3e482f9cf7f0511f3682088530aa686b1744441310dc587e86e516c9383",
+ "cases": {
+  "a_design_0": {
+   "before_16_holes": {
+    "U1": 20.58,
+    "U2": 20.89,
+    "lim": 73.4,
+    "who": "UM7",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 18.33,
+    "U2": 19.6,
+    "lim": 73.4,
+    "who": "UM7",
+    "over": []
+   }
+  },
+  "a_design_70": {
+   "before_16_holes": {
+    "U1": 90.57,
+    "U2": 90.87,
+    "lim": 73.9,
+    "who": "UM7",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 88.32,
+    "U2": 89.58,
+    "lim": 73.9,
+    "who": "UM7",
+    "over": []
+   }
+  },
+  "a_design_85": {
+   "before_16_holes": {
+    "U1": 105.57,
+    "U2": 105.86,
+    "lim": 74.0,
+    "who": "UM7",
+    "over": [
+     "J1",
+     "J2",
+     "J3",
+     "J4",
+     "J5",
+     "J6",
+     "J7",
+     "J8",
+     "U1",
+     "U2",
+     "UM1",
+     "UM2",
+     "UM3",
+     "UM4",
+     "UM5",
+     "UM6",
+     "UM7",
+     "UM8"
+    ]
+   },
+   "after_36_holes": {
+    "U1": 103.31,
+    "U2": 104.57,
+    "lim": 74.1,
+    "who": "UM7",
+    "over": [
+     "J1",
+     "J2",
+     "J3",
+     "J4",
+     "J5",
+     "J6",
+     "J7",
+     "J8",
+     "UM1",
+     "UM2",
+     "UM3",
+     "UM4",
+     "UM5",
+     "UM6",
+     "UM7",
+     "UM8"
+    ]
+   }
+  },
+  "a_boundown_70": {
+   "before_16_holes": {
+    "U1": 101.51,
+    "U2": 101.92,
+    "lim": 71.8,
+    "who": "UM7",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 97.95,
+    "U2": 99.9,
+    "lim": 71.8,
+    "who": "UM7",
+    "over": []
+   }
+  },
+  "a_usb900_5V_70": {
+   "before_16_holes": {
+    "U1": 91.86,
+    "U2": 92.2,
+    "lim": 65.4,
+    "who": "J8",
+    "over": [
+     "J4",
+     "J5",
+     "J6",
+     "J7",
+     "J8",
+     "J9",
+     "UM4",
+     "UM5",
+     "UM6",
+     "UM7",
+     "UM8"
+    ]
+   },
+   "after_36_holes": {
+    "U1": 89.65,
+    "U2": 90.91,
+    "lim": 65.4,
+    "who": "J8",
+    "over": [
+     "J4",
+     "J5",
+     "J6",
+     "J7",
+     "J8",
+     "J9",
+     "UM4",
+     "UM5",
+     "UM6",
+     "UM7",
+     "UM8"
+    ]
+   }
+  },
+  "pmax_design_70": {
+   "before_16_holes": {
+    "U1": 101.02,
+    "U2": 101.44,
+    "lim": 73.6,
+    "who": "U2",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 97.48,
+    "U2": 99.43,
+    "lim": 73.7,
+    "who": "UM7",
+    "over": []
+   }
+  },
+  "s22_design_70": {
+   "before_16_holes": {
+    "U1": 82.39,
+    "U2": 82.49,
+    "lim": 74.1,
+    "who": "UM7",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 81.84,
+    "U2": 82.35,
+    "lim": 74.1,
+    "who": "UM7",
+    "over": []
+   }
+  },
+  "mux_design_70": {
+   "before_16_holes": {
+    "U1": 90.49,
+    "U2": 90.73,
+    "lim": 80.8,
+    "who": "UM5",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 88.23,
+    "U2": 89.44,
+    "lim": 80.8,
+    "who": "UM5",
+    "over": []
+   }
+  },
+  "m_design_70_h3_250": {
+   "before_16_holes": {
+    "U1": 90.48,
+    "U2": 90.83,
+    "lim": 72.8,
+    "who": "UM7",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 88.2,
+    "U2": 89.53,
+    "lim": 72.9,
+    "who": "UM7",
+    "over": []
+   }
+  },
+  "g_design_70_u250": {
+   "before_16_holes": {
+    "U1": 90.62,
+    "U2": 90.95,
+    "lim": 72.0,
+    "who": "UM8",
+    "over": []
+   },
+   "after_36_holes": {
+    "U1": 88.36,
+    "U2": 89.65,
+    "lim": 72.0,
+    "who": "UM8",
+    "over": []
+   }
+  }
+ },
+ "plate_limit_mesh_before": {
+  "zero_margin_C": 73.1,
+  "with_10K_C": 63.1,
+  "set_by": "UM8"
+ },
+ "plate_limit_mesh_after": {
+  "zero_margin_C": 73.2,
+  "with_10K_C": 63.2,
+  "set_by": "UM8"
+ }
+}

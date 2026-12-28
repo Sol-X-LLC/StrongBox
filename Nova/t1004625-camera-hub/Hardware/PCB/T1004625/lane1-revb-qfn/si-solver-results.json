@@ -1,0 +1,767 @@
+{
+ "source": "lane C fd2d 2D quasi-static field solver (si-solver/fd2d.py), validated vs Hammerstad-Jensen (-0.41%) and Cohn coupled stripline (-0.5%); cross-checked openEMS 0.0.35 and atlc 4.6.1 within ~1.5%",
+ "rows": [
+  {
+   "label": "Rev A routed cur_bare_t55",
+   "w": 0.28,
+   "s": 0.27,
+   "mask": false,
+   "zdiff": 104.6,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "Rev A routed cur_bare_t35",
+   "w": 0.28,
+   "s": 0.27,
+   "mask": false,
+   "zdiff": 108.4,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "Rev A routed cur_mask20_t35",
+   "w": 0.28,
+   "s": 0.27,
+   "mask": true,
+   "zdiff": 102.9,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "Rev A routed cur_mask20_t55",
+   "w": 0.28,
+   "s": 0.27,
+   "mask": true,
+   "zdiff": 99.3,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "Rev B F.Cu/B.Cu in use",
+   "w": 0.3,
+   "s": 0.17,
+   "mask": true,
+   "zdiff": 90.8,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_bare_t35_S0.17",
+   "w": 0.349,
+   "s": 0.17,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_bare_t35_S0.15",
+   "w": 0.331,
+   "s": 0.15,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_mask20_t35_S0.15",
+   "w": 0.285,
+   "s": 0.15,
+   "mask": true,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_mask20_t35_S0.17",
+   "w": 0.306,
+   "s": 0.17,
+   "mask": true,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_bare_t35_S0.2",
+   "w": 0.371,
+   "s": 0.2,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_mask20_t35_S0.2",
+   "w": 0.332,
+   "s": 0.2,
+   "mask": true,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_bare_t35_S0.27",
+   "w": 0.406,
+   "s": 0.27,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm sl_In2_S0.1",
+   "w": 0.109,
+   "s": 0.1,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm sl_In2_S0.127",
+   "w": 0.125,
+   "s": 0.127,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm sl_In2_S0.15",
+   "w": 0.135,
+   "s": 0.15,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm sl_In2_S0.2",
+   "w": 0.149,
+   "s": 0.2,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_mask20_t35_S0.27",
+   "w": 0.373,
+   "s": 0.27,
+   "mask": true,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_mask20_t55_S0.2",
+   "w": 0.304,
+   "s": 0.2,
+   "mask": true,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  },
+  {
+   "label": "solved 90 ohm ms_bare_t55_S0.2",
+   "w": 0.344,
+   "s": 0.2,
+   "mask": false,
+   "zdiff": 90.0,
+   "solver": "fd2d SIMULATED"
+  }
+ ],
+ "lane_c": {
+  "stackup": {
+   "layers_top_to_bottom_mm": [
+    [
+     "F.Cu",
+     0.035
+    ],
+    [
+     "RO4003C",
+     0.203
+    ],
+    [
+     "In1 GND",
+     0.018
+    ],
+    [
+     "RO4450F",
+     0.102
+    ],
+    [
+     "In2 SIG",
+     0.018
+    ],
+    [
+     "RO4003C",
+     0.305
+    ],
+    [
+     "In3 GND",
+     0.018
+    ],
+    [
+     "RO4450Fx2",
+     0.202
+    ],
+    [
+     "In4 PWR",
+     0.018
+    ],
+    [
+     "RO4003C",
+     0.305
+    ],
+    [
+     "In5 SIG",
+     0.018
+    ],
+    [
+     "RO4450F",
+     0.102
+    ],
+    [
+     "In6 GND",
+     0.018
+    ],
+    [
+     "RO4003C",
+     0.203
+    ],
+    [
+     "B.Cu",
+     0.035
+    ]
+   ],
+   "total_mm": 1.6,
+   "centre_bondply_decision": "keep 0.202 (total 1.600); 2x RO4450F 0.0040in nominal = 0.203 mm, +-0.0007in/ply; no impedance effect (between In3 GND and In4 PWR)",
+   "materials": {
+    "RO4003C": {
+     "Dk_design": 3.55,
+     "Dk_process": 3.38,
+     "Df": 0.0027,
+     "src": "Rogers PUB#92-004 rev 1592 080322 p.3-4"
+    },
+    "RO4450F": {
+     "Dk": 3.52,
+     "Df": 0.004,
+     "ply_mm": 0.102,
+     "src": "Rogers PUB#92-150 issued 1595 090826 p.1-2"
+    },
+    "soldermask": {
+     "t_mm": 0.02,
+     "Dk": 3.8,
+     "assumed": true
+    }
+   }
+  },
+  "microstrip_F": {
+   "recommended": {
+    "W": 0.3,
+    "S": 0.17,
+    "t": 0.035,
+    "mask_t": 0.02,
+    "Zdiff": 90.7836,
+    "Zodd": 45.3918,
+    "Zeven": 67.9792,
+    "Zcomm": 33.9896,
+    "eeff_odd": 2.588,
+    "eeff_even": 2.9543,
+    "analytic_IPC2141_Zdiff": 91.087,
+    "note": "masked 20um Dk3.8, t=35um, h=0.203, Dk 3.55",
+    "tag": "sim-fd2d"
+   },
+   "solved_90": {
+    "ms_bare_t35_S0.17": {
+     "W": 0.349,
+     "S": 0.17,
+     "t": 0.035,
+     "mask_t": 0.0,
+     "Zdiff": 90.0018,
+     "Zodd": 45.0009,
+     "Zeven": 63.9626,
+     "Zcomm": 31.9813,
+     "eeff_odd": 2.3237,
+     "eeff_even": 2.8348,
+     "analytic_IPC2141_Zdiff": 82.9161
+    },
+    "ms_bare_t35_S0.15": {
+     "W": 0.3307,
+     "S": 0.15,
+     "t": 0.035,
+     "mask_t": 0.0,
+     "Zdiff": 90.0084,
+     "Zodd": 45.0042,
+     "Zeven": 66.7584,
+     "Zcomm": 33.3792,
+     "eeff_odd": 2.2916,
+     "eeff_even": 2.8236,
+     "analytic_IPC2141_Zdiff": 83.5045
+    },
+    "ms_mask20_t35_S0.15": {
+     "W": 0.2846,
+     "S": 0.15,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 89.9693,
+     "Zodd": 44.9847,
+     "Zeven": 70.8423,
+     "Zcomm": 35.4211,
+     "eeff_odd": 2.5829,
+     "eeff_even": 2.944,
+     "analytic_IPC2141_Zdiff": 91.3537
+    },
+    "ms_mask20_t35_S0.17": {
+     "W": 0.3062,
+     "S": 0.17,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 90.0058,
+     "Zodd": 45.0029,
+     "Zeven": 67.2192,
+     "Zcomm": 33.6096,
+     "eeff_odd": 2.59,
+     "eeff_even": 2.9574,
+     "analytic_IPC2141_Zdiff": 89.9919
+    },
+    "ms_bare_t35_S0.2": {
+     "W": 0.3708,
+     "S": 0.2,
+     "t": 0.035,
+     "mask_t": 0.0,
+     "Zdiff": 90.0024,
+     "Zodd": 45.0012,
+     "Zeven": 60.8083,
+     "Zcomm": 30.4042,
+     "eeff_odd": 2.364,
+     "eeff_even": 2.8455,
+     "analytic_IPC2141_Zdiff": 82.4785
+    },
+    "ms_mask20_t35_S0.2": {
+     "W": 0.3322,
+     "S": 0.2,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 90.0074,
+     "Zodd": 45.0037,
+     "Zeven": 63.2081,
+     "Zcomm": 31.6041,
+     "eeff_odd": 2.6035,
+     "eeff_even": 2.9716,
+     "analytic_IPC2141_Zdiff": 88.696
+    },
+    "ms_bare_t35_S0.27": {
+     "W": 0.4057,
+     "S": 0.27,
+     "t": 0.035,
+     "mask_t": 0.0,
+     "Zdiff": 90.0006,
+     "Zodd": 45.0003,
+     "Zeven": 56.118,
+     "Zcomm": 28.059,
+     "eeff_odd": 2.4341,
+     "eeff_even": 2.8542,
+     "analytic_IPC2141_Zdiff": 82.3282
+    },
+    "ms_mask20_t35_S0.27": {
+     "W": 0.3731,
+     "S": 0.27,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 90.0033,
+     "Zodd": 45.0017,
+     "Zeven": 57.4716,
+     "Zcomm": 28.7358,
+     "eeff_odd": 2.6369,
+     "eeff_even": 2.9877,
+     "analytic_IPC2141_Zdiff": 87.431
+    },
+    "ms_mask20_t55_S0.2": {
+     "W": 0.3038,
+     "S": 0.2,
+     "t": 0.055,
+     "mask_t": 0.02,
+     "Zdiff": 89.962,
+     "Zodd": 44.981,
+     "Zeven": 65.5369,
+     "Zcomm": 32.7685,
+     "eeff_odd": 2.5251,
+     "eeff_even": 2.9312,
+     "analytic_IPC2141_Zdiff": 89.2752
+    },
+    "ms_bare_t55_S0.2": {
+     "W": 0.344,
+     "S": 0.2,
+     "t": 0.055,
+     "mask_t": 0.0,
+     "Zdiff": 90.0033,
+     "Zodd": 45.0017,
+     "Zeven": 62.8098,
+     "Zcomm": 31.4049,
+     "eeff_odd": 2.2831,
+     "eeff_even": 2.8045,
+     "analytic_IPC2141_Zdiff": 82.7625
+    }
+   },
+   "candidates": {
+    "cand_ms_mask_W0.28_S0.15": {
+     "W": 0.28,
+     "S": 0.15,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 90.5517,
+     "Zodd": 45.2758,
+     "Zeven": 71.4671,
+     "Zcomm": 35.7336,
+     "eeff_odd": 2.5815,
+     "eeff_even": 2.9415,
+     "analytic_IPC2141_Zdiff": 92.1921
+    },
+    "cand_ms_mask_W0.3_S0.17": {
+     "W": 0.3,
+     "S": 0.17,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 90.7836,
+     "Zodd": 45.3918,
+     "Zeven": 67.9792,
+     "Zcomm": 33.9896,
+     "eeff_odd": 2.588,
+     "eeff_even": 2.9543,
+     "analytic_IPC2141_Zdiff": 91.087
+    },
+    "cand_ms_mask_W0.31_S0.17": {
+     "W": 0.31,
+     "S": 0.17,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 89.535,
+     "Zodd": 44.7675,
+     "Zeven": 66.7605,
+     "Zcomm": 33.3803,
+     "eeff_odd": 2.5913,
+     "eeff_even": 2.9593,
+     "analytic_IPC2141_Zdiff": 89.3279
+    },
+    "cand_ms_mask_W0.29_S0.15": {
+     "W": 0.29,
+     "S": 0.15,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 89.2917,
+     "Zodd": 44.6459,
+     "Zeven": 70.1175,
+     "Zcomm": 35.0587,
+     "eeff_odd": 2.5845,
+     "eeff_even": 2.9469,
+     "analytic_IPC2141_Zdiff": 90.3766
+    },
+    "cand_ms_mask_W0.28_S0.17": {
+     "W": 0.28,
+     "S": 0.17,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 93.4084,
+     "Zodd": 46.7042,
+     "Zeven": 70.5613,
+     "Zcomm": 35.2807,
+     "eeff_odd": 2.5814,
+     "eeff_even": 2.944,
+     "analytic_IPC2141_Zdiff": 94.7642
+    },
+    "cand_ms_mask_W0.33_S0.2": {
+     "W": 0.33,
+     "S": 0.2,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 90.2744,
+     "Zodd": 45.1372,
+     "Zeven": 63.4416,
+     "Zcomm": 31.7208,
+     "eeff_odd": 2.6027,
+     "eeff_even": 2.9706,
+     "analytic_IPC2141_Zdiff": 89.0649
+    },
+    "cand_ms_mask_W0.34_S0.2": {
+     "W": 0.34,
+     "S": 0.2,
+     "t": 0.035,
+     "mask_t": 0.02,
+     "Zdiff": 89.0616,
+     "Zodd": 44.5308,
+     "Zeven": 62.3828,
+     "Zcomm": 31.1914,
+     "eeff_odd": 2.6063,
+     "eeff_even": 2.9752,
+     "analytic_IPC2141_Zdiff": 87.3865
+    }
+   },
+   "sensitivity": {
+    "ms_nom": 90.78,
+    "ms_W+0.025": 87.74,
+    "ms_Dk+10": 87.75,
+    "ms_Dk-10": 94.16,
+    "ms_W-0.025": 94.09,
+    "ms_S+0.025": 93.64,
+    "ms_S-0.025": 87.32,
+    "ms_h+0.0254": 94.04,
+    "ms_nomask": 96.53,
+    "ms_h-0.0254": 86.76,
+    "ms_Dk3.38_process": 92.35,
+    "ms_t55": 86.88
+   }
+  },
+  "stripline_In2": {
+   "recommended": {
+    "W": 0.1349,
+    "S": 0.15,
+    "t": 0.018,
+    "Zdiff": 90.0037,
+    "Zodd": 45.0018,
+    "Zeven": 56.0487,
+    "Zcomm": 28.0243,
+    "eeff_odd": 3.5312,
+    "eeff_even": 3.5292,
+    "geometry": "trace on RO4003C 0.305 above In3, top 0.102 below In1, RO4450F fill",
+    "tag": "sim-fd2d"
+   },
+   "solved_90": {
+    "sl_In2_S0.1": {
+     "W": 0.1094,
+     "S": 0.1,
+     "t": 0.018,
+     "Zdiff": 90.0479,
+     "Zodd": 45.0239,
+     "Zeven": 65.2745,
+     "Zcomm": 32.6373,
+     "eeff_odd": 3.5316,
+     "eeff_even": 3.5293
+    },
+    "sl_In2_S0.127": {
+     "W": 0.1252,
+     "S": 0.127,
+     "t": 0.018,
+     "Zdiff": 90.0245,
+     "Zodd": 45.0123,
+     "Zeven": 59.3368,
+     "Zcomm": 29.6684,
+     "eeff_odd": 3.5314,
+     "eeff_even": 3.5292
+    },
+    "sl_In2_S0.15": {
+     "W": 0.1349,
+     "S": 0.15,
+     "t": 0.018,
+     "Zdiff": 90.0037,
+     "Zodd": 45.0018,
+     "Zeven": 56.0487,
+     "Zcomm": 28.0243,
+     "eeff_odd": 3.5312,
+     "eeff_even": 3.5292
+    },
+    "sl_In2_S0.2": {
+     "W": 0.1486,
+     "S": 0.2,
+     "t": 0.018,
+     "Zdiff": 90.013,
+     "Zodd": 45.0065,
+     "Zeven": 51.7099,
+     "Zcomm": 25.8549,
+     "eeff_odd": 3.5309,
+     "eeff_even": 3.5292
+    }
+   },
+   "sensitivity": {
+    "sl_nom": 89.97,
+    "sl_Dk+10": 85.78,
+    "sl_W+0.025": 83.39,
+    "sl_Dk-10": 94.84,
+    "sl_W-0.025": 97.91,
+    "sl_S+0.025": 92.26,
+    "sl_S-0.025": 86.99,
+    "sl_pp-0.018": 84.18,
+    "sl_pp+0.018": 94.31
+   }
+  },
+  "current_routed": {
+   "W": 0.28,
+   "S": 0.27,
+   "cur_bare_t55": {
+    "t": 0.055,
+    "mask_t": 0.0,
+    "Zdiff": 104.6025,
+    "Zodd": 52.3013,
+    "Zeven": 68.2259,
+    "Zcomm": 34.1129,
+    "analytic_IPC2141_Zdiff": 99.5008
+   },
+   "cur_bare_t35": {
+    "t": 0.035,
+    "mask_t": 0.0,
+    "Zdiff": 108.4117,
+    "Zodd": 54.2059,
+    "Zeven": 69.259,
+    "Zcomm": 34.6295,
+    "analytic_IPC2141_Zdiff": 104.5343
+   },
+   "cur_mask20_t35": {
+    "t": 0.035,
+    "mask_t": 0.02,
+    "Zdiff": 102.9431,
+    "Zodd": 51.4715,
+    "Zeven": 67.1123,
+    "Zcomm": 33.5561,
+    "analytic_IPC2141_Zdiff": 104.5343
+   },
+   "cur_mask20_t55": {
+    "t": 0.055,
+    "mask_t": 0.02,
+    "Zdiff": 99.2971,
+    "Zodd": 49.6485,
+    "Zeven": 66.1306,
+    "Zcomm": 33.0653,
+    "analytic_IPC2141_Zdiff": 99.5008
+   },
+   "previous_analytic_claim_Zdiff": 115.0,
+   "tag": "sim-fd2d"
+  },
+  "solver": {
+   "primary": "fd2d (scripts/fd2d.py) 2D quasi-static finite-volume Laplace, graded grid hmin 2.5um, python3.11 numpy/scipy SuperLU",
+   "crosscheck_openEMS": {
+    "version": "openEMS v0.0.35 / CSXCAD v0.6.2 (Debian 0.0.35+git20190103.6a75e98+dfsg.1-3.2)",
+    "script": "scripts/oems_cl.py",
+    "method": "3D FDTD half-structure PEC/PMC symmetry, MSLPort Z_ref, t=0 only (thick-trace probe undercounts current)",
+    "current_t0": {
+     "f_GHz": 5.0,
+     "Zodd": 58.19,
+     "Zeven": 73.11,
+     "Zdiff": 116.39,
+     "Zcomm": 36.55
+    },
+    "recommended_t0": {
+     "f_GHz": 5.0,
+     "Zodd": 52.42,
+     "Zeven": 73.67,
+     "Zdiff": 104.84,
+     "Zcomm": 36.84
+    },
+    "fd2d_same_t0": {
+     "current": {
+      "W": 0.28,
+      "S": 0.27,
+      "t": 0,
+      "hmin": 0.00125,
+      "Zodd": 59.016867265487505,
+      "Zeven": 72.3357071841943,
+      "Zdiff": 118.03373453097501,
+      "Zcomm": 36.16785359209715,
+      "eeff_odd": 2.48792113950815,
+      "eeff_even": 2.8369765014943638
+     },
+     "recommended": {
+      "W": 0.3,
+      "S": 0.17,
+      "t": 0,
+      "hmin": 0.00125,
+      "Zodd": 53.28048152442076,
+      "Zeven": 72.52290656123708,
+      "Zdiff": 106.56096304884151,
+      "Zcomm": 36.26145328061854,
+      "eeff_odd": 2.4553809857598097,
+      "eeff_even": 2.8637648498964032
+     }
+    }
+   },
+   "crosscheck_atlc": {
+    "version": "atlc 4.6.1 Debian",
+    "script": "scripts/atlc_run.py",
+    "current_bare_t35": {
+     "atlc_5um": 110.19,
+     "atlc_2.5um": 109.1,
+     "fd2d": 108.4
+    }
+   },
+   "gerber2ems": {
+    "repo": "https://github.com/antmicro/gerber2ems",
+    "sha": "61136c9299acc6f844f48b40b02c4dbb6ff01b14",
+    "date": "2026-12-11",
+    "used": false,
+    "why": "Gerber->openEMS 3D FDTD pipeline; uniform cross-section does not need gerber import; tested with openEMS v0.37 not Debian 0.0.35"
+   },
+   "sandboxes": "Daytona si-solver + si-oems, 4 vCPU/8 GB each, deleted after run"
+  },
+  "validation": {
+   "fd2d_vs_HJ_microstrip_50ohm": {
+    "HJ": 50.29,
+    "fd2d": 50.08,
+    "err_pct": -0.41,
+    "convergence": [
+     49.88,
+     50.02,
+     50.08
+    ]
+   },
+   "openEMS_vs_HJ": {
+    "openEMS": 50.48,
+    "err_pct": 0.4
+   },
+   "fd2d_vs_Cohn_coupled_stripline": {
+    "exact_Zodd": 55.23,
+    "fd2d_Zodd": 54.93,
+    "err_pct_odd": -0.53,
+    "err_pct_even": -0.37
+   },
+   "fd2d_vs_openEMS_t0_Zdiff_pct": {
+    "current": 1.42,
+    "recommended": 1.64
+   },
+   "fd2d_vs_atlc_t35_pct": 0.64,
+   "raw": "raw/validation.json (first run had Cohn-single reference formula bug, fixed)"
+  },
+  "via": {
+   "total_mm": 1.6,
+   "cases": [
+    {
+     "entry": "F.Cu",
+     "exit": "In2",
+     "stub_mm": 1.242,
+     "stub_mil": 48.9,
+     "f_res_GHz_Dk3.54": 32.1,
+     "x_Nyquist_2p5GHz": 12.8,
+     "x_5GHz": 6.4,
+     "TI_15mil_rule": "FAIL (>15 mil -> TI says back-drill)"
+    },
+    {
+     "entry": "F.Cu",
+     "exit": "In5",
+     "stub_mm": 0.376,
+     "stub_mil": 14.8,
+     "f_res_GHz_Dk3.54": 105.9,
+     "x_Nyquist_2p5GHz": 42.4,
+     "x_5GHz": 21.2,
+     "TI_15mil_rule": "PASS"
+    },
+    {
+     "entry": "B.Cu",
+     "exit": "In5",
+     "stub_mm": 1.242,
+     "stub_mil": 48.9,
+     "f_res_GHz_Dk3.54": 32.1,
+     "x_Nyquist_2p5GHz": 12.8,
+     "x_5GHz": 6.4,
+     "TI_15mil_rule": "FAIL (>15 mil -> TI says back-drill)"
+    },
+    {
+     "entry": "B.Cu",
+     "exit": "In2",
+     "stub_mm": 0.376,
+     "stub_mil": 14.8,
+     "f_res_GHz_Dk3.54": 105.9,
+     "x_Nyquist_2p5GHz": 42.4,
+     "x_5GHz": 21.2,
+     "TI_15mil_rule": "PASS"
+    },
+    {
+     "entry": "F.Cu",
+     "exit": "B.Cu",
+     "stub_mm": 0.0,
+     "note": "through transition, no stub"
+    }
+   ]
+  },
+  "length_match": {
+   "intra_pair_mm": 0.127,
+   "src": "TI SPRAAR7J p.16; SLLA414A p.4",
+   "inter_pair": "not required (SLLA414A p.4 NA)"
+  },
+  "impedance_target": {
+   "Zdiff": 90,
+   "tol": "+-15% per TI SLLA414A p.3-4; USB 3.2 spec clause NOT extracted"
+  }
+ }
+}

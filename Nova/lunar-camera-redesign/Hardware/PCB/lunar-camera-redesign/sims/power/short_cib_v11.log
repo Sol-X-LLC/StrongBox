@@ -1,0 +1,50 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * short_cib_v11
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                         0
+pin                                          0
+vpoc                                         0
+cvr                                          0
+c1                                           0
+c2                                           0
+c3                                           0
+c4                                           0
+c5                                           0
+coaxa                                        0
+x1                                           0
+coaxb                                        0
+vhead                                        0
+h1                                           0
+h2                                           0
+h3                                           0
+h4                                           0
+h5                                           0
+chr                                          0
+p                                          1.2
+g                                            0
+lfh#branch                                   0
+l1h#branch                                   0
+l2h#branch                                   0
+lx#branch                                    0
+lfc#branch                                   0
+l1c#branch                                   0
+l2c#branch                                   0
+vg#branch                                    0
+vp#branch                                    0
+vsense#branch                                0
+vrail#branch                                 0
+
+Note: No ".plot", ".print", or ".fourier" lines; no simulations run
+
+No. of Data Rows : 25042

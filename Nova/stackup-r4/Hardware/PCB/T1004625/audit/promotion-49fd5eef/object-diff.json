@@ -1,0 +1,161 @@
+{
+ "tracks": {
+  "base": 9069,
+  "cand": 9101,
+  "removed": 16,
+  "added": 48,
+  "removed_by": {
+   "DS5_DP In2.Cu w=0.14": 1,
+   "DS5_DM In2.Cu w=0.14": 1,
+   "DS4_DP In2.Cu w=0.14": 3,
+   "DS4_DP In2.Cu w=0.125": 3,
+   "DS4_DM In2.Cu w=0.14": 3,
+   "DS4_DM In2.Cu w=0.125": 3,
+   "DS8_DM In2.Cu w=0.14": 1,
+   "DS8_DP In2.Cu w=0.14": 1
+  },
+  "added_by": {
+   "DS5_DP In2.Cu w=0.14": 2,
+   "DS5_DP In2.Cu w=0.16": 1,
+   "DS5_DM In2.Cu w=0.16": 1,
+   "DS5_DM In2.Cu w=0.14": 2,
+   "DS4_DP In2.Cu w=0.125": 6,
+   "DS4_DP In2.Cu w=0.14": 6,
+   "DS4_DP In2.Cu w=0.16": 6,
+   "DS4_DM In2.Cu w=0.125": 6,
+   "DS4_DM In2.Cu w=0.16": 6,
+   "DS4_DM In2.Cu w=0.14": 6,
+   "DS8_DM In2.Cu w=0.16": 1,
+   "DS8_DM In2.Cu w=0.14": 2,
+   "DS8_DP In2.Cu w=0.14": 2,
+   "DS8_DP In2.Cu w=0.16": 1
+  },
+  "geometry_without_width_removed": 16,
+  "geometry_without_width_added": 48,
+  "changed_nets": [
+   "DS4_DM",
+   "DS4_DP",
+   "DS5_DM",
+   "DS5_DP",
+   "DS8_DM",
+   "DS8_DP"
+  ],
+  "ss_nets_total": [
+   "DS3_HRX_N",
+   "DS3_HRX_P",
+   "DS3_HTX_N",
+   "DS3_HTX_P",
+   "DS4_HRX_N",
+   "DS4_HRX_P",
+   "DS4_HTX_N",
+   "DS4_HTX_P",
+   "DS5_HRX_N",
+   "DS5_HRX_P",
+   "DS5_HTX_N",
+   "DS5_HTX_P",
+   "DS6_HRX_N",
+   "DS6_HRX_P",
+   "DS6_HTX_N",
+   "DS6_HTX_P",
+   "DS7_HRX_N",
+   "DS7_HRX_P",
+   "DS7_HTX_N",
+   "DS7_HTX_P",
+   "DS8_HRX_N",
+   "DS8_HRX_P",
+   "DS8_HTX_N",
+   "DS8_HTX_P",
+   "USA_HRX_N",
+   "USA_HRX_P",
+   "USA_HTX_N",
+   "USA_HTX_P",
+   "USB_HRX_N",
+   "USB_HRX_P",
+   "USB_HTX_N",
+   "USB_HTX_P"
+  ],
+  "ss_segments_identical": {
+   "base": 1178,
+   "differing": 0
+  }
+ },
+ "vias": {
+  "base": 1451,
+  "cand": 1451,
+  "removed": 0,
+  "added": 0,
+  "removed_by": {},
+  "added_by": {}
+ },
+ "pads": {
+  "base": 2365,
+  "cand": 2405,
+  "removed": 32,
+  "added": 72,
+  "removed_by": {
+   "U1 pad 89 GND drill=0.3 size=0.6": 16,
+   "U2 pad 89 GND drill=0.3 size=0.6": 16
+  },
+  "added_by": {
+   "U1 pad 89 GND drill=0.3 size=0.6": 36,
+   "U2 pad 89 GND drill=0.3 size=0.6": 36
+  }
+ },
+ "footprints": {
+  "base": 544,
+  "cand": 544,
+  "removed": 0,
+  "added": 0,
+  "removed_by": {},
+  "added_by": {}
+ },
+ "zones": {
+  "base": 57,
+  "cand": 57,
+  "removed": 0,
+  "added": 0,
+  "removed_by": {},
+  "added_by": {}
+ },
+ "drawings": {
+  "base": 2968,
+  "cand": 2968,
+  "removed": 0,
+  "added": 0,
+  "removed_by": {},
+  "added_by": {}
+ },
+ "pad_net_map": {
+  "base_pads": 2130,
+  "cand_pads": 2130,
+  "keys_differing": 0,
+  "net_differs": 0
+ },
+ "nets": {
+  "base": 442,
+  "cand": 442,
+  "symmetric_difference": []
+ },
+ "hubs_mm": {
+  "U1": [
+   70.0,
+   37.0
+  ],
+  "U2": [
+   70.0,
+   93.0
+  ]
+ },
+ "zone_fill_xor": {
+  "+1V2_A@In4.Cu": {
+   "xor_area_mm2": 10.196,
+   "pieces": 23,
+   "max_half_extent_from_hub_mm": 2.7
+  },
+  "+1V2_B@In4.Cu": {
+   "xor_area_mm2": 10.196,
+   "pieces": 23,
+   "max_half_extent_from_hub_mm": 2.7
+  }
+ }
+}

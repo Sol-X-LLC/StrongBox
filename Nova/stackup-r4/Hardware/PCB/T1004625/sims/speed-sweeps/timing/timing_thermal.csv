@@ -1,0 +1,48 @@
+shard,sandbox,status,rc,start_utc,end_utc,image,vcpu,mem_GiB,create_s,upload_s,setup_s,solve_s,harvest_s,delete_s,total_s,deleted
+th-main-holesnovia,,"ERROR create_s rc=1: u/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_sync/daytona.py"", line 462, in create
+    return self._create(
+           ^^^^^^^^^^^^^
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 224, in sync_wrapper
+    process_n_raise_exception(e)
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 156, in process_n_raise_exception
+    raise create_daytona_error(
+daytona.common.errors.DaytonaBadRequestError: Failed to create sandbox: Total disk limit exceeded.",,2026-12-26T00:38:35+00:00,2026-12-26T00:38:52+00:00,python:3.12-bookworm,2,4,17.2,,,,,,17.2,
+th-main-holesvia,,"ERROR create_s rc=1: u/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_sync/daytona.py"", line 462, in create
+    return self._create(
+           ^^^^^^^^^^^^^
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 224, in sync_wrapper
+    process_n_raise_exception(e)
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 156, in process_n_raise_exception
+    raise create_daytona_error(
+daytona.common.errors.DaytonaBadRequestError: Failed to create sandbox: Total disk limit exceeded.",,2026-12-26T00:38:35+00:00,2026-12-26T00:38:52+00:00,python:3.12-bookworm,2,4,17.3,,,,,,17.3,
+th-rad-edgevia,,"ERROR create_s rc=1: u/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_sync/daytona.py"", line 462, in create
+    return self._create(
+           ^^^^^^^^^^^^^
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 224, in sync_wrapper
+    process_n_raise_exception(e)
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 156, in process_n_raise_exception
+    raise create_daytona_error(
+daytona.common.errors.DaytonaBadRequestError: Failed to create sandbox: Total disk limit exceeded.",,2026-12-26T00:38:35+00:00,2026-12-26T00:38:52+00:00,python:3.12-bookworm,2,4,17.3,,,,,,17.3,
+th-ccx-b,,"ERROR create_s rc=1: u/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_sync/daytona.py"", line 462, in create
+    return self._create(
+           ^^^^^^^^^^^^^
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 224, in sync_wrapper
+    process_n_raise_exception(e)
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 156, in process_n_raise_exception
+    raise create_daytona_error(
+daytona.common.errors.DaytonaBadRequestError: Failed to create sandbox: Total disk limit exceeded.",,2026-12-26T00:38:35+00:00,2026-12-26T00:38:52+00:00,python:3.12-bookworm,2,4,17.5,,,,,,17.5,
+th-conv-back,,"ERROR create_s rc=1: u/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_sync/daytona.py"", line 462, in create
+    return self._create(
+           ^^^^^^^^^^^^^
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 224, in sync_wrapper
+    process_n_raise_exception(e)
+  File ""/home/ubuntu/tools/daytona-lane/.venv/lib/python3.12/site-packages/daytona/_utils/errors.py"", line 156, in process_n_raise_exception
+    raise create_daytona_error(
+daytona.common.errors.DaytonaBadRequestError: Failed to create sandbox: Total disk limit exceeded.",,2026-12-26T00:38:35+00:00,2026-12-26T00:38:53+00:00,python:3.12-bookworm,2,4,17.6,,,,,,17.6,
+th-conv-novia,22800ff9-dcad-4cf0-82ac-3b17ac45cd28,ok,0,2026-12-26T00:38:35+00:00,2026-12-26T00:40:13+00:00,python:3.12-bookworm,2,4,18.0,28.1,16.0,28.5,3.6,4.4,98.4,True
+th-rad-holesnovia,949b32a9-0779-4391-9c0d-d60048fdcd14,ok,0,2026-12-26T00:38:35+00:00,2026-12-26T00:40:21+00:00,python:3.12-bookworm,2,4,18.4,29.9,15.3,31.2,8.3,2.4,105.6,True
+th-rad-backsidevia,19ebbd16-f310-43b7-bb7e-d58baf1e78d3,ok,0,2026-12-26T00:38:35+00:00,2026-12-26T00:40:21+00:00,python:3.12-bookworm,2,4,18.5,29.7,17.0,31.3,7.0,2.2,105.8,True
+th-rad-holesvia,caf5020a-6904-45ce-8107-29551c54d3ec,ok,0,2026-12-26T00:38:35+00:00,2026-12-26T00:40:21+00:00,python:3.12-bookworm,2,4,18.1,30.8,16.3,31.6,7.6,2.0,106.3,True
+th-main-edgevia,94634cf4-5efa-4c7b-b0a8-454b077b0ffb,ok,0,2026-12-26T00:38:35+00:00,2026-12-26T00:40:42+00:00,python:3.12-bookworm,2,4,18.6,29.0,16.1,56.1,5.0,2.4,127.0,True
+th-ccx-a,cc2fbe3d-f7bb-4eba-b89c-0b6c015f1154,ok,0,2026-12-26T00:38:35+00:00,2026-12-26T00:40:43+00:00,python:3.12-bookworm,2,4,18.4,30.4,16.2,56.2,5.1,2.0,128.4,True
+th-main-backsidevia,30ed893b-6995-46d1-a851-74ee2026f70d,ok,0,2026-12-26T00:38:35+00:00,2026-12-26T00:40:43+00:00,python:3.12-bookworm,2,4,17.9,30.9,16.1,56.1,5.6,1.9,128.5,True

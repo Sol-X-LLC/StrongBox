@@ -1,0 +1,192 @@
+{
+ "tag": "rogers",
+ "stackup": "8L RO4003C/RO4450F 1.600 mm, foil-laminated outer [as in board file]",
+ "stackup_source_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "board_sha256": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+ "mux_model": {
+  "R_ohm": 4.57,
+  "C_total_pF": 1.126
+ },
+ "evidence": "CALCULATED cascade (2D lossy lines + behavioural mux + lumped vias) with SIMULATED 3D slices; nothing measured",
+ "freq": "10 MHz..10 GHz step 10 MHz",
+ "roughness_rq_um": 1.0,
+ "channels": {
+  "MOST_UNCOUPLED_SS__J8_RX2_to_hub_DS8_HRX": {
+   "description": "USB-C J8 -> J8_RX2 3D slice (9.9 mm, 0 % coupled, P leg 2 vias F-B-F, N leg none) -> HD3SS3220 mux model -> 69.13 mm F.Cu (93.5 % coupled) -> hub DS8 RX",
+   "length_mm": 79.0,
+   "elements": [
+    "ESD TPD4E02B04 0.25 pF/line (lumped)",
+    "slice J8_RX2 (3D)",
+    "loss of slice copper 9.9 mm",
+    "mux HD3SS3220 model",
+    "pair F.Cu 64.6 mm",
+    "uncoupled F.Cu 4.5 mm"
+   ],
+   "sdd21_db": {
+    "0.24GHz": -0.65,
+    "1.25GHz": -1.22,
+    "2.5GHz": -3.33,
+    "5GHz": -11.44,
+    "10GHz": -18.85
+   },
+   "sdd11_worst_db_0p1_to_2p5GHz": [
+    -5.24,
+    2.34
+   ],
+   "sdd11_worst_db_0p1_to_5GHz": [
+    -3.3,
+    3.32
+   ],
+   "sdd22_worst_db_0p1_to_2p5GHz": [
+    -5.31,
+    2.3
+   ],
+   "scd21_db": {
+    "0.24GHz": -38.41,
+    "2.5GHz": -18.43,
+    "5GHz": -12.26
+   },
+   "scd21_worst_db_to_5GHz": [
+    -12.26,
+    5.0
+   ],
+   "phase_delay_p_ps": 541.24,
+   "phase_delay_n_ps": 521.14,
+   "intra_pair_skew_ps_phase": 20.1,
+   "tdt_delay_p_ps": 537.03,
+   "tdt_delay_n_ps": 512.56,
+   "intra_pair_skew_ps_tdt": 24.47,
+   "eye_estimate_5Gbps_board_only_after_ref_CTLE": {
+    "eye_height_mV": 358.2,
+    "eye_width_ps": 150.0,
+    "eye_width_UI": 0.75
+   },
+   "eye_estimate_5Gbps_board_plus_7dB_cable_plus_6p5dB_far_end_after_ref_CTLE": {
+    "eye_height_mV": 95.9,
+    "eye_width_ps": 93.8,
+    "eye_width_UI": 0.469
+   }
+  },
+  "IN5_OVER_SPLIT_IN4__J1_RX2_to_hubA_USA_HRX": {
+   "description": "USB-C J1 -> J1_RX2 3D slice (9.9 mm; 5.4 mm on In5 next to split In4 POWER, 2 vias/leg) -> mux model -> via (stub 1.11 mm) -> 44.7 mm In2 (74.1 % coupled) -> via -> hub upstream RX",
+   "length_mm": 56.9,
+   "elements": [
+    "ESD TPD4E02B04 0.25 pF/line (lumped)",
+    "slice J1_RX2 (3D)",
+    "loss of slice copper 9.9 mm",
+    "mux HD3SS3220 model",
+    "via F-In2 + 1.11 mm stub (lumped)",
+    "pair In2.Cu 33.1 mm",
+    "uncoupled In2.Cu 11.6 mm",
+    "via In2-F + stub (lumped)",
+    "pair F.Cu 2.3 mm"
+   ],
+   "sdd21_db": {
+    "0.24GHz": -0.58,
+    "1.25GHz": -1.1,
+    "2.5GHz": -1.57,
+    "5GHz": -7.33,
+    "10GHz": -19.06
+   },
+   "sdd11_worst_db_0p1_to_2p5GHz": [
+    -12.02,
+    2.5
+   ],
+   "sdd11_worst_db_0p1_to_5GHz": [
+    -2.11,
+    4.84
+   ],
+   "sdd22_worst_db_0p1_to_2p5GHz": [
+    -12.46,
+    2.5
+   ],
+   "scd21_db": {
+    "0.24GHz": -79.55,
+    "2.5GHz": -54.22,
+    "5GHz": -35.39
+   },
+   "scd21_worst_db_to_5GHz": [
+    -35.12,
+    4.95
+   ],
+   "phase_delay_p_ps": 453.12,
+   "phase_delay_n_ps": 452.79,
+   "intra_pair_skew_ps_phase": 0.33,
+   "tdt_delay_p_ps": 447.14,
+   "tdt_delay_n_ps": 446.33,
+   "intra_pair_skew_ps_tdt": 0.81,
+   "eye_estimate_5Gbps_board_only_after_ref_CTLE": {
+    "eye_height_mV": 374.1,
+    "eye_width_ps": 156.2,
+    "eye_width_UI": 0.781
+   },
+   "eye_estimate_5Gbps_board_plus_7dB_cable_plus_6p5dB_far_end_after_ref_CTLE": {
+    "eye_height_mV": 110.1,
+    "eye_width_ps": 106.3,
+    "eye_width_UI": 0.531
+   }
+  },
+  "USB2_LAYER_SKEW__DS4_DP_DM": {
+   "description": "USB2 DS4: DP 9.6 F + 11.3 In2 + 57.0 In5, 3 vias; DM 6.6 F + 63.6 B + 7.8 In2, 5 vias (legs on different layers, 0 % coupled)",
+   "length_mm": 78.0,
+   "elements": [
+    "P F.Cu 9.6 mm / N F.Cu 6.6 mm (uncoupled legs)",
+    "P In2.Cu 11.3 mm / N B.Cu 63.6 mm (uncoupled legs)",
+    "P In5.Cu 57.0 mm / N In2.Cu 7.8 mm (uncoupled legs)",
+    "via barrels: P 3 vias, N 5 vias, 1.565 mm each (lumped)",
+    "2 extra via barrels on N"
+   ],
+   "sdd21_db": {
+    "0.24GHz": -0.38,
+    "1.25GHz": -0.69,
+    "2.5GHz": -1.36,
+    "5GHz": -2.43,
+    "10GHz": -5.3
+   },
+   "sdd11_worst_db_0p1_to_2p5GHz": [
+    -11.21,
+    1.69
+   ],
+   "sdd11_worst_db_0p1_to_5GHz": [
+    -11.16,
+    2.8
+   ],
+   "sdd22_worst_db_0p1_to_2p5GHz": [
+    -11.04,
+    1.67
+   ],
+   "scd21_db": {
+    "0.24GHz": -39.83,
+    "2.5GHz": -15.32,
+    "5GHz": -11.06
+   },
+   "scd21_worst_db_to_5GHz": [
+    -10.76,
+    4.44
+   ],
+   "phase_delay_p_ps": 530.12,
+   "phase_delay_n_ps": 516.48,
+   "intra_pair_skew_ps_phase": 13.64,
+   "tdt_delay_p_ps": 524.45,
+   "tdt_delay_n_ps": 503.76,
+   "intra_pair_skew_ps_tdt": 20.69,
+   "intra_pair_skew_ps_sum_of_delays": {
+    "P_ps": 511.1,
+    "N_ps": 489.6,
+    "skew_ps": 21.4,
+    "skew_ps_without_via_barrels": 41.1,
+    "tpd_ps_per_mm": {
+     "F.Cu": 5.578,
+     "B.Cu": 5.578,
+     "In2.Cu": 6.267,
+     "In5.Cu": 6.267
+    }
+   },
+   "eye_estimate_480Mbps_board_only": {
+    "eye_height_mV": 777.5,
+    "eye_width_ps": 2083.3,
+    "eye_width_UI": 1.0
+   }
+  }
+ }
+}

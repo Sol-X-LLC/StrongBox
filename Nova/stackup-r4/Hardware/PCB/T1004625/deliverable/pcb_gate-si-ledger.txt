@@ -1,0 +1,222 @@
+G0 HEAD PASS
+    board 266763e364b8
+    branch Xmas-Token-Maxxing head bbe28808, re-read 2026-12-27T23:35:46Z
+    stackup block 362c79ae475c (impedance, loss, delay and thermal results are bound to this hash as well as to the board hash)
+G1 PROVENANCE PASS
+    tags: PROMPT 1 DERIVED 0 ASSUMED 1 BLOCKED 0
+    OPEN R1 [ASSUMED] SS/USB2 intra-pair skew <= 0.12 mm; pair copper coupled toward full le
+G2 RULECHECK PASS
+    necessary, not sufficient: a clean rule check says nothing about coupling, skew, temperature or mounts
+G3 DIFFPAIR FAIL
+    DS3 coupled over 79.0% of its length, below 80%: not a controlled pair there
+    DS6 coupled over 79.1% of its length, below 80%: not a controlled pair there
+    UNMEASURED: DS3/A: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 4.49 + In2.Cu 75.95, 4 layer change(s); N: B.Cu 2.84 + F.Cu 4.11 + In2.Cu 74.36, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS3/B: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 6.35 + In2.Cu 75.95, 4 layer change(s); N: B.Cu 4.85 + F.Cu 3.97 + In2.Cu 74.36, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS4/A: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 4.70 + In2.Cu 80.86, 4 layer change(s); N: B.Cu 2.34 + F.Cu 4.11 + In2.Cu 79.90, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS4/B: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 6.56 + In2.Cu 80.86, 4 layer change(s); N: B.Cu 4.35 + F.Cu 3.97 + In2.Cu 79.90, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS5/A: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 4.49 + In2.Cu 90.75, 4 layer change(s); N: B.Cu 2.84 + F.Cu 4.11 + In2.Cu 89.09, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS5/B: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 6.35 + In2.Cu 90.75, 4 layer change(s); N: B.Cu 4.85 + F.Cu 3.97 + In2.Cu 89.09, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS6/A: legs on different layers or vias (P: B.Cu 72.66 + F.Cu 6.63, 4 layer change(s); N: B.Cu 73.90 + F.Cu 5.41, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS6/B: legs on different layers or vias (P: B.Cu 72.66 + F.Cu 8.49, 4 layer change(s); N: B.Cu 75.91 + F.Cu 5.28, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS7/A: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 4.70 + In2.Cu 84.83, 4 layer change(s); N: B.Cu 2.34 + F.Cu 4.11 + In2.Cu 83.89, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS7/B: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 6.56 + In2.Cu 84.83, 4 layer change(s); N: B.Cu 4.35 + F.Cu 3.97 + In2.Cu 83.89, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS8/A: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 4.49 + In2.Cu 95.49, 4 layer change(s); N: B.Cu 2.84 + F.Cu 4.11 + In2.Cu 93.86, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: DS8/B: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 6.35 + In2.Cu 95.49, 4 layer change(s); N: B.Cu 4.85 + F.Cu 3.97 + In2.Cu 93.86, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: USA/A: legs on different layers or vias (P: B.Cu 77.31 + F.Cu 5.49, 4 layer change(s); N: B.Cu 78.67 + F.Cu 4.11, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: USA/B: legs on different layers or vias (P: B.Cu 77.31 + F.Cu 7.36, 4 layer change(s); N: B.Cu 80.67 + F.Cu 3.97, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: USB/A: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 4.69 + In2.Cu 66.03, 4 layer change(s); N: B.Cu 2.34 + F.Cu 4.11 + In2.Cu 65.14, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    UNMEASURED: USB/B: legs on different layers or vias (P: B.Cu 0.80 + F.Cu 6.56 + In2.Cu 66.03, 4 layer change(s); N: B.Cu 4.35 + F.Cu 3.97 + In2.Cu 65.14, 4 layer change(s)): a millimetre match is not a time match, and the delay cannot be priced (missing: B.Cu, F.Cu, In2.Cu, via barrel (via_ps_per_mm and stackup rows))
+    board has 72 name-suffix pair candidates; ledger declares 72 channels
+    DS3_HRX/A P 63.136 N 63.136 skew 0.000 mm (budget 0.12)
+    DS3_HRX coupled 87.8% of 63.1 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS3_HTX/A P 65.314 N 65.314 skew 0.000 mm (budget 0.12)
+    DS3_HTX coupled 100.0% of 65.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS4_HRX/A P 58.666 N 58.658 skew 0.007 mm (budget 0.12)
+    DS4_HRX coupled 95.4% of 58.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS4_HTX/A P 58.099 N 58.099 skew 0.000 mm (budget 0.12)
+    DS4_HTX coupled 100.0% of 58.1 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS5_HRX/A P 66.164 N 66.149 skew 0.015 mm (budget 0.12)
+    DS5_HRX coupled 99.0% of 66.1 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS5_HTX/A P 65.551 N 65.486 skew 0.065 mm (budget 0.12)
+    DS5_HTX coupled 98.3% of 65.5 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS6_HRX/A P 60.275 N 60.290 skew 0.015 mm (budget 0.12)
+    DS6_HRX coupled 98.5% of 60.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS6_HTX/A P 61.236 N 61.186 skew 0.050 mm (budget 0.12)
+    DS6_HTX coupled 92.0% of 61.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS7_HRX/A P 61.224 N 61.239 skew 0.015 mm (budget 0.12)
+    DS7_HRX coupled 98.9% of 61.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS7_HTX/A P 62.944 N 62.956 skew 0.012 mm (budget 0.12)
+    DS7_HTX coupled 96.8% of 62.9 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS8_HRX/A P 69.631 N 69.646 skew 0.015 mm (budget 0.12)
+    DS8_HRX coupled 99.3% of 69.6 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS8_HTX/A P 68.036 N 68.059 skew 0.023 mm (budget 0.12)
+    DS8_HTX coupled 97.8% of 68.1 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J1_RX1/A P 14.281 N 14.320 skew 0.039 mm (budget 0.12)
+    J1_RX1 coupled 86.7% of 14.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J1_RX2/A P 11.947 N 11.947 skew 0.000 mm (budget 0.12)
+    J1_RX2 coupled 94.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J1_TX1/A P 6.728 N 6.728 skew 0.000 mm (budget 0.12)
+    J1_TX1 coupled 86.3% of 6.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J1_TX2/A P 12.356 N 12.337 skew 0.019 mm (budget 0.12)
+    J1_TX2 coupled 84.3% of 12.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J2_RX1/A P 14.281 N 14.320 skew 0.039 mm (budget 0.12)
+    J2_RX1 coupled 86.7% of 14.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J2_RX2/A P 11.947 N 11.947 skew 0.000 mm (budget 0.12)
+    J2_RX2 coupled 94.7% of 12.1 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J2_TX1/A P 6.728 N 6.728 skew 0.000 mm (budget 0.12)
+    J2_TX1 coupled 86.3% of 6.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J2_TX2/A P 12.356 N 12.341 skew 0.015 mm (budget 0.12)
+    J2_TX2 coupled 84.6% of 12.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J3_RX1/A P 14.461 N 14.455 skew 0.006 mm (budget 0.12)
+    J3_RX1 coupled 81.0% of 14.5 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J3_RX2/A P 11.925 N 11.925 skew 0.000 mm (budget 0.12)
+    J3_RX2 coupled 94.7% of 12.0 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J3_TX1/A P 6.769 N 6.769 skew 0.000 mm (budget 0.12)
+    J3_TX1 coupled 86.4% of 6.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J3_TX2/A P 12.258 N 12.243 skew 0.015 mm (budget 0.12)
+    J3_TX2 coupled 83.2% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J4_RX1/A P 14.461 N 14.455 skew 0.006 mm (budget 0.12)
+    J4_RX1 coupled 81.0% of 14.5 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J4_RX2/A P 11.847 N 11.847 skew 0.000 mm (budget 0.12)
+    J4_RX2 coupled 94.7% of 12.0 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J4_TX1/A P 6.769 N 6.769 skew 0.000 mm (budget 0.12)
+    J4_TX1 coupled 86.4% of 6.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J4_TX2/A P 12.258 N 12.243 skew 0.015 mm (budget 0.12)
+    J4_TX2 coupled 83.2% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J5_RX1/A P 14.265 N 14.327 skew 0.062 mm (budget 0.12)
+    J5_RX1 coupled 87.1% of 14.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J5_RX2/A P 11.847 N 11.847 skew 0.000 mm (budget 0.12)
+    J5_RX2 coupled 94.7% of 12.0 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J5_TX1/A P 6.692 N 6.692 skew 0.000 mm (budget 0.12)
+    J5_TX1 coupled 86.4% of 6.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J5_TX2/A P 12.258 N 12.243 skew 0.015 mm (budget 0.12)
+    J5_TX2 coupled 83.2% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J6_RX1/A P 14.461 N 14.455 skew 0.006 mm (budget 0.12)
+    J6_RX1 coupled 81.0% of 14.5 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J6_RX2/A P 11.925 N 11.925 skew 0.000 mm (budget 0.12)
+    J6_RX2 coupled 94.7% of 12.0 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J6_TX1/A P 6.769 N 6.769 skew 0.000 mm (budget 0.12)
+    J6_TX1 coupled 86.4% of 6.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J6_TX2/A P 12.249 N 12.264 skew 0.015 mm (budget 0.12)
+    J6_TX2 coupled 90.6% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J7_RX1/A P 14.329 N 14.391 skew 0.062 mm (budget 0.12)
+    J7_RX1 coupled 87.1% of 14.4 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J7_RX2/A P 11.847 N 11.847 skew 0.000 mm (budget 0.12)
+    J7_RX2 coupled 94.7% of 12.0 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J7_TX1/A P 6.769 N 6.769 skew 0.000 mm (budget 0.12)
+    J7_TX1 coupled 86.4% of 6.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J7_TX2/A P 12.247 N 12.262 skew 0.015 mm (budget 0.12)
+    J7_TX2 coupled 90.6% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J8_RX1/A P 14.463 N 14.457 skew 0.006 mm (budget 0.12)
+    J8_RX1 coupled 81.0% of 14.5 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J8_RX2/A P 11.847 N 11.847 skew 0.000 mm (budget 0.12)
+    J8_RX2 coupled 94.7% of 12.0 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J8_TX1/A P 6.769 N 6.769 skew 0.000 mm (budget 0.12)
+    J8_TX1 coupled 86.4% of 6.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J8_TX2/A P 12.256 N 12.241 skew 0.015 mm (budget 0.12)
+    J8_TX2 coupled 84.5% of 12.2 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    USA_HRX/A P 49.444 N 49.429 skew 0.015 mm (budget 0.12)
+    USA_HRX coupled 98.6% of 49.4 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    USA_HTX/A P 47.951 N 47.936 skew 0.015 mm (budget 0.12)
+    USA_HTX coupled 90.0% of 47.9 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    USB_HRX/A P 47.260 N 47.275 skew 0.015 mm (budget 0.12)
+    USB_HRX coupled 98.3% of 47.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    USB_HTX/A P 46.460 N 46.490 skew 0.030 mm (budget 0.12)
+    USB_HTX coupled 89.3% of 46.5 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J1_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J1_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J1_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J1_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J2_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J2_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J2_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J2_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J3_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J3_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J3_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J3_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J4_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J4_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J4_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J4_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J5_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J5_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J5_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J5_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J6_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J6_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J6_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J6_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J7_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J7_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J7_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J7_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J8_TX1_M/A P 2.708 N 2.634 skew 0.074 mm (budget 0.12)
+    J8_TX1_M coupled 90.5% of 2.7 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    J8_TX2_M/A P 2.704 N 2.704 skew 0.000 mm (budget 0.12)
+    J8_TX2_M coupled 97.8% of 2.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS3/A P 81.237 N 81.309 skew 0.072 mm (budget 0.12)
+    to price a split pair give diff_pairs.delay_ps_per_mm per layer (from the field-solver run on this stackup), via_ps_per_mm, delay_stackup_sha256, and each channel budget_ps from a requirement; better, route both legs on the same layers through the same vias
+    DS3/B P 83.097 N 83.183 skew 0.086 mm (budget 0.12)
+    DS3 coupled 79.0% of 83.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS4/A P 86.355 N 86.345 skew 0.010 mm (budget 0.12)
+    DS4/B P 88.215 N 88.219 skew 0.004 mm (budget 0.12)
+    DS4 coupled 88.3% of 88.9 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS5/A P 96.042 N 96.035 skew 0.008 mm (budget 0.12)
+    DS5/B P 97.902 N 97.909 skew 0.007 mm (budget 0.12)
+    DS5 coupled 85.1% of 97.9 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS6/A P 79.295 N 79.310 skew 0.015 mm (budget 0.12)
+    DS6/B P 81.156 N 81.185 skew 0.029 mm (budget 0.12)
+    DS6 coupled 79.1% of 81.8 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS7/A P 90.324 N 90.339 skew 0.015 mm (budget 0.12)
+    DS7/B P 92.184 N 92.213 skew 0.029 mm (budget 0.12)
+    DS7 coupled 88.6% of 92.9 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    DS8/A P 100.775 N 100.808 skew 0.033 mm (budget 0.12)
+    DS8/B P 102.635 N 102.682 skew 0.048 mm (budget 0.12)
+    DS8 coupled 85.7% of 102.6 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    USA/A P 82.802 N 82.772 skew 0.029 mm (budget 0.12)
+    USA/B P 84.662 N 84.647 skew 0.015 mm (budget 0.12)
+    USA coupled 88.7% of 85.3 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    USB/A P 71.528 N 71.586 skew 0.058 mm (budget 0.12)
+    USB/B P 73.388 N 73.461 skew 0.072 mm (budget 0.12)
+    USB coupled 80.4% of 74.1 mm, worse leg (need >= 80%, partner centre within 0.48 mm)
+    skew UNMEASURED, coupling FAIL
+G4 CLAIMS FAIL
+    STALE: claim C4 was taken on board 49fd5eef, the board is now 266763e3
+    STALE: claim C5 was taken on board 49fd5eef, the board is now 266763e3
+G5 MECH UNMEASURED
+    UNMEASURED: ledger has no "mounts" section and no not_applicable reason for G5
+G6 BOM UNMEASURED
+    UNMEASURED: ledger has no "bom" section and no not_applicable reason for G6
+G7 THERMAL UNMEASURED
+    UNMEASURED: ledger has no "thermal" section and no not_applicable reason for G7
+G8 POWER UNMEASURED
+    UNMEASURED: ledger has no "power" section and no not_applicable reason for G8
+G9 HARNESS UNMEASURED
+    UNMEASURED: ledger has no "harness" section and no not_applicable reason for G9
+G10 FAB UNMEASURED
+    UNMEASURED: ledger has no "fab" section and no not_applicable reason for G10
+G11 CHANGE PASS
+G12 LANES UNMEASURED
+    UNMEASURED: ledger has no "lanes" section and no not_applicable reason for G12
+G13 STACKUP UNMEASURED
+    UNMEASURED: no required thickness on record (ledger stackup.thickness_mm with its tolerance, from a requirement)
+    UNMEASURED: 34 channel-layer(s) have pair copper not over ground (worst: DS6, 3.2 mm on B.Cu) and no limit is stated (stackup.off_ground_max_mm with ref_req, from a requirement); per pair: pcb_measure.py refplane
+    UNMEASURED: ledger has no "stackup" section: no maker construction per dielectric row and no laminate temperature record
+    UNMEASURED: pairs run on B.Cu and no impedance solution covers that layer
+    UNMEASURED: pairs run on F.Cu and no impedance solution covers that layer
+    UNMEASURED: pairs run on In2.Cu and no impedance solution covers that layer
+    ledger has no "stackup" section: only the checks the board file alone supports were run
+    rows sum to 1.577 mm copper + dielectric, 1.617 mm with solder mask; the file declares 1.617 mm
+    pairs on B.Cu: nearest copper layer In6.Cu at 0.200 mm; 321.7 mm over ground, 0.0 mm over another net, 17.2 mm over no copper
+    pairs on F.Cu: nearest copper layer In1.Cu at 0.200 mm; 2129.1 mm over ground, 0.0 mm over another net, 25.2 mm over no copper
+    pairs on In2.Cu: nearest copper layer In3.Cu at 0.187 mm; 1618.7 mm over ground, 0.0 mm over another net, 18.1 mm over no copper
+    thickness UNMEASURED, reference planes UNMEASURED, materials UNMEASURED, impedance UNMEASURED
+    a cross-section solve supports "the cross-section solves to N ohm" and nothing about the routed channel
+G14 SIM UNMEASURED
+    UNMEASURED: ledger has no "sims" section and no not_applicable reason for G14
+G15 DELIVERABLE PASS
+    KiCad files: 6 footprint, 1 kicad_pcb, 1 kicad_sch, 1 kicad_symbol_lib; format tokens read from each file
+    manifest: 119 listed, 119 on disk
+    complete files in the right format are a delivery, not a release: "fab-ready" still needs G10
+RESULT: 5 PASS, 2 FAIL, 9 UNMEASURED, 0 NA -> exit 2

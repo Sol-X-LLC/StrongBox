@@ -1,0 +1,498 @@
+{
+ "tpd_ps_per_mm": {
+  "old_outer": 5.53,
+  "old_inner": 6.27,
+  "new_outer": 5.562,
+  "new_inner": 6.675
+ },
+ "skew": {
+  "note": "total copper skew between the two legs of a pair from per-layer lengths; vias excluded; USB2 = channels without RX/TX in the name",
+  "usb2_worst": [
+   {
+    "chan": "DS4",
+    "old_ps": 44.2,
+    "new_ps": 66.8,
+    "delta_ps": 22.6,
+    "outer_P": "9.6",
+    "inner_P": "68.3",
+    "outer_N": "70.2",
+    "inner_N": "7.8"
+   },
+   {
+    "chan": "USB",
+    "old_ps": -36.4,
+    "new_ps": -54.8,
+    "delta_ps": -18.4,
+    "outer_P": "59.0",
+    "inner_P": "13.5",
+    "outer_N": "9.8",
+    "inner_N": "62.7"
+   },
+   {
+    "chan": "DS8",
+    "old_ps": 24.1,
+    "new_ps": 29.9,
+    "delta_ps": 5.8,
+    "outer_P": "4.6",
+    "inner_P": "108.3",
+    "outer_N": "17.7",
+    "inner_N": "92.9"
+   },
+   {
+    "chan": "DS5",
+    "old_ps": 21.5,
+    "new_ps": 27.6,
+    "delta_ps": 6.1,
+    "outer_P": "3.1",
+    "inner_P": "113.2",
+    "outer_N": "17.7",
+    "inner_N": "96.9"
+   },
+   {
+    "chan": "DS7",
+    "old_ps": 5.4,
+    "new_ps": 8.1,
+    "delta_ps": 2.7,
+    "outer_P": "23.1",
+    "inner_P": "60.2",
+    "outer_N": "30.4",
+    "inner_N": "52.9"
+   },
+   {
+    "chan": "USA",
+    "old_ps": -4.1,
+    "new_ps": -6.8,
+    "delta_ps": -2.6,
+    "outer_P": "14.6",
+    "inner_P": "57.0",
+    "outer_N": "7.3",
+    "inner_N": "64.1"
+   }
+  ],
+  "usb2_over_6p9ps_old": 4,
+  "usb2_over_6p9ps_new": 5,
+  "usb2_n": 8,
+  "ss_worst": [
+   {
+    "chan": "J3_RX2",
+    "old_ps": 3.2,
+    "new_ps": 5.1,
+    "delta_ps": 1.9,
+    "outer_P": "4.3",
+    "inner_P": "5.1",
+    "outer_N": "9.5",
+    "inner_N": "0"
+   },
+   {
+    "chan": "J7_RX2",
+    "old_ps": 2.8,
+    "new_ps": 4.2,
+    "delta_ps": 1.4,
+    "outer_P": "5.6",
+    "inner_P": "3.8",
+    "outer_N": "9.4",
+    "inner_N": "0"
+   },
+   {
+    "chan": "J4_TX2",
+    "old_ps": -1.8,
+    "new_ps": -2.4,
+    "delta_ps": -0.6,
+    "outer_P": "17.9",
+    "inner_P": "19.3",
+    "outer_N": "16.3",
+    "inner_N": "21.0"
+   },
+   {
+    "chan": "J5_TX2",
+    "old_ps": -1.5,
+    "new_ps": -1.7,
+    "delta_ps": -0.2,
+    "outer_P": "8.5",
+    "inner_P": "4.2",
+    "outer_N": "8.2",
+    "inner_N": "4.7"
+   }
+  ],
+  "ss_n": 64,
+  "ss_max_abs_old": 3.2,
+  "ss_max_abs_new": 5.1
+ },
+ "in5_reference": {
+  "in5_pair_copper_mm": 232.7,
+  "in5_without_GND_copper_on_In6_mm": 9.5,
+  "in5_over_In4_region_mm": {
+   "+1V2_A": 2.2,
+   "+1V2_B": 3.0,
+   "+3V3_A": 68.6,
+   "+3V3_B": 83.1,
+   "+5V_A": 24.8,
+   "+5V_B": 40.7,
+   "None": 10.2
+  },
+  "share_with_solid_In6_GND_pct": 95.9
+ },
+ "loss_dB_per_inch_2p5GHz": {
+  "note": "existing routed geometry; conductor: Wheeler incremental inductance on xs2d + Hammerstad roughness Rq 1.0 um (ASSUMED); dielectric: datasheet Df; no glass-weave, via or connector loss",
+  "table": {
+   "RO4003C/RO4450F (current)": {
+    "ms": {
+     "cond": 0.197,
+     "diel": 0.028,
+     "total": 0.225
+    },
+    "sl": {
+     "cond": 0.293,
+     "diel": 0.04,
+     "total": 0.333
+    }
+   },
+   "Isola 370HR (chosen)": {
+    "ms": {
+     "cond": 0.209,
+     "diel": 0.172,
+     "total": 0.381
+    },
+    "sl": {
+     "cond": 0.314,
+     "diel": 0.244,
+     "total": 0.557
+    }
+   },
+   "Isola 185HR": {
+    "ms": {
+     "cond": 0.208,
+     "diel": 0.163,
+     "total": 0.372
+    },
+    "sl": {
+     "cond": 0.312,
+     "diel": 0.231,
+     "total": 0.544
+    }
+   },
+   "ITEQ IT-180A": {
+    "ms": {
+     "cond": 0.215,
+     "diel": 0.127,
+     "total": 0.342
+    },
+    "sl": {
+     "cond": 0.323,
+     "diel": 0.18,
+     "total": 0.503
+    }
+   },
+   "Shengyi S1000-2M (1 GHz)": {
+    "ms": {
+     "cond": 0.221,
+     "diel": 0.159,
+     "total": 0.38
+    },
+    "sl": {
+     "cond": 0.335,
+     "diel": 0.223,
+     "total": 0.558
+    }
+   },
+   "Isola FR408HR": {
+    "ms": {
+     "cond": 0.201,
+     "diel": 0.071,
+     "total": 0.272
+    },
+    "sl": {
+     "cond": 0.299,
+     "diel": 0.102,
+     "total": 0.401
+    }
+   },
+   "Isola I-Speed": {
+    "ms": {
+     "cond": 0.2,
+     "diel": 0.046,
+     "total": 0.245
+    },
+    "sl": {
+     "cond": 0.298,
+     "diel": 0.065,
+     "total": 0.363
+    }
+   },
+   "TUC TU-872 SLK (5 GHz)": {
+    "ms": {
+     "cond": 0.206,
+     "diel": 0.064,
+     "total": 0.27
+    },
+    "sl": {
+     "cond": 0.308,
+     "diel": 0.091,
+     "total": 0.399
+    }
+   },
+   "Megtron 4 (1 GHz)": {
+    "ms": {
+     "cond": 0.204,
+     "diel": 0.04,
+     "total": 0.243
+    },
+    "sl": {
+     "cond": 0.304,
+     "diel": 0.056,
+     "total": 0.36
+    }
+   },
+   "Megtron 6 (13 GHz)": {
+    "ms": {
+     "cond": 0.199,
+     "diel": 0.035,
+     "total": 0.235
+    },
+    "sl": {
+     "cond": 0.297,
+     "diel": 0.051,
+     "total": 0.347
+    }
+   },
+   "Arlon 85N polyimide (1 MHz)": {
+    "ms": {
+     "cond": 0.216,
+     "diel": 0.069,
+     "total": 0.285
+    },
+    "sl": {
+     "cond": 0.327,
+     "diel": 0.097,
+     "total": 0.424
+    }
+   }
+  }
+ },
+ "ss_channel_loss_2p5GHz": {
+  "added_dB_per_inch": {
+   "outer": 0.138,
+   "inner": 0.207
+  },
+  "n": 48,
+  "worst": [
+   {
+    "channel": "DS3_HRX",
+    "length_mm": 64.78,
+    "rogers_sdd21_dB": -1.67,
+    "added_dielectric_loss_dB": 0.53,
+    "fr4_sdd21_est_dB": -2.2
+   },
+   {
+    "channel": "DS7_HTX",
+    "length_mm": 59.46,
+    "rogers_sdd21_dB": -1.51,
+    "added_dielectric_loss_dB": 0.48,
+    "fr4_sdd21_est_dB": -1.99
+   },
+   {
+    "channel": "DS6_HTX",
+    "length_mm": 59.66,
+    "rogers_sdd21_dB": -1.5,
+    "added_dielectric_loss_dB": 0.48,
+    "fr4_sdd21_est_dB": -1.98
+   },
+   {
+    "channel": "DS4_HRX",
+    "length_mm": 56.44,
+    "rogers_sdd21_dB": -1.39,
+    "added_dielectric_loss_dB": 0.45,
+    "fr4_sdd21_est_dB": -1.84
+   },
+   {
+    "channel": "DS8_HRX",
+    "length_mm": 69.13,
+    "rogers_sdd21_dB": -1.34,
+    "added_dielectric_loss_dB": 0.38,
+    "fr4_sdd21_est_dB": -1.72
+   },
+   {
+    "channel": "DS8_HTX",
+    "length_mm": 67.61,
+    "rogers_sdd21_dB": -1.32,
+    "added_dielectric_loss_dB": 0.37,
+    "fr4_sdd21_est_dB": -1.69
+   }
+  ],
+  "note": "rogers_sdd21 = SIMULATED cascade from si/results/channels_after.csv (board 23ebad30, Rogers stackup); FR-4 estimate adds only the dielectric-loss difference (CALCULATED); impedance and delay changes not re-cascaded"
+ },
+ "pth_fatigue_ipc_tr_579": {
+  "cases": {
+   "0..+125 C operating (owner-confirmed floor), 370HR z-CTE 45 ppm/C": {
+    "Kd=1.0, plating 20 um": {
+     "stress_MPa": 173,
+     "strain_pct": 0.328,
+     "Nf": 130000
+    },
+    "Kd=1.0, plating 25 um": {
+     "stress_MPa": 173,
+     "strain_pct": 0.323,
+     "Nf": 140000
+    },
+    "Kd=2.5, plating 20 um": {
+     "stress_MPa": 173,
+     "strain_pct": 0.819,
+     "Nf": 2400
+    },
+    "Kd=2.5, plating 25 um": {
+     "stress_MPa": 173,
+     "strain_pct": 0.808,
+     "Nf": 2500
+    }
+   },
+   "-40..+125 C, 370HR z-CTE 45 ppm/C": {
+    "Kd=1.0, plating 20 um": {
+     "stress_MPa": 174,
+     "strain_pct": 0.44,
+     "Nf": 25000
+    },
+    "Kd=1.0, plating 25 um": {
+     "stress_MPa": 174,
+     "strain_pct": 0.435,
+     "Nf": 26000
+    },
+    "Kd=2.5, plating 20 um": {
+     "stress_MPa": 174,
+     "strain_pct": 1.099,
+     "Nf": 1100
+    },
+    "Kd=2.5, plating 25 um": {
+     "stress_MPa": 174,
+     "strain_pct": 1.087,
+     "Nf": 1100
+    }
+   },
+   "-40..+125 C, generic FR-4 z-CTE 70 ppm/C": {
+    "Kd=1.0, plating 20 um": {
+     "stress_MPa": 176,
+     "strain_pct": 0.852,
+     "Nf": 2100
+    },
+    "Kd=1.0, plating 25 um": {
+     "stress_MPa": 176,
+     "strain_pct": 0.847,
+     "Nf": 2200
+    },
+    "Kd=2.5, plating 20 um": {
+     "stress_MPa": 176,
+     "strain_pct": 2.13,
+     "Nf": 230
+    },
+    "Kd=2.5, plating 25 um": {
+     "stress_MPa": 176,
+     "strain_pct": 2.117,
+     "Nf": 230
+    }
+   },
+   "-40..+125 C, RO4003C 46 ppm/C": {
+    "Kd=1.0, plating 20 um": {
+     "stress_MPa": 174,
+     "strain_pct": 0.456,
+     "Nf": 21000
+    },
+    "Kd=1.0, plating 25 um": {
+     "stress_MPa": 174,
+     "strain_pct": 0.451,
+     "Nf": 22000
+    },
+    "Kd=2.5, plating 20 um": {
+     "stress_MPa": 174,
+     "strain_pct": 1.14,
+     "Nf": 960
+    },
+    "Kd=2.5, plating 25 um": {
+     "stress_MPa": 174,
+     "strain_pct": 1.128,
+     "Nf": 990
+    }
+   },
+   "-55..+125 C, 370HR": {
+    "Kd=1.0, plating 20 um": {
+     "stress_MPa": 174,
+     "strain_pct": 0.482,
+     "Nf": 16000
+    },
+    "Kd=1.0, plating 25 um": {
+     "stress_MPa": 174,
+     "strain_pct": 0.477,
+     "Nf": 17000
+    },
+    "Kd=2.5, plating 20 um": {
+     "stress_MPa": 174,
+     "strain_pct": 1.204,
+     "Nf": 840
+    },
+    "Kd=2.5, plating 25 um": {
+     "stress_MPa": 174,
+     "strain_pct": 1.192,
+     "Nf": 860
+    }
+   },
+   "-173..+127 C lunar surface unheated, 370HR 45 ppm/C (CTE at cryo not published)": {
+    "Kd=1.0, plating 20 um": {
+     "stress_MPa": 176,
+     "strain_pct": 0.817,
+     "Nf": 2400
+    },
+    "Kd=1.0, plating 25 um": {
+     "stress_MPa": 176,
+     "strain_pct": 0.812,
+     "Nf": 2500
+    },
+    "Kd=2.5, plating 20 um": {
+     "stress_MPa": 176,
+     "strain_pct": 2.043,
+     "Nf": 250
+    },
+    "Kd=2.5, plating 25 um": {
+     "stress_MPa": 176,
+     "strain_pct": 2.031,
+     "Nf": 250
+    }
+   }
+  },
+  "geometry": "0.2 mm drill, 1.6 mm board (8:1)",
+  "constants": "EE 3.5 GPa, ECu 82.7 GPa, E'Cu 0.69 GPa, Sy 172 MPa, Su 276 MPa, Df 0.30, aCu 17 ppm/C: UNVERIFIED-FROM-MEMORY (IPC-TR-579 typical values); Kd = strain concentration 1.0 (ideal barrel) / 2.5 (model lower bound for quality factor effects)",
+  "caveat": "model validated for 0.25-0.5 mm holes; published accuracy 50-200 %; fatigue equation constants from Brillhart et al. (IPC 2002) per out/evidence/EVIDENCE.md; no coupon data -> life is CALCULATED, cycles-to-failure UNMEASURED"
+ },
+ "screw_lock_board_growth": {
+  "area_cm2": {
+   "clamp_150x140": 210.0,
+   "screw_lock_150x182": 273.0,
+   "ratio": 1.3
+  },
+  "boards_per_18x24_panel": {
+   "clamp_150x140": 6,
+   "screw_lock_150x182": 6,
+   "assumption": "usable 420 x 570 mm, 5 mm gap"
+  },
+  "per_board_usd_area_scaled": {
+   "high-Tg FR-4 (this stackup)": {
+    "qty_5_10": [
+     65,
+     143
+    ],
+    "qty_100": [
+     23,
+     46
+    ]
+   },
+   "all-Rogers (previous)": {
+    "qty_5_10": [
+     299,
+     858
+    ],
+    "qty_100": [
+     104,
+     273
+    ]
+   }
+  },
+  "note": "ESTIMATE: prototype prices scale with area (+30 %); at panel quantity the count per panel decides"
+ }
+}

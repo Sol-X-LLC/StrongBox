@@ -1,0 +1,8 @@
+written      bbe.kicad_pcb  c9da2fddd851 -> a1aa48c4bef0
+written      bbe.kicad_pro  bf4ef59c7db7 -> 6499c6a8366c
+written      si-geometry.json  e3b0c44298fc -> cb3214916e6a
+stackup: 8L Rogers RO4003C core + RO4450F bondply, construction R1, 1.620 mm (1.6 nom +/-10 %), foil-bonded outer, single lamination; pressed thickness ASSUMED, fabricator confirmation owed [final]
+unchanged    bbe.kicad_pcb  a1aa48c4bef0 -> a1aa48c4bef0
+unchanged    bbe.kicad_pro  6499c6a8366c -> 6499c6a8366c
+unchanged    si-geometry.json  cb3214916e6a -> cb3214916e6a
+stackup: 8L Rogers RO4003C core + RO4450F bondply, construction R1, 1.620 mm (1.6 nom +/-10 %), foil-bonded outer, single lamination; pressed thickness ASSUMED, fabricator confirmation owed [final]

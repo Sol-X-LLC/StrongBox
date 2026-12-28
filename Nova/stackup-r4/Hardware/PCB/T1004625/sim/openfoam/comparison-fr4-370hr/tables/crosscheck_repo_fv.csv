@@ -1,0 +1,4 @@
+load,k_scale,openfoam_case,openfoam_hub_rise_max_K,openfoam_hub_rise_mean_K,openfoam_heat_W,repo_fv_hub_rise_max_K,repo_fv_hub_rise_mean_K,repo_fv_heat_W,mean_rise_difference_pct,max_rise_difference_pct
+design,0.5,old_X_design_70_base_k05,19.85,18.44,3.173,22.46,21.36,3.246,-13.7,-11.6
+design,1.0,old_X_design_70_base_k1,11.21,10.48,3.173,12.61,12.04,3.246,-13.0,-11.1
+typical,0.5,old_X_typical_70_base_k05,12.76,11.85,1.891,14.45,13.75,1.951,-13.8,-11.7

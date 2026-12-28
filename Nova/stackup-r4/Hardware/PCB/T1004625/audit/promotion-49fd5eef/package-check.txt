@@ -1,0 +1,4 @@
+a0ee2393590fd956cd00de509d7fcc6b2f20149be98558eba1205fdde9b8b887  deliverable/T1004625-kicad10-deliverable.zip
+zip sha256 a0ee2393590fd956cd00de509d7fcc6b2f20149be98558eba1205fdde9b8b887; files checked against the manifest(s): 119; problems: 0
+VERIFY-ZIP: PASS
+generate_bom.py --check exit 0

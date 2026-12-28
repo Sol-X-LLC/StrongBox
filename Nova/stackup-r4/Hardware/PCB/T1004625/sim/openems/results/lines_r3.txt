@@ -1,0 +1,11 @@
+F.Cu pair 0.14 0.11 Zdiff 88.6 Zse 54.87 eeff 2.781 IL/100mm {'0.24GHz': 0.252, '1.25GHz': 0.841, '2.5GHz': 1.496, '5GHz': 2.692, '7.5GHz': 3.777, '10GHz': 4.796} 88.64
+B.Cu pair 0.14 0.11 Zdiff 88.6 Zse 54.87 eeff 2.781 IL/100mm {'0.24GHz': 0.252, '1.25GHz': 0.841, '2.5GHz': 1.496, '5GHz': 2.692, '7.5GHz': 3.777, '10GHz': 4.796} 88.64
+In2.Cu pair 0.11 0.13 Zdiff 88.2 Zse 49.45 eeff 4.005 IL/100mm {'0.24GHz': 0.377, '1.25GHz': 1.226, '2.5GHz': 2.176, '5GHz': 3.907, '7.5GHz': 5.477, '10GHz': 6.949} 88.28
+In5.Cu pair 0.11 0.13 Zdiff 88.2 Zse 49.45 eeff 4.005 IL/100mm {'0.24GHz': 0.377, '1.25GHz': 1.226, '2.5GHz': 2.176, '5GHz': 3.907, '7.5GHz': 5.477, '10GHz': 6.949} 88.28
+F.Cu single 0.14 1.5 Zdiff None Zse 59.54 eeff 3.062 IL/100mm {'0.24GHz': 0.222, '1.25GHz': 0.779, '2.5GHz': 1.409, '5GHz': 2.579, '7.5GHz': 3.665, '10GHz': 4.702} None
+F.Cu single 0.1 1.5 Zdiff None Zse 67.51 eeff 3.017 IL/100mm {'0.24GHz': 0.23, '1.25GHz': 0.796, '2.5GHz': 1.435, '5GHz': 2.617, '7.5GHz': 3.709, '10GHz': 4.749} None
+B.Cu single 0.14 1.5 Zdiff None Zse 59.54 eeff 3.062 IL/100mm {'0.24GHz': 0.222, '1.25GHz': 0.779, '2.5GHz': 1.409, '5GHz': 2.579, '7.5GHz': 3.665, '10GHz': 4.702} None
+B.Cu single 0.1 1.5 Zdiff None Zse 67.51 eeff 3.017 IL/100mm {'0.24GHz': 0.23, '1.25GHz': 0.796, '2.5GHz': 1.435, '5GHz': 2.617, '7.5GHz': 3.709, '10GHz': 4.749} None
+In2.Cu single 0.11 1.5 Zdiff None Zse 50.44 eeff 4.001 IL/100mm {'0.24GHz': 0.351, '1.25GHz': 1.16, '2.5GHz': 2.069, '5GHz': 3.732, '7.5GHz': 5.25, '10GHz': 6.679} None
+In2.Cu single 0.1 1.5 Zdiff None Zse 52.54 eeff 4.002 IL/100mm {'0.24GHz': 0.357, '1.25GHz': 1.173, '2.5GHz': 2.091, '5GHz': 3.767, '7.5GHz': 5.296, '10GHz': 6.734} None
+In5.Cu single 0.1 1.5 Zdiff None Zse 52.54 eeff 4.002 IL/100mm {'0.24GHz': 0.357, '1.25GHz': 1.173, '2.5GHz': 2.091, '5GHz': 3.767, '7.5GHz': 5.296, '10GHz': 6.734} None

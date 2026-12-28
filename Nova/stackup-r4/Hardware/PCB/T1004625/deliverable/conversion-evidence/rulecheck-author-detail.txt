@@ -1,0 +1,10 @@
+== /home/kicad/ev/gates-author-r3/erc.json 10.0.9 T1004625-Orin-Camera-Connection.kicad_sch
+   erc violations 0 excluded 0 {}
+   ignored_checks: 4 ['single_global_label', 'four_way_junction', 'simulation_model_issue', 'footprint_filter']
+   included_severities: ['error', 'warning', 'exclusion']
+== /home/kicad/ev/gates-author-r3/drc.json 10.0.9 T1004625-Orin-Camera-Connection.kicad_pcb
+   violations 0 excluded 0 {}
+   unconnected_items 0 excluded 0 {}
+   schematic_parity 0 excluded 0 {}
+   ignored_checks: 5 ['missing_courtyard', 'track_not_centered_on_via', 'tuning_profile_track_geometries', 'footprint_filters_mismatch', 'footprint_type_mismatch']
+   included_severities: ['error', 'warning', 'exclusion']

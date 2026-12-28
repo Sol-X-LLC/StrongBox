@@ -1,0 +1,5 @@
+case,hub_cell_mm,cells,hub_rise_max_K,hub_rise_mean_K,T_board_max_C,energy_closure,solver_s,rows_sha256,board_sha256
+m_design_70_h3_250,0.25,1422720,18.75,17.58,88.75,-1.6e-11,18.4,bf458058,f0d31c22
+m_design_70_h3_125,0.125,1774080,19.37,18.45,89.37,-1.9e-12,33.5,bf458058,f0d31c22
+m_design_70_h3_0625,0.0625,2580480,20.42,19.84,90.42,1.9e-11,342.5,bf458058,f0d31c22
+m_design_70_h3_0313,0.03125,4608000,20.83,20.29,90.83,-4.8e-11,634.6,bf458058,f0d31c22

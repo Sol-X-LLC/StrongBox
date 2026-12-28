@@ -1,0 +1,541 @@
+case,family,hottest_ref,value,P_W,board_T_under_part_C,rated_min_C,rated_max_C,margin_to_max_K,verdict_vs_operating_rating,junction_estimate_C,theta_source
+E_design_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,82.31,-40,125,42.7,PASS,,
+E_design_70,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.27,-40,85,-5.3,FAIL,91.9,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+E_design_70,Micro-Fit header,J11,SYNC to Orin J30,0.0,80.46,-40,105,24.5,PASS,,
+E_design_70,TVS,D9,SMBJ6.0A,0.0,73.68,-55,150,76.3,PASS,,
+E_design_70,USB mux,UM8,HD3SS3220IRNHR,0.065,84.62,-40,85,0.4,PASS,85.6,"junction-to-board, recalled, UNVERIFIED"
+E_design_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,82.31,-30,85,2.7,PASS,,
+E_design_70,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.34,-40,125,47.7,PASS,79.3,"junction-to-board, recalled, UNVERIFIED"
+E_design_70,chip resistor,R8007,1.5k 1%,0.0167,85.31,-55,155,69.7,PASS,,
+E_design_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.69,-40,125,51.3,PASS,,
+E_design_70,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,75.0,-40,125,50.0,PASS,75.5,"junction-to-board, recalled, UNVERIFIED"
+E_design_70,ferrite,FB201,220R@100MHz,0.0007,73.35,-55,125,51.7,PASS,,
+E_design_70,inductor,L202,0.47uH,0.0264,75.93,-40,125,49.1,PASS,,
+E_design_70,logic,US2,SN74LVC244AQPWRQ1,0.02,74.71,-40,125,50.3,PASS,,
+E_design_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,81.78,-55,125,43.2,PASS,,
+E_design_70,port switch,UP6,TPS2553QDBVRQ1,0.0052,74.08,-40,125,50.9,PASS,74.3,"junction-to-board, recalled, UNVERIFIED"
+E_design_70_coarse,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,81.26,-40,125,43.7,PASS,,
+E_design_70_coarse,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,88.97,-40,85,-4.0,FAIL,90.6,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+E_design_70_coarse,Micro-Fit header,J11,SYNC to Orin J30,0.0,79.56,-40,105,25.4,PASS,,
+E_design_70_coarse,TVS,D9,SMBJ6.0A,0.0,73.46,-55,150,76.5,PASS,,
+E_design_70_coarse,USB mux,UM8,HD3SS3220IRNHR,0.065,82.76,-40,85,2.2,PASS,83.7,"junction-to-board, recalled, UNVERIFIED"
+E_design_70_coarse,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,81.47,-30,85,3.5,PASS,,
+E_design_70_coarse,buck Q1,U7,TPS62813QWRWYRQ1,0.0793,77.14,-40,125,47.9,PASS,79.1,"junction-to-board, recalled, UNVERIFIED"
+E_design_70_coarse,chip resistor,R8007,1.5k 1%,0.0167,82.35,-55,155,72.7,PASS,,
+E_design_70_coarse,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.47,-40,125,51.5,PASS,,
+E_design_70_coarse,eFuse Q1,U3,TPS25940AQRVCRQ1,0.0352,73.98,-40,125,51.0,PASS,74.5,"junction-to-board, recalled, UNVERIFIED"
+E_design_70_coarse,ferrite,FB201,220R@100MHz,0.0007,73.07,-55,125,51.9,PASS,,
+E_design_70_coarse,inductor,L202,0.47uH,0.0264,75.28,-40,125,49.7,PASS,,
+E_design_70_coarse,logic,US2,SN74LVC244AQPWRQ1,0.02,74.34,-40,125,50.7,PASS,,
+E_design_70_coarse,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,80.82,-55,125,44.2,PASS,,
+E_design_70_coarse,port switch,UP6,TPS2553QDBVRQ1,0.0052,73.83,-40,125,51.2,PASS,74.0,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,95.48,-40,125,29.5,PASS,,
+E_usb900_70,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,91.82,-40,85,-6.8,FAIL,93.4,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+E_usb900_70,Micro-Fit header,J9,PWR 5.2V IN,0.5499,118.5,-40,105,-13.5,FAIL,,
+E_usb900_70,TVS,D9,SMBJ6.0A,0.0,93.28,-55,150,56.7,PASS,,
+E_usb900_70,USB mux,UM8,HD3SS3220IRNHR,0.065,96.9,-40,85,-11.9,FAIL,97.9,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0243,96.01,-30,85,-11.0,FAIL,,
+E_usb900_70,buck Q1,U5,TPS62813QWRWYRQ1,0.053,85.23,-40,125,39.8,PASS,86.6,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70,chip resistor,R8007,1.5k 1%,0.0167,98.26,-55,155,56.7,PASS,,
+E_usb900_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,76.05,-40,125,49.0,PASS,,
+E_usb900_70,eFuse Q1,U3,TPS25940AQRVCRQ1,0.3849,104.62,-40,125,20.4,PASS,110.4,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70,ferrite,FB102,220R@100MHz,0.0001,76.4,-55,125,48.6,PASS,,
+E_usb900_70,inductor,L101,0.47uH,0.0177,83.1,-40,125,41.9,PASS,,
+E_usb900_70,logic,US1,SN74LVC244AQPWRQ1,0.02,80.25,-40,125,44.8,PASS,,
+E_usb900_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,94.8,-55,125,30.2,PASS,,
+E_usb900_70,port switch,UP5,TPS2553QDBVRQ1,0.1094,87.21,-40,125,37.8,PASS,91.6,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70_coarse,ESD array,D801,TPD4E02B04QDQARQ1,0.0,92.89,-40,125,32.1,PASS,,
+E_usb900_70_coarse,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.4,-40,85,-5.4,FAIL,92.0,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+E_usb900_70_coarse,Micro-Fit header,J9,PWR 5.2V IN,0.5499,113.52,-40,105,-8.5,FAIL,,
+E_usb900_70_coarse,TVS,D9,SMBJ6.0A,0.0,92.61,-55,150,57.4,PASS,,
+E_usb900_70_coarse,USB mux,UM8,HD3SS3220IRNHR,0.065,93.49,-40,85,-8.5,FAIL,94.5,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70_coarse,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0243,93.36,-30,85,-8.4,FAIL,,
+E_usb900_70_coarse,buck Q1,U5,TPS62813QWRWYRQ1,0.053,84.12,-40,125,40.9,PASS,85.4,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70_coarse,chip resistor,R127,20.0k 1%,0.0,97.08,-55,155,57.9,PASS,,
+E_usb900_70_coarse,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,75.57,-40,125,49.4,PASS,,
+E_usb900_70_coarse,eFuse Q1,U3,TPS25940AQRVCRQ1,0.3849,99.89,-40,125,25.1,PASS,105.7,"junction-to-board, recalled, UNVERIFIED"
+E_usb900_70_coarse,ferrite,FB102,220R@100MHz,0.0001,76.07,-55,125,48.9,PASS,,
+E_usb900_70_coarse,inductor,L101,0.47uH,0.0177,82.08,-40,125,42.9,PASS,,
+E_usb900_70_coarse,logic,US1,SN74LVC244AQPWRQ1,0.02,79.35,-40,125,45.7,PASS,,
+E_usb900_70_coarse,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,92.0,-55,125,33.0,PASS,,
+E_usb900_70_coarse,port switch,UP6,TPS2553QDBVRQ1,0.1094,85.34,-40,125,39.7,PASS,89.7,"junction-to-board, recalled, UNVERIFIED"
+a_design_0,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,11.12,-40,125,113.9,PASS,,
+a_design_0,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,20.22,-40,85,64.8,PASS,21.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+a_design_0,Micro-Fit header,J11,SYNC to Orin J30,0.0,9.34,-40,105,95.7,PASS,,
+a_design_0,TVS,D9,SMBJ6.0A,0.0,3.55,-55,150,146.4,PASS,,
+a_design_0,USB mux,UM7,HD3SS3220IRNHR,0.065,13.52,-40,85,71.5,PASS,14.5,"junction-to-board, recalled, UNVERIFIED"
+a_design_0,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,11.12,-30,85,73.9,PASS,,
+a_design_0,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,7.27,-40,125,117.7,PASS,9.3,"junction-to-board, recalled, UNVERIFIED"
+a_design_0,chip resistor,R8007,1.5k 1%,0.0167,14.13,-55,155,140.9,PASS,,
+a_design_0,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,3.62,-40,125,121.4,PASS,,
+a_design_0,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,4.84,-40,125,120.2,PASS,5.4,"junction-to-board, recalled, UNVERIFIED"
+a_design_0,ferrite,FB201,220R@100MHz,0.0007,3.25,-55,125,121.8,PASS,,
+a_design_0,inductor,L202,0.47uH,0.0264,5.86,-40,125,119.1,PASS,,
+a_design_0,logic,US2,SN74LVC244AQPWRQ1,0.02,4.41,-40,125,120.6,PASS,,
+a_design_0,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,10.62,-55,125,114.4,PASS,,
+a_design_0,port switch,UP6,TPS2553QDBVRQ1,0.0052,3.93,-40,125,121.1,PASS,4.1,"junction-to-board, recalled, UNVERIFIED"
+a_design_25,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,35.87,-40,125,89.1,PASS,,
+a_design_25,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,45.21,-40,85,39.8,PASS,46.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+a_design_25,Micro-Fit header,J11,SYNC to Orin J30,0.0,34.1,-40,105,70.9,PASS,,
+a_design_25,TVS,D9,SMBJ6.0A,0.0,28.53,-55,150,121.5,PASS,,
+a_design_25,USB mux,UM7,HD3SS3220IRNHR,0.065,38.3,-40,85,46.7,PASS,39.3,"junction-to-board, recalled, UNVERIFIED"
+a_design_25,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,35.86,-30,85,49.1,PASS,,
+a_design_25,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,32.26,-40,125,92.7,PASS,34.2,"junction-to-board, recalled, UNVERIFIED"
+a_design_25,chip resistor,R8007,1.5k 1%,0.0167,38.88,-55,155,116.1,PASS,,
+a_design_25,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,28.6,-40,125,96.4,PASS,,
+a_design_25,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,29.82,-40,125,95.2,PASS,30.3,"junction-to-board, recalled, UNVERIFIED"
+a_design_25,ferrite,FB201,220R@100MHz,0.0007,28.23,-55,125,96.8,PASS,,
+a_design_25,inductor,L202,0.47uH,0.0264,30.85,-40,125,94.2,PASS,,
+a_design_25,logic,US2,SN74LVC244AQPWRQ1,0.02,29.35,-40,125,95.7,PASS,,
+a_design_25,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,35.38,-55,125,89.6,PASS,,
+a_design_25,port switch,UP6,TPS2553QDBVRQ1,0.0052,28.9,-40,125,96.1,PASS,29.1,"junction-to-board, recalled, UNVERIFIED"
+a_design_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,80.32,-40,125,44.7,PASS,,
+a_design_70,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.18,-40,85,-5.2,FAIL,91.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+a_design_70,Micro-Fit header,J11,SYNC to Orin J30,0.0,78.59,-40,105,26.4,PASS,,
+a_design_70,TVS,D9,SMBJ6.0A,0.0,73.49,-55,150,76.5,PASS,,
+a_design_70,USB mux,UM7,HD3SS3220IRNHR,0.065,82.83,-40,85,2.2,PASS,83.8,"junction-to-board, recalled, UNVERIFIED"
+a_design_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,80.32,-30,85,4.7,PASS,,
+a_design_70,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.24,-40,125,47.8,PASS,79.2,"junction-to-board, recalled, UNVERIFIED"
+a_design_70,chip resistor,R8007,1.5k 1%,0.0167,83.34,-55,155,71.7,PASS,,
+a_design_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.57,-40,125,51.4,PASS,,
+a_design_70,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,74.76,-40,125,50.2,PASS,75.3,"junction-to-board, recalled, UNVERIFIED"
+a_design_70,ferrite,FB201,220R@100MHz,0.0007,73.18,-55,125,51.8,PASS,,
+a_design_70,inductor,L202,0.47uH,0.0264,75.82,-40,125,49.2,PASS,,
+a_design_70,logic,US2,SN74LVC244AQPWRQ1,0.02,74.21,-40,125,50.8,PASS,,
+a_design_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,79.85,-55,125,45.2,PASS,,
+a_design_70,port switch,UP6,TPS2553QDBVRQ1,0.0052,73.83,-40,125,51.2,PASS,74.0,"junction-to-board, recalled, UNVERIFIED"
+a_design_70_k1,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,76.2,-40,125,48.8,PASS,,
+a_design_70_k1,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,81.43,-40,85,3.6,PASS,83.1,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+a_design_70_k1,Micro-Fit header,J11,SYNC to Orin J30,0.0,75.32,-40,105,29.7,PASS,,
+a_design_70_k1,TVS,D9,SMBJ6.0A,0.0,72.31,-55,150,77.7,PASS,,
+a_design_70_k1,USB mux,UM7,HD3SS3220IRNHR,0.065,77.4,-40,85,7.6,PASS,78.4,"junction-to-board, recalled, UNVERIFIED"
+a_design_70_k1,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,76.2,-30,85,8.8,PASS,,
+a_design_70_k1,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,74.15,-40,125,50.8,PASS,76.1,"junction-to-board, recalled, UNVERIFIED"
+a_design_70_k1,chip resistor,R8007,1.5k 1%,0.0167,77.71,-55,155,77.3,PASS,,
+a_design_70_k1,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,72.86,-40,125,52.1,PASS,,
+a_design_70_k1,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,72.9,-40,125,52.1,PASS,73.4,"junction-to-board, recalled, UNVERIFIED"
+a_design_70_k1,ferrite,FB201,220R@100MHz,0.0007,72.55,-55,125,52.5,PASS,,
+a_design_70_k1,inductor,L202,0.47uH,0.0264,73.5,-40,125,51.5,PASS,,
+a_design_70_k1,logic,US2,SN74LVC244AQPWRQ1,0.02,72.88,-40,125,52.1,PASS,,
+a_design_70_k1,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,75.95,-55,125,49.0,PASS,,
+a_design_70_k1,port switch,UP8,TPS2553QDBVRQ1,0.0052,72.96,-40,125,52.0,PASS,73.2,"junction-to-board, recalled, UNVERIFIED"
+a_typical_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,74.97,-40,125,50.0,PASS,,
+a_typical_70,HX3 hub,U2,CYUSB3314-88LTXI Hub B,0.644,82.99,-40,85,2.0,PASS,84.0,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+a_typical_70,Micro-Fit header,J11,SYNC to Orin J30,0.0,73.77,-40,105,31.2,PASS,,
+a_typical_70,TVS,D9,SMBJ6.0A,0.0,72.19,-55,150,77.8,PASS,,
+a_typical_70,USB mux,UM8,HD3SS3220IRNHR,0.015,74.91,-40,85,10.1,PASS,75.1,"junction-to-board, recalled, UNVERIFIED"
+a_typical_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0011,74.95,-30,85,10.0,PASS,,
+a_typical_70,buck Q1,U8,TPS62813QWRWYRQ1,0.0511,74.6,-40,125,50.4,PASS,75.9,"junction-to-board, recalled, UNVERIFIED"
+a_typical_70,chip resistor,R8007,1.5k 1%,0.0167,77.98,-55,155,77.0,PASS,,
+a_typical_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,72.27,-40,125,52.7,PASS,,
+a_typical_70,eFuse Q1,U4,TPS25940AQRVCRQ1,0.023,73.04,-40,125,52.0,PASS,73.4,"junction-to-board, recalled, UNVERIFIED"
+a_typical_70,ferrite,FB201,220R@100MHz,0.0003,72.03,-55,125,53.0,PASS,,
+a_typical_70,inductor,L202,0.47uH,0.017,73.7,-40,125,51.3,PASS,,
+a_typical_70,logic,US2,SN74LVC244AQPWRQ1,0.02,73.03,-40,125,52.0,PASS,,
+a_typical_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,74.54,-55,125,50.5,PASS,,
+a_typical_70,port switch,UP6,TPS2553QDBVRQ1,0.005,72.55,-40,125,52.5,PASS,72.7,"junction-to-board, recalled, UNVERIFIED"
+a_INFO_design_m40,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,-28.55,-40,125,153.6,PASS,,
+a_INFO_design_m40,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,-19.77,-40,85,104.8,PASS,-18.1,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+a_INFO_design_m40,Micro-Fit header,J11,SYNC to Orin J30,0.0,-30.35,-40,105,135.3,PASS,,
+a_INFO_design_m40,TVS,D9,SMBJ6.0A,0.0,-36.44,-55,150,186.4,PASS,,
+a_INFO_design_m40,USB mux,UM7,HD3SS3220IRNHR,0.065,-26.19,-40,85,111.2,PASS,-25.2,"junction-to-board, recalled, UNVERIFIED"
+a_INFO_design_m40,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,-28.55,-30,85,113.5,FAIL,,
+a_INFO_design_m40,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,-32.71,-40,125,157.7,PASS,-30.7,"junction-to-board, recalled, UNVERIFIED"
+a_INFO_design_m40,chip resistor,R8007,1.5k 1%,0.0167,-25.54,-55,155,180.5,PASS,,
+a_INFO_design_m40,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,-36.37,-40,125,161.4,PASS,,
+a_INFO_design_m40,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,-35.12,-40,125,160.1,PASS,-34.6,"junction-to-board, recalled, UNVERIFIED"
+a_INFO_design_m40,ferrite,FB201,220R@100MHz,0.0007,-36.73,-55,125,161.7,PASS,,
+a_INFO_design_m40,inductor,L202,0.47uH,0.0264,-34.12,-40,125,159.1,PASS,,
+a_INFO_design_m40,logic,US2,SN74LVC244AQPWRQ1,0.02,-35.5,-40,125,160.5,PASS,,
+a_INFO_design_m40,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,-29.06,-55,125,154.1,PASS,,
+a_INFO_design_m40,port switch,UP6,TPS2553QDBVRQ1,0.0052,-36.04,-40,125,161.0,PASS,-35.8,"junction-to-board, recalled, UNVERIFIED"
+b_design_85,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,95.12,-40,125,29.9,PASS,,
+b_design_85,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,105.18,-40,85,-20.2,FAIL,106.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+b_design_85,Micro-Fit header,J11,SYNC to Orin J30,0.0,93.4,-40,105,11.6,PASS,,
+b_design_85,TVS,D9,SMBJ6.0A,0.0,88.47,-55,150,61.5,PASS,,
+b_design_85,USB mux,UM7,HD3SS3220IRNHR,0.065,97.65,-40,85,-12.7,FAIL,98.6,"junction-to-board, recalled, UNVERIFIED"
+b_design_85,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,95.12,-30,85,-10.1,FAIL,,
+b_design_85,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,92.23,-40,125,32.8,PASS,94.2,"junction-to-board, recalled, UNVERIFIED"
+b_design_85,chip resistor,R8007,1.5k 1%,0.0167,98.14,-55,155,56.9,PASS,,
+b_design_85,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,88.56,-40,125,36.4,PASS,,
+b_design_85,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,89.73,-40,125,35.3,PASS,90.3,"junction-to-board, recalled, UNVERIFIED"
+b_design_85,ferrite,FB201,220R@100MHz,0.0007,88.17,-55,125,36.8,PASS,,
+b_design_85,inductor,L202,0.47uH,0.0264,90.81,-40,125,34.2,PASS,,
+b_design_85,logic,US2,SN74LVC244AQPWRQ1,0.02,89.16,-40,125,35.8,PASS,,
+b_design_85,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,94.65,-55,125,30.3,PASS,,
+b_design_85,port switch,UP6,TPS2553QDBVRQ1,0.0052,88.8,-40,125,36.2,PASS,89.0,"junction-to-board, recalled, UNVERIFIED"
+b_design_105,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,114.84,-40,125,10.2,PASS,,
+b_design_105,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,125.16,-40,85,-40.2,FAIL,126.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+b_design_105,Micro-Fit header,J11,SYNC to Orin J30,0.0,113.14,-40,105,-8.1,FAIL,,
+b_design_105,TVS,D9,SMBJ6.0A,0.0,108.44,-55,150,41.6,PASS,,
+b_design_105,USB mux,UM7,HD3SS3220IRNHR,0.065,117.4,-40,85,-32.4,FAIL,118.4,"junction-to-board, recalled, UNVERIFIED"
+b_design_105,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,114.83,-30,85,-29.8,FAIL,,
+b_design_105,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,112.21,-40,125,12.8,PASS,114.2,"junction-to-board, recalled, UNVERIFIED"
+b_design_105,chip resistor,R8007,1.5k 1%,0.0167,117.86,-55,155,37.1,PASS,,
+b_design_105,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,108.55,-40,125,16.5,PASS,,
+b_design_105,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,109.7,-40,125,15.3,PASS,110.2,"junction-to-board, recalled, UNVERIFIED"
+b_design_105,ferrite,FB201,220R@100MHz,0.0007,108.14,-55,125,16.9,PASS,,
+b_design_105,inductor,L202,0.47uH,0.0264,110.8,-40,125,14.2,PASS,,
+b_design_105,logic,US2,SN74LVC244AQPWRQ1,0.02,109.08,-40,125,15.9,PASS,,
+b_design_105,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,114.38,-55,125,10.6,PASS,,
+b_design_105,port switch,UP6,TPS2553QDBVRQ1,0.0052,108.77,-40,125,16.2,PASS,109.0,"junction-to-board, recalled, UNVERIFIED"
+b_design_125,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,134.54,-40,125,-9.5,FAIL,,
+b_design_125,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,145.15,-40,85,-60.2,FAIL,146.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+b_design_125,Micro-Fit header,J11,SYNC to Orin J30,0.0,132.86,-40,105,-27.9,FAIL,,
+b_design_125,TVS,D9,SMBJ6.0A,0.0,128.41,-55,150,21.6,PASS,,
+b_design_125,USB mux,UM7,HD3SS3220IRNHR,0.065,137.14,-40,85,-52.1,FAIL,138.1,"junction-to-board, recalled, UNVERIFIED"
+b_design_125,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,134.54,-30,85,-49.5,FAIL,,
+b_design_125,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,132.2,-40,125,-7.2,FAIL,134.2,"junction-to-board, recalled, UNVERIFIED"
+b_design_125,chip resistor,R8007,1.5k 1%,0.0167,137.57,-55,155,17.4,PASS,,
+b_design_125,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,128.53,-40,125,-3.5,FAIL,,
+b_design_125,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,129.66,-40,125,-4.7,FAIL,130.2,"junction-to-board, recalled, UNVERIFIED"
+b_design_125,ferrite,FB201,220R@100MHz,0.0007,128.12,-55,125,-3.1,FAIL,,
+b_design_125,inductor,L202,0.47uH,0.0264,130.78,-40,125,-5.8,FAIL,,
+b_design_125,logic,US2,SN74LVC244AQPWRQ1,0.02,129.01,-40,125,-4.0,FAIL,,
+b_design_125,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,134.09,-55,125,-9.1,FAIL,,
+b_design_125,port switch,UP6,TPS2553QDBVRQ1,0.0052,128.73,-40,125,-3.7,FAIL,128.9,"junction-to-board, recalled, UNVERIFIED"
+b_design_125_k1,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,130.92,-40,125,-5.9,FAIL,,
+b_design_125_k1,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,136.41,-40,85,-51.4,FAIL,138.0,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+b_design_125_k1,Micro-Fit header,J11,SYNC to Orin J30,0.0,130.05,-40,105,-25.1,FAIL,,
+b_design_125_k1,TVS,D9,SMBJ6.0A,0.0,127.29,-55,150,22.7,PASS,,
+b_design_125_k1,USB mux,UM7,HD3SS3220IRNHR,0.065,132.15,-40,85,-47.2,FAIL,133.1,"junction-to-board, recalled, UNVERIFIED"
+b_design_125_k1,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,130.92,-30,85,-45.9,FAIL,,
+b_design_125_k1,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,129.13,-40,125,-4.1,FAIL,131.1,"junction-to-board, recalled, UNVERIFIED"
+b_design_125_k1,chip resistor,R8007,1.5k 1%,0.0167,132.43,-55,155,22.6,PASS,,
+b_design_125_k1,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,127.83,-40,125,-2.8,FAIL,,
+b_design_125_k1,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,127.86,-40,125,-2.9,FAIL,128.4,"junction-to-board, recalled, UNVERIFIED"
+b_design_125_k1,ferrite,FB201,220R@100MHz,0.0007,127.52,-55,125,-2.5,FAIL,,
+b_design_125_k1,inductor,L202,0.47uH,0.0264,128.48,-40,125,-3.5,FAIL,,
+b_design_125_k1,logic,US2,SN74LVC244AQPWRQ1,0.02,127.8,-40,125,-2.8,FAIL,,
+b_design_125_k1,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,130.68,-55,125,-5.7,FAIL,,
+b_design_125_k1,port switch,UP8,TPS2553QDBVRQ1,0.0052,127.92,-40,125,-2.9,FAIL,128.1,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,82.31,-40,125,42.7,PASS,,
+c_design_70_condonly,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.27,-40,85,-5.3,FAIL,91.9,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_design_70_condonly,Micro-Fit header,J11,SYNC to Orin J30,0.0,80.46,-40,105,24.5,PASS,,
+c_design_70_condonly,TVS,D9,SMBJ6.0A,0.0,73.68,-55,150,76.3,PASS,,
+c_design_70_condonly,USB mux,UM8,HD3SS3220IRNHR,0.065,84.62,-40,85,0.4,PASS,85.6,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,82.31,-30,85,2.7,PASS,,
+c_design_70_condonly,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.34,-40,125,47.7,PASS,79.3,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly,chip resistor,R8007,1.5k 1%,0.0167,85.31,-55,155,69.7,PASS,,
+c_design_70_condonly,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.69,-40,125,51.3,PASS,,
+c_design_70_condonly,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,75.0,-40,125,50.0,PASS,75.5,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly,ferrite,FB201,220R@100MHz,0.0007,73.35,-55,125,51.7,PASS,,
+c_design_70_condonly,inductor,L202,0.47uH,0.0264,75.93,-40,125,49.1,PASS,,
+c_design_70_condonly,logic,US2,SN74LVC244AQPWRQ1,0.02,74.71,-40,125,50.3,PASS,,
+c_design_70_condonly,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,81.78,-55,125,43.2,PASS,,
+c_design_70_condonly,port switch,UP6,TPS2553QDBVRQ1,0.0052,74.08,-40,125,50.9,PASS,74.3,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly_k1,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,76.85,-40,125,48.2,PASS,,
+c_design_70_condonly_k1,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,81.48,-40,85,3.5,PASS,83.1,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_design_70_condonly_k1,Micro-Fit header,J11,SYNC to Orin J30,0.0,75.93,-40,105,29.1,PASS,,
+c_design_70_condonly_k1,TVS,D9,SMBJ6.0A,0.0,72.39,-55,150,77.6,PASS,,
+c_design_70_condonly_k1,USB mux,UM8,HD3SS3220IRNHR,0.065,78.01,-40,85,7.0,PASS,79.0,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly_k1,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,76.85,-30,85,8.2,PASS,,
+c_design_70_condonly_k1,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,74.2,-40,125,50.8,PASS,76.2,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly_k1,chip resistor,R8007,1.5k 1%,0.0167,78.35,-55,155,76.7,PASS,,
+c_design_70_condonly_k1,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,72.92,-40,125,52.1,PASS,,
+c_design_70_condonly_k1,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,73.0,-40,125,52.0,PASS,73.5,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_condonly_k1,ferrite,FB201,220R@100MHz,0.0007,72.63,-55,125,52.4,PASS,,
+c_design_70_condonly_k1,inductor,L202,0.47uH,0.0264,73.56,-40,125,51.4,PASS,,
+c_design_70_condonly_k1,logic,US2,SN74LVC244AQPWRQ1,0.02,73.08,-40,125,51.9,PASS,,
+c_design_70_condonly_k1,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,76.58,-55,125,48.4,PASS,,
+c_design_70_condonly_k1,port switch,UP8,TPS2553QDBVRQ1,0.0052,73.06,-40,125,51.9,PASS,73.3,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_rad_black,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,75.22,-40,125,49.8,PASS,,
+c_design_70_rad_black,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,89.87,-40,85,-4.9,FAIL,91.5,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_design_70_rad_black,Micro-Fit header,J9,PWR 5.2V IN,0.0503,74.83,-40,105,30.2,PASS,,
+c_design_70_rad_black,TVS,D9,SMBJ6.0A,0.0,72.67,-55,150,77.3,PASS,,
+c_design_70_rad_black,USB mux,UM7,HD3SS3220IRNHR,0.065,78.28,-40,85,6.7,PASS,79.3,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_rad_black,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,75.22,-30,85,9.8,PASS,,
+c_design_70_rad_black,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,76.82,-40,125,48.2,PASS,78.8,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_rad_black,chip resistor,R7007,1.5k 1%,0.0167,78.36,-55,155,76.6,PASS,,
+c_design_70_rad_black,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.2,-40,125,51.8,PASS,,
+c_design_70_rad_black,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,73.93,-40,125,51.1,PASS,74.5,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_rad_black,ferrite,FB201,220R@100MHz,0.0007,72.66,-55,125,52.3,PASS,,
+c_design_70_rad_black,inductor,L202,0.47uH,0.0264,75.37,-40,125,49.6,PASS,,
+c_design_70_rad_black,logic,UG7,SN74LVC1G02BDBVRQ1,0.0,73.26,-40,125,51.7,PASS,,
+c_design_70_rad_black,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,74.88,-55,125,50.1,PASS,,
+c_design_70_rad_black,port switch,UP7,TPS2553QDBVRQ1,0.0052,73.18,-40,125,51.8,PASS,73.4,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_noped,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,88.58,-40,125,36.4,PASS,,
+c_design_70_noped,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,123.23,-40,85,-38.2,FAIL,124.9,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_design_70_noped,Micro-Fit header,J9,PWR 5.2V IN,0.0503,89.89,-40,105,15.1,PASS,,
+c_design_70_noped,TVS,D9,SMBJ6.0A,0.0,88.25,-55,150,61.8,PASS,,
+c_design_70_noped,USB mux,UM8,HD3SS3220IRNHR,0.065,91.36,-40,85,-6.4,FAIL,92.3,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_noped,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,88.62,-30,85,-3.6,FAIL,,
+c_design_70_noped,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,94.42,-40,125,30.6,PASS,96.4,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_noped,chip resistor,R203,10k,0.0,102.1,-55,155,52.9,PASS,,
+c_design_70_noped,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,102.1,-40,125,22.9,PASS,,
+c_design_70_noped,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,88.57,-40,125,36.4,PASS,89.1,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_noped,ferrite,FB202,220R@100MHz,0.0001,100.63,-55,125,24.4,PASS,,
+c_design_70_noped,inductor,L202,0.47uH,0.0264,94.42,-40,125,30.6,PASS,,
+c_design_70_noped,logic,UG7,SN74LVC1G02BDBVRQ1,0.0,102.42,-40,125,22.6,PASS,,
+c_design_70_noped,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C8011,150uF 10V polymer,0.0,88.22,-55,125,36.8,PASS,,
+c_design_70_noped,port switch,UP7,TPS2553QDBVRQ1,0.0052,101.71,-40,125,23.3,PASS,101.9,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_grips,ESD array,D702,TPD4E02B04QDQARQ1,0.0,76.93,-40,125,48.1,PASS,,
+c_design_70_grips,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.13,-40,85,-5.1,FAIL,91.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_design_70_grips,Micro-Fit header,J11,SYNC to Orin J30,0.0,75.62,-40,105,29.4,PASS,,
+c_design_70_grips,TVS,D9,SMBJ6.0A,0.0,73.09,-55,150,76.9,PASS,,
+c_design_70_grips,USB mux,UM7,HD3SS3220IRNHR,0.065,80.3,-40,85,4.7,PASS,81.3,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_grips,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,76.91,-30,85,8.1,PASS,,
+c_design_70_grips,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.2,-40,125,47.8,PASS,79.2,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_grips,chip resistor,R7007,1.5k 1%,0.0167,80.18,-55,155,74.8,PASS,,
+c_design_70_grips,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.49,-40,125,51.5,PASS,,
+c_design_70_grips,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,74.57,-40,125,50.4,PASS,75.1,"junction-to-board, recalled, UNVERIFIED"
+c_design_70_grips,ferrite,FB201,220R@100MHz,0.0007,73.04,-55,125,52.0,PASS,,
+c_design_70_grips,inductor,L202,0.47uH,0.0264,75.78,-40,125,49.2,PASS,,
+c_design_70_grips,logic,US2,SN74LVC244AQPWRQ1,0.02,73.62,-40,125,51.4,PASS,,
+c_design_70_grips,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,76.74,-55,125,48.3,PASS,,
+c_design_70_grips,port switch,UP8,TPS2553QDBVRQ1,0.0052,73.63,-40,125,51.4,PASS,73.8,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,91.1,-40,125,33.9,PASS,,
+c_usb900_5V_70,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,91.64,-40,85,-6.6,FAIL,93.3,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_usb900_5V_70,Micro-Fit header,J9,PWR 5.2V IN,0.5499,117.45,-40,105,-12.5,FAIL,,
+c_usb900_5V_70,TVS,D9,SMBJ6.0A,0.0,92.34,-55,150,57.7,PASS,,
+c_usb900_5V_70,USB mux,UM8,HD3SS3220IRNHR,0.065,92.68,-40,85,-7.7,FAIL,93.7,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0243,91.47,-30,85,-6.5,FAIL,,
+c_usb900_5V_70,buck Q1,U5,TPS62813QWRWYRQ1,0.053,84.67,-40,125,40.3,PASS,86.0,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70,chip resistor,R127,20.0k 1%,0.0,96.53,-55,155,58.5,PASS,,
+c_usb900_5V_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,75.77,-40,125,49.2,PASS,,
+c_usb900_5V_70,eFuse Q1,U3,TPS25940AQRVCRQ1,0.3849,103.7,-40,125,21.3,PASS,109.5,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70,ferrite,FB102,220R@100MHz,0.0001,76.13,-55,125,48.9,PASS,,
+c_usb900_5V_70,inductor,L101,0.47uH,0.0177,82.59,-40,125,42.4,PASS,,
+c_usb900_5V_70,logic,US1,SN74LVC244AQPWRQ1,0.02,79.46,-40,125,45.5,PASS,,
+c_usb900_5V_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,90.66,-55,125,34.3,PASS,,
+c_usb900_5V_70,port switch,UP5,TPS2553QDBVRQ1,0.1094,86.83,-40,125,38.2,PASS,91.2,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70_k1,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,82.66,-40,125,42.3,PASS,,
+c_usb900_5V_70_k1,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,82.74,-40,85,2.3,PASS,84.4,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_usb900_5V_70_k1,Micro-Fit header,J9,PWR 5.2V IN,0.5499,95.46,-40,105,9.5,PASS,,
+c_usb900_5V_70_k1,TVS,D9,SMBJ6.0A,0.0,82.9,-55,150,67.1,PASS,,
+c_usb900_5V_70_k1,USB mux,UM8,HD3SS3220IRNHR,0.065,83.42,-40,85,1.6,PASS,84.4,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70_k1,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0243,82.88,-30,85,2.1,PASS,,
+c_usb900_5V_70_k1,buck Q1,U5,TPS62813QWRWYRQ1,0.053,79.08,-40,125,45.9,PASS,80.4,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70_k1,chip resistor,R127,20.0k 1%,0.0,84.95,-55,155,70.0,PASS,,
+c_usb900_5V_70_k1,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,74.59,-40,125,50.4,PASS,,
+c_usb900_5V_70_k1,eFuse Q1,U3,TPS25940AQRVCRQ1,0.3849,88.53,-40,125,36.5,PASS,94.3,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_5V_70_k1,ferrite,FB102,220R@100MHz,0.0001,74.73,-55,125,50.3,PASS,,
+c_usb900_5V_70_k1,inductor,L101,0.47uH,0.0177,78.0,-40,125,47.0,PASS,,
+c_usb900_5V_70_k1,logic,UG8,SN74LVC1G02BDBVRQ1,0.0,76.3,-40,125,48.7,PASS,,
+c_usb900_5V_70_k1,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,82.39,-55,125,42.6,PASS,,
+c_usb900_5V_70_k1,port switch,UP5,TPS2553QDBVRQ1,0.1094,80.08,-40,125,44.9,PASS,84.5,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,91.37,-40,125,33.6,PASS,,
+c_usb900_12V_70,HX3 hub,U1,CYUSB3314-88LTXI Hub A,1.0,93.61,-40,85,-8.6,FAIL,95.2,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_usb900_12V_70,Micro-Fit header,J9,PWR 5.2V IN,0.5499,151.5,-40,105,-46.5,FAIL,,
+c_usb900_12V_70,TVS,D9,SMBJ6.0A,0.0,201.09,-55,150,-51.1,FAIL,,
+c_usb900_12V_70,USB mux,UM8,HD3SS3220IRNHR,0.065,92.93,-40,85,-7.9,FAIL,93.9,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0243,91.73,-30,85,-6.7,FAIL,,
+c_usb900_12V_70,buck Q1,U5,TPS62813QWRWYRQ1,0.053,114.19,-40,125,10.8,PASS,115.5,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70,chip resistor,R127,20.0k 1%,0.0,114.79,-55,155,40.2,PASS,,
+c_usb900_12V_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,84.47,-40,125,40.5,PASS,,
+c_usb900_12V_70,eFuse Q1,U3,TPS25940AQRVCRQ1,0.3849,121.22,-40,125,3.8,PASS,127.0,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70,ferrite,FB102,220R@100MHz,0.0001,91.12,-55,125,33.9,PASS,,
+c_usb900_12V_70,inductor,L101,0.47uH,0.0177,133.63,-40,125,-8.6,FAIL,,
+c_usb900_12V_70,logic,UG4,SN74LVC1G02BDBVRQ1,0.0,82.49,-40,125,42.5,PASS,,
+c_usb900_12V_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,90.95,-55,125,34.0,PASS,,
+c_usb900_12V_70,port switch,UP4,TPS2553QDBVRQ1,0.1094,95.21,-40,125,29.8,PASS,99.6,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70_ped,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,91.21,-40,125,33.8,PASS,,
+c_usb900_12V_70_ped,HX3 hub,U1,CYUSB3314-88LTXI Hub A,1.0,92.3,-40,85,-7.3,FAIL,93.9,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_usb900_12V_70_ped,Micro-Fit header,J9,PWR 5.2V IN,0.5499,117.18,-40,105,-12.2,FAIL,,
+c_usb900_12V_70_ped,TVS,D9,SMBJ6.0A,0.0,157.25,-55,150,-7.2,FAIL,,
+c_usb900_12V_70_ped,USB mux,UM8,HD3SS3220IRNHR,0.065,92.78,-40,85,-7.8,FAIL,93.8,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70_ped,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0243,91.58,-30,85,-6.6,FAIL,,
+c_usb900_12V_70_ped,buck Q1,U5,TPS62813QWRWYRQ1,0.053,98.1,-40,125,26.9,PASS,99.4,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70_ped,chip resistor,R125,90.9k 1%,0.0,100.53,-55,155,54.5,PASS,,
+c_usb900_12V_70_ped,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,79.47,-40,125,45.5,PASS,,
+c_usb900_12V_70_ped,eFuse Q1,U3,TPS25940AQRVCRQ1,0.3849,107.35,-40,125,17.7,PASS,113.1,"junction-to-board, recalled, UNVERIFIED"
+c_usb900_12V_70_ped,ferrite,FB102,220R@100MHz,0.0001,83.06,-55,125,41.9,PASS,,
+c_usb900_12V_70_ped,inductor,L101,0.47uH,0.0177,114.17,-40,125,10.8,PASS,,
+c_usb900_12V_70_ped,logic,UG5,SN74LVC1G02BDBVRQ1,0.0,79.51,-40,125,45.5,PASS,,
+c_usb900_12V_70_ped,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,90.78,-55,125,34.2,PASS,,
+c_usb900_12V_70_ped,port switch,UP4,TPS2553QDBVRQ1,0.1094,90.7,-40,125,34.3,PASS,95.1,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,80.41,-40,125,44.6,PASS,,
+c_design_12V_70,HX3 hub,U1,CYUSB3314-88LTXI Hub A,1.0,90.5,-40,85,-5.5,FAIL,92.1,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_design_12V_70,Micro-Fit header,J9,PWR 5.2V IN,0.0503,94.58,-40,105,10.4,PASS,,
+c_design_12V_70,TVS,D9,SMBJ6.0A,0.0,111.8,-55,150,38.2,PASS,,
+c_design_12V_70,USB mux,UM7,HD3SS3220IRNHR,0.065,82.93,-40,85,2.1,PASS,83.9,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,80.41,-30,85,4.6,PASS,,
+c_design_12V_70,buck Q1,U5,TPS62813QWRWYRQ1,0.053,84.12,-40,125,40.9,PASS,85.4,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70,chip resistor,R8007,1.5k 1%,0.0167,83.43,-55,155,71.6,PASS,,
+c_design_12V_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,75.88,-40,125,49.1,PASS,,
+c_design_12V_70,eFuse Q1,U3,TPS25940AQRVCRQ1,0.0352,81.65,-40,125,43.3,PASS,82.2,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70,ferrite,FB102,220R@100MHz,0.0001,77.35,-55,125,47.7,PASS,,
+c_design_12V_70,inductor,L101,0.47uH,0.0177,87.53,-40,125,37.5,PASS,,
+c_design_12V_70,logic,UG4,SN74LVC1G02BDBVRQ1,0.0,74.78,-40,125,50.2,PASS,,
+c_design_12V_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,79.95,-55,125,45.0,PASS,,
+c_design_12V_70,port switch,UP4,TPS2553QDBVRQ1,0.0052,76.26,-40,125,48.7,PASS,76.5,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70_ped,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,80.36,-40,125,44.6,PASS,,
+c_design_12V_70_ped,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.19,-40,85,-5.2,FAIL,91.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+c_design_12V_70_ped,Micro-Fit header,J9,PWR 5.2V IN,0.0503,83.72,-40,105,21.3,PASS,,
+c_design_12V_70_ped,TVS,D9,SMBJ6.0A,0.0,97.85,-55,150,52.2,PASS,,
+c_design_12V_70_ped,USB mux,UM7,HD3SS3220IRNHR,0.065,82.87,-40,85,2.1,PASS,83.8,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70_ped,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,80.36,-30,85,4.6,PASS,,
+c_design_12V_70_ped,buck Q1,U5,TPS62813QWRWYRQ1,0.053,79.34,-40,125,45.7,PASS,80.7,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70_ped,chip resistor,R8007,1.5k 1%,0.0167,83.38,-55,155,71.6,PASS,,
+c_design_12V_70_ped,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,74.36,-40,125,50.6,PASS,,
+c_design_12V_70_ped,eFuse Q1,U3,TPS25940AQRVCRQ1,0.0352,77.29,-40,125,47.7,PASS,77.8,"junction-to-board, recalled, UNVERIFIED"
+c_design_12V_70_ped,ferrite,FB102,220R@100MHz,0.0001,74.82,-55,125,50.2,PASS,,
+c_design_12V_70_ped,inductor,L101,0.47uH,0.0177,81.64,-40,125,43.4,PASS,,
+c_design_12V_70_ped,logic,US2,SN74LVC244AQPWRQ1,0.02,74.22,-40,125,50.8,PASS,,
+c_design_12V_70_ped,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,79.89,-55,125,45.1,PASS,,
+c_design_12V_70_ped,port switch,UP4,TPS2553QDBVRQ1,0.0052,74.62,-40,125,50.4,PASS,74.8,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,30.77,-40,125,94.2,PASS,,
+d_EARTHLAB_design_25_air,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,44.92,-40,85,40.1,PASS,46.5,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+d_EARTHLAB_design_25_air,Micro-Fit header,J9,PWR 5.2V IN,0.0503,29.94,-40,105,75.1,PASS,,
+d_EARTHLAB_design_25_air,TVS,D9,SMBJ6.0A,0.0,27.78,-55,150,122.2,PASS,,
+d_EARTHLAB_design_25_air,USB mux,UM7,HD3SS3220IRNHR,0.065,33.78,-40,85,51.2,PASS,34.8,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,30.76,-30,85,54.2,PASS,,
+d_EARTHLAB_design_25_air,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,31.88,-40,125,93.1,PASS,33.9,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air,chip resistor,R7007,1.5k 1%,0.0167,33.87,-55,155,121.1,PASS,,
+d_EARTHLAB_design_25_air,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,28.25,-40,125,96.8,PASS,,
+d_EARTHLAB_design_25_air,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,29.03,-40,125,96.0,PASS,29.6,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air,ferrite,FB201,220R@100MHz,0.0007,27.72,-55,125,97.3,PASS,,
+d_EARTHLAB_design_25_air,inductor,L202,0.47uH,0.0264,30.44,-40,125,94.6,PASS,,
+d_EARTHLAB_design_25_air,logic,UG7,SN74LVC1G02BDBVRQ1,0.0,28.3,-40,125,96.7,PASS,,
+d_EARTHLAB_design_25_air,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,30.4,-55,125,94.6,PASS,,
+d_EARTHLAB_design_25_air,port switch,UP8,TPS2553QDBVRQ1,0.0052,28.24,-40,125,96.8,PASS,28.4,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air_k1,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,29.17,-40,125,95.8,PASS,,
+d_EARTHLAB_design_25_air_k1,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,36.25,-40,85,48.8,PASS,37.9,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+d_EARTHLAB_design_25_air_k1,Micro-Fit header,J11,SYNC to Orin J30,0.0,28.4,-40,105,76.6,PASS,,
+d_EARTHLAB_design_25_air_k1,TVS,D9,SMBJ6.0A,0.0,26.98,-55,150,123.0,PASS,,
+d_EARTHLAB_design_25_air_k1,USB mux,UM7,HD3SS3220IRNHR,0.065,30.59,-40,85,54.4,PASS,31.6,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air_k1,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,29.17,-30,85,55.8,PASS,,
+d_EARTHLAB_design_25_air_k1,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,28.96,-40,125,96.0,PASS,30.9,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air_k1,chip resistor,R8007,1.5k 1%,0.0167,30.69,-55,155,124.3,PASS,,
+d_EARTHLAB_design_25_air_k1,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,27.64,-40,125,97.4,PASS,,
+d_EARTHLAB_design_25_air_k1,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,27.53,-40,125,97.5,PASS,28.1,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_25_air_k1,ferrite,FB201,220R@100MHz,0.0007,27.27,-55,125,97.7,PASS,,
+d_EARTHLAB_design_25_air_k1,inductor,L202,0.47uH,0.0264,28.3,-40,125,96.7,PASS,,
+d_EARTHLAB_design_25_air_k1,logic,UG7,SN74LVC1G02BDBVRQ1,0.0,27.61,-40,125,97.4,PASS,,
+d_EARTHLAB_design_25_air_k1,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,28.97,-55,125,96.0,PASS,,
+d_EARTHLAB_design_25_air_k1,port switch,UP8,TPS2553QDBVRQ1,0.0052,27.63,-40,125,97.4,PASS,27.8,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_70_air,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,75.63,-40,125,49.4,PASS,,
+d_EARTHLAB_design_70_air,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,89.91,-40,85,-4.9,FAIL,91.5,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+d_EARTHLAB_design_70_air,Micro-Fit header,J9,PWR 5.2V IN,0.0503,74.92,-40,105,30.1,PASS,,
+d_EARTHLAB_design_70_air,TVS,D9,SMBJ6.0A,0.0,72.76,-55,150,77.2,PASS,,
+d_EARTHLAB_design_70_air,USB mux,UM7,HD3SS3220IRNHR,0.065,78.65,-40,85,6.3,PASS,79.6,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_70_air,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,75.63,-30,85,9.4,PASS,,
+d_EARTHLAB_design_70_air,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,76.87,-40,125,48.1,PASS,78.9,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_70_air,chip resistor,R7007,1.5k 1%,0.0167,78.74,-55,155,76.3,PASS,,
+d_EARTHLAB_design_70_air,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.24,-40,125,51.8,PASS,,
+d_EARTHLAB_design_70_air,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,74.01,-40,125,51.0,PASS,74.5,"junction-to-board, recalled, UNVERIFIED"
+d_EARTHLAB_design_70_air,ferrite,FB201,220R@100MHz,0.0007,72.71,-55,125,52.3,PASS,,
+d_EARTHLAB_design_70_air,inductor,L202,0.47uH,0.0264,75.42,-40,125,49.6,PASS,,
+d_EARTHLAB_design_70_air,logic,UG7,SN74LVC1G02BDBVRQ1,0.0,73.29,-40,125,51.7,PASS,,
+d_EARTHLAB_design_70_air,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,75.27,-55,125,49.7,PASS,,
+d_EARTHLAB_design_70_air,port switch,UP7,TPS2553QDBVRQ1,0.0052,73.22,-40,125,51.8,PASS,73.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_coarse,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,80.91,-40,125,44.1,PASS,,
+m_design_70_coarse,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,88.94,-40,85,-3.9,FAIL,90.6,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+m_design_70_coarse,Micro-Fit header,J11,SYNC to Orin J30,0.0,79.21,-40,105,25.8,PASS,,
+m_design_70_coarse,TVS,D9,SMBJ6.0A,0.0,73.33,-55,150,76.7,PASS,,
+m_design_70_coarse,USB mux,UM8,HD3SS3220IRNHR,0.065,82.41,-40,85,2.6,PASS,83.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_coarse,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,81.12,-30,85,3.9,PASS,,
+m_design_70_coarse,buck Q1,U7,TPS62813QWRWYRQ1,0.0793,77.1,-40,125,47.9,PASS,79.1,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_coarse,chip resistor,R8007,1.5k 1%,0.0167,82.0,-55,155,73.0,PASS,,
+m_design_70_coarse,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.43,-40,125,51.6,PASS,,
+m_design_70_coarse,eFuse Q1,U3,TPS25940AQRVCRQ1,0.0352,73.83,-40,125,51.2,PASS,74.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_coarse,ferrite,FB201,220R@100MHz,0.0007,73.02,-55,125,52.0,PASS,,
+m_design_70_coarse,inductor,L202,0.47uH,0.0264,75.24,-40,125,49.8,PASS,,
+m_design_70_coarse,logic,US2,SN74LVC244AQPWRQ1,0.02,74.25,-40,125,50.8,PASS,,
+m_design_70_coarse,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,80.48,-55,125,44.5,PASS,,
+m_design_70_coarse,port switch,UP6,TPS2553QDBVRQ1,0.0052,73.76,-40,125,51.2,PASS,74.0,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,81.89,-40,125,43.1,PASS,,
+m_design_70_base,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.24,-40,85,-5.2,FAIL,91.9,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+m_design_70_base,Micro-Fit header,J11,SYNC to Orin J30,0.0,80.06,-40,105,24.9,PASS,,
+m_design_70_base,TVS,D9,SMBJ6.0A,0.0,73.54,-55,150,76.5,PASS,,
+m_design_70_base,USB mux,UM8,HD3SS3220IRNHR,0.065,84.22,-40,85,0.8,PASS,85.2,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,81.89,-30,85,3.1,PASS,,
+m_design_70_base,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.29,-40,125,47.7,PASS,79.3,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base,chip resistor,R8007,1.5k 1%,0.0167,84.9,-55,155,70.1,PASS,,
+m_design_70_base,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.64,-40,125,51.4,PASS,,
+m_design_70_base,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,74.89,-40,125,50.1,PASS,75.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base,ferrite,FB201,220R@100MHz,0.0007,73.29,-55,125,51.7,PASS,,
+m_design_70_base,inductor,L202,0.47uH,0.0264,75.88,-40,125,49.1,PASS,,
+m_design_70_base,logic,US2,SN74LVC244AQPWRQ1,0.02,74.6,-40,125,50.4,PASS,,
+m_design_70_base,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,81.37,-55,125,43.6,PASS,,
+m_design_70_base,port switch,UP6,TPS2553QDBVRQ1,0.0052,74.0,-40,125,51.0,PASS,74.2,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_fine,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,82.07,-40,125,42.9,PASS,,
+m_design_70_fine,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,96.73,-40,85,-11.7,FAIL,98.4,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+m_design_70_fine,Micro-Fit header,J11,SYNC to Orin J30,0.0,80.24,-40,105,24.8,PASS,,
+m_design_70_fine,TVS,D9,SMBJ6.0A,0.0,73.64,-55,150,76.4,PASS,,
+m_design_70_fine,USB mux,UM8,HD3SS3220IRNHR,0.065,84.4,-40,85,0.6,PASS,85.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_fine,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,82.07,-30,85,2.9,PASS,,
+m_design_70_fine,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.38,-40,125,47.6,PASS,79.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_fine,chip resistor,R8007,1.5k 1%,0.0167,85.07,-55,155,69.9,PASS,,
+m_design_70_fine,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,74.28,-40,125,50.7,PASS,,
+m_design_70_fine,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,74.97,-40,125,50.0,PASS,75.5,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_fine,ferrite,FB201,220R@100MHz,0.0007,73.76,-55,125,51.2,PASS,,
+m_design_70_fine,inductor,L202,0.47uH,0.0264,76.0,-40,125,49.0,PASS,,
+m_design_70_fine,logic,US2,SN74LVC244AQPWRQ1,0.02,74.82,-40,125,50.2,PASS,,
+m_design_70_fine,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,81.54,-55,125,43.5,PASS,,
+m_design_70_fine,port switch,UP6,TPS2553QDBVRQ1,0.0052,74.56,-40,125,50.4,PASS,74.8,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base_nz2,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,81.86,-40,125,43.1,PASS,,
+m_design_70_base_nz2,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,90.22,-40,85,-5.2,FAIL,91.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+m_design_70_base_nz2,Micro-Fit header,J11,SYNC to Orin J30,0.0,80.03,-40,105,25.0,PASS,,
+m_design_70_base_nz2,TVS,D9,SMBJ6.0A,0.0,73.53,-55,150,76.5,PASS,,
+m_design_70_base_nz2,USB mux,UM8,HD3SS3220IRNHR,0.065,84.18,-40,85,0.8,PASS,85.2,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base_nz2,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,81.86,-30,85,3.1,PASS,,
+m_design_70_base_nz2,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.28,-40,125,47.7,PASS,79.3,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base_nz2,chip resistor,R8007,1.5k 1%,0.0167,84.85,-55,155,70.2,PASS,,
+m_design_70_base_nz2,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.63,-40,125,51.4,PASS,,
+m_design_70_base_nz2,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,74.87,-40,125,50.1,PASS,75.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_base_nz2,ferrite,FB201,220R@100MHz,0.0007,73.29,-55,125,51.7,PASS,,
+m_design_70_base_nz2,inductor,L202,0.47uH,0.0264,75.87,-40,125,49.1,PASS,,
+m_design_70_base_nz2,logic,US2,SN74LVC244AQPWRQ1,0.02,74.59,-40,125,50.4,PASS,,
+m_design_70_base_nz2,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,81.33,-55,125,43.7,PASS,,
+m_design_70_base_nz2,port switch,UP6,TPS2553QDBVRQ1,0.0052,73.99,-40,125,51.0,PASS,74.2,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_xfine,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,82.06,-40,125,42.9,PASS,,
+m_design_70_xfine,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,109.81,-40,85,-24.8,FAIL,111.4,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+m_design_70_xfine,Micro-Fit header,J11,SYNC to Orin J30,0.0,80.24,-40,105,24.8,PASS,,
+m_design_70_xfine,TVS,D9,SMBJ6.0A,0.0,73.67,-55,150,76.3,PASS,,
+m_design_70_xfine,USB mux,UM8,HD3SS3220IRNHR,0.065,84.4,-40,85,0.6,PASS,85.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_xfine,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,82.06,-30,85,2.9,PASS,,
+m_design_70_xfine,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,77.4,-40,125,47.6,PASS,79.4,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_xfine,chip resistor,R8007,1.5k 1%,0.0167,85.07,-55,155,69.9,PASS,,
+m_design_70_xfine,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,74.36,-40,125,50.6,PASS,,
+m_design_70_xfine,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,74.98,-40,125,50.0,PASS,75.5,"junction-to-board, recalled, UNVERIFIED"
+m_design_70_xfine,ferrite,FB201,220R@100MHz,0.0007,73.81,-55,125,51.2,PASS,,
+m_design_70_xfine,inductor,L202,0.47uH,0.0264,76.04,-40,125,49.0,PASS,,
+m_design_70_xfine,logic,US2,SN74LVC244AQPWRQ1,0.02,74.86,-40,125,50.1,PASS,,
+m_design_70_xfine,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,81.53,-55,125,43.5,PASS,,
+m_design_70_xfine,port switch,UP6,TPS2553QDBVRQ1,0.0052,74.64,-40,125,50.4,PASS,74.8,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,79.18,-40,125,45.8,PASS,,
+r_rogers_design_70,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,89.4,-40,85,-4.4,FAIL,91.0,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+r_rogers_design_70,Micro-Fit header,J11,SYNC to Orin J30,0.0,77.61,-40,105,27.4,PASS,,
+r_rogers_design_70,TVS,D9,SMBJ6.0A,0.0,72.87,-55,150,77.1,PASS,,
+r_rogers_design_70,USB mux,UM8,HD3SS3220IRNHR,0.065,80.7,-40,85,4.3,PASS,81.7,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,79.2,-30,85,5.8,PASS,,
+r_rogers_design_70,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,76.04,-40,125,49.0,PASS,78.0,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70,chip resistor,R8007,1.5k 1%,0.0167,80.96,-55,155,74.0,PASS,,
+r_rogers_design_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,73.19,-40,125,51.8,PASS,,
+r_rogers_design_70,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,73.57,-40,125,51.4,PASS,74.1,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70,ferrite,FB201,220R@100MHz,0.0007,72.74,-55,125,52.3,PASS,,
+r_rogers_design_70,inductor,L202,0.47uH,0.0264,74.27,-40,125,50.7,PASS,,
+r_rogers_design_70,logic,US2,SN74LVC244AQPWRQ1,0.02,73.44,-40,125,51.6,PASS,,
+r_rogers_design_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,78.78,-55,125,46.2,PASS,,
+r_rogers_design_70,port switch,UP8,TPS2553QDBVRQ1,0.0052,73.25,-40,125,51.8,PASS,73.5,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70_k1,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,75.47,-40,125,49.5,PASS,,
+r_rogers_design_70_k1,HX3 hub,U2,CYUSB3314-88LTXI Hub B,1.0,81.0,-40,85,4.0,PASS,82.6,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+r_rogers_design_70_k1,Micro-Fit header,J11,SYNC to Orin J30,0.0,74.66,-40,105,30.3,PASS,,
+r_rogers_design_70_k1,TVS,D9,SMBJ6.0A,0.0,71.94,-55,150,78.1,PASS,,
+r_rogers_design_70_k1,USB mux,UM8,HD3SS3220IRNHR,0.065,76.22,-40,85,8.8,PASS,77.2,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70_k1,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0012,75.48,-30,85,9.5,PASS,,
+r_rogers_design_70_k1,buck Q1,U8,TPS62813QWRWYRQ1,0.0793,73.49,-40,125,51.5,PASS,75.5,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70_k1,chip resistor,R8007,1.5k 1%,0.0167,76.35,-55,155,78.7,PASS,,
+r_rogers_design_70_k1,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y2,26MHz CL8pF,0.0,72.59,-40,125,52.4,PASS,,
+r_rogers_design_70_k1,eFuse Q1,U4,TPS25940AQRVCRQ1,0.0352,72.24,-40,125,52.8,PASS,72.8,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_design_70_k1,ferrite,FB201,220R@100MHz,0.0007,72.28,-55,125,52.7,PASS,,
+r_rogers_design_70_k1,inductor,L202,0.47uH,0.0264,72.67,-40,125,52.3,PASS,,
+r_rogers_design_70_k1,logic,UG7,SN74LVC1G02BDBVRQ1,0.0,72.52,-40,125,52.5,PASS,,
+r_rogers_design_70_k1,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,75.25,-55,125,49.8,PASS,,
+r_rogers_design_70_k1,port switch,UP8,TPS2553QDBVRQ1,0.0052,72.62,-40,125,52.4,PASS,72.8,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_usb900_12V_70,ESD array,D804,TPD1E10B06QDPYRQ1,0.0,88.94,-40,125,36.1,PASS,,
+r_rogers_usb900_12V_70,HX3 hub,U1,CYUSB3314-88LTXI Hub A,1.0,92.19,-40,85,-7.2,FAIL,93.8,"theta-JC 88-QFN, repo lane-b note (later datasheet revision; the Rev *T figure is 18.9, also reported)"
+r_rogers_usb900_12V_70,Micro-Fit header,J9,PWR 5.2V IN,0.5499,142.52,-40,105,-37.5,FAIL,,
+r_rogers_usb900_12V_70,TVS,D9,SMBJ6.0A,0.0,185.43,-55,150,-35.4,FAIL,,
+r_rogers_usb900_12V_70,USB mux,UM8,HD3SS3220IRNHR,0.065,89.67,-40,85,-4.7,FAIL,90.6,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_usb900_12V_70,USB-C receptacle (Molex 105450-0101),J8,USB-C Cam06,0.0243,89.28,-30,85,-4.3,FAIL,,
+r_rogers_usb900_12V_70,buck Q1,U5,TPS62813QWRWYRQ1,0.053,106.61,-40,125,18.4,PASS,107.9,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_usb900_12V_70,chip resistor,R127,20.0k 1%,0.0,109.06,-55,155,45.9,PASS,,
+r_rogers_usb900_12V_70,crystal Q200 (XRCGE26M000FXA2AR0 per bom.csv),Y1,26MHz CL8pF,0.0,82.57,-40,125,42.4,PASS,,
+r_rogers_usb900_12V_70,eFuse Q1,U3,TPS25940AQRVCRQ1,0.3849,112.64,-40,125,12.4,PASS,118.4,"junction-to-board, recalled, UNVERIFIED"
+r_rogers_usb900_12V_70,ferrite,FB102,220R@100MHz,0.0001,88.72,-55,125,36.3,PASS,,
+r_rogers_usb900_12V_70,inductor,L101,0.47uH,0.0177,122.12,-40,125,2.9,PASS,,
+r_rogers_usb900_12V_70,logic,UG4,SN74LVC1G02BDBVRQ1,0.0,80.8,-40,125,44.2,PASS,,
+r_rogers_usb900_12V_70,polymer cap (KEMET T598D157M010ATE045 per bom.csv),C7011,150uF 10V polymer,0.0,88.45,-55,125,36.5,PASS,,
+r_rogers_usb900_12V_70,port switch,UP4,TPS2553QDBVRQ1,0.1094,89.46,-40,125,35.5,PASS,93.8,"junction-to-board, recalled, UNVERIFIED"

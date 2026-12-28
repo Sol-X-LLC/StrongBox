@@ -1,0 +1,16 @@
+closed form w=0.14 s=0.11 h=0.102 Dk=3.52: Zdiff~110.9 ohm (bare, zero thickness)
+field solution (with solder mask): {'fd2d_extrapolated': 89.89, 'openems_6um': 90.51, 'atlc_1um': 89.33} target 90 ohm +/-10%
+stackup total 1.600 mm
+Tamb=25C TJ(no heatsink,0.72W)=50C TJ(ideal case at Tamb)=34C rating_ok=True
+Tamb=60C TJ(no heatsink,0.72W)=85C TJ(ideal case at Tamb)=69C rating_ok=True
+Tamb=85C TJ(no heatsink,0.72W)=110C TJ(ideal case at Tamb)=94C rating_ok=True
+Tamb=105C TJ(no heatsink,0.72W)=130C TJ(ideal case at Tamb)=114C rating_ok=False
+Tamb=125C TJ(no heatsink,0.72W)=150C TJ(ideal case at Tamb)=134C rating_ok=False
+5V input typical: 1.55A; x1.4 = 2.17A (7A figure is not derived from any of these)
+5V input maximum: 2.11A; x1.4 = 2.95A (7A figure is not derived from any of these)
+5V input 900 mA on all six ports: 6.34A; x1.4 = 8.88A (7A figure is not derived from any of these)
+100mph=44.7m/s stop at 40G distance=2.55m time=114ms; KE per kg=999 J/kg
+bandwidth 8b: 40.82 Mbit/frame; max fps/cam 40.8 at line rate, 32.7 at 8b/10b payload bound
+bandwidth 10b: 51.02 Mbit/frame; max fps/cam 32.7 at line rate, 26.1 at 8b/10b payload bound
+bandwidth 12b: 61.23 Mbit/frame; max fps/cam 27.2 at line rate, 21.8 at 8b/10b payload bound
+NOTE thetaJA thermal rows above are still-air convective estimates; thetaJA does not apply in lunar vacuum - see power-thermal-environment.md.

@@ -1,0 +1,12 @@
+file	token_in_tree	generator_version	token_written_by_kicad_10.0.9	bytes_changed_by_resave	verdict
+T1004625-Orin-Camera-Connection.kicad_pcb	20260206	10.0	20260206	no	KICAD10-FORMAT (byte-identical after load + re-save)
+T1004625-Orin-Camera-Connection.kicad_sch	20250114	10.0	20260306	yes	NOT in the running KiCad's format
+T1004625.kicad_sym	20241209	10.0	20251024	yes	NOT in the running KiCad's format
+T1004625.pretty/Infineon_VFBGA-100_6x6mm_P0.5mm.kicad_mod	20241229	-	20260206	yes	NOT in the running KiCad's format
+T1004625.pretty/MountingHole_3.4mm_M3.kicad_mod	20260206	-	20260206	yes	NOT in the running KiCad's format
+T1004625.pretty/QFN-88-1EP_10x10mm_P0.4mm_EP5.3x5.3mm.kicad_mod	20241229	10.0	20260206	yes	NOT in the running KiCad's format
+T1004625.pretty/TI_DPY0002A_X1SON-2.kicad_mod	20241229	-	20260206	yes	NOT in the running KiCad's format
+T1004625.pretty/TI_DQA0010A_USON-10_1x2.5mm.kicad_mod	20241229	-	20260206	yes	NOT in the running KiCad's format
+T1004625.pretty/Texas_RWY0009A_VQFN-HR-9_2x3mm_P0.5mm.kicad_mod	20241229	10.0	20260206	yes	NOT in the running KiCad's format
+# files checked: 9; files not in the running KiCad's format: 8
+format-check before exit=1

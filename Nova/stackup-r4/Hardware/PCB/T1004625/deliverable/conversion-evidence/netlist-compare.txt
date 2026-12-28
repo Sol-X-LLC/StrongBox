@@ -1,0 +1,1 @@
+schematic netlist (kicad-cli sch export netlist, kicadsexpr; date/source/tool lines and tstamps ignored): IDENTICAL. before (KiCad 9 format schematic): 441 nets, 519 components; after (saved by KiCad 10.0.9): 441 nets, 519 components

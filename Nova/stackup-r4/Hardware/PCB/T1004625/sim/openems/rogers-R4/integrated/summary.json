@@ -1,0 +1,958 @@
+{
+ "as-built": {
+  "nominal": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.31,
+     "RX2_J1_to_USA_HRX"
+    ],
+    "far_worst": [
+     -11.42,
+     "TX2_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.04,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  },
+  "stubs": {
+   "USB2": {
+    "count": 72,
+    "over_0p38mm": 36,
+    "nets_over": [
+     "DS3_DM",
+     "DS3_DP",
+     "DS4_DM",
+     "DS4_DP",
+     "DS5_DM",
+     "DS5_DP",
+     "DS7_DM",
+     "DS7_DP",
+     "DS8_DM",
+     "DS8_DP",
+     "USB_DM",
+     "USB_DP"
+    ],
+    "max_stub_mm": 1.046,
+    "single_layer_vias": 0,
+    "by_transition": {
+     "In2.Cu-B.Cu stub 0.421": 12,
+     "F.Cu-In2.Cu stub 1.046": 24,
+     "F.Cu-B.Cu stub 0.0": 36
+    }
+   },
+   "SS": {
+    "count": 24,
+    "over_0p38mm": 0,
+    "nets_over": [],
+    "max_stub_mm": 0,
+    "single_layer_vias": 0,
+    "by_transition": {
+     "F.Cu-In2.Cu stub 0.0": 16,
+     "F.Cu-B.Cu stub 0.0": 8
+    }
+   }
+  },
+  "crosstalk": {
+   "method": "same-layer parallel runs, edge gap < 0.70 mm, total >= 3.0 mm, cascaded over the gap profile in 0.025 mm bins, both near ends (2D 4-conductor, both pairs at target geometry)",
+   "limit_db": -34.0,
+   "n_cases": 8,
+   "n_fail": 0,
+   "cases": [
+    {
+     "a": "DS8_HRX",
+     "b": "DS8_HTX",
+     "layer": "F.Cu",
+     "parallel_mm": 18.0,
+     "median_edge_gap_mm": 0.55,
+     "min_edge_gap_mm": 0.35,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -37.0,
+     "fext_worst_db_to_2p5GHz": -43.9,
+     "next_worst_db_to_0p48GHz": -47.8,
+     "fext_worst_db_to_0p48GHz": -57.8,
+     "gap_profile_sections": 7,
+     "judged": "NEXT",
+     "judged_db": -37.0,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS3",
+     "b": "DS3_HRX",
+     "layer": "In2.Cu",
+     "parallel_mm": 32.3,
+     "median_edge_gap_mm": 0.38,
+     "min_edge_gap_mm": 0.24,
+     "dirs": [
+      "usb2",
+      "rx"
+     ],
+     "next_worst_db_to_2p5GHz": -37.7,
+     "fext_worst_db_to_2p5GHz": -73.1,
+     "next_worst_db_to_0p48GHz": -41.9,
+     "fext_worst_db_to_0p48GHz": -76.5,
+     "gap_profile_sections": 7,
+     "judged": "both",
+     "judged_db": -37.7,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS5_HRX",
+     "b": "DS5_HTX",
+     "layer": "F.Cu",
+     "parallel_mm": 41.9,
+     "median_edge_gap_mm": 0.591,
+     "min_edge_gap_mm": 0.346,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -37.7,
+     "fext_worst_db_to_2p5GHz": -37.0,
+     "next_worst_db_to_0p48GHz": -41.7,
+     "fext_worst_db_to_0p48GHz": -51.1,
+     "gap_profile_sections": 13,
+     "judged": "NEXT",
+     "judged_db": -37.7,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS4",
+     "b": "DS5",
+     "layer": "In2.Cu",
+     "parallel_mm": 48.5,
+     "median_edge_gap_mm": 0.63,
+     "min_edge_gap_mm": 0.115,
+     "dirs": [
+      "usb2",
+      "usb2"
+     ],
+     "next_worst_db_to_2p5GHz": -26.3,
+     "fext_worst_db_to_2p5GHz": -55.6,
+     "next_worst_db_to_0p48GHz": -39.4,
+     "fext_worst_db_to_0p48GHz": -66.9,
+     "gap_profile_sections": 22,
+     "judged": "USB2 both, to 0.48 GHz",
+     "judged_db": -39.4,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS4",
+     "b": "DS4_HRX",
+     "layer": "In2.Cu",
+     "parallel_mm": 29.8,
+     "median_edge_gap_mm": 0.63,
+     "min_edge_gap_mm": 0.19,
+     "dirs": [
+      "usb2",
+      "rx"
+     ],
+     "next_worst_db_to_2p5GHz": -40.2,
+     "fext_worst_db_to_2p5GHz": -80.0,
+     "next_worst_db_to_0p48GHz": -50.6,
+     "fext_worst_db_to_0p48GHz": -85.2,
+     "gap_profile_sections": 9,
+     "judged": "both",
+     "judged_db": -40.2,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS7_HRX",
+     "b": "DS8_HTX",
+     "layer": "F.Cu",
+     "parallel_mm": 9.4,
+     "median_edge_gap_mm": 0.664,
+     "min_edge_gap_mm": 0.664,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -43.7,
+     "fext_worst_db_to_2p5GHz": -51.5,
+     "next_worst_db_to_0p48GHz": -57.0,
+     "fext_worst_db_to_0p48GHz": -65.5,
+     "gap_profile_sections": 1,
+     "judged": "NEXT",
+     "judged_db": -43.7,
+     "pass_minus34": true
+    },
+    {
+     "a": "J1_RX2",
+     "b": "J1_TX2",
+     "layer": "F.Cu",
+     "parallel_mm": 3.2,
+     "median_edge_gap_mm": 0.51,
+     "min_edge_gap_mm": 0.253,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -44.2,
+     "fext_worst_db_to_2p5GHz": -57.7,
+     "next_worst_db_to_0p48GHz": -58.4,
+     "fext_worst_db_to_0p48GHz": -71.7,
+     "gap_profile_sections": 8,
+     "judged": "NEXT",
+     "judged_db": -44.2,
+     "pass_minus34": true
+    },
+    {
+     "a": "USA",
+     "b": "USA_HTX",
+     "layer": "B.Cu",
+     "parallel_mm": 3.5,
+     "median_edge_gap_mm": 0.583,
+     "min_edge_gap_mm": 0.43,
+     "dirs": [
+      "usb2",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -47.2,
+     "fext_worst_db_to_2p5GHz": -57.1,
+     "next_worst_db_to_0p48GHz": -61.3,
+     "fext_worst_db_to_0p48GHz": -71.2,
+     "gap_profile_sections": 8,
+     "judged": "both",
+     "judged_db": -47.2,
+     "pass_minus34": true
+    }
+   ]
+  },
+  "corner_thin": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.18,
+     "RX2_J1_to_USA_HRX"
+    ],
+    "far_worst": [
+     -11.45,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.677,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.95,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "far_worst": [
+     -11.45,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.677,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -12.93,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -14.06,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.677,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  },
+  "corner_thick": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.38,
+     "RX2_J1_to_USA_HRX"
+    ],
+    "far_worst": [
+     -10.76,
+     "TX2_DS4_HTX_to_J4"
+    ],
+    "il_worst_db": [
+     1.671,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.53,
+     "TX2_DS8_HTX_to_J8"
+    ],
+    "far_worst": [
+     -10.76,
+     "TX2_DS4_HTX_to_J4"
+    ],
+    "il_worst_db": [
+     1.671,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.53,
+     "TX2_DS8_HTX_to_J8"
+    ],
+    "far_worst": [
+     -10.76,
+     "TX2_DS4_HTX_to_J4"
+    ],
+    "il_worst_db": [
+     1.671,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   }
+  },
+  "zvia30": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 1,
+    "far_over": 0,
+    "near_worst": [
+     -9.81,
+     "TX2_USA_HTX_to_J1"
+    ],
+    "far_worst": [
+     -10.53,
+     "TX2_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.581,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.56,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "far_worst": [
+     -11.89,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.581,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.581,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   }
+  },
+  "zvia60": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.31,
+     "RX2_J1_to_USA_HRX"
+    ],
+    "far_worst": [
+     -11.34,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.665,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -11.34,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.665,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.665,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  }
+ },
+ "customer": {
+  "nominal": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.41,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -11.78,
+     "TX2_USB_HTX_to_J2"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.41,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -12.14,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.612,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  },
+  "stubs": {
+   "USB2": {
+    "count": 72,
+    "over_0p38mm": 36,
+    "nets_over": [
+     "DS3_DM",
+     "DS3_DP",
+     "DS4_DM",
+     "DS4_DP",
+     "DS5_DM",
+     "DS5_DP",
+     "DS7_DM",
+     "DS7_DP",
+     "DS8_DM",
+     "DS8_DP",
+     "USB_DM",
+     "USB_DP"
+    ],
+    "max_stub_mm": 1.046,
+    "single_layer_vias": 0,
+    "by_transition": {
+     "In2.Cu-B.Cu stub 0.421": 12,
+     "F.Cu-In2.Cu stub 1.046": 24,
+     "F.Cu-B.Cu stub 0.0": 36
+    }
+   },
+   "SS": {
+    "count": 24,
+    "over_0p38mm": 0,
+    "nets_over": [],
+    "max_stub_mm": 0,
+    "single_layer_vias": 0,
+    "by_transition": {
+     "F.Cu-In2.Cu stub 0.0": 16,
+     "F.Cu-B.Cu stub 0.0": 8
+    }
+   }
+  },
+  "crosstalk": {
+   "method": "same-layer parallel runs, edge gap < 0.70 mm, total >= 3.0 mm, cascaded over the gap profile in 0.025 mm bins, both near ends (2D 4-conductor, both pairs at target geometry)",
+   "limit_db": -34.0,
+   "n_cases": 8,
+   "n_fail": 0,
+   "cases": [
+    {
+     "a": "DS8_HRX",
+     "b": "DS8_HTX",
+     "layer": "F.Cu",
+     "parallel_mm": 18.0,
+     "median_edge_gap_mm": 0.55,
+     "min_edge_gap_mm": 0.35,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -37.0,
+     "fext_worst_db_to_2p5GHz": -43.9,
+     "next_worst_db_to_0p48GHz": -47.8,
+     "fext_worst_db_to_0p48GHz": -57.8,
+     "gap_profile_sections": 7,
+     "judged": "NEXT",
+     "judged_db": -37.0,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS3",
+     "b": "DS3_HRX",
+     "layer": "In2.Cu",
+     "parallel_mm": 32.3,
+     "median_edge_gap_mm": 0.38,
+     "min_edge_gap_mm": 0.24,
+     "dirs": [
+      "usb2",
+      "rx"
+     ],
+     "next_worst_db_to_2p5GHz": -37.7,
+     "fext_worst_db_to_2p5GHz": -73.1,
+     "next_worst_db_to_0p48GHz": -41.9,
+     "fext_worst_db_to_0p48GHz": -76.5,
+     "gap_profile_sections": 7,
+     "judged": "both",
+     "judged_db": -37.7,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS5_HRX",
+     "b": "DS5_HTX",
+     "layer": "F.Cu",
+     "parallel_mm": 41.9,
+     "median_edge_gap_mm": 0.591,
+     "min_edge_gap_mm": 0.346,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -37.7,
+     "fext_worst_db_to_2p5GHz": -37.0,
+     "next_worst_db_to_0p48GHz": -41.7,
+     "fext_worst_db_to_0p48GHz": -51.1,
+     "gap_profile_sections": 13,
+     "judged": "NEXT",
+     "judged_db": -37.7,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS4",
+     "b": "DS5",
+     "layer": "In2.Cu",
+     "parallel_mm": 48.5,
+     "median_edge_gap_mm": 0.63,
+     "min_edge_gap_mm": 0.115,
+     "dirs": [
+      "usb2",
+      "usb2"
+     ],
+     "next_worst_db_to_2p5GHz": -26.3,
+     "fext_worst_db_to_2p5GHz": -55.6,
+     "next_worst_db_to_0p48GHz": -39.4,
+     "fext_worst_db_to_0p48GHz": -66.9,
+     "gap_profile_sections": 22,
+     "judged": "USB2 both, to 0.48 GHz",
+     "judged_db": -39.4,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS4",
+     "b": "DS4_HRX",
+     "layer": "In2.Cu",
+     "parallel_mm": 29.8,
+     "median_edge_gap_mm": 0.63,
+     "min_edge_gap_mm": 0.19,
+     "dirs": [
+      "usb2",
+      "rx"
+     ],
+     "next_worst_db_to_2p5GHz": -40.2,
+     "fext_worst_db_to_2p5GHz": -80.0,
+     "next_worst_db_to_0p48GHz": -50.6,
+     "fext_worst_db_to_0p48GHz": -85.2,
+     "gap_profile_sections": 9,
+     "judged": "both",
+     "judged_db": -40.2,
+     "pass_minus34": true
+    },
+    {
+     "a": "DS7_HRX",
+     "b": "DS8_HTX",
+     "layer": "F.Cu",
+     "parallel_mm": 9.4,
+     "median_edge_gap_mm": 0.664,
+     "min_edge_gap_mm": 0.664,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -43.7,
+     "fext_worst_db_to_2p5GHz": -51.5,
+     "next_worst_db_to_0p48GHz": -57.0,
+     "fext_worst_db_to_0p48GHz": -65.5,
+     "gap_profile_sections": 1,
+     "judged": "NEXT",
+     "judged_db": -43.7,
+     "pass_minus34": true
+    },
+    {
+     "a": "J1_RX2",
+     "b": "J1_TX2",
+     "layer": "F.Cu",
+     "parallel_mm": 3.2,
+     "median_edge_gap_mm": 0.51,
+     "min_edge_gap_mm": 0.253,
+     "dirs": [
+      "rx",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -44.2,
+     "fext_worst_db_to_2p5GHz": -57.7,
+     "next_worst_db_to_0p48GHz": -58.4,
+     "fext_worst_db_to_0p48GHz": -71.7,
+     "gap_profile_sections": 8,
+     "judged": "NEXT",
+     "judged_db": -44.2,
+     "pass_minus34": true
+    },
+    {
+     "a": "USA",
+     "b": "USA_HTX",
+     "layer": "B.Cu",
+     "parallel_mm": 3.5,
+     "median_edge_gap_mm": 0.583,
+     "min_edge_gap_mm": 0.43,
+     "dirs": [
+      "usb2",
+      "tx"
+     ],
+     "next_worst_db_to_2p5GHz": -47.2,
+     "fext_worst_db_to_2p5GHz": -57.1,
+     "next_worst_db_to_0p48GHz": -61.3,
+     "fext_worst_db_to_0p48GHz": -71.2,
+     "gap_profile_sections": 8,
+     "judged": "both",
+     "judged_db": -47.2,
+     "pass_minus34": true
+    }
+   ]
+  },
+  "corner_thin": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -12.26,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -13.07,
+     "TX2_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.677,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -12.26,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -13.11,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "il_worst_db": [
+     1.677,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -12.93,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -14.06,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.677,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  },
+  "corner_thick": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.53,
+     "TX2_DS8_HTX_to_J8"
+    ],
+    "far_worst": [
+     -10.76,
+     "TX2_DS4_HTX_to_J4"
+    ],
+    "il_worst_db": [
+     1.671,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.53,
+     "TX2_DS8_HTX_to_J8"
+    ],
+    "far_worst": [
+     -10.76,
+     "TX2_DS4_HTX_to_J4"
+    ],
+    "il_worst_db": [
+     1.671,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.53,
+     "TX2_DS8_HTX_to_J8"
+    ],
+    "far_worst": [
+     -10.76,
+     "TX2_DS4_HTX_to_J4"
+    ],
+    "il_worst_db": [
+     1.671,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   }
+  },
+  "zvia30": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.41,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -11.72,
+     "TX2_USB_HTX_to_J2"
+    ],
+    "il_worst_db": [
+     1.581,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.41,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "far_worst": [
+     -12.14,
+     "RX1_J2_to_USB_HRX"
+    ],
+    "il_worst_db": [
+     1.581,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.581,
+     "TX2_DS3_HTX_to_J3"
+    ]
+   }
+  },
+  "zvia60": {
+   "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "all": {
+    "channels": 32,
+    "near_over": 1,
+    "far_over": 1,
+    "near_worst": [
+     -9.99,
+     "TX2_USA_HTX_to_J1"
+    ],
+    "far_worst": [
+     -9.61,
+     "TX2_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.665,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "post_ruling_28": {
+    "channels": 28,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -10.72,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "far_worst": [
+     -10.42,
+     "TX1_USA_HTX_to_J1"
+    ],
+    "il_worst_db": [
+     1.665,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   },
+   "downstream_24": {
+    "channels": 24,
+    "near_over": 0,
+    "far_over": 0,
+    "near_worst": [
+     -11.87,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "far_worst": [
+     -12.46,
+     "TX2_DS3_HTX_to_J3"
+    ],
+    "il_worst_db": [
+     1.665,
+     "RX2_J3_to_DS3_HRX"
+    ]
+   }
+  }
+ }
+}

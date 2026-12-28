@@ -1,0 +1,21 @@
+{
+ "label": "SIMULATION / PRELIMINARY",
+ "sources": {
+  "t1004625-camera-hub": {
+   "branch": "Xmas-Token-Maxxing",
+   "commit": "bbe288087c05197c31b8a8c768a96b4ca4c94fec",
+   "files": 923
+  },
+  "lunar-camera-redesign": {
+   "branch": "redesign/no-t100-constraints",
+   "commit": "a3321e2765b3f95975b36f873bf410331d79b3a8",
+   "files": 156
+  },
+  "stackup-r4": {
+   "branch": "fable/stackup-r4-20261227",
+   "commit": "e746ca5598c865dfb43259f08bd167db91936c5e",
+   "files": 2148
+  }
+ },
+ "skipped": []
+}

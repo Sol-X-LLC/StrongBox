@@ -1,0 +1,71 @@
+{
+ "coarse_XT": {
+  "valid": true,
+  "leg_s21_db_0p1GHz": [
+   -0.08,
+   -0.07
+  ],
+  "evidence": "SIMULATED openEMS FDTD, cropped-window model; PEC copper, dielectric loss only",
+  "mesh": "coarse",
+  "case": "XT",
+  "cells": 7711872,
+  "voltage_tail_db": {
+   "1": -100.5,
+   "3": -101.5
+  },
+  "sdd21_db": {
+   "1.25": -0.282,
+   "2.5": -0.584,
+   "5": -2.424
+  },
+  "sdd11_db": {
+   "1.25": -16.55,
+   "2.5": -23.5,
+   "5": -35.35
+  },
+  "sdd11_worst_to_2p5": [
+   -16.23,
+   1.42
+  ],
+  "sdd11_worst_to_5": [
+   -16.23,
+   1.42
+  ],
+  "sdd21_worst_to_2p5": [
+   0.58,
+   2.5
+  ],
+  "scd21_worst_to_5": [
+   -5.16,
+   5.0
+  ],
+  "delay_dd_ps": 323.62,
+  "delay_p_ps": 331.42,
+  "delay_n_ps": 292.83,
+  "skew_ps": 38.592,
+  "tdr_min_ohm": 82.9,
+  "tdr_max_ohm": 98.3,
+  "tdr_median_ohm": 83.2,
+  "passivity_max": 0.993,
+  "next_worst_to_0p48": [
+   -43.24,
+   0.48
+  ],
+  "next_worst_to_2p5": [
+   -31.33,
+   2.5
+  ],
+  "next_worst_to_5": [
+   -28.51,
+   5.0
+  ],
+  "fext_worst_to_0p48": [
+   -60.81,
+   0.48
+  ],
+  "fext_worst_to_2p5": [
+   -42.35,
+   2.5
+  ]
+ }
+}

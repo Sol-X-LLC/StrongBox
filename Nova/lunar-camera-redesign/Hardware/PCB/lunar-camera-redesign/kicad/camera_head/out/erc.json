@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-26T05:06:51+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3af67f0d-b6f1-5142-97ba-6126fdb307f6",
+            "violations": []
+        }
+    ],
+    "source": "camera_head.kicad_sch"
+}

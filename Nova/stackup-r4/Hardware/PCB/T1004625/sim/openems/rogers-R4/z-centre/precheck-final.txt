@@ -1,0 +1,340 @@
+INFO       precheck.inventory 72 channels  [TOOL]  channel list source: config
+INFO       precheck.stackup_rows  [TOOL]  board stackup rows sha256 6d61d9d220f0fded96840ea89c92a9d22b30d59dda097aee1bb8c87059070295
+FAIL       precheck.width_share/DS3 74.1 % (limit 100.0)  [TOOL]  123.69 of 166.95 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.847 mm, B.Cu 0.11 mm x 0.8 mm, F.Cu 0.1 mm x 3.877 mm, F.Cu 0.14 mm x 1.341 mm, In2.Cu 0.11 mm x 16.122 mm, In2.Cu 0.14 mm x 3.135 mm
+FAIL       precheck.via_stub/DS3 1.0825 mm (limit 0.38)  [CALCULATED]  6 of 9 via(s); longest unused barrel 1.083 mm at (71.85, 31.43) DS3_DM, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS3_HRX 79.0 % (limit 100.0)  [TOOL]  99.70 of 126.27 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.683 mm, In2.Cu 0.11 mm x 12.559 mm, In2.Cu 0.14 mm x 6.963 mm, In2.Cu 0.15 mm x 4.37 mm
+FAIL       precheck.via_stub/DS3_HRX 1.0825 mm (limit 0.38)  [CALCULATED]  4 of 4 via(s); longest unused barrel 1.083 mm at (75.58, 35.25) DS3_HRX_N, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS3_HTX 74.9 % (limit 100.0)  [TOOL]  97.82 of 130.63 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.502 mm, F.Cu 0.15 mm x 18.089 mm, F.Cu 0.21 mm x 10.222 mm
+PASS       precheck.via_stub/DS3_HTX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS3_HTX_P / DS3_HTX_N
+FAIL       precheck.width_share/DS4 65.6 % (limit 100.0)  [TOOL]  116.25 of 177.10 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.347 mm, B.Cu 0.11 mm x 0.8 mm, F.Cu 0.1 mm x 5.119 mm, F.Cu 0.14 mm x 1.341 mm, In2.Cu 0.11 mm x 12.002 mm, In2.Cu 0.125 mm x 16.426 mm
+FAIL       precheck.via_stub/DS4 1.0825 mm (limit 0.38)  [CALCULATED]  6 of 9 via(s); longest unused barrel 1.083 mm at (70.15, 32.73) DS4_DM, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS4_HRX 80.5 % (limit 100.0)  [TOOL]  94.40 of 117.32 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.633 mm, In2.Cu 0.11 mm x 2.393 mm, In2.Cu 0.14 mm x 10.507 mm, In2.Cu 0.15 mm x 5.388 mm
+FAIL       precheck.via_stub/DS4_HRX 1.0825 mm (limit 0.38)  [CALCULATED]  4 of 4 via(s); longest unused barrel 1.083 mm at (74.20, 37.70) DS4_HRX_N, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS4_HTX 65.5 % (limit 100.0)  [TOOL]  76.12 of 116.20 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.516 mm, F.Cu 0.15 mm x 26.384 mm, F.Cu 0.21 mm x 9.174 mm
+PASS       precheck.via_stub/DS4_HTX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS4_HTX_P / DS4_HTX_N
+FAIL       precheck.width_share/DS5 72.7 % (limit 100.0)  [TOOL]  142.92 of 196.48 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.847 mm, B.Cu 0.11 mm x 0.8 mm, F.Cu 0.1 mm x 4.912 mm, F.Cu 0.14 mm x 1.341 mm, In2.Cu 0.11 mm x 21.425 mm, In2.Cu 0.14 mm x 14.354 mm
+FAIL       precheck.via_stub/DS5 1.0825 mm (limit 0.38)  [CALCULATED]  6 of 9 via(s); longest unused barrel 1.083 mm at (69.85, 31.43) DS5_DM, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS5_HRX 70.4 % (limit 100.0)  [TOOL]  93.21 of 132.31 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.791 mm, F.Cu 0.15 mm x 26.355 mm, F.Cu 0.21 mm x 7.961 mm
+PASS       precheck.via_stub/DS5_HRX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS5_HRX_P / DS5_HRX_N
+FAIL       precheck.width_share/DS5_HTX 73.6 % (limit 100.0)  [TOOL]  96.46 of 131.04 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 5.89 mm, F.Cu 0.15 mm x 13.845 mm, F.Cu 0.21 mm x 14.842 mm
+PASS       precheck.via_stub/DS5_HTX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS5_HTX_P / DS5_HTX_N
+FAIL       precheck.width_share/DS6 73.3 % (limit 100.0)  [TOOL]  119.49 of 163.01 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.847 mm, B.Cu 0.14 mm x 16.543 mm, B.Cu 0.15 mm x 11.451 mm, B.Cu 0.21 mm x 2.008 mm, F.Cu 0.1 mm x 3.877 mm, F.Cu 0.14 mm x 4.791 mm
+PASS       precheck.via_stub/DS6 0.0 mm (limit 0.38)  [CALCULATED]  9 via(s); longest unused barrel 0.000 mm at (71.80, 86.10) DS6_DM, connected on F.Cu/B.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS6_HRX 66.6 % (limit 100.0)  [TOOL]  80.32 of 120.57 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 5.166 mm, F.Cu 0.15 mm x 19.405 mm, F.Cu 0.21 mm x 15.574 mm, F.Cu 0.25 mm x 0.1 mm
+PASS       precheck.via_stub/DS6_HRX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS6_HRX_P / DS6_HRX_N
+FAIL       precheck.width_share/DS6_HTX 84.7 % (limit 100.0)  [TOOL]  103.63 of 122.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.524 mm, In2.Cu 0.11 mm x 1.952 mm, In2.Cu 0.125 mm x 1.701 mm, In2.Cu 0.14 mm x 1.372 mm, In2.Cu 0.15 mm x 9.24 mm
+FAIL       precheck.via_stub/DS6_HTX 1.0825 mm (limit 0.38)  [CALCULATED]  4 of 4 via(s); longest unused barrel 1.083 mm at (74.28, 92.45) DS6_HTX_N, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS7 77.4 % (limit 100.0)  [TOOL]  143.32 of 185.07 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.347 mm, B.Cu 0.11 mm x 0.8 mm, F.Cu 0.1 mm x 5.119 mm, F.Cu 0.14 mm x 1.341 mm, In2.Cu 0.11 mm x 9.436 mm, In2.Cu 0.125 mm x 1.071 mm
+FAIL       precheck.via_stub/DS7 1.0825 mm (limit 0.38)  [CALCULATED]  6 of 9 via(s); longest unused barrel 1.083 mm at (70.15, 88.72) DS7_DM, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS7_HRX 76.0 % (limit 100.0)  [TOOL]  93.07 of 122.46 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.204 mm, F.Cu 0.15 mm x 18.061 mm, F.Cu 0.21 mm x 7.125 mm
+PASS       precheck.via_stub/DS7_HRX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS7_HRX_P / DS7_HRX_N
+FAIL       precheck.width_share/DS7_HTX 88.2 % (limit 100.0)  [TOOL]  110.98 of 125.90 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 3.874 mm, In2.Cu 0.11 mm x 2.492 mm, In2.Cu 0.14 mm x 4.762 mm, In2.Cu 0.15 mm x 3.79 mm
+FAIL       precheck.via_stub/DS7_HTX 1.0825 mm (limit 0.38)  [CALCULATED]  4 of 4 via(s); longest unused barrel 1.083 mm at (74.20, 94.80) DS7_HTX_N, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS8 70.3 % (limit 100.0)  [TOOL]  144.78 of 205.99 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.847 mm, B.Cu 0.11 mm x 0.8 mm, F.Cu 0.1 mm x 6.209 mm, F.Cu 0.14 mm x 1.341 mm, In2.Cu 0.11 mm x 22.345 mm, In2.Cu 0.125 mm x 0.65 mm
+FAIL       precheck.via_stub/DS8 1.0825 mm (limit 0.38)  [CALCULATED]  6 of 9 via(s); longest unused barrel 1.083 mm at (69.85, 87.42) DS8_DM, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/DS8_HRX 73.5 % (limit 100.0)  [TOOL]  102.35 of 139.28 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.07 mm, F.Cu 0.15 mm x 27.198 mm, F.Cu 0.21 mm x 5.656 mm
+PASS       precheck.via_stub/DS8_HRX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS8_HRX_P / DS8_HRX_N
+FAIL       precheck.width_share/DS8_HTX 79.6 % (limit 100.0)  [TOOL]  108.36 of 136.10 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 5.007 mm, F.Cu 0.15 mm x 6.498 mm, F.Cu 0.21 mm x 16.233 mm
+PASS       precheck.via_stub/DS8_HTX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on DS8_HTX_P / DS8_HTX_N
+FAIL       precheck.width_share/J1_RX1 39.6 % (limit 100.0)  [TOOL]  11.33 of 28.63 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.99 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 9.082 mm, F.Cu 0.18 mm x 1.126 mm, F.Cu 0.21 mm x 1.31 mm
+PASS       precheck.via_stub/J1_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J1_RX1_P / J1_RX1_N
+FAIL       precheck.width_share/J1_RX2 22.3 % (limit 100.0)  [TOOL]  5.39 of 24.17 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.587 mm, F.Cu 0.15 mm x 6.595 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 3.045 mm
+PASS       precheck.via_stub/J1_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J1_RX2_P / J1_RX2_N
+FAIL       precheck.width_share/J1_TX1 62.8 % (limit 100.0)  [TOOL]  8.47 of 13.49 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.83 mm, F.Cu 0.15 mm x 2.194 mm
+PASS       precheck.via_stub/J1_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J1_TX1_P / J1_TX1_N
+FAIL       precheck.width_share/J1_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J1_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J1_TX1_P_M / J1_TX1_N_M
+FAIL       precheck.width_share/J1_TX2 39.1 % (limit 100.0)  [TOOL]  9.66 of 24.69 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.502 mm, F.Cu 0.15 mm x 10.488 mm, F.Cu 0.21 mm x 2.039 mm
+PASS       precheck.via_stub/J1_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J1_TX2_P / J1_TX2_N
+FAIL       precheck.width_share/J1_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J1_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J1_TX2_P_M / J1_TX2_N_M
+FAIL       precheck.width_share/J2_RX1 39.6 % (limit 100.0)  [TOOL]  11.33 of 28.63 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.99 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 9.082 mm, F.Cu 0.18 mm x 1.126 mm, F.Cu 0.21 mm x 1.31 mm
+PASS       precheck.via_stub/J2_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J2_RX1_P / J2_RX1_N
+FAIL       precheck.width_share/J2_RX2 22.3 % (limit 100.0)  [TOOL]  5.39 of 24.17 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.587 mm, F.Cu 0.15 mm x 6.209 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 3.432 mm
+PASS       precheck.via_stub/J2_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J2_RX2_P / J2_RX2_N
+FAIL       precheck.width_share/J2_TX1 62.8 % (limit 100.0)  [TOOL]  8.47 of 13.49 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.83 mm, F.Cu 0.15 mm x 2.194 mm
+PASS       precheck.via_stub/J2_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J2_TX1_P / J2_TX1_N
+FAIL       precheck.width_share/J2_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J2_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J2_TX1_P_M / J2_TX1_N_M
+FAIL       precheck.width_share/J2_TX2 46.4 % (limit 100.0)  [TOOL]  11.45 of 24.70 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.714 mm, F.Cu 0.15 mm x 10.533 mm
+PASS       precheck.via_stub/J2_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J2_TX2_P / J2_TX2_N
+FAIL       precheck.width_share/J2_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J2_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J2_TX2_P_M / J2_TX2_N_M
+FAIL       precheck.width_share/J3_RX1 48.9 % (limit 100.0)  [TOOL]  14.15 of 28.94 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.792 mm, F.Cu 0.15 mm x 8.875 mm, F.Cu 0.18 mm x 1.126 mm
+PASS       precheck.via_stub/J3_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J3_RX1_P / J3_RX1_N
+FAIL       precheck.width_share/J3_RX2 14.7 % (limit 100.0)  [TOOL]  3.51 of 23.97 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.275 mm, F.Cu 0.15 mm x 8.662 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 2.973 mm
+PASS       precheck.via_stub/J3_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J3_RX2_P / J3_RX2_N
+FAIL       precheck.width_share/J3_TX1 63.0 % (limit 100.0)  [TOOL]  8.55 of 13.58 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.83 mm, F.Cu 0.15 mm x 2.194 mm
+PASS       precheck.via_stub/J3_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J3_TX1_P / J3_TX1_N
+FAIL       precheck.width_share/J3_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J3_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J3_TX1_P_M / J3_TX1_N_M
+FAIL       precheck.width_share/J3_TX2 46.1 % (limit 100.0)  [TOOL]  11.30 of 24.50 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.714 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 9.705 mm
+PASS       precheck.via_stub/J3_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J3_TX2_P / J3_TX2_N
+FAIL       precheck.width_share/J3_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J3_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J3_TX2_P_M / J3_TX2_N_M
+FAIL       precheck.width_share/J4_RX1 48.9 % (limit 100.0)  [TOOL]  14.15 of 28.94 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.792 mm, F.Cu 0.15 mm x 8.875 mm, F.Cu 0.18 mm x 1.126 mm
+PASS       precheck.via_stub/J4_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J4_RX1_P / J4_RX1_N
+FAIL       precheck.width_share/J4_RX2 22.5 % (limit 100.0)  [TOOL]  5.40 of 23.97 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.686 mm, F.Cu 0.15 mm x 5.897 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 3.444 mm
+PASS       precheck.via_stub/J4_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J4_RX2_P / J4_RX2_N
+FAIL       precheck.width_share/J4_TX1 63.0 % (limit 100.0)  [TOOL]  8.55 of 13.58 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.83 mm, F.Cu 0.15 mm x 2.194 mm
+PASS       precheck.via_stub/J4_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J4_TX1_P / J4_TX1_N
+FAIL       precheck.width_share/J4_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J4_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J4_TX1_P_M / J4_TX1_N_M
+FAIL       precheck.width_share/J4_TX2 46.1 % (limit 100.0)  [TOOL]  11.30 of 24.50 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.714 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 9.705 mm
+PASS       precheck.via_stub/J4_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J4_TX2_P / J4_TX2_N
+FAIL       precheck.width_share/J4_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J4_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J4_TX2_P_M / J4_TX2_N_M
+FAIL       precheck.width_share/J5_RX1 17.9 % (limit 100.0)  [TOOL]  5.13 of 28.62 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 5.183 mm, F.Cu 0.15 mm x 16.792 mm, F.Cu 0.21 mm x 1.51 mm
+PASS       precheck.via_stub/J5_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J5_RX1_P / J5_RX1_N
+FAIL       precheck.width_share/J5_RX2 22.5 % (limit 100.0)  [TOOL]  5.40 of 23.97 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.587 mm, F.Cu 0.15 mm x 6.1 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 3.341 mm
+PASS       precheck.via_stub/J5_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J5_RX2_P / J5_RX2_N
+FAIL       precheck.width_share/J5_TX1 76.9 % (limit 100.0)  [TOOL]  10.44 of 13.58 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 3.142 mm
+PASS       precheck.via_stub/J5_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J5_TX1_P / J5_TX1_N
+FAIL       precheck.width_share/J5_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J5_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J5_TX1_P_M / J5_TX1_N_M
+FAIL       precheck.width_share/J5_TX2 46.1 % (limit 100.0)  [TOOL]  11.30 of 24.50 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.714 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 9.705 mm
+PASS       precheck.via_stub/J5_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J5_TX2_P / J5_TX2_N
+FAIL       precheck.width_share/J5_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J5_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J5_TX2_P_M / J5_TX2_N_M
+FAIL       precheck.width_share/J6_RX1 48.9 % (limit 100.0)  [TOOL]  14.15 of 28.94 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.792 mm, F.Cu 0.15 mm x 8.875 mm, F.Cu 0.18 mm x 1.126 mm
+PASS       precheck.via_stub/J6_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J6_RX1_P / J6_RX1_N
+FAIL       precheck.width_share/J6_RX2 14.7 % (limit 100.0)  [TOOL]  3.51 of 23.97 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.275 mm, F.Cu 0.15 mm x 8.662 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 2.973 mm
+PASS       precheck.via_stub/J6_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J6_RX2_P / J6_RX2_N
+FAIL       precheck.width_share/J6_TX1 63.0 % (limit 100.0)  [TOOL]  8.55 of 13.58 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.83 mm, F.Cu 0.15 mm x 2.194 mm
+PASS       precheck.via_stub/J6_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J6_TX1_P / J6_TX1_N
+FAIL       precheck.width_share/J6_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J6_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J6_TX1_P_M / J6_TX1_N_M
+FAIL       precheck.width_share/J6_TX2 36.4 % (limit 100.0)  [TOOL]  8.91 of 24.51 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 3.025 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 11.79 mm
+PASS       precheck.via_stub/J6_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J6_TX2_P / J6_TX2_N
+FAIL       precheck.width_share/J6_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J6_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J6_TX2_P_M / J6_TX2_N_M
+FAIL       precheck.width_share/J7_RX1 39.3 % (limit 100.0)  [TOOL]  11.31 of 28.74 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.792 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 10.732 mm, F.Cu 0.18 mm x 1.126 mm
+PASS       precheck.via_stub/J7_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J7_RX1_P / J7_RX1_N
+FAIL       precheck.width_share/J7_RX2 22.5 % (limit 100.0)  [TOOL]  5.40 of 23.97 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.587 mm, F.Cu 0.15 mm x 6.1 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 3.341 mm
+PASS       precheck.via_stub/J7_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J7_RX2_P / J7_RX2_N
+FAIL       precheck.width_share/J7_TX1 63.0 % (limit 100.0)  [TOOL]  8.55 of 13.58 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.83 mm, F.Cu 0.15 mm x 2.194 mm
+PASS       precheck.via_stub/J7_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J7_TX1_P / J7_TX1_N
+FAIL       precheck.width_share/J7_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J7_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J7_TX1_P_M / J7_TX1_N_M
+FAIL       precheck.width_share/J7_TX2 38.4 % (limit 100.0)  [TOOL]  9.41 of 24.51 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 3.337 mm, F.Cu 0.15 mm x 11.76 mm
+PASS       precheck.via_stub/J7_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J7_TX2_P / J7_TX2_N
+FAIL       precheck.width_share/J7_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J7_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J7_TX2_P_M / J7_TX2_N_M
+FAIL       precheck.width_share/J8_RX1 44.9 % (limit 100.0)  [TOOL]  13.00 of 28.94 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.481 mm, F.Cu 0.145 mm x 0.787 mm, F.Cu 0.15 mm x 9.552 mm, F.Cu 0.18 mm x 1.126 mm
+PASS       precheck.via_stub/J8_RX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J8_RX1_P / J8_RX1_N
+FAIL       precheck.width_share/J8_RX2 22.5 % (limit 100.0)  [TOOL]  5.40 of 23.97 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.587 mm, F.Cu 0.15 mm x 6.1 mm, F.Cu 0.17 mm x 6.55 mm, F.Cu 0.21 mm x 3.341 mm
+PASS       precheck.via_stub/J8_RX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J8_RX2_P / J8_RX2_N
+FAIL       precheck.width_share/J8_TX1 63.0 % (limit 100.0)  [TOOL]  8.55 of 13.58 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.83 mm, F.Cu 0.15 mm x 2.194 mm
+PASS       precheck.via_stub/J8_TX1 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J8_TX1_P / J8_TX1_N
+FAIL       precheck.width_share/J8_TX1_M 71.4 % (limit 100.0)  [TOOL]  3.86 of 5.42 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 1.551 mm
+PASS       precheck.via_stub/J8_TX1_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J8_TX1_P_M / J8_TX1_N_M
+FAIL       precheck.width_share/J8_TX2 45.9 % (limit 100.0)  [TOOL]  11.25 of 24.50 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.714 mm, F.Cu 0.15 mm x 10.533 mm
+PASS       precheck.via_stub/J8_TX2 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J8_TX2_P / J8_TX2_N
+FAIL       precheck.width_share/J8_TX2_M 52.1 % (limit 100.0)  [TOOL]  2.89 of 5.56 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 2.663 mm
+PASS       precheck.via_stub/J8_TX2_M 0.0 mm (limit 0.38)  [CALCULATED]  no vias on J8_TX2_P_M / J8_TX2_N_M
+FAIL       precheck.width_share/USA 59.9 % (limit 100.0)  [TOOL]  101.81 of 169.98 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.347 mm, B.Cu 0.14 mm x 5.237 mm, B.Cu 0.15 mm x 37.871 mm, B.Cu 0.18 mm x 0.6 mm, B.Cu 0.21 mm x 12.681 mm, B.Cu 0.25 mm x 0.17 mm
+PASS       precheck.via_stub/USA 0.0 mm (limit 0.38)  [CALCULATED]  9 via(s); longest unused barrel 0.000 mm at (6.77, 36.78) USA_DM, connected on F.Cu/B.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/USA_HRX 68.2 % (limit 100.0)  [TOOL]  67.39 of 98.87 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 12.308 mm, F.Cu 0.15 mm x 19.172 mm
+PASS       precheck.via_stub/USA_HRX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on USA_HRX_P / USA_HRX_N
+FAIL       precheck.width_share/USA_HTX 79.6 % (limit 100.0)  [TOOL]  76.31 of 95.89 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 4.483 mm, In2.Cu 0.11 mm x 4.946 mm, In2.Cu 0.14 mm x 2.607 mm, In2.Cu 0.15 mm x 7.54 mm
+FAIL       precheck.via_stub/USA_HTX 1.0825 mm (limit 0.38)  [CALCULATED]  4 of 4 via(s); longest unused barrel 1.083 mm at (20.80, 36.30) USA_HTX_N, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/USB 68.8 % (limit 100.0)  [TOOL]  101.54 of 147.52 mm of pair track copper at the class target width; off target: B.Cu 0.1 mm x 4.347 mm, B.Cu 0.11 mm x 0.8 mm, F.Cu 0.1 mm x 5.119 mm, F.Cu 0.14 mm x 1.341 mm, In2.Cu 0.11 mm x 9.866 mm, In2.Cu 0.125 mm x 1.88 mm
+FAIL       precheck.via_stub/USB 1.0825 mm (limit 0.38)  [CALCULATED]  6 of 9 via(s); longest unused barrel 1.083 mm at (11.37, 92.55) USB_DM, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share/USB_HRX 57.4 % (limit 100.0)  [TOOL]  54.31 of 94.53 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 13.485 mm, F.Cu 0.15 mm x 23.768 mm, F.Cu 0.21 mm x 2.974 mm
+PASS       precheck.via_stub/USB_HRX 0.0 mm (limit 0.38)  [CALCULATED]  no vias on USB_HRX_P / USB_HRX_N
+FAIL       precheck.width_share/USB_HTX 80.7 % (limit 100.0)  [TOOL]  75.05 of 92.95 mm of pair track copper at the class target width; off target: F.Cu 0.14 mm x 3.933 mm, In2.Cu 0.11 mm x 2.266 mm, In2.Cu 0.14 mm x 1.714 mm, In2.Cu 0.15 mm x 9.988 mm
+FAIL       precheck.via_stub/USB_HTX 1.0825 mm (limit 0.38)  [CALCULATED]  4 of 4 via(s); longest unused barrel 1.083 mm at (20.40, 92.30) USB_HTX_N, connected on F.Cu/In2.Cu of span F.Cu..B.Cu
+FAIL       precheck.width_share_total/SS 65.2 % (limit 100.0)  [TOOL]  1772.2 of 2717.9 mm of pair track copper at the class target width; of coupled copper (each width at its own gap +-0.015 mm): 1617.9 of 2335.4 mm = 69.3 % at target width and gap
+FAIL       precheck.unsolved_width/SS/F.Cu 60.381 mm (limit 0)  [TOOL]  routed pair width(s) with no Z table row (copper nobody solved): 0.17 mm x 52.4 mm, 0.18 mm x 7.881 mm, 0.25 mm x 0.1 mm
+FAIL       precheck.unsolved_width/SS/In2.Cu 40.315 mm (limit 0)  [TOOL]  routed pair width(s) with no Z table row (copper nobody solved): 0.15 mm x 40.3148 mm
+INFO       precheck.via_stub_total/SS 24 vias over the limit  [CALCULATED]  24 of 24 pair vias exceed 0.38 mm; longest 1.083 mm
+FAIL       precheck.width_share_total/USB2 70.4 % (limit 100.0)  [TOOL]  993.8 of 1412.1 mm of pair track copper at the class target width; of coupled copper (each width at its own gap +-0.015 mm): 934.4 of 1149.5 mm = 81.3 % at target width and gap
+FAIL       precheck.unsolved_width/USB2/B.Cu 42.344 mm (limit 0)  [TOOL]  routed pair width(s) with no Z table row (copper nobody solved): 0.1 mm x 36.7743 mm, 0.11 mm x 4.8 mm, 0.18 mm x 0.6 mm, 0.25 mm x 0.1697 mm
+FAIL       precheck.unsolved_width/USB2/F.Cu 39.348 mm (limit 0)  [TOOL]  routed pair width(s) with no Z table row (copper nobody solved): 0.1 mm x 39.3483 mm
+FAIL       precheck.unsolved_width/USB2/In2.Cu 51.318 mm (limit 0)  [TOOL]  routed pair width(s) with no Z table row (copper nobody solved): 0.15 mm x 51.318 mm
+INFO       precheck.via_stub_total/USB2 36 vias over the limit  [CALCULATED]  36 of 72 pair vias exceed 0.38 mm; longest 1.083 mm
+PASS       precheck.corridor/D303/DS3  [TOOL]  open: no other pad of D303 on both sides of the pair copper (58 samples)
+PASS       precheck.corridor/J3/DS3 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J3.B5 and J3.B8 at (143.64, 16.00); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U1/DS3 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.75 and U1.72 at (71.40, 32.05); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U1/DS3_HRX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.62 and U1.59 at (74.95, 34.80); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM3/DS3_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM3.1, UM3.11, UM3.15, UM3.16, UM3.25, UM3.26
+PASS       precheck.corridor/U1/DS3_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.56 and U1.59 at (75.20, 36.00); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM3/DS3_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM3.1, UM3.10, UM3.11, UM3.15, UM3.16, UM3.25
+PASS       precheck.corridor/D403/DS4  [TOOL]  open: no other pad of D403 on both sides of the pair copper (162 samples)
+PASS       precheck.corridor/J4/DS4 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J4.B5 and J4.B8 at (143.45, 36.65); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U1/DS4 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.75 and U1.78 at (70.60, 32.10); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U1/DS4_HRX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.53 and U1.56 at (74.90, 37.20); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM4/DS4_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM4.1, UM4.11, UM4.15, UM4.16, UM4.25, UM4.26
+PASS       precheck.corridor/U1/DS4_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.50 and U1.53 at (75.20, 38.40); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM4/DS4_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM4.1, UM4.10, UM4.11, UM4.15, UM4.16, UM4.25
+PASS       precheck.corridor/D503/DS5  [TOOL]  open: no other pad of D503 on both sides of the pair copper (148 samples)
+PASS       precheck.corridor/J5/DS5 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J5.B5 and J5.B8 at (143.45, 57.25); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U1/DS5 0.641 mm (limit 0.625)  [TOOL]  narrowest clear width 0.641 mm on In2.Cu between U1.89 and U1.89 at (71.34, 37.57); the target pair needs 0.625 mm (2 x 0.16 + 0.125 + 2 x 0.09)
+PASS       precheck.corridor/U1/DS5_HRX  [TOOL]  open: no other pad of U1 on both sides of the pair copper (16 samples)
+UNMEASURED precheck.corridor/UM5/DS5_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM5.1, UM5.11, UM5.15, UM5.16, UM5.25, UM5.26
+PASS       precheck.corridor/U1/DS5_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.50 and U1.47 at (75.24, 39.60); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM5/DS5_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM5.1, UM5.10, UM5.11, UM5.15, UM5.16, UM5.25
+PASS       precheck.corridor/D603/DS6  [TOOL]  open: no other pad of D603 on both sides of the pair copper (58 samples)
+PASS       precheck.corridor/J6/DS6 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J6.B5 and J6.B8 at (143.45, 82.35); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U2/DS6 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.75 and U2.72 at (71.40, 88.05); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U2/DS6_HRX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.59 and U2.62 at (75.20, 90.80); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM6/DS6_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM6.1, UM6.11, UM6.15, UM6.16, UM6.25, UM6.26
+PASS       precheck.corridor/U2/DS6_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.56 and U2.59 at (74.90, 92.00); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM6/DS6_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM6.1, UM6.10, UM6.11, UM6.15, UM6.16, UM6.25
+PASS       precheck.corridor/D703/DS7  [TOOL]  open: no other pad of D703 on both sides of the pair copper (147 samples)
+PASS       precheck.corridor/J7/DS7 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J7.B5 and J7.B8 at (143.64, 102.90); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U2/DS7 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.75 and U2.78 at (70.60, 88.10); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U2/DS7_HRX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.53 and U2.56 at (75.20, 93.20); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM7/DS7_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM7.1, UM7.11, UM7.15, UM7.16, UM7.25, UM7.26
+PASS       precheck.corridor/U2/DS7_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.50 and U2.53 at (74.90, 94.40); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM7/DS7_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM7.1, UM7.10, UM7.11, UM7.15, UM7.16, UM7.25
+PASS       precheck.corridor/D803/DS8  [TOOL]  open: no other pad of D803 on both sides of the pair copper (142 samples)
+PASS       precheck.corridor/J8/DS8 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J8.B5 and J8.B8 at (143.45, 123.55); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U2/DS8 0.641 mm (limit 0.625)  [TOOL]  narrowest clear width 0.641 mm on In2.Cu between U2.89 and U2.89 at (71.34, 93.57); the target pair needs 0.625 mm (2 x 0.16 + 0.125 + 2 x 0.09)
+PASS       precheck.corridor/U2/DS8_HRX  [TOOL]  open: no other pad of U2 on both sides of the pair copper (16 samples)
+UNMEASURED precheck.corridor/UM8/DS8_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM8.1, UM8.11, UM8.15, UM8.16, UM8.25, UM8.26
+PASS       precheck.corridor/U2/DS8_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.50 and U2.47 at (75.24, 95.60); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM8/DS8_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM8.1, UM8.10, UM8.11, UM8.15, UM8.16, UM8.25
+PASS       precheck.corridor/D101/J1_RX1  [TOOL]  open: no other pad of D101 on both sides of the pair copper (70 samples)
+FAIL       precheck.corridor/J1/J1_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J1.A1 and J1.B12 at (6.78, 33.93); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM1/J1_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM1.1, UM1.10, UM1.11, UM1.16, UM1.25, UM1.26
+PASS       precheck.corridor/D102/J1_RX2  [TOOL]  open: no other pad of D102 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J1/J1_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J1.A12 and J1.A9 at (7.63, 39.55); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM1/J1_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM1.1, UM1.10, UM1.11, UM1.15, UM1.16, UM1.25
+PASS       precheck.corridor/D101/J1_TX1  [TOOL]  open: no other pad of D101 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J1/J1_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J1.A4 and J1.A1 at (7.90, 34.67); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM1/J1_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM1.1, UM1.10, UM1.11, UM1.15, UM1.25, UM1.26
+PASS       precheck.corridor/D102/J1_TX2  [TOOL]  open: no other pad of D102 on both sides of the pair copper (70 samples)
+FAIL       precheck.corridor/J1/J1_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J1.B1 and J1.A12 at (6.78, 40.17); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM1/J1_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM1.1, UM1.10, UM1.11, UM1.15, UM1.16, UM1.25
+PASS       precheck.corridor/D201/J2_RX1  [TOOL]  open: no other pad of D201 on both sides of the pair copper (70 samples)
+FAIL       precheck.corridor/J2/J2_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J2.A1 and J2.B12 at (6.78, 89.93); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM2/J2_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM2.1, UM2.10, UM2.11, UM2.16, UM2.25, UM2.26
+PASS       precheck.corridor/D202/J2_RX2  [TOOL]  open: no other pad of D202 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J2/J2_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J2.A12 and J2.A9 at (7.63, 95.55); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM2/J2_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM2.1, UM2.10, UM2.11, UM2.15, UM2.16, UM2.25
+PASS       precheck.corridor/D201/J2_TX1  [TOOL]  open: no other pad of D201 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J2/J2_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J2.A4 and J2.A1 at (7.90, 90.67); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM2/J2_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM2.1, UM2.10, UM2.11, UM2.15, UM2.25, UM2.26
+PASS       precheck.corridor/D202/J2_TX2  [TOOL]  open: no other pad of D202 on both sides of the pair copper (70 samples)
+FAIL       precheck.corridor/J2/J2_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J2.B1 and J2.A12 at (6.78, 96.17); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM2/J2_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM2.1, UM2.10, UM2.11, UM2.15, UM2.16, UM2.25
+PASS       precheck.corridor/D301/J3_RX1  [TOOL]  open: no other pad of D301 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J3/J3_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J3.A1 and J3.B12 at (143.22, 19.37); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM3/J3_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM3.1, UM3.10, UM3.11, UM3.16, UM3.25, UM3.26
+PASS       precheck.corridor/D302/J3_RX2  [TOOL]  open: no other pad of D302 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J3/J3_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J3.A12 and J3.A9 at (142.10, 13.88); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM3/J3_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM3.1, UM3.10, UM3.11, UM3.15, UM3.16, UM3.25
+PASS       precheck.corridor/D301/J3_TX1  [TOOL]  open: no other pad of D301 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J3/J3_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J3.A4 and J3.A1 at (142.38, 18.75); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM3/J3_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM3.1, UM3.10, UM3.11, UM3.15, UM3.25, UM3.26
+PASS       precheck.corridor/D302/J3_TX2  [TOOL]  open: no other pad of D302 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J3/J3_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J3.B1 and J3.A12 at (143.22, 13.13); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM3/J3_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM3.1, UM3.10, UM3.11, UM3.15, UM3.16, UM3.25
+PASS       precheck.corridor/D401/J4_RX1  [TOOL]  open: no other pad of D401 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J4/J4_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J4.A1 and J4.B12 at (143.22, 39.97); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM4/J4_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM4.1, UM4.10, UM4.11, UM4.16, UM4.25, UM4.26
+PASS       precheck.corridor/D402/J4_RX2  [TOOL]  open: no other pad of D402 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J4/J4_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J4.A12 and J4.A9 at (142.38, 34.35); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM4/J4_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM4.1, UM4.10, UM4.11, UM4.15, UM4.16, UM4.25
+PASS       precheck.corridor/D401/J4_TX1  [TOOL]  open: no other pad of D401 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J4/J4_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J4.A4 and J4.A1 at (142.38, 39.35); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM4/J4_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM4.1, UM4.10, UM4.11, UM4.15, UM4.25, UM4.26
+PASS       precheck.corridor/D402/J4_TX2  [TOOL]  open: no other pad of D402 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J4/J4_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J4.B1 and J4.A12 at (143.22, 33.73); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM4/J4_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM4.1, UM4.10, UM4.11, UM4.15, UM4.16, UM4.25
+PASS       precheck.corridor/D501/J5_RX1  [TOOL]  open: no other pad of D501 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J5/J5_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J5.A1 and J5.B12 at (143.22, 60.57); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM5/J5_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM5.1, UM5.10, UM5.11, UM5.16, UM5.25, UM5.26
+PASS       precheck.corridor/D502/J5_RX2  [TOOL]  open: no other pad of D502 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J5/J5_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J5.A12 and J5.A9 at (142.38, 54.95); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM5/J5_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM5.1, UM5.10, UM5.11, UM5.15, UM5.16, UM5.25
+PASS       precheck.corridor/D501/J5_TX1  [TOOL]  open: no other pad of D501 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J5/J5_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J5.A4 and J5.A1 at (142.38, 59.95); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM5/J5_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM5.1, UM5.10, UM5.11, UM5.15, UM5.25, UM5.26
+PASS       precheck.corridor/D502/J5_TX2  [TOOL]  open: no other pad of D502 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J5/J5_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J5.B1 and J5.A12 at (143.22, 54.33); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM5/J5_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM5.1, UM5.10, UM5.11, UM5.15, UM5.16, UM5.25
+PASS       precheck.corridor/D601/J6_RX1  [TOOL]  open: no other pad of D601 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J6/J6_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J6.A1 and J6.B12 at (143.22, 85.67); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM6/J6_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM6.1, UM6.10, UM6.11, UM6.16, UM6.25, UM6.26
+PASS       precheck.corridor/D602/J6_RX2  [TOOL]  open: no other pad of D602 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J6/J6_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J6.A12 and J6.A9 at (142.38, 80.05); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM6/J6_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM6.1, UM6.10, UM6.11, UM6.15, UM6.16, UM6.25
+PASS       precheck.corridor/D601/J6_TX1  [TOOL]  open: no other pad of D601 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J6/J6_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J6.A4 and J6.A1 at (142.10, 84.92); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM6/J6_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM6.1, UM6.10, UM6.11, UM6.15, UM6.25, UM6.26
+PASS       precheck.corridor/D602/J6_TX2  [TOOL]  open: no other pad of D602 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J6/J6_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J6.B1 and J6.A12 at (143.22, 79.43); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM6/J6_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM6.1, UM6.10, UM6.11, UM6.15, UM6.16, UM6.25
+PASS       precheck.corridor/D701/J7_RX1  [TOOL]  open: no other pad of D701 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J7/J7_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J7.A1 and J7.B12 at (143.22, 106.27); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM7/J7_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM7.1, UM7.10, UM7.11, UM7.16, UM7.25, UM7.26
+PASS       precheck.corridor/D702/J7_RX2  [TOOL]  open: no other pad of D702 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J7/J7_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J7.A12 and J7.A9 at (142.38, 100.65); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM7/J7_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM7.1, UM7.10, UM7.11, UM7.15, UM7.16, UM7.25
+PASS       precheck.corridor/D701/J7_TX1  [TOOL]  open: no other pad of D701 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J7/J7_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J7.A4 and J7.A1 at (142.10, 105.53); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM7/J7_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM7.1, UM7.10, UM7.11, UM7.15, UM7.25, UM7.26
+PASS       precheck.corridor/D702/J7_TX2  [TOOL]  open: no other pad of D702 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J7/J7_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J7.B1 and J7.A12 at (143.22, 100.03); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM7/J7_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM7.1, UM7.10, UM7.11, UM7.15, UM7.16, UM7.25
+PASS       precheck.corridor/D801/J8_RX1  [TOOL]  open: no other pad of D801 on both sides of the pair copper (64 samples)
+FAIL       precheck.corridor/J8/J8_RX1 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J8.A1 and J8.B12 at (143.22, 126.87); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM8/J8_RX1  [TOOL]  pad shape not modelled (custom / trapezoid): UM8.1, UM8.10, UM8.11, UM8.16, UM8.25, UM8.26
+PASS       precheck.corridor/D802/J8_RX2  [TOOL]  open: no other pad of D802 on both sides of the pair copper (66 samples)
+PASS       precheck.corridor/J8/J8_RX2 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J8.A12 and J8.A9 at (142.38, 121.25); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM8/J8_RX2  [TOOL]  pad shape not modelled (custom / trapezoid): UM8.1, UM8.10, UM8.11, UM8.15, UM8.16, UM8.25
+PASS       precheck.corridor/D801/J8_TX1  [TOOL]  open: no other pad of D801 on both sides of the pair copper (70 samples)
+PASS       precheck.corridor/J8/J8_TX1 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J8.A4 and J8.A1 at (142.10, 126.12); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM8/J8_TX1_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM8.1, UM8.10, UM8.11, UM8.15, UM8.25, UM8.26
+PASS       precheck.corridor/D802/J8_TX2  [TOOL]  open: no other pad of D802 on both sides of the pair copper (68 samples)
+FAIL       precheck.corridor/J8/J8_TX2 0.6 mm (limit 0.95)  [TOOL]  narrowest clear width 0.600 mm on F.Cu between J8.B1 and J8.A12 at (143.22, 120.63); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM8/J8_TX2_M  [TOOL]  pad shape not modelled (custom / trapezoid): UM8.1, UM8.10, UM8.11, UM8.15, UM8.16, UM8.25
+PASS       precheck.corridor/D103/USA  [TOOL]  open: no other pad of D103 on both sides of the pair copper (187 samples)
+PASS       precheck.corridor/J1/USA 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J1.B5 and J1.B8 at (6.55, 37.25); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U1/USA 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.70 and U1.73 at (72.60, 32.10); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U1/USA_HRX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.12 and U1.15 at (64.80, 38.00); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM1/USA_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM1.1, UM1.11, UM1.15, UM1.16, UM1.25, UM1.26
+PASS       precheck.corridor/U1/USA_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U1.9 and U1.12 at (65.10, 36.80); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM1/USA_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM1.1, UM1.10, UM1.11, UM1.15, UM1.16, UM1.25
+PASS       precheck.corridor/D203/USB  [TOOL]  open: no other pad of D203 on both sides of the pair copper (58 samples)
+PASS       precheck.corridor/J2/USB 1.2 mm (limit 0.95)  [TOOL]  narrowest clear width 1.200 mm on F.Cu between J2.B5 and J2.B8 at (6.36, 93.30); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U2/USB 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.70 and U2.73 at (72.60, 88.10); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+PASS       precheck.corridor/U2/USB_HRX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.12 and U2.15 at (64.70, 94.00); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM2/USB_HRX  [TOOL]  pad shape not modelled (custom / trapezoid): UM2.1, UM2.11, UM2.15, UM2.16, UM2.25, UM2.26
+PASS       precheck.corridor/U2/USB_HTX 1.0 mm (limit 0.95)  [TOOL]  narrowest clear width 1.000 mm on F.Cu between U2.12 and U2.9 at (65.05, 92.80); the target pair needs 0.950 mm (2 x 0.3 + 0.17 + 2 x 0.09)
+UNMEASURED precheck.corridor/UM2/USB_HTX  [TOOL]  pad shape not modelled (custom / trapezoid): UM2.1, UM2.10, UM2.11, UM2.15, UM2.16, UM2.25
+PASS       precheck.thermal_holes/U1 36 holes (limit 36)  [TOOL]  36 hole(s) on GND inside U1.89; the thermal case assumed 36
+PASS       precheck.thermal_holes/U2 36 holes (limit 36)  [TOOL]  36 hole(s) on GND inside U2.89; the thermal case assumed 36
+UNMEASURED precheck.corners/SS/F.Cu/0.14x0.26  [CALCULATED]  routed rung geometry (226.15 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+UNMEASURED precheck.corners/SS/F.Cu/0.145x0.1  [CALCULATED]  routed rung geometry (6.30 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+UNMEASURED precheck.corners/SS/F.Cu/0.15x0.1  [CALCULATED]  routed rung geometry (434.54 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+UNMEASURED precheck.corners/SS/F.Cu/0.17x0.1  [CALCULATED]  routed rung geometry (52.40 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+UNMEASURED precheck.corners/SS/F.Cu/0.18x0.095  [CALCULATED]  routed rung geometry (7.88 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+UNMEASURED precheck.corners/SS/F.Cu/0.21x0.11  [CALCULATED]  routed rung geometry (121.82 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+UNMEASURED precheck.corners/SS/F.Cu/0.25x0.15  [CALCULATED]  routed rung geometry (0.10 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+FAIL       precheck.corners/SS/F.Cu/0.3x0.17 89.4 ohm (limit 90 +-10%)  [CALCULATED]  FAIL (corner): target geometry, 1212.11 mm routed; nominal 89.4 ohm in; RSS 83.54..96.93 in; all-worst 76.62..108.76 OUT; band 81..99 ohm; corner table (STACKUP.json geometry_90ohm corners_ohm.published (stackup lane, rows bf458058))
+UNMEASURED precheck.corners/SS/In2.Cu/0.11x0.39  [CALCULATED]  routed rung geometry (26.61 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+UNMEASURED precheck.corners/SS/In2.Cu/0.125x0.1  [CALCULATED]  routed rung geometry (1.70 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+UNMEASURED precheck.corners/SS/In2.Cu/0.14x0.1  [CALCULATED]  routed rung geometry (27.92 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+UNMEASURED precheck.corners/SS/In2.Cu/0.15x0.35  [CALCULATED]  routed rung geometry (40.31 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+FAIL       precheck.corners/SS/In2.Cu/0.16x0.125 89.9 ohm (limit 90 +-10%)  [CALCULATED]  FAIL (corner): target geometry, 560.08 mm routed; nominal 89.9 ohm in; RSS 84.65..95.17 in; all-worst 79.29..103.35 OUT; band 81..99 ohm; corner table (STACKUP.json geometry_90ohm corners_ohm.published (stackup lane, rows bf458058))
+UNMEASURED precheck.corners/USB2/B.Cu/0.1x1.715  [CALCULATED]  routed rung geometry (36.77 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for B.Cu
+UNMEASURED precheck.corners/USB2/B.Cu/0.11x-  [CALCULATED]  4.80 mm routed at 0.11 mm with no partner copper beside it: no pair geometry to solve
+UNMEASURED precheck.corners/USB2/B.Cu/0.14x0.36  [CALCULATED]  routed rung geometry (21.78 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for B.Cu
+UNMEASURED precheck.corners/USB2/B.Cu/0.15x0.1  [CALCULATED]  routed rung geometry (49.32 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for B.Cu
+UNMEASURED precheck.corners/USB2/B.Cu/0.18x0.15  [CALCULATED]  routed rung geometry (0.60 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for B.Cu
+UNMEASURED precheck.corners/USB2/B.Cu/0.21x0.11  [CALCULATED]  routed rung geometry (14.69 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for B.Cu
+UNMEASURED precheck.corners/USB2/B.Cu/0.25x0.195  [CALCULATED]  routed rung geometry (0.17 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for B.Cu
+FAIL       precheck.corners/USB2/B.Cu/0.3x0.17 89.4 ohm (limit 90 +-10%)  [CALCULATED]  FAIL (corner): target geometry, 210.79 mm routed; nominal 89.4 ohm in; RSS 83.54..96.93 in; all-worst 76.62..108.76 OUT; band 81..99 ohm; corner table (STACKUP.json geometry_90ohm corners_ohm.published (stackup lane, rows bf458058))
+UNMEASURED precheck.corners/USB2/F.Cu/0.1x0.3  [CALCULATED]  routed rung geometry (39.35 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+UNMEASURED precheck.corners/USB2/F.Cu/0.14x0.26  [CALCULATED]  routed rung geometry (14.98 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for F.Cu
+FAIL       precheck.corners/USB2/F.Cu/0.3x0.17 89.4 ohm (limit 90 +-10%)  [CALCULATED]  FAIL (corner): target geometry, 38.68 mm routed; nominal 89.4 ohm in; RSS 83.54..96.93 in; all-worst 76.62..108.76 OUT; band 81..99 ohm; corner table (STACKUP.json geometry_90ohm corners_ohm.published (stackup lane, rows bf458058))
+UNMEASURED precheck.corners/USB2/In2.Cu/0.11x0.39  [CALCULATED]  routed rung geometry (91.20 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+UNMEASURED precheck.corners/USB2/In2.Cu/0.125x0.1  [CALCULATED]  routed rung geometry (20.03 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+UNMEASURED precheck.corners/USB2/In2.Cu/0.14x0.1  [CALCULATED]  routed rung geometry (73.26 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+UNMEASURED precheck.corners/USB2/In2.Cu/0.15x0.35  [CALCULATED]  routed rung geometry (51.32 mm) has no corner solve: corner table has no row for this geometry; no stackup.dielectrics entry for In2.Cu
+FAIL       precheck.corners/USB2/In2.Cu/0.16x0.125 89.9 ohm (limit 90 +-10%)  [CALCULATED]  FAIL (corner): target geometry, 744.34 mm routed; nominal 89.9 ohm in; RSS 84.65..95.17 in; all-worst 79.29..103.35 OUT; band 81..99 ohm; corner table (STACKUP.json geometry_90ohm corners_ohm.published (stackup lane, rows bf458058))
+PASS       precheck.coverage 5 classes gated (limit 5)  [TOOL]  5 of 5 classes gated
+pcb-check precheck: PASS 151  FAIL 112  UNMEASURED 72  INFO 4 -> FAIL

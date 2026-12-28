@@ -1,0 +1,184 @@
+[03:13:33][INFO] Parsing config
+[03:13:33][INFO] Loading config from /home/kicad/w/run/rogers/slices/J1_RX2_Diff/simulation.json
+[03:13:33][INFO] Preprocessing board before simulation
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-F_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In1_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In2_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In3_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In4_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In5_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In6_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-B_Cu.gbr
+[03:13:33][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-Edge_Cuts.gbr
+[03:13:33][INFO] Creating geometry
+[03:13:33][INFO] Processing gerber files (may take a while for larger boards)
+[03:13:35][INFO] Adding copper from gerber files
+[03:13:37][INFO] Adding metal mesh for F_Cu
+[03:13:37][INFO] Adding metal mesh for In1_Cu
+[03:13:37][INFO] Adding metal mesh for In2_Cu
+[03:13:37][INFO] Adding metal mesh for In3_Cu
+[03:13:37][INFO] Adding metal mesh for In4_Cu
+[03:13:37][INFO] Adding metal mesh for In5_Cu
+[03:13:37][INFO] Adding metal mesh for In6_Cu
+[03:13:37][INFO] Adding metal mesh for B_Cu
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-Edge_Cuts.gbr
+[03:13:37][INFO] Adding ports grid
+[03:13:37][INFO] Compiling grid
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-F_Cu.gbr
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In1_Cu.gbr
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In2_Cu.gbr
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In3_Cu.gbr
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In4_Cu.gbr
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In5_Cu.gbr
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-In6_Cu.gbr
+[03:13:37][INFO] Parsing gerber file: /home/kicad/w/run/rogers/slices/J1_RX2_Diff/fab/J1_RX2_Diff-B_Cu.gbr
+[03:13:37][INFO] ### Grid Generator: get nets of interest ###
+[03:13:37][INFO] ### Grid Generator: parse gerber files ###
+[03:13:37][INFO] ### Grid Generator: generate X axis ###
+ improvement from the last ten iterations.
+  q1 = fsolve(series_sum2, self.cell_ratio)[0]
+[03:13:37][INFO] ### Grid Generator: generate Y axis ###
+[03:13:37][INFO] ### Grid Generator: generate Z axis ###
+[03:13:37][INFO] Grid line count, x: 213, y: 169 z: 59. Total number of cells: ~2.12M
+[03:13:37][INFO] Minimal cell size, x: 28.300000, y: 21.300000 z: 25.200000 [um]
+[03:13:37][INFO] Max cell size ratio, x: 4.000000, y: 2.617329 z: 4.462041 
+[03:13:37][INFO] Adding substrates
+[03:13:37][INFO] Adding MUR boundary condition
+[03:13:37][INFO] Adding vias from excellon file
+[03:13:37][INFO] Adding ports
+[03:13:37][INFO] Saving geometry to /home/kicad/w/run/rogers/slices/J1_RX2_Diff/ems/geometry/geometry.xml
+[03:13:38][INFO] Running simulation
+[03:13:38][INFO] Loading geometry from /home/kicad/w/run/rogers/slices/J1_RX2_Diff/ems/geometry/geometry.xml
+[03:13:38][INFO] Simulating with excitation on port #0
+[03:13:38][INFO] Setting up ports
+[03:13:38][INFO] Starting simulation
+Note: limiting the default thread count to 4 of 96 visible CPUs (CPU affinity and/or a cgroup CPU quota)
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 213x169x59 --> 2.12382e+06 FDTD cells 
+FDTD timestep is: 4.14558e-14 s; Nyquist rate: 1206 timesteps @1.00009e+10 Hz
+Excitation signal length is: 14103 timesteps (5.84652e-10s)
+Max. number of timesteps: 67106 ( --> 4.75828 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+Multithreaded Engine: Best performance found using 2 threads.
+	You may want to choose a higher number of max. timesteps... 
+Time for 67106 iterations with 2123823.00 cells : 428.91 sec
+Speed: 332.28 MCells/s 
+[03:21:12][INFO] Loading geometry from /home/kicad/w/run/rogers/slices/J1_RX2_Diff/ems/geometry/geometry.xml
+[03:21:12][INFO] Simulating with excitation on port #1
+[03:21:12][INFO] Setting up ports
+[03:21:12][INFO] Starting simulation
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 213x169x59 --> 2123823.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 1206 timesteps @10000854298.00 Hz
+Excitation signal length is: 14103 timesteps (0.00s)
+Max. number of timesteps: 67106 ( --> 4.76 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+Multithreaded Engine: Best performance found using 2 threads.
+	You may want to choose a higher number of max. timesteps... 
+Time for 67106 iterations with 2123823.00 cells : 485.40 sec
+Speed: 293.62 MCells/s 
+[03:29:49][INFO] Loading geometry from /home/kicad/w/run/rogers/slices/J1_RX2_Diff/ems/geometry/geometry.xml
+[03:29:49][INFO] Simulating with excitation on port #2
+[03:29:49][INFO] Setting up ports
+[03:29:49][INFO] Starting simulation
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 213x169x59 --> 2123823.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 1206 timesteps @10000854298.00 Hz
+Excitation signal length is: 14103 timesteps (0.00s)
+Max. number of timesteps: 67106 ( --> 4.76 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+Multithreaded Engine: Best performance found using 3 threads.
+	You may want to choose a higher number of max. timesteps... 
+Time for 67106 iterations with 2123823.00 cells : 641.62 sec
+Speed: 222.13 MCells/s 
+[03:41:04][INFO] Loading geometry from /home/kicad/w/run/rogers/slices/J1_RX2_Diff/ems/geometry/geometry.xml
+[03:41:04][INFO] Simulating with excitation on port #3
+[03:41:04][INFO] Setting up ports
+[03:41:04][INFO] Starting simulation
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 213x169x59 --> 2123823.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 1206 timesteps @10000854298.00 Hz
+Excitation signal length is: 14103 timesteps (0.00s)
+Max. number of timesteps: 67106 ( --> 4.76 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+Multithreaded Engine: Best performance found using 2 threads.
+	You may want to choose a higher number of max. timesteps... 
+Time for 67106 iterations with 2123823.00 cells : 470.03 sec
+Speed: 303.22 MCells/s 
+[03:49:22][INFO] Adding ports
+[03:49:24][INFO] Processing all data from simulation. Calculating S-parameters and impedance
+[03:49:24][INFO] Postprocessing
+[03:49:24][INFO] Processing all data from simulation. Calculating Delay & Impedance
+[03:49:24][INFO] Processing all data from simulation. Calculating differential S-parameters and impedance
+[03:49:24][INFO] Creating and filling SE matrix
+[03:49:24][INFO] Creating and filling SDD matrix
+[03:49:24][INFO] Saved touchstone data_se.s4p
+[03:49:24][INFO] Saved touchstone data_sdd.s2p
+[03:49:24][INFO] Rendering S-parameter plots
+[03:49:25][INFO] Rendering impedance plots
+[03:49:25][INFO] Rendering smith charts
+[03:49:25][INFO] Rendering differential pair S-parameter plots
+[03:49:25][INFO] Rendering differential pair impedance plots
+[03:49:25][INFO] Rendering trace delay plots
+[03:49:25][INFO] Calculate channel response
+RUNTIME_S=2154

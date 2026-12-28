@@ -1,0 +1,410 @@
+{
+ "rows_sha256": {
+  "R4": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "R4B": "22b3a37849be0a51f4186c0dd65acafa94619f5752eae43e2aec33abf3ea6e9d"
+ },
+ "evidence": "CALCULATED 2D quasi-static; published-tolerance box",
+ "in_use": {
+  "F.Cu 0.3/0.17": {
+   "R4": {
+    "nominal": 89.22,
+    "rss": [
+     83.54,
+     96.93
+    ],
+    "all_worst": [
+     76.62,
+     108.76
+    ],
+    "rss_verdict": "PASS",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 85.22,
+    "rss": [
+     79.7,
+     92.58
+    ],
+    "all_worst": [
+     72.92,
+     103.86
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "B.Cu 0.3/0.17": {
+   "R4": {
+    "nominal": 89.22,
+    "rss": [
+     83.54,
+     96.93
+    ],
+    "all_worst": [
+     76.62,
+     108.76
+    ],
+    "rss_verdict": "PASS",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 89.22,
+    "rss": [
+     83.54,
+     96.93
+    ],
+    "all_worst": [
+     76.62,
+     108.76
+    ],
+    "rss_verdict": "PASS",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "In2.Cu 0.16/0.125": {
+   "R4": {
+    "nominal": 89.68,
+    "rss": [
+     84.65,
+     95.17
+    ],
+    "all_worst": [
+     79.29,
+     103.35
+    ],
+    "rss_verdict": "PASS",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 80.46,
+    "rss": [
+     74.86,
+     86.61
+    ],
+    "all_worst": [
+     68.8,
+     95.73
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "F.Cu 0.21/0.11": {
+   "R4": {
+    "nominal": 89.76,
+    "rss": [
+     82.86,
+     100.69
+    ],
+    "all_worst": [
+     75.62,
+     114.71
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 83.93,
+    "rss": [
+     77.05,
+     94.36
+    ],
+    "all_worst": [
+     70.0,
+     107.65
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "B.Cu 0.21/0.11": {
+   "R4": {
+    "nominal": 89.76,
+    "rss": [
+     82.86,
+     100.69
+    ],
+    "all_worst": [
+     75.62,
+     114.71
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 89.76,
+    "rss": [
+     82.86,
+     100.69
+    ],
+    "all_worst": [
+     75.62,
+     114.71
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "F.Cu 0.17/0.1": {
+   "R4": {
+    "nominal": 92.47,
+    "rss": [
+     84.51,
+     105.39
+    ],
+    "all_worst": [
+     77.05,
+     121.0
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 85.71,
+    "rss": [
+     77.78,
+     97.97
+    ],
+    "all_worst": [
+     70.5,
+     112.67
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "F.Cu 0.15/0.1": {
+   "R4": {
+    "nominal": 95.69,
+    "rss": [
+     87.22,
+     109.63
+    ],
+    "all_worst": [
+     79.58,
+     126.29
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 88.44,
+    "rss": [
+     80.04,
+     101.6
+    ],
+    "all_worst": [
+     72.6,
+     117.2
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "In2.Cu 0.14/0.1": {
+   "R4": {
+    "nominal": 89.2,
+    "rss": [
+     83.65,
+     95.44
+    ],
+    "all_worst": [
+     78.84,
+     103.59
+    ],
+    "rss_verdict": "PASS",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 78.78,
+    "rss": [
+     72.53,
+     85.78
+    ],
+    "all_worst": [
+     66.87,
+     95.01
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "In2.Cu 0.15/0.35": {
+   "R4": {
+    "nominal": 108.64,
+    "rss": [
+     102.42,
+     114.76
+    ],
+    "all_worst": [
+     94.53,
+     125.47
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 100.19,
+    "rss": [
+     93.82,
+     106.54
+    ],
+    "all_worst": [
+     85.27,
+     118.14
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "F.Cu 0.14/0.26": {
+   "R4": {
+    "nominal": 130.39,
+    "rss": [
+     122.48,
+     142.81
+    ],
+    "all_worst": [
+     112.7,
+     161.22
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 123.97,
+    "rss": [
+     116.4,
+     135.48
+    ],
+    "all_worst": [
+     106.95,
+     152.5
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  },
+  "In2.Cu 0.11/0.39": {
+   "R4": {
+    "nominal": 124.3,
+    "rss": [
+     117.15,
+     131.73
+    ],
+    "all_worst": [
+     108.29,
+     144.27
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   },
+   "R4B": {
+    "nominal": 113.73,
+    "rss": [
+     106.39,
+     121.36
+    ],
+    "all_worst": [
+     96.77,
+     134.91
+    ],
+    "rss_verdict": "FAIL",
+    "all_worst_verdict": "FAIL"
+   }
+  }
+ },
+ "candidates_on_R4B": {
+  "F.Cu 0.28/0.19": {
+   "nominal": 90.14,
+   "rss": [
+    84.42,
+    97.73
+   ],
+   "all_worst": [
+    77.36,
+    109.44
+   ],
+   "rss_verdict": "PASS",
+   "all_worst_verdict": "FAIL"
+  },
+  "In2.Cu 0.135/0.15": {
+   "nominal": 89.57,
+   "rss": [
+    83.52,
+    96.26
+   ],
+   "all_worst": [
+    76.87,
+    106.3
+   ],
+   "rss_verdict": "PASS",
+   "all_worst_verdict": "FAIL"
+  },
+  "In2.Cu 0.13/0.155": {
+   "nominal": 91.48,
+   "rss": [
+    85.32,
+    98.31
+   ],
+   "all_worst": [
+    78.54,
+    108.57
+   ],
+   "rss_verdict": "PASS",
+   "all_worst_verdict": "FAIL"
+  },
+  "F.Cu 0.195/0.125": {
+   "nominal": 89.87,
+   "rss": [
+    83.07,
+    100.37
+   ],
+   "all_worst": [
+    75.76,
+    114.1
+   ],
+   "rss_verdict": "FAIL",
+   "all_worst_verdict": "FAIL"
+  },
+  "F.Cu 0.19/0.13": {
+   "nominal": 91.83,
+   "rss": [
+    85.02,
+    102.39
+   ],
+   "all_worst": [
+    77.62,
+    116.29
+   ],
+   "rss_verdict": "FAIL",
+   "all_worst_verdict": "FAIL"
+  },
+  "In2.Cu 0.12/0.12": {
+   "nominal": 87.4,
+   "rss": [
+    80.82,
+    94.84
+   ],
+   "all_worst": [
+    74.67,
+    104.88
+   ],
+   "rss_verdict": "FAIL",
+   "all_worst_verdict": "FAIL"
+  },
+  "In2.Cu 0.115/0.125": {
+   "nominal": 89.62,
+   "rss": [
+    82.93,
+    97.21
+   ],
+   "all_worst": [
+    76.65,
+    107.49
+   ],
+   "rss_verdict": "PASS",
+   "all_worst_verdict": "FAIL"
+  }
+ }
+}

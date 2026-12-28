@@ -1,0 +1,3 @@
+23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c  T1004625-Orin-Camera-Connection.kicad_pcb
+bf4ef59c7db7884d9363bdaf7af35ef7b80101ae9e77f40e73a5cb819a02f0e3  T1004625-Orin-Camera-Connection.kicad_pro
+4808e324c9bf9346e652f69cd770fd15deefa9b7d8333a930d8891d35d849f91  T1004625-Orin-Camera-Connection.kicad_sch

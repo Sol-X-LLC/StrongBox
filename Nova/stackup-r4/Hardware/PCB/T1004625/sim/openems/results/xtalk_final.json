@@ -1,0 +1,86 @@
+{
+ "tag": "final",
+ "stackup": "8L Isola 370HR high-Tg FR-4 1.588 mm (1.6 nom +/-10 %), foil-laminated outer, single lamination [as in board file]",
+ "board_sha256": "33113b48322189a1a17e70410711945f62bc3821534142179665d9f22c1f0b35",
+ "evidence": "CALCULATED (2D 4-conductor quasi-TEM MTL, mtl2d.py); nothing measured",
+ "cases": {
+  "DS5_HTX-HRX F.Cu gap 0.105 mm, 21.5 mm": {
+   "gap_mm": 0.105,
+   "length_mm": 21.5,
+   "next_dd_db": {
+    "1.25GHz": -23.9,
+    "2.5GHz": -22.6,
+    "5GHz": -27.3
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -22.2,
+    2.07
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -22.2,
+    2.07
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -40.8,
+    "5GHz": -39.2
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -38.9,
+    3.68
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.4
+  },
+  "DS8_HTX-HRX F.Cu gap 0.110 mm, 16.5 mm": {
+   "gap_mm": 0.11,
+   "length_mm": 16.5,
+   "next_dd_db": {
+    "1.25GHz": -26.0,
+    "2.5GHz": -22.6,
+    "5GHz": -34.1
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -22.6,
+    2.5
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -22.6,
+    2.7
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -43.8,
+    "5GHz": -38.5
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -38.5,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.3
+  },
+  "same 21.5 mm run at 5W spacing (0.70 mm)": {
+   "gap_mm": 0.7,
+   "length_mm": 21.5,
+   "next_dd_db": {
+    "1.25GHz": -54.0,
+    "2.5GHz": -52.8,
+    "5GHz": -57.1
+   },
+   "next_dd_worst_db_to_2p5GHz": [
+    -52.3,
+    2.05
+   ],
+   "next_dd_worst_db_to_5GHz": [
+    -52.3,
+    2.05
+   ],
+   "fext_dd_db": {
+    "2.5GHz": -52.6,
+    "5GHz": -46.9
+   },
+   "fext_dd_worst_db_to_5GHz": [
+    -46.9,
+    5.0
+   ],
+   "sdd21_aggressor_db_2p5GHz": -0.3
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "R4_inner": [
+  {
+   "px_um": 2.0,
+   "zdiff": 90.887,
+   "xs2d_same_geometry": 89.771,
+   "pct": 1.24
+  },
+  {
+   "px_um": 1.0,
+   "zdiff": 90.417,
+   "xs2d_same_geometry": 89.817,
+   "pct": 0.67
+  }
+ ],
+ "R6_inner": [
+  {
+   "px_um": 2.0,
+   "zdiff": 90.612,
+   "xs2d_same_geometry": 89.491,
+   "pct": 1.25
+  }
+ ],
+ "R4_outer": [
+  {
+   "px_um": 2.0,
+   "zdiff": 89.354,
+   "xs2d_same_geometry": 89.489,
+   "pct": -0.15
+  },
+  {
+   "px_um": 1.0,
+   "zdiff": 88.923,
+   "xs2d_same_geometry": 89.29,
+   "pct": -0.41
+  }
+ ],
+ "R6_outer": [
+  {
+   "px_um": 2.0,
+   "zdiff": 89.645,
+   "xs2d_same_geometry": 89.783,
+   "pct": -0.15
+  }
+ ],
+ "R4_outer_LoPro": [
+  {
+   "px_um": 2.0,
+   "zdiff": 90.45,
+   "xs2d_same_geometry": 90.592,
+   "pct": -0.16
+  }
+ ]
+}

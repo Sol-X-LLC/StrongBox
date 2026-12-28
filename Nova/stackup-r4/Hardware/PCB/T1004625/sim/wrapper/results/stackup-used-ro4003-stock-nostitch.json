@@ -1,0 +1,94 @@
+{
+ "stackup_name": "8L RO4003C/RO4450F 1.600 mm, foil-laminated outer",
+ "layers": [
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t_mm": 0.035
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.102,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "core",
+   "t_mm": 0.305,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.101,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "core",
+   "t_mm": 0.406,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.101,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "core",
+   "t_mm": 0.305,
+   "material": "RO4003C",
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "type": "prepreg",
+   "t_mm": 0.102,
+   "material": "RO4450F",
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t_mm": 0.035
+  }
+ ]
+}

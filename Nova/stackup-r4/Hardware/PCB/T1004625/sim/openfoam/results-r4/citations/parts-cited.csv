@@ -1,0 +1,1468 @@
+case,ref,mpn,temp_C,rating_max_C,kind,verdict,margin_K,why,rows_sha256,board_sha256
+a_design_0,C1001,GCM188R71H104KA57D,2.43,125,operating (capacitor temperature),PASS,122.57,,bf458058,f0d31c22
+a_design_0,C1002,GCM188R71H103KA37D,2.59,125,operating (capacitor temperature),PASS,122.41,,bf458058,f0d31c22
+a_design_0,C1003,GCM033C71A104KE02D,3.6,125,operating (capacitor temperature),PASS,121.4,,bf458058,f0d31c22
+a_design_0,C1004,GCM033C71A104KE02D,3.61,125,operating (capacitor temperature),PASS,121.39,,bf458058,f0d31c22
+a_design_0,C1005,GCM033C71A104KE02D,3.56,125,operating (capacitor temperature),PASS,121.44,,bf458058,f0d31c22
+a_design_0,C1006,GCM033C71A104KE02D,3.62,125,operating (capacitor temperature),PASS,121.38,,bf458058,f0d31c22
+a_design_0,C1007,GCM155R71C104KA55D,3.1,125,operating (capacitor temperature),PASS,121.9,,bf458058,f0d31c22
+a_design_0,C1008,GCM155R71C104KA55D,3.3,125,operating (capacitor temperature),PASS,121.7,,bf458058,f0d31c22
+a_design_0,C101,GCM155C71A105KE38D,2.85,125,operating (capacitor temperature),PASS,122.15,,bf458058,f0d31c22
+a_design_0,C102,GCM155C71A105KE38D,2.37,125,operating (capacitor temperature),PASS,122.63,,bf458058,f0d31c22
+a_design_0,C103,GCM1555C1H6R0DA16D,3.07,125,operating (capacitor temperature),PASS,121.93,,bf458058,f0d31c22
+a_design_0,C104,GCM1555C1H6R0DA16D,2.66,125,operating (capacitor temperature),PASS,122.34,,bf458058,f0d31c22
+a_design_0,C105,GCM033R71E102KA03D,2.16,125,operating (capacitor temperature),PASS,122.84,,bf458058,f0d31c22
+a_design_0,C106,GCM033R71A103KA03D,2.31,125,operating (capacitor temperature),PASS,122.69,,bf458058,f0d31c22
+a_design_0,C107,GCM033R71E102KA03D,2.16,125,operating (capacitor temperature),PASS,122.84,,bf458058,f0d31c22
+a_design_0,C108,GCM033R71A103KA03D,2.22,125,operating (capacitor temperature),PASS,122.78,,bf458058,f0d31c22
+a_design_0,C109,GCM033R71E102KA03D,2.22,125,operating (capacitor temperature),PASS,122.78,,bf458058,f0d31c22
+a_design_0,C110,GCM033R71A103KA03D,2.09,125,operating (capacitor temperature),PASS,122.91,,bf458058,f0d31c22
+a_design_0,C111,GCM033R71E102KA03D,2.4,125,operating (capacitor temperature),PASS,122.6,,bf458058,f0d31c22
+a_design_0,C112,GCM033R71A103KA03D,2.23,125,operating (capacitor temperature),PASS,122.77,,bf458058,f0d31c22
+a_design_0,C113,GCM033R71E102KA03D,2.54,125,operating (capacitor temperature),PASS,122.46,,bf458058,f0d31c22
+a_design_0,C114,GCM033R71A103KA03D,2.39,125,operating (capacitor temperature),PASS,122.61,,bf458058,f0d31c22
+a_design_0,C115,GCM033R71E102KA03D,2.44,125,operating (capacitor temperature),PASS,122.56,,bf458058,f0d31c22
+a_design_0,C116,GCM033R71A103KA03D,2.6,125,operating (capacitor temperature),PASS,122.4,,bf458058,f0d31c22
+a_design_0,C117,GCM033R71E102KA03D,2.13,125,operating (capacitor temperature),PASS,122.87,,bf458058,f0d31c22
+a_design_0,C118,GCM033R71A103KA03D,1.92,125,operating (capacitor temperature),PASS,123.08,,bf458058,f0d31c22
+a_design_0,C119,GCM033R71E102KA03D,1.99,125,operating (capacitor temperature),PASS,123.01,,bf458058,f0d31c22
+a_design_0,C120,GCM033R71A103KA03D,1.95,125,operating (capacitor temperature),PASS,123.05,,bf458058,f0d31c22
+a_design_0,C121,GCM033R71E102KA03D,2.09,125,operating (capacitor temperature),PASS,122.91,,bf458058,f0d31c22
+a_design_0,C122,GCM033R71A103KA03D,1.86,125,operating (capacitor temperature),PASS,123.14,,bf458058,f0d31c22
+a_design_0,C123,GCM033R71E102KA03D,2.27,125,operating (capacitor temperature),PASS,122.73,,bf458058,f0d31c22
+a_design_0,C124,GCM033R71A103KA03D,2.24,125,operating (capacitor temperature),PASS,122.76,,bf458058,f0d31c22
+a_design_0,C125,GCM033R71A103KA03D,2.49,125,operating (capacitor temperature),PASS,122.51,,bf458058,f0d31c22
+a_design_0,C126,GCM033C71A104KE02D,2.15,125,operating (capacitor temperature),PASS,122.85,,bf458058,f0d31c22
+a_design_0,C127,GCM033R71A103KA03D,2.23,125,operating (capacitor temperature),PASS,122.77,,bf458058,f0d31c22
+a_design_0,C128,GCM033C71A104KE02D,2.1,125,operating (capacitor temperature),PASS,122.9,,bf458058,f0d31c22
+a_design_0,C129,GCM033R71A103KA03D,2.2,125,operating (capacitor temperature),PASS,122.8,,bf458058,f0d31c22
+a_design_0,C130,GCM033C71A104KE02D,2.1,125,operating (capacitor temperature),PASS,122.9,,bf458058,f0d31c22
+a_design_0,C131,GCM033R71A103KA03D,2.72,125,operating (capacitor temperature),PASS,122.28,,bf458058,f0d31c22
+a_design_0,C132,GCM033C71A104KE02D,2.69,125,operating (capacitor temperature),PASS,122.31,,bf458058,f0d31c22
+a_design_0,C133,GCM033R71A103KA03D,2.64,125,operating (capacitor temperature),PASS,122.36,,bf458058,f0d31c22
+a_design_0,C134,GCM033C71A104KE02D,2.53,125,operating (capacitor temperature),PASS,122.47,,bf458058,f0d31c22
+a_design_0,C135,GCM033R71A103KA03D,1.97,125,operating (capacitor temperature),PASS,123.03,,bf458058,f0d31c22
+a_design_0,C136,GCM033C71A104KE02D,1.91,125,operating (capacitor temperature),PASS,123.09,,bf458058,f0d31c22
+a_design_0,C137,GCM033R71A103KA03D,2.71,125,operating (capacitor temperature),PASS,122.29,,bf458058,f0d31c22
+a_design_0,C138,GCM033C71A104KE02D,2.04,125,operating (capacitor temperature),PASS,122.96,,bf458058,f0d31c22
+a_design_0,C139,GCM033R71A103KA03D,2.21,125,operating (capacitor temperature),PASS,122.79,,bf458058,f0d31c22
+a_design_0,C140,GCM033C71A104KE02D,2.1,125,operating (capacitor temperature),PASS,122.9,,bf458058,f0d31c22
+a_design_0,C141,GCM033R71A103KA03D,2.18,125,operating (capacitor temperature),PASS,122.82,,bf458058,f0d31c22
+a_design_0,C142,GCM033C71A104KE02D,2.22,125,operating (capacitor temperature),PASS,122.78,,bf458058,f0d31c22
+a_design_0,C143,GCM033R71A103KA03D,2.02,125,operating (capacitor temperature),PASS,122.98,,bf458058,f0d31c22
+a_design_0,C144,GCM033C71A104KE02D,2.25,125,operating (capacitor temperature),PASS,122.75,,bf458058,f0d31c22
+a_design_0,C145,GCM033R71A103KA03D,2.09,125,operating (capacitor temperature),PASS,122.91,,bf458058,f0d31c22
+a_design_0,C146,GCM033C71A104KE02D,1.75,125,operating (capacitor temperature),PASS,123.25,,bf458058,f0d31c22
+a_design_0,C147,GCM033R71A103KA03D,1.78,125,operating (capacitor temperature),PASS,123.22,,bf458058,f0d31c22
+a_design_0,C148,GCM033C71A104KE02D,1.94,125,operating (capacitor temperature),PASS,123.06,,bf458058,f0d31c22
+a_design_0,C149,GCM155R71C104KA55D,2.38,125,operating (capacitor temperature),PASS,122.62,,bf458058,f0d31c22
+a_design_0,C150,GCM155C71A105KE38D,2.38,125,operating (capacitor temperature),PASS,122.62,,bf458058,f0d31c22
+a_design_0,C151,GRT21BD71A226ME13L,2.54,125,operating (capacitor temperature),PASS,122.46,,bf458058,f0d31c22
+a_design_0,C152,GCM155R71C104KA55D,2.28,125,operating (capacitor temperature),PASS,122.72,,bf458058,f0d31c22
+a_design_0,C153,GCM155C71A105KE38D,2.74,125,operating (capacitor temperature),PASS,122.26,,bf458058,f0d31c22
+a_design_0,C154,GRT21BD71A226ME13L,2.46,125,operating (capacitor temperature),PASS,122.54,,bf458058,f0d31c22
+a_design_0,C155,GCM155C71A105KE38D,2.25,125,operating (capacitor temperature),PASS,122.75,,bf458058,f0d31c22
+a_design_0,C156,GCM155C71A105KE38D,2.25,125,operating (capacitor temperature),PASS,122.75,,bf458058,f0d31c22
+a_design_0,C157,GCM21BR71A106KE22L,2.89,125,operating (capacitor temperature),PASS,122.11,,bf458058,f0d31c22
+a_design_0,C158,GCM155C71A105KE38D,2.32,125,operating (capacitor temperature),PASS,122.68,,bf458058,f0d31c22
+a_design_0,C159,GCM21BR71A106KE22L,2.45,125,operating (capacitor temperature),PASS,122.55,,bf458058,f0d31c22
+a_design_0,C160,GCM155C71A105KE38D,2.86,125,operating (capacitor temperature),PASS,122.14,,bf458058,f0d31c22
+a_design_0,C161,GCM21BR71A106KE22L,2.47,125,operating (capacitor temperature),PASS,122.53,,bf458058,f0d31c22
+a_design_0,C162,GCM21BR71A106KE22L,2.42,125,operating (capacitor temperature),PASS,122.58,,bf458058,f0d31c22
+a_design_0,C163,GCM155R71C104KA55D,2.52,125,operating (capacitor temperature),PASS,122.48,,bf458058,f0d31c22
+a_design_0,C164,GCM155R71H103KA55D,2.37,125,operating (capacitor temperature),PASS,122.63,,bf458058,f0d31c22
+a_design_0,C165,GCM155R71E223KA55D,3.48,125,operating (capacitor temperature),PASS,121.52,,bf458058,f0d31c22
+a_design_0,C166,GCM155R71E104KE02D,3.22,125,operating (capacitor temperature),PASS,121.78,,bf458058,f0d31c22
+a_design_0,C167,GRT21BC71E106KE13L,2.87,125,operating (capacitor temperature),PASS,122.13,,bf458058,f0d31c22
+a_design_0,C168,GRT21BD71A226ME13L,3.04,125,operating (capacitor temperature),PASS,121.96,,bf458058,f0d31c22
+a_design_0,C169,GRT21BD71A226ME13L,2.96,125,operating (capacitor temperature),PASS,122.04,,bf458058,f0d31c22
+a_design_0,C170,GCM155R71H103KA55D,3.38,125,operating (capacitor temperature),PASS,121.62,,bf458058,f0d31c22
+a_design_0,C171,GRT21BD71A226ME13L,2.43,125,operating (capacitor temperature),PASS,122.57,,bf458058,f0d31c22
+a_design_0,C172,GRT21BD71A226ME13L,2.28,125,operating (capacitor temperature),PASS,122.72,,bf458058,f0d31c22
+a_design_0,C173,GCM21BR71A106KE22L,2.26,125,operating (capacitor temperature),PASS,122.74,,bf458058,f0d31c22
+a_design_0,C174,GCM1555C1H100JA16D,3.43,125,operating (capacitor temperature),PASS,121.57,,bf458058,f0d31c22
+a_design_0,C175,GRT21BD71A226ME13L,2.81,125,operating (capacitor temperature),PASS,122.19,,bf458058,f0d31c22
+a_design_0,C176,GCM155R71H103KA55D,3.94,125,operating (capacitor temperature),PASS,121.06,,bf458058,f0d31c22
+a_design_0,C177,GRT21BD71A226ME13L,2.76,125,operating (capacitor temperature),PASS,122.24,,bf458058,f0d31c22
+a_design_0,C178,GRT21BD71A226ME13L,2.26,125,operating (capacitor temperature),PASS,122.74,,bf458058,f0d31c22
+a_design_0,C179,GRT21BD71A226ME13L,2.3,125,operating (capacitor temperature),PASS,122.7,,bf458058,f0d31c22
+a_design_0,C180,GCM1555C1H100JA16D,4.04,125,operating (capacitor temperature),PASS,120.96,,bf458058,f0d31c22
+a_design_0,C2001,GCM188R71H104KA57D,2.05,125,operating (capacitor temperature),PASS,122.95,,bf458058,f0d31c22
+a_design_0,C2002,GCM188R71H103KA37D,2.25,125,operating (capacitor temperature),PASS,122.75,,bf458058,f0d31c22
+a_design_0,C2003,GCM033C71A104KE02D,3.33,125,operating (capacitor temperature),PASS,121.67,,bf458058,f0d31c22
+a_design_0,C2004,GCM033C71A104KE02D,3.35,125,operating (capacitor temperature),PASS,121.65,,bf458058,f0d31c22
+a_design_0,C2005,GCM033C71A104KE02D,3.39,125,operating (capacitor temperature),PASS,121.61,,bf458058,f0d31c22
+a_design_0,C2006,GCM033C71A104KE02D,3.41,125,operating (capacitor temperature),PASS,121.59,,bf458058,f0d31c22
+a_design_0,C2007,GCM155R71C104KA55D,2.84,125,operating (capacitor temperature),PASS,122.16,,bf458058,f0d31c22
+a_design_0,C2008,GCM155R71C104KA55D,3.27,125,operating (capacitor temperature),PASS,121.73,,bf458058,f0d31c22
+a_design_0,C201,GCM155C71A105KE38D,3.39,125,operating (capacitor temperature),PASS,121.61,,bf458058,f0d31c22
+a_design_0,C202,GCM155C71A105KE38D,1.97,125,operating (capacitor temperature),PASS,123.03,,bf458058,f0d31c22
+a_design_0,C203,GCM1555C1H6R0DA16D,3.17,125,operating (capacitor temperature),PASS,121.83,,bf458058,f0d31c22
+a_design_0,C204,GCM1555C1H6R0DA16D,2.85,125,operating (capacitor temperature),PASS,122.15,,bf458058,f0d31c22
+a_design_0,C205,GCM033R71E102KA03D,2.79,125,operating (capacitor temperature),PASS,122.21,,bf458058,f0d31c22
+a_design_0,C206,GCM033R71A103KA03D,2.61,125,operating (capacitor temperature),PASS,122.39,,bf458058,f0d31c22
+a_design_0,C207,GCM033R71E102KA03D,2.17,125,operating (capacitor temperature),PASS,122.83,,bf458058,f0d31c22
+a_design_0,C208,GCM033R71A103KA03D,2.51,125,operating (capacitor temperature),PASS,122.49,,bf458058,f0d31c22
+a_design_0,C209,GCM033R71E102KA03D,2.44,125,operating (capacitor temperature),PASS,122.56,,bf458058,f0d31c22
+a_design_0,C210,GCM033R71A103KA03D,2.26,125,operating (capacitor temperature),PASS,122.74,,bf458058,f0d31c22
+a_design_0,C211,GCM033R71E102KA03D,2.3,125,operating (capacitor temperature),PASS,122.7,,bf458058,f0d31c22
+a_design_0,C212,GCM033R71A103KA03D,2.2,125,operating (capacitor temperature),PASS,122.8,,bf458058,f0d31c22
+a_design_0,C213,GCM033R71E102KA03D,2.63,125,operating (capacitor temperature),PASS,122.37,,bf458058,f0d31c22
+a_design_0,C214,GCM033R71A103KA03D,2.46,125,operating (capacitor temperature),PASS,122.54,,bf458058,f0d31c22
+a_design_0,C215,GCM033R71E102KA03D,2.81,125,operating (capacitor temperature),PASS,122.19,,bf458058,f0d31c22
+a_design_0,C216,GCM033R71A103KA03D,2.68,125,operating (capacitor temperature),PASS,122.32,,bf458058,f0d31c22
+a_design_0,C217,GCM033R71E102KA03D,2.49,125,operating (capacitor temperature),PASS,122.51,,bf458058,f0d31c22
+a_design_0,C218,GCM033R71A103KA03D,2.05,125,operating (capacitor temperature),PASS,122.95,,bf458058,f0d31c22
+a_design_0,C219,GCM033R71E102KA03D,2.39,125,operating (capacitor temperature),PASS,122.61,,bf458058,f0d31c22
+a_design_0,C220,GCM033R71A103KA03D,2.11,125,operating (capacitor temperature),PASS,122.89,,bf458058,f0d31c22
+a_design_0,C221,GCM033R71E102KA03D,2.24,125,operating (capacitor temperature),PASS,122.76,,bf458058,f0d31c22
+a_design_0,C222,GCM033R71A103KA03D,2.24,125,operating (capacitor temperature),PASS,122.76,,bf458058,f0d31c22
+a_design_0,C223,GCM033R71E102KA03D,2.35,125,operating (capacitor temperature),PASS,122.65,,bf458058,f0d31c22
+a_design_0,C224,GCM033R71A103KA03D,2.43,125,operating (capacitor temperature),PASS,122.57,,bf458058,f0d31c22
+a_design_0,C225,GCM033R71A103KA03D,2.38,125,operating (capacitor temperature),PASS,122.62,,bf458058,f0d31c22
+a_design_0,C226,GCM033C71A104KE02D,2.31,125,operating (capacitor temperature),PASS,122.69,,bf458058,f0d31c22
+a_design_0,C227,GCM033R71A103KA03D,2.32,125,operating (capacitor temperature),PASS,122.68,,bf458058,f0d31c22
+a_design_0,C228,GCM033C71A104KE02D,2.12,125,operating (capacitor temperature),PASS,122.88,,bf458058,f0d31c22
+a_design_0,C229,GCM033R71A103KA03D,2.55,125,operating (capacitor temperature),PASS,122.45,,bf458058,f0d31c22
+a_design_0,C230,GCM033C71A104KE02D,2.29,125,operating (capacitor temperature),PASS,122.71,,bf458058,f0d31c22
+a_design_0,C231,GCM033R71A103KA03D,2.8,125,operating (capacitor temperature),PASS,122.2,,bf458058,f0d31c22
+a_design_0,C232,GCM033C71A104KE02D,2.86,125,operating (capacitor temperature),PASS,122.14,,bf458058,f0d31c22
+a_design_0,C233,GCM033R71A103KA03D,2.61,125,operating (capacitor temperature),PASS,122.39,,bf458058,f0d31c22
+a_design_0,C234,GCM033C71A104KE02D,2.47,125,operating (capacitor temperature),PASS,122.53,,bf458058,f0d31c22
+a_design_0,C235,GCM033R71A103KA03D,2.12,125,operating (capacitor temperature),PASS,122.88,,bf458058,f0d31c22
+a_design_0,C236,GCM033C71A104KE02D,2.13,125,operating (capacitor temperature),PASS,122.87,,bf458058,f0d31c22
+a_design_0,C237,GCM033R71A103KA03D,2.37,125,operating (capacitor temperature),PASS,122.63,,bf458058,f0d31c22
+a_design_0,C238,GCM033C71A104KE02D,2.02,125,operating (capacitor temperature),PASS,122.98,,bf458058,f0d31c22
+a_design_0,C239,GCM033R71A103KA03D,2.31,125,operating (capacitor temperature),PASS,122.69,,bf458058,f0d31c22
+a_design_0,C240,GCM033C71A104KE02D,2.12,125,operating (capacitor temperature),PASS,122.88,,bf458058,f0d31c22
+a_design_0,C241,GCM033R71A103KA03D,1.97,125,operating (capacitor temperature),PASS,123.03,,bf458058,f0d31c22
+a_design_0,C242,GCM033C71A104KE02D,2.18,125,operating (capacitor temperature),PASS,122.82,,bf458058,f0d31c22
+a_design_0,C243,GCM033R71A103KA03D,2.17,125,operating (capacitor temperature),PASS,122.83,,bf458058,f0d31c22
+a_design_0,C244,GCM033C71A104KE02D,2.44,125,operating (capacitor temperature),PASS,122.56,,bf458058,f0d31c22
+a_design_0,C245,GCM033R71A103KA03D,2.23,125,operating (capacitor temperature),PASS,122.77,,bf458058,f0d31c22
+a_design_0,C246,GCM033C71A104KE02D,1.93,125,operating (capacitor temperature),PASS,123.07,,bf458058,f0d31c22
+a_design_0,C247,GCM033R71A103KA03D,1.83,125,operating (capacitor temperature),PASS,123.17,,bf458058,f0d31c22
+a_design_0,C248,GCM033C71A104KE02D,1.93,125,operating (capacitor temperature),PASS,123.07,,bf458058,f0d31c22
+a_design_0,C249,GCM155R71C104KA55D,2.58,125,operating (capacitor temperature),PASS,122.42,,bf458058,f0d31c22
+a_design_0,C250,GCM155C71A105KE38D,2.57,125,operating (capacitor temperature),PASS,122.43,,bf458058,f0d31c22
+a_design_0,C251,GRT21BD71A226ME13L,2.77,125,operating (capacitor temperature),PASS,122.23,,bf458058,f0d31c22
+a_design_0,C252,GCM155R71C104KA55D,2.49,125,operating (capacitor temperature),PASS,122.51,,bf458058,f0d31c22
+a_design_0,C253,GCM155C71A105KE38D,2.77,125,operating (capacitor temperature),PASS,122.23,,bf458058,f0d31c22
+a_design_0,C254,GRT21BD71A226ME13L,2.63,125,operating (capacitor temperature),PASS,122.37,,bf458058,f0d31c22
+a_design_0,C255,GCM155C71A105KE38D,2.5,125,operating (capacitor temperature),PASS,122.5,,bf458058,f0d31c22
+a_design_0,C256,GCM155C71A105KE38D,2.66,125,operating (capacitor temperature),PASS,122.34,,bf458058,f0d31c22
+a_design_0,C257,GCM21BR71A106KE22L,3.25,125,operating (capacitor temperature),PASS,121.75,,bf458058,f0d31c22
+a_design_0,C258,GCM155C71A105KE38D,2.37,125,operating (capacitor temperature),PASS,122.63,,bf458058,f0d31c22
+a_design_0,C259,GCM21BR71A106KE22L,2.56,125,operating (capacitor temperature),PASS,122.44,,bf458058,f0d31c22
+a_design_0,C260,GCM155C71A105KE38D,3.27,125,operating (capacitor temperature),PASS,121.73,,bf458058,f0d31c22
+a_design_0,C261,GCM21BR71A106KE22L,3.07,125,operating (capacitor temperature),PASS,121.93,,bf458058,f0d31c22
+a_design_0,C262,GCM21BR71A106KE22L,2.93,125,operating (capacitor temperature),PASS,122.07,,bf458058,f0d31c22
+a_design_0,C263,GCM155R71C104KA55D,3.05,125,operating (capacitor temperature),PASS,121.95,,bf458058,f0d31c22
+a_design_0,C264,GCM155R71H103KA55D,3.04,125,operating (capacitor temperature),PASS,121.96,,bf458058,f0d31c22
+a_design_0,C265,GCM155R71E223KA55D,2.8,125,operating (capacitor temperature),PASS,122.2,,bf458058,f0d31c22
+a_design_0,C266,GCM155R71E104KE02D,2.9,125,operating (capacitor temperature),PASS,122.1,,bf458058,f0d31c22
+a_design_0,C267,GRT21BC71E106KE13L,2.79,125,operating (capacitor temperature),PASS,122.21,,bf458058,f0d31c22
+a_design_0,C268,GRT21BD71A226ME13L,2.71,125,operating (capacitor temperature),PASS,122.29,,bf458058,f0d31c22
+a_design_0,C269,GRT21BD71A226ME13L,2.55,125,operating (capacitor temperature),PASS,122.45,,bf458058,f0d31c22
+a_design_0,C270,GCM155R71H103KA55D,3.49,125,operating (capacitor temperature),PASS,121.51,,bf458058,f0d31c22
+a_design_0,C271,GRT21BD71A226ME13L,2.64,125,operating (capacitor temperature),PASS,122.36,,bf458058,f0d31c22
+a_design_0,C272,GRT21BD71A226ME13L,2.65,125,operating (capacitor temperature),PASS,122.35,,bf458058,f0d31c22
+a_design_0,C273,GCM21BR71A106KE22L,2.67,125,operating (capacitor temperature),PASS,122.33,,bf458058,f0d31c22
+a_design_0,C274,GCM1555C1H100JA16D,3.22,125,operating (capacitor temperature),PASS,121.78,,bf458058,f0d31c22
+a_design_0,C275,GRT21BD71A226ME13L,2.65,125,operating (capacitor temperature),PASS,122.35,,bf458058,f0d31c22
+a_design_0,C276,GCM155R71H103KA55D,4.08,125,operating (capacitor temperature),PASS,120.92,,bf458058,f0d31c22
+a_design_0,C277,GRT21BD71A226ME13L,2.79,125,operating (capacitor temperature),PASS,122.21,,bf458058,f0d31c22
+a_design_0,C278,GRT21BD71A226ME13L,2.34,125,operating (capacitor temperature),PASS,122.66,,bf458058,f0d31c22
+a_design_0,C279,GRT21BD71A226ME13L,2.39,125,operating (capacitor temperature),PASS,122.61,,bf458058,f0d31c22
+a_design_0,C280,GCM1555C1H100JA16D,4.13,125,operating (capacitor temperature),PASS,120.87,,bf458058,f0d31c22
+a_design_0,C3001,GCM188R71H104KA57D,7.41,125,operating (capacitor temperature),PASS,117.59,,bf458058,f0d31c22
+a_design_0,C3002,GCM188R71H103KA37D,7.35,125,operating (capacitor temperature),PASS,117.65,,bf458058,f0d31c22
+a_design_0,C3003,GCM033C71A104KE02D,7.18,125,operating (capacitor temperature),PASS,117.82,,bf458058,f0d31c22
+a_design_0,C3004,GCM033C71A104KE02D,7.19,125,operating (capacitor temperature),PASS,117.81,,bf458058,f0d31c22
+a_design_0,C3005,GCM033C71A104KE02D,7.1,125,operating (capacitor temperature),PASS,117.9,,bf458058,f0d31c22
+a_design_0,C3006,GCM033C71A104KE02D,7.15,125,operating (capacitor temperature),PASS,117.85,,bf458058,f0d31c22
+a_design_0,C3007,GCM155R71C104KA55D,6.45,125,operating (capacitor temperature),PASS,118.55,,bf458058,f0d31c22
+a_design_0,C3008,GCM155R71C104KA55D,6.35,125,operating (capacitor temperature),PASS,118.65,,bf458058,f0d31c22
+a_design_0,C3009,GRT21BD71A226ME13L,5.87,125,operating (capacitor temperature),PASS,119.13,,bf458058,f0d31c22
+a_design_0,C3010,GCM155R71C104KA55D,6.51,125,operating (capacitor temperature),PASS,118.49,,bf458058,f0d31c22
+a_design_0,C3011,KEMET T598D157M010ATE045,7.24,125,Tc (category temperature),PASS,117.76,,bf458058,f0d31c22
+a_design_0,C3012,GCM155R71C104KA55D,6.66,125,operating (capacitor temperature),PASS,118.34,,bf458058,f0d31c22
+a_design_0,C3013,GCM155R71C104KA55D,5.54,125,operating (capacitor temperature),PASS,119.46,,bf458058,f0d31c22
+a_design_0,C4001,GCM188R71H104KA57D,7.7,125,operating (capacitor temperature),PASS,117.3,,bf458058,f0d31c22
+a_design_0,C4002,GCM188R71H103KA37D,7.59,125,operating (capacitor temperature),PASS,117.41,,bf458058,f0d31c22
+a_design_0,C4003,GCM033C71A104KE02D,8.12,125,operating (capacitor temperature),PASS,116.88,,bf458058,f0d31c22
+a_design_0,C4004,GCM033C71A104KE02D,8.13,125,operating (capacitor temperature),PASS,116.87,,bf458058,f0d31c22
+a_design_0,C4005,GCM033C71A104KE02D,8.16,125,operating (capacitor temperature),PASS,116.84,,bf458058,f0d31c22
+a_design_0,C4006,GCM033C71A104KE02D,8.16,125,operating (capacitor temperature),PASS,116.84,,bf458058,f0d31c22
+a_design_0,C4007,GCM155R71C104KA55D,7.12,125,operating (capacitor temperature),PASS,117.88,,bf458058,f0d31c22
+a_design_0,C4008,GCM155R71C104KA55D,7.27,125,operating (capacitor temperature),PASS,117.73,,bf458058,f0d31c22
+a_design_0,C4009,GRT21BD71A226ME13L,6.91,125,operating (capacitor temperature),PASS,118.09,,bf458058,f0d31c22
+a_design_0,C4010,GCM155R71C104KA55D,6.47,125,operating (capacitor temperature),PASS,118.53,,bf458058,f0d31c22
+a_design_0,C4011,KEMET T598D157M010ATE045,7.57,125,Tc (category temperature),PASS,117.43,,bf458058,f0d31c22
+a_design_0,C4012,GCM155R71C104KA55D,7.9,125,operating (capacitor temperature),PASS,117.1,,bf458058,f0d31c22
+a_design_0,C4013,GCM155R71C104KA55D,6.29,125,operating (capacitor temperature),PASS,118.71,,bf458058,f0d31c22
+a_design_0,C5001,GCM188R71H104KA57D,7.23,125,operating (capacitor temperature),PASS,117.77,,bf458058,f0d31c22
+a_design_0,C5002,GCM188R71H103KA37D,7.16,125,operating (capacitor temperature),PASS,117.84,,bf458058,f0d31c22
+a_design_0,C5003,GCM033C71A104KE02D,7.71,125,operating (capacitor temperature),PASS,117.29,,bf458058,f0d31c22
+a_design_0,C5004,GCM033C71A104KE02D,7.73,125,operating (capacitor temperature),PASS,117.27,,bf458058,f0d31c22
+a_design_0,C5005,GCM033C71A104KE02D,7.77,125,operating (capacitor temperature),PASS,117.23,,bf458058,f0d31c22
+a_design_0,C5006,GCM033C71A104KE02D,7.77,125,operating (capacitor temperature),PASS,117.23,,bf458058,f0d31c22
+a_design_0,C5007,GCM155R71C104KA55D,6.67,125,operating (capacitor temperature),PASS,118.33,,bf458058,f0d31c22
+a_design_0,C5008,GCM155R71C104KA55D,7.15,125,operating (capacitor temperature),PASS,117.85,,bf458058,f0d31c22
+a_design_0,C5009,GRT21BD71A226ME13L,6.74,125,operating (capacitor temperature),PASS,118.26,,bf458058,f0d31c22
+a_design_0,C5010,GCM155R71C104KA55D,5.97,125,operating (capacitor temperature),PASS,119.03,,bf458058,f0d31c22
+a_design_0,C5011,KEMET T598D157M010ATE045,7.27,125,Tc (category temperature),PASS,117.73,,bf458058,f0d31c22
+a_design_0,C5012,GCM155R71C104KA55D,7.95,125,operating (capacitor temperature),PASS,117.05,,bf458058,f0d31c22
+a_design_0,C5013,GCM155R71C104KA55D,6.32,125,operating (capacitor temperature),PASS,118.68,,bf458058,f0d31c22
+a_design_0,C6001,GCM188R71H104KA57D,9.0,125,operating (capacitor temperature),PASS,116.0,,bf458058,f0d31c22
+a_design_0,C6002,GCM188R71H103KA37D,8.96,125,operating (capacitor temperature),PASS,116.04,,bf458058,f0d31c22
+a_design_0,C6003,GCM033C71A104KE02D,8.63,125,operating (capacitor temperature),PASS,116.37,,bf458058,f0d31c22
+a_design_0,C6004,GCM033C71A104KE02D,8.63,125,operating (capacitor temperature),PASS,116.37,,bf458058,f0d31c22
+a_design_0,C6005,GCM033C71A104KE02D,8.56,125,operating (capacitor temperature),PASS,116.44,,bf458058,f0d31c22
+a_design_0,C6006,GCM033C71A104KE02D,8.59,125,operating (capacitor temperature),PASS,116.41,,bf458058,f0d31c22
+a_design_0,C6007,GCM155R71C104KA55D,7.85,125,operating (capacitor temperature),PASS,117.15,,bf458058,f0d31c22
+a_design_0,C6008,GCM155R71C104KA55D,7.82,125,operating (capacitor temperature),PASS,117.18,,bf458058,f0d31c22
+a_design_0,C6009,GRT21BD71A226ME13L,7.11,125,operating (capacitor temperature),PASS,117.89,,bf458058,f0d31c22
+a_design_0,C6010,GCM155R71C104KA55D,7.9,125,operating (capacitor temperature),PASS,117.1,,bf458058,f0d31c22
+a_design_0,C6011,KEMET T598D157M010ATE045,8.77,125,Tc (category temperature),PASS,116.23,,bf458058,f0d31c22
+a_design_0,C6012,GCM155R71C104KA55D,7.96,125,operating (capacitor temperature),PASS,117.04,,bf458058,f0d31c22
+a_design_0,C6013,GCM155R71C104KA55D,6.83,125,operating (capacitor temperature),PASS,118.17,,bf458058,f0d31c22
+a_design_0,C7001,GCM188R71H104KA57D,9.75,125,operating (capacitor temperature),PASS,115.25,,bf458058,f0d31c22
+a_design_0,C7002,GCM188R71H103KA37D,9.67,125,operating (capacitor temperature),PASS,115.33,,bf458058,f0d31c22
+a_design_0,C7003,GCM033C71A104KE02D,9.91,125,operating (capacitor temperature),PASS,115.09,,bf458058,f0d31c22
+a_design_0,C7004,GCM033C71A104KE02D,9.94,125,operating (capacitor temperature),PASS,115.06,,bf458058,f0d31c22
+a_design_0,C7005,GCM033C71A104KE02D,9.92,125,operating (capacitor temperature),PASS,115.08,,bf458058,f0d31c22
+a_design_0,C7006,GCM033C71A104KE02D,9.93,125,operating (capacitor temperature),PASS,115.07,,bf458058,f0d31c22
+a_design_0,C7007,GCM155R71C104KA55D,8.98,125,operating (capacitor temperature),PASS,116.02,,bf458058,f0d31c22
+a_design_0,C7008,GCM155R71C104KA55D,9.03,125,operating (capacitor temperature),PASS,115.97,,bf458058,f0d31c22
+a_design_0,C7009,GRT21BD71A226ME13L,8.53,125,operating (capacitor temperature),PASS,116.47,,bf458058,f0d31c22
+a_design_0,C7010,GCM155R71C104KA55D,7.99,125,operating (capacitor temperature),PASS,117.01,,bf458058,f0d31c22
+a_design_0,C7011,KEMET T598D157M010ATE045,9.61,125,Tc (category temperature),PASS,115.39,,bf458058,f0d31c22
+a_design_0,C7012,GCM155R71C104KA55D,9.64,125,operating (capacitor temperature),PASS,115.36,,bf458058,f0d31c22
+a_design_0,C7013,GCM155R71C104KA55D,8.0,125,operating (capacitor temperature),PASS,117.0,,bf458058,f0d31c22
+a_design_0,C8001,GCM188R71H104KA57D,9.28,125,operating (capacitor temperature),PASS,115.72,,bf458058,f0d31c22
+a_design_0,C8002,GCM188R71H103KA37D,9.19,125,operating (capacitor temperature),PASS,115.81,,bf458058,f0d31c22
+a_design_0,C8003,GCM033C71A104KE02D,10.18,125,operating (capacitor temperature),PASS,114.82,,bf458058,f0d31c22
+a_design_0,C8004,GCM033C71A104KE02D,10.19,125,operating (capacitor temperature),PASS,114.81,,bf458058,f0d31c22
+a_design_0,C8005,GCM033C71A104KE02D,10.2,125,operating (capacitor temperature),PASS,114.8,,bf458058,f0d31c22
+a_design_0,C8006,GCM033C71A104KE02D,10.22,125,operating (capacitor temperature),PASS,114.78,,bf458058,f0d31c22
+a_design_0,C8007,GCM155R71C104KA55D,9.31,125,operating (capacitor temperature),PASS,115.69,,bf458058,f0d31c22
+a_design_0,C8008,GCM155R71C104KA55D,9.74,125,operating (capacitor temperature),PASS,115.26,,bf458058,f0d31c22
+a_design_0,C8009,GRT21BD71A226ME13L,9.24,125,operating (capacitor temperature),PASS,115.76,,bf458058,f0d31c22
+a_design_0,C8010,GCM155R71C104KA55D,8.55,125,operating (capacitor temperature),PASS,116.45,,bf458058,f0d31c22
+a_design_0,C8011,KEMET T598D157M010ATE045,9.28,125,Tc (category temperature),PASS,115.72,,bf458058,f0d31c22
+a_design_0,C8012,GCM155R71C104KA55D,9.56,125,operating (capacitor temperature),PASS,115.44,,bf458058,f0d31c22
+a_design_0,C8013,GCM155R71C104KA55D,9.0,125,operating (capacitor temperature),PASS,116.0,,bf458058,f0d31c22
+a_design_0,C901,GCM155R71C104KA55D,2.74,125,operating (capacitor temperature),PASS,122.26,,bf458058,f0d31c22
+a_design_0,C902,GCM155R71C104KA55D,2.66,125,operating (capacitor temperature),PASS,122.34,,bf458058,f0d31c22
+a_design_0,D101,TPD4E02B04QDQARQ1,2.76,125,Ta,PASS,122.24,,bf458058,f0d31c22
+a_design_0,D102,TPD4E02B04QDQARQ1,2.6,125,Ta,PASS,122.4,,bf458058,f0d31c22
+a_design_0,D103,TPD4E05U06QDQARQ1,2.7,125,Ta,PASS,122.3,,bf458058,f0d31c22
+a_design_0,D104,TPD1E10B06QDPYRQ1,2.63,125,Ta,PASS,122.37,,bf458058,f0d31c22
+a_design_0,D201,TPD4E02B04QDQARQ1,2.48,125,Ta,PASS,122.52,,bf458058,f0d31c22
+a_design_0,D202,TPD4E02B04QDQARQ1,2.42,125,Ta,PASS,122.58,,bf458058,f0d31c22
+a_design_0,D203,TPD4E05U06QDQARQ1,2.47,125,Ta,PASS,122.53,,bf458058,f0d31c22
+a_design_0,D204,TPD1E10B06QDPYRQ1,2.28,125,Ta,PASS,122.72,,bf458058,f0d31c22
+a_design_0,D301,TPD4E02B04QDQARQ1,6.9,125,Ta,PASS,118.1,,bf458058,f0d31c22
+a_design_0,D302,TPD4E02B04QDQARQ1,6.65,125,Ta,PASS,118.35,,bf458058,f0d31c22
+a_design_0,D303,TPD4E05U06QDQARQ1,6.78,125,Ta,PASS,118.22,,bf458058,f0d31c22
+a_design_0,D304,TPD1E10B06QDPYRQ1,7.08,125,Ta,PASS,117.92,,bf458058,f0d31c22
+a_design_0,D401,TPD4E02B04QDQARQ1,7.63,125,Ta,PASS,117.37,,bf458058,f0d31c22
+a_design_0,D402,TPD4E02B04QDQARQ1,7.62,125,Ta,PASS,117.38,,bf458058,f0d31c22
+a_design_0,D403,TPD4E05U06QDQARQ1,7.6,125,Ta,PASS,117.4,,bf458058,f0d31c22
+a_design_0,D404,TPD1E10B06QDPYRQ1,7.54,125,Ta,PASS,117.46,,bf458058,f0d31c22
+a_design_0,D501,TPD4E02B04QDQARQ1,7.3,125,Ta,PASS,117.7,,bf458058,f0d31c22
+a_design_0,D502,TPD4E02B04QDQARQ1,7.55,125,Ta,PASS,117.45,,bf458058,f0d31c22
+a_design_0,D503,TPD4E05U06QDQARQ1,7.43,125,Ta,PASS,117.57,,bf458058,f0d31c22
+a_design_0,D504,TPD1E10B06QDPYRQ1,7.3,125,Ta,PASS,117.7,,bf458058,f0d31c22
+a_design_0,D601,TPD4E02B04QDQARQ1,8.33,125,Ta,PASS,116.67,,bf458058,f0d31c22
+a_design_0,D602,TPD4E02B04QDQARQ1,8.08,125,Ta,PASS,116.92,,bf458058,f0d31c22
+a_design_0,D603,TPD4E05U06QDQARQ1,8.22,125,Ta,PASS,116.78,,bf458058,f0d31c22
+a_design_0,D604,TPD1E10B06QDPYRQ1,7.74,125,Ta,PASS,117.26,,bf458058,f0d31c22
+a_design_0,D701,TPD4E02B04QDQARQ1,9.47,125,Ta,PASS,115.53,,bf458058,f0d31c22
+a_design_0,D702,TPD4E02B04QDQARQ1,9.35,125,Ta,PASS,115.65,,bf458058,f0d31c22
+a_design_0,D703,TPD4E05U06QDQARQ1,9.4,125,Ta,PASS,115.6,,bf458058,f0d31c22
+a_design_0,D704,TPD1E10B06QDPYRQ1,9.5,125,Ta,PASS,115.5,,bf458058,f0d31c22
+a_design_0,D801,TPD4E02B04QDQARQ1,9.69,125,Ta,PASS,115.31,,bf458058,f0d31c22
+a_design_0,D802,TPD4E02B04QDQARQ1,9.82,125,Ta,PASS,115.18,,bf458058,f0d31c22
+a_design_0,D803,TPD4E05U06QDQARQ1,9.75,125,Ta,PASS,115.25,,bf458058,f0d31c22
+a_design_0,D804,TPD1E10B06QDPYRQ1,10.11,125,Ta,PASS,114.89,,bf458058,f0d31c22
+a_design_0,D9,SMBJ6.0A,3.06,150,Tj,PASS,146.94,,bf458058,f0d31c22
+a_design_0,FB101,Murata BLM21PG221SN1D,2.46,125,Ta (operating),PASS,122.54,,bf458058,f0d31c22
+a_design_0,FB102,Murata BLM21PG221SN1D,2.59,125,Ta (operating),PASS,122.41,,bf458058,f0d31c22
+a_design_0,FB201,Murata BLM21PG221SN1D,2.87,125,Ta (operating),PASS,122.13,,bf458058,f0d31c22
+a_design_0,FB202,Murata BLM21PG221SN1D,2.65,125,Ta (operating),PASS,122.35,,bf458058,f0d31c22
+a_design_0,J1,Molex 105450-0101,2.54,85,operating (ambient/terminal not stated),PASS,82.46,,bf458058,f0d31c22
+a_design_0,J10,Molex 43045-2012,2.93,105,"operating, includes 30 K contact rise",PASS,102.07,,bf458058,f0d31c22
+a_design_0,J11,Molex 43045-1412,8.4,105,"operating, includes 30 K contact rise",PASS,96.6,,bf458058,f0d31c22
+a_design_0,J2,Molex 105450-0101,2.26,85,operating (ambient/terminal not stated),PASS,82.74,,bf458058,f0d31c22
+a_design_0,J3,Molex 105450-0101,6.99,85,operating (ambient/terminal not stated),PASS,78.01,,bf458058,f0d31c22
+a_design_0,J4,Molex 105450-0101,7.96,85,operating (ambient/terminal not stated),PASS,77.04,,bf458058,f0d31c22
+a_design_0,J5,Molex 105450-0101,7.86,85,operating (ambient/terminal not stated),PASS,77.14,,bf458058,f0d31c22
+a_design_0,J6,Molex 105450-0101,8.44,85,operating (ambient/terminal not stated),PASS,76.56,,bf458058,f0d31c22
+a_design_0,J7,Molex 105450-0101,9.47,85,operating (ambient/terminal not stated),PASS,75.53,,bf458058,f0d31c22
+a_design_0,J8,Molex 105450-0101,10.12,85,operating (ambient/terminal not stated),PASS,74.88,,bf458058,f0d31c22
+a_design_0,J9,Molex 43045-0412,4.76,105,"operating, includes 30 K contact rise",PASS,100.24,,bf458058,f0d31c22
+a_design_0,L101,Coilcraft XEL4030-471MEB,3.88,125,Ta,PASS,121.12,,bf458058,f0d31c22
+a_design_0,L102,Coilcraft XEL4030-471MEB,4.83,125,Ta,PASS,120.17,,bf458058,f0d31c22
+a_design_0,L201,Coilcraft XEL4030-471MEB,3.94,125,Ta,PASS,121.06,,bf458058,f0d31c22
+a_design_0,L202,Coilcraft XEL4030-471MEB,4.91,125,Ta,PASS,120.09,,bf458058,f0d31c22
+a_design_0,R1001,ERJ3EKF1004V,2.41,155,Tc (category),PASS,152.59,,bf458058,f0d31c22
+a_design_0,R1002,ERJ-PA2D8873X,3.18,155,Tc (category),PASS,151.82,,bf458058,f0d31c22
+a_design_0,R1003,ERJ2RKF2003X,2.82,155,Tc (category),PASS,152.18,,bf458058,f0d31c22
+a_design_0,R101,ERJ2RKF1002X,2.33,155,Tc (category),PASS,152.67,,bf458058,f0d31c22
+a_design_0,R102,ERJ2RKF1002X,2.2,155,Tc (category),PASS,152.8,,bf458058,f0d31c22
+a_design_0,R103,ERJ2RKF1002X,3.67,155,Tc (category),PASS,151.33,,bf458058,f0d31c22
+a_design_0,R104,ERJ2RKF1002X,2.3,155,Tc (category),PASS,152.7,,bf458058,f0d31c22
+a_design_0,R105,ERJ2RKF1002X,2.29,155,Tc (category),PASS,152.71,,bf458058,f0d31c22
+a_design_0,R106,ERJ2RKF1002X,2.24,155,Tc (category),PASS,152.76,,bf458058,f0d31c22
+a_design_0,R107,ERJ2RKF1002X,3.4,155,Tc (category),PASS,151.6,,bf458058,f0d31c22
+a_design_0,R108,ERJ2RKF1002X,2.55,155,Tc (category),PASS,152.45,,bf458058,f0d31c22
+a_design_0,R109,ERJ2RKF1002X,2.68,155,Tc (category),PASS,152.32,,bf458058,f0d31c22
+a_design_0,R110,ERJ2RKF1002X,2.5,155,Tc (category),PASS,152.5,,bf458058,f0d31c22
+a_design_0,R111,ERJ2RKF1002X,2.98,155,Tc (category),PASS,152.02,,bf458058,f0d31c22
+a_design_0,R112,ERJ2RKF1002X,2.83,155,Tc (category),PASS,152.17,,bf458058,f0d31c22
+a_design_0,R113,ERJ2RKF1002X,2.27,155,Tc (category),PASS,152.73,,bf458058,f0d31c22
+a_design_0,R114,ERJ2RKF1002X,2.42,155,Tc (category),PASS,152.58,,bf458058,f0d31c22
+a_design_0,R115,ERJ2RKF1002X,2.32,155,Tc (category),PASS,152.68,,bf458058,f0d31c22
+a_design_0,R116,ERJ2RKF1002X,2.39,155,Tc (category),PASS,152.61,,bf458058,f0d31c22
+a_design_0,R117,ERJ2RKF1002X,2.3,155,Tc (category),PASS,152.7,,bf458058,f0d31c22
+a_design_0,R118,ERJ2RKF6041X,2.34,155,Tc (category),PASS,152.66,,bf458058,f0d31c22
+a_design_0,R119,ERJ2RKF2000X,2.26,155,Tc (category),PASS,152.74,,bf458058,f0d31c22
+a_design_0,R120,ERJ2RKF2202X,2.3,155,Tc (category),PASS,152.7,,bf458058,f0d31c22
+a_design_0,R121,ERJ2RKF1002X,2.23,155,Tc (category),PASS,152.77,,bf458058,f0d31c22
+a_design_0,R122,ERJ2RKF1002X,2.19,155,Tc (category),PASS,152.81,,bf458058,f0d31c22
+a_design_0,R123,ERJ2GE0R00X,2.21,155,Tc (category),PASS,152.79,,bf458058,f0d31c22
+a_design_0,R124,ERJ2GE0R00X,2.21,155,Tc (category),PASS,152.79,,bf458058,f0d31c22
+a_design_0,R125,ERJ2RKF9092X,3.33,155,Tc (category),PASS,151.67,,bf458058,f0d31c22
+a_design_0,R126,ERJ2RKF6981X,2.96,155,Tc (category),PASS,152.04,,bf458058,f0d31c22
+a_design_0,R127,ERJ2RKF2002X,3.3,155,Tc (category),PASS,151.7,,bf458058,f0d31c22
+a_design_0,R128,ERJ2RKF4422X,3.19,155,Tc (category),PASS,151.81,,bf458058,f0d31c22
+a_design_0,R129,ERJ2RKF6802X,2.79,155,Tc (category),PASS,152.21,,bf458058,f0d31c22
+a_design_0,R130,ERJ2RKF6802X,2.96,155,Tc (category),PASS,152.04,,bf458058,f0d31c22
+a_design_0,R131,ERJ2RKF8872X,2.96,155,Tc (category),PASS,152.04,,bf458058,f0d31c22
+a_design_0,R132,ERJ2RKF1962X,3.13,155,Tc (category),PASS,151.87,,bf458058,f0d31c22
+a_design_0,R2001,ERJ3EKF1004V,2.0,155,Tc (category),PASS,153.0,,bf458058,f0d31c22
+a_design_0,R2002,ERJ-PA2D8873X,3.16,155,Tc (category),PASS,151.84,,bf458058,f0d31c22
+a_design_0,R2003,ERJ2RKF2003X,2.51,155,Tc (category),PASS,152.49,,bf458058,f0d31c22
+a_design_0,R201,ERJ2RKF1002X,2.96,155,Tc (category),PASS,152.04,,bf458058,f0d31c22
+a_design_0,R202,ERJ2RKF1002X,2.57,155,Tc (category),PASS,152.43,,bf458058,f0d31c22
+a_design_0,R203,ERJ2RKF1002X,3.86,155,Tc (category),PASS,151.14,,bf458058,f0d31c22
+a_design_0,R204,ERJ2RKF1002X,3.05,155,Tc (category),PASS,151.95,,bf458058,f0d31c22
+a_design_0,R205,ERJ2RKF1002X,2.86,155,Tc (category),PASS,152.14,,bf458058,f0d31c22
+a_design_0,R206,ERJ2RKF1002X,2.7,155,Tc (category),PASS,152.3,,bf458058,f0d31c22
+a_design_0,R207,ERJ2RKF1002X,3.51,155,Tc (category),PASS,151.49,,bf458058,f0d31c22
+a_design_0,R208,ERJ2RKF1002X,2.59,155,Tc (category),PASS,152.41,,bf458058,f0d31c22
+a_design_0,R209,ERJ2RKF1002X,3.18,155,Tc (category),PASS,151.82,,bf458058,f0d31c22
+a_design_0,R210,ERJ2RKF1002X,3.08,155,Tc (category),PASS,151.92,,bf458058,f0d31c22
+a_design_0,R211,ERJ2RKF1002X,3.38,155,Tc (category),PASS,151.62,,bf458058,f0d31c22
+a_design_0,R212,ERJ2RKF1002X,2.82,155,Tc (category),PASS,152.18,,bf458058,f0d31c22
+a_design_0,R213,ERJ2RKF1002X,3.03,155,Tc (category),PASS,151.97,,bf458058,f0d31c22
+a_design_0,R214,ERJ2RKF1002X,2.45,155,Tc (category),PASS,152.55,,bf458058,f0d31c22
+a_design_0,R215,ERJ2RKF1002X,2.37,155,Tc (category),PASS,152.63,,bf458058,f0d31c22
+a_design_0,R216,ERJ2RKF1002X,2.47,155,Tc (category),PASS,152.53,,bf458058,f0d31c22
+a_design_0,R217,ERJ2RKF1002X,2.36,155,Tc (category),PASS,152.64,,bf458058,f0d31c22
+a_design_0,R218,ERJ2RKF6041X,2.52,155,Tc (category),PASS,152.48,,bf458058,f0d31c22
+a_design_0,R219,ERJ2RKF2000X,2.96,155,Tc (category),PASS,152.04,,bf458058,f0d31c22
+a_design_0,R220,ERJ2RKF2202X,3.09,155,Tc (category),PASS,151.91,,bf458058,f0d31c22
+a_design_0,R221,ERJ2RKF1002X,2.48,155,Tc (category),PASS,152.52,,bf458058,f0d31c22
+a_design_0,R222,ERJ2RKF1002X,2.52,155,Tc (category),PASS,152.48,,bf458058,f0d31c22
+a_design_0,R223,ERJ2GE0R00X,2.64,155,Tc (category),PASS,152.36,,bf458058,f0d31c22
+a_design_0,R224,ERJ2GE0R00X,2.45,155,Tc (category),PASS,152.55,,bf458058,f0d31c22
+a_design_0,R225,ERJ2RKF9092X,2.78,155,Tc (category),PASS,152.22,,bf458058,f0d31c22
+a_design_0,R226,ERJ2RKF6981X,2.63,155,Tc (category),PASS,152.37,,bf458058,f0d31c22
+a_design_0,R227,ERJ2RKF2002X,2.64,155,Tc (category),PASS,152.36,,bf458058,f0d31c22
+a_design_0,R228,ERJ2RKF4422X,2.65,155,Tc (category),PASS,152.35,,bf458058,f0d31c22
+a_design_0,R229,ERJ2RKF6802X,2.88,155,Tc (category),PASS,152.12,,bf458058,f0d31c22
+a_design_0,R230,ERJ2RKF6802X,2.77,155,Tc (category),PASS,152.23,,bf458058,f0d31c22
+a_design_0,R231,ERJ2RKF8872X,3.12,155,Tc (category),PASS,151.88,,bf458058,f0d31c22
+a_design_0,R232,ERJ2RKF1962X,3.2,155,Tc (category),PASS,151.8,,bf458058,f0d31c22
+a_design_0,R3001,ERJ3EKF1004V,7.45,155,Tc (category),PASS,147.55,,bf458058,f0d31c22
+a_design_0,R3002,ERJ-PA2D8873X,6.53,155,Tc (category),PASS,148.47,,bf458058,f0d31c22
+a_design_0,R3003,ERJ2RKF2003X,5.38,155,Tc (category),PASS,149.62,,bf458058,f0d31c22
+a_design_0,R3004,ERJ2RKF4701X,5.55,155,Tc (category),PASS,149.45,,bf458058,f0d31c22
+a_design_0,R3005,ERJ2RKF2003X,5.04,155,Tc (category),PASS,149.96,,bf458058,f0d31c22
+a_design_0,R3006,ERJ2RKF6492X,2.31,155,Tc (category),PASS,152.69,,bf458058,f0d31c22
+a_design_0,R3007,ERJ6ENF1501V,8.03,155,Tc (category),PASS,146.97,,bf458058,f0d31c22
+a_design_0,R3008,ERJ2RKF1002X,2.63,155,Tc (category),PASS,152.37,,bf458058,f0d31c22
+a_design_0,R3009,ERJ2RKF1003X,2.23,155,Tc (category),PASS,152.77,,bf458058,f0d31c22
+a_design_0,R3010,ERJ2RKF1002X,2.48,155,Tc (category),PASS,152.52,,bf458058,f0d31c22
+a_design_0,R4001,ERJ3EKF1004V,7.61,155,Tc (category),PASS,147.39,,bf458058,f0d31c22
+a_design_0,R4002,ERJ-PA2D8873X,5.95,155,Tc (category),PASS,149.05,,bf458058,f0d31c22
+a_design_0,R4003,ERJ2RKF2003X,5.97,155,Tc (category),PASS,149.03,,bf458058,f0d31c22
+a_design_0,R4004,ERJ2RKF4701X,5.96,155,Tc (category),PASS,149.04,,bf458058,f0d31c22
+a_design_0,R4005,ERJ2RKF2003X,5.8,155,Tc (category),PASS,149.2,,bf458058,f0d31c22
+a_design_0,R4006,ERJ2RKF6492X,2.3,155,Tc (category),PASS,152.7,,bf458058,f0d31c22
+a_design_0,R4007,ERJ6ENF1501V,10.39,155,Tc (category),PASS,144.61,,bf458058,f0d31c22
+a_design_0,R4008,ERJ2RKF1002X,2.28,155,Tc (category),PASS,152.72,,bf458058,f0d31c22
+a_design_0,R4009,ERJ2RKF1003X,2.36,155,Tc (category),PASS,152.64,,bf458058,f0d31c22
+a_design_0,R4010,ERJ2RKF1002X,2.45,155,Tc (category),PASS,152.55,,bf458058,f0d31c22
+a_design_0,R5001,ERJ3EKF1004V,7.33,155,Tc (category),PASS,147.67,,bf458058,f0d31c22
+a_design_0,R5002,ERJ-PA2D8873X,5.89,155,Tc (category),PASS,149.11,,bf458058,f0d31c22
+a_design_0,R5003,ERJ2RKF2003X,6.06,155,Tc (category),PASS,148.94,,bf458058,f0d31c22
+a_design_0,R5004,ERJ2RKF4701X,5.69,155,Tc (category),PASS,149.31,,bf458058,f0d31c22
+a_design_0,R5005,ERJ2RKF2003X,5.74,155,Tc (category),PASS,149.26,,bf458058,f0d31c22
+a_design_0,R5006,ERJ2RKF6492X,2.54,155,Tc (category),PASS,152.46,,bf458058,f0d31c22
+a_design_0,R5007,ERJ6ENF1501V,10.42,155,Tc (category),PASS,144.58,,bf458058,f0d31c22
+a_design_0,R5008,ERJ2RKF1002X,2.51,155,Tc (category),PASS,152.49,,bf458058,f0d31c22
+a_design_0,R5009,ERJ2RKF1003X,2.93,155,Tc (category),PASS,152.07,,bf458058,f0d31c22
+a_design_0,R5010,ERJ2RKF1002X,2.35,155,Tc (category),PASS,152.65,,bf458058,f0d31c22
+a_design_0,R6001,ERJ3EKF1004V,9.13,155,Tc (category),PASS,145.87,,bf458058,f0d31c22
+a_design_0,R6002,ERJ-PA2D8873X,8.15,155,Tc (category),PASS,146.85,,bf458058,f0d31c22
+a_design_0,R6003,ERJ2RKF2003X,6.68,155,Tc (category),PASS,148.32,,bf458058,f0d31c22
+a_design_0,R6004,ERJ2RKF4701X,6.77,155,Tc (category),PASS,148.23,,bf458058,f0d31c22
+a_design_0,R6005,ERJ2RKF2003X,6.4,155,Tc (category),PASS,148.6,,bf458058,f0d31c22
+a_design_0,R6006,ERJ2RKF6492X,3.13,155,Tc (category),PASS,151.87,,bf458058,f0d31c22
+a_design_0,R6007,ERJ6ENF1501V,8.94,155,Tc (category),PASS,146.06,,bf458058,f0d31c22
+a_design_0,R6008,ERJ2RKF1002X,3.19,155,Tc (category),PASS,151.81,,bf458058,f0d31c22
+a_design_0,R6009,ERJ2RKF1003X,3.15,155,Tc (category),PASS,151.85,,bf458058,f0d31c22
+a_design_0,R6010,ERJ2RKF1002X,3.15,155,Tc (category),PASS,151.85,,bf458058,f0d31c22
+a_design_0,R7001,ERJ3EKF1004V,9.7,155,Tc (category),PASS,145.3,,bf458058,f0d31c22
+a_design_0,R7002,ERJ-PA2D8873X,7.72,155,Tc (category),PASS,147.28,,bf458058,f0d31c22
+a_design_0,R7003,ERJ2RKF2003X,7.85,155,Tc (category),PASS,147.15,,bf458058,f0d31c22
+a_design_0,R7004,ERJ2RKF4701X,7.68,155,Tc (category),PASS,147.32,,bf458058,f0d31c22
+a_design_0,R7005,ERJ2RKF2003X,7.36,155,Tc (category),PASS,147.64,,bf458058,f0d31c22
+a_design_0,R7006,ERJ2RKF6492X,2.4,155,Tc (category),PASS,152.6,,bf458058,f0d31c22
+a_design_0,R7007,ERJ6ENF1501V,12.09,155,Tc (category),PASS,142.91,,bf458058,f0d31c22
+a_design_0,R7008,ERJ2RKF1002X,2.33,155,Tc (category),PASS,152.67,,bf458058,f0d31c22
+a_design_0,R7009,ERJ2RKF1003X,2.51,155,Tc (category),PASS,152.49,,bf458058,f0d31c22
+a_design_0,R7010,ERJ2RKF1002X,2.48,155,Tc (category),PASS,152.52,,bf458058,f0d31c22
+a_design_0,R8001,ERJ3EKF1004V,9.04,155,Tc (category),PASS,145.96,,bf458058,f0d31c22
+a_design_0,R8002,ERJ-PA2D8873X,8.56,155,Tc (category),PASS,146.44,,bf458058,f0d31c22
+a_design_0,R8003,ERJ2RKF2003X,8.76,155,Tc (category),PASS,146.24,,bf458058,f0d31c22
+a_design_0,R8004,ERJ2RKF4701X,8.26,155,Tc (category),PASS,146.74,,bf458058,f0d31c22
+a_design_0,R8005,ERJ2RKF2003X,8.28,155,Tc (category),PASS,146.72,,bf458058,f0d31c22
+a_design_0,R8006,ERJ2RKF6492X,2.86,155,Tc (category),PASS,152.14,,bf458058,f0d31c22
+a_design_0,R8007,ERJ6ENF1501V,12.68,155,Tc (category),PASS,142.32,,bf458058,f0d31c22
+a_design_0,R8008,ERJ2RKF1002X,2.74,155,Tc (category),PASS,152.26,,bf458058,f0d31c22
+a_design_0,R8009,ERJ2RKF1003X,3.33,155,Tc (category),PASS,151.67,,bf458058,f0d31c22
+a_design_0,R8010,ERJ2RKF1002X,2.38,155,Tc (category),PASS,152.62,,bf458058,f0d31c22
+a_design_0,R901,ERJ2RKF68R0X,1.84,155,Tc (category),PASS,153.16,,bf458058,f0d31c22
+a_design_0,R902,ERJ2RKF68R0X,2.32,155,Tc (category),PASS,152.68,,bf458058,f0d31c22
+a_design_0,R903,ERJ2RKF68R0X,2.75,155,Tc (category),PASS,152.25,,bf458058,f0d31c22
+a_design_0,R904,ERJ2RKF68R0X,1.93,155,Tc (category),PASS,153.07,,bf458058,f0d31c22
+a_design_0,R905,ERJ2RKF68R0X,2.4,155,Tc (category),PASS,152.6,,bf458058,f0d31c22
+a_design_0,R906,ERJ2RKF68R0X,2.82,155,Tc (category),PASS,152.18,,bf458058,f0d31c22
+a_design_0,R907,ERJ2RKF1003X,2.12,155,Tc (category),PASS,152.88,,bf458058,f0d31c22
+a_design_0,R908,ERJ2RKF1001X,3.25,155,Tc (category),PASS,151.75,,bf458058,f0d31c22
+a_design_0,R909,ERJ2RKF1003X,2.57,155,Tc (category),PASS,152.43,,bf458058,f0d31c22
+a_design_0,R910,ERJ2RKF1001X,3.34,155,Tc (category),PASS,151.66,,bf458058,f0d31c22
+a_design_0,R911,ERJ2RKF1003X,2.87,155,Tc (category),PASS,152.13,,bf458058,f0d31c22
+a_design_0,R912,ERJ2RKF1001X,3.27,155,Tc (category),PASS,151.73,,bf458058,f0d31c22
+a_design_0,R913,ERJ2RKF1003X,2.2,155,Tc (category),PASS,152.8,,bf458058,f0d31c22
+a_design_0,R914,ERJ2RKF1001X,3.32,155,Tc (category),PASS,151.68,,bf458058,f0d31c22
+a_design_0,R915,ERJ2RKF1003X,2.65,155,Tc (category),PASS,152.35,,bf458058,f0d31c22
+a_design_0,R916,ERJ2RKF1001X,3.41,155,Tc (category),PASS,151.59,,bf458058,f0d31c22
+a_design_0,R917,ERJ2RKF1003X,2.9,155,Tc (category),PASS,152.1,,bf458058,f0d31c22
+a_design_0,R918,ERJ2RKF1001X,3.42,155,Tc (category),PASS,151.58,,bf458058,f0d31c22
+a_design_0,R919,ERJ2RKF1003X,2.82,155,Tc (category),PASS,152.18,,bf458058,f0d31c22
+a_design_0,U1,CYUSB3314-88LTXS,20.58,105,Ta (conflicting: see note),PASS,84.42,,bf458058,f0d31c22
+a_design_0,U2,CYUSB3314-88LTXS,20.89,105,Ta (conflicting: see note),PASS,84.11,,bf458058,f0d31c22
+a_design_0,U3,TPS25940AQRVCRQ1,3.87,125,Tj,PASS,121.13,,bf458058,f0d31c22
+a_design_0,U4,TPS25940AQRVCRQ1,4.18,125,Tj,PASS,120.82,,bf458058,f0d31c22
+a_design_0,U5,TPS62813QWRWYRQ1,4.99,125,Tj,PASS,120.01,,bf458058,f0d31c22
+a_design_0,U6,TPS62813QWRWYRQ1,4.73,125,Tj,PASS,120.27,,bf458058,f0d31c22
+a_design_0,U7,TPS62813QWRWYRQ1,6.32,125,Tj,PASS,118.68,,bf458058,f0d31c22
+a_design_0,U8,TPS62813QWRWYRQ1,6.37,125,Tj,PASS,118.63,,bf458058,f0d31c22
+a_design_0,UG3,SN74LVC1G02BDBVRQ1,2.4,125,Ta,PASS,122.6,,bf458058,f0d31c22
+a_design_0,UG4,SN74LVC1G02BDBVRQ1,3.0,125,Ta,PASS,122.0,,bf458058,f0d31c22
+a_design_0,UG5,SN74LVC1G02BDBVRQ1,2.69,125,Ta,PASS,122.31,,bf458058,f0d31c22
+a_design_0,UG6,SN74LVC1G02BDBVRQ1,3.11,125,Ta,PASS,121.89,,bf458058,f0d31c22
+a_design_0,UG7,SN74LVC1G02BDBVRQ1,3.2,125,Ta,PASS,121.8,,bf458058,f0d31c22
+a_design_0,UG8,SN74LVC1G02BDBVRQ1,3.13,125,Ta,PASS,121.87,,bf458058,f0d31c22
+a_design_0,UM1,HD3SS3220IRNHR,5.74,85,Ta,PASS,79.26,,bf458058,f0d31c22
+a_design_0,UM2,HD3SS3220IRNHR,5.53,85,Ta,PASS,79.47,,bf458058,f0d31c22
+a_design_0,UM3,HD3SS3220IRNHR,7.99,85,Ta,PASS,77.01,,bf458058,f0d31c22
+a_design_0,UM4,HD3SS3220IRNHR,9.73,85,Ta,PASS,75.27,,bf458058,f0d31c22
+a_design_0,UM5,HD3SS3220IRNHR,9.95,85,Ta,PASS,75.05,,bf458058,f0d31c22
+a_design_0,UM6,HD3SS3220IRNHR,9.45,85,Ta,PASS,75.55,,bf458058,f0d31c22
+a_design_0,UM7,HD3SS3220IRNHR,11.64,85,Ta,PASS,73.36,,bf458058,f0d31c22
+a_design_0,UM8,HD3SS3220IRNHR,11.15,85,Ta,PASS,73.85,,bf458058,f0d31c22
+a_design_0,UP3,TPS2553QDBVRQ1,2.71,125,Tj,PASS,122.29,,bf458058,f0d31c22
+a_design_0,UP4,TPS2553QDBVRQ1,3.02,125,Tj,PASS,121.98,,bf458058,f0d31c22
+a_design_0,UP5,TPS2553QDBVRQ1,3.11,125,Tj,PASS,121.89,,bf458058,f0d31c22
+a_design_0,UP6,TPS2553QDBVRQ1,3.45,125,Tj,PASS,121.55,,bf458058,f0d31c22
+a_design_0,UP7,TPS2553QDBVRQ1,3.11,125,Tj,PASS,121.89,,bf458058,f0d31c22
+a_design_0,UP8,TPS2553QDBVRQ1,3.42,125,Tj,PASS,121.58,,bf458058,f0d31c22
+a_design_0,US1,SN74LVC244AQPWRQ1,3.37,125,Ta,PASS,121.63,,bf458058,f0d31c22
+a_design_0,US2,SN74LVC244AQPWRQ1,3.88,125,Ta,PASS,121.12,,bf458058,f0d31c22
+a_design_0,Y1,Murata XRCGE26M000FXA2AR0,3.03,125,not cited,UNMEASURED,121.97,part data sheet not obtained,bf458058,f0d31c22
+a_design_0,Y2,Murata XRCGE26M000FXA2AR0,3.21,125,not cited,UNMEASURED,121.79,part data sheet not obtained,bf458058,f0d31c22
+a_design_70,C1001,GCM188R71H104KA57D,72.37,125,operating (capacitor temperature),PASS,52.63,,bf458058,f0d31c22
+a_design_70,C1002,GCM188R71H103KA37D,72.52,125,operating (capacitor temperature),PASS,52.48,,bf458058,f0d31c22
+a_design_70,C1003,GCM033C71A104KE02D,73.54,125,operating (capacitor temperature),PASS,51.46,,bf458058,f0d31c22
+a_design_70,C1004,GCM033C71A104KE02D,73.55,125,operating (capacitor temperature),PASS,51.45,,bf458058,f0d31c22
+a_design_70,C1005,GCM033C71A104KE02D,73.5,125,operating (capacitor temperature),PASS,51.5,,bf458058,f0d31c22
+a_design_70,C1006,GCM033C71A104KE02D,73.56,125,operating (capacitor temperature),PASS,51.44,,bf458058,f0d31c22
+a_design_70,C1007,GCM155R71C104KA55D,73.04,125,operating (capacitor temperature),PASS,51.96,,bf458058,f0d31c22
+a_design_70,C1008,GCM155R71C104KA55D,73.25,125,operating (capacitor temperature),PASS,51.75,,bf458058,f0d31c22
+a_design_70,C101,GCM155C71A105KE38D,72.83,125,operating (capacitor temperature),PASS,52.17,,bf458058,f0d31c22
+a_design_70,C102,GCM155C71A105KE38D,72.3,125,operating (capacitor temperature),PASS,52.7,,bf458058,f0d31c22
+a_design_70,C103,GCM1555C1H6R0DA16D,73.05,125,operating (capacitor temperature),PASS,51.95,,bf458058,f0d31c22
+a_design_70,C104,GCM1555C1H6R0DA16D,72.64,125,operating (capacitor temperature),PASS,52.36,,bf458058,f0d31c22
+a_design_70,C105,GCM033R71E102KA03D,72.15,125,operating (capacitor temperature),PASS,52.85,,bf458058,f0d31c22
+a_design_70,C106,GCM033R71A103KA03D,72.3,125,operating (capacitor temperature),PASS,52.7,,bf458058,f0d31c22
+a_design_70,C107,GCM033R71E102KA03D,72.15,125,operating (capacitor temperature),PASS,52.85,,bf458058,f0d31c22
+a_design_70,C108,GCM033R71A103KA03D,72.21,125,operating (capacitor temperature),PASS,52.79,,bf458058,f0d31c22
+a_design_70,C109,GCM033R71E102KA03D,72.2,125,operating (capacitor temperature),PASS,52.8,,bf458058,f0d31c22
+a_design_70,C110,GCM033R71A103KA03D,72.08,125,operating (capacitor temperature),PASS,52.92,,bf458058,f0d31c22
+a_design_70,C111,GCM033R71E102KA03D,72.39,125,operating (capacitor temperature),PASS,52.61,,bf458058,f0d31c22
+a_design_70,C112,GCM033R71A103KA03D,72.22,125,operating (capacitor temperature),PASS,52.78,,bf458058,f0d31c22
+a_design_70,C113,GCM033R71E102KA03D,72.52,125,operating (capacitor temperature),PASS,52.48,,bf458058,f0d31c22
+a_design_70,C114,GCM033R71A103KA03D,72.38,125,operating (capacitor temperature),PASS,52.62,,bf458058,f0d31c22
+a_design_70,C115,GCM033R71E102KA03D,72.44,125,operating (capacitor temperature),PASS,52.56,,bf458058,f0d31c22
+a_design_70,C116,GCM033R71A103KA03D,72.6,125,operating (capacitor temperature),PASS,52.4,,bf458058,f0d31c22
+a_design_70,C117,GCM033R71E102KA03D,72.13,125,operating (capacitor temperature),PASS,52.87,,bf458058,f0d31c22
+a_design_70,C118,GCM033R71A103KA03D,71.91,125,operating (capacitor temperature),PASS,53.09,,bf458058,f0d31c22
+a_design_70,C119,GCM033R71E102KA03D,71.98,125,operating (capacitor temperature),PASS,53.02,,bf458058,f0d31c22
+a_design_70,C120,GCM033R71A103KA03D,71.93,125,operating (capacitor temperature),PASS,53.07,,bf458058,f0d31c22
+a_design_70,C121,GCM033R71E102KA03D,72.08,125,operating (capacitor temperature),PASS,52.92,,bf458058,f0d31c22
+a_design_70,C122,GCM033R71A103KA03D,71.85,125,operating (capacitor temperature),PASS,53.15,,bf458058,f0d31c22
+a_design_70,C123,GCM033R71E102KA03D,72.26,125,operating (capacitor temperature),PASS,52.74,,bf458058,f0d31c22
+a_design_70,C124,GCM033R71A103KA03D,72.22,125,operating (capacitor temperature),PASS,52.78,,bf458058,f0d31c22
+a_design_70,C125,GCM033R71A103KA03D,72.48,125,operating (capacitor temperature),PASS,52.52,,bf458058,f0d31c22
+a_design_70,C126,GCM033C71A104KE02D,72.14,125,operating (capacitor temperature),PASS,52.86,,bf458058,f0d31c22
+a_design_70,C127,GCM033R71A103KA03D,72.22,125,operating (capacitor temperature),PASS,52.78,,bf458058,f0d31c22
+a_design_70,C128,GCM033C71A104KE02D,72.1,125,operating (capacitor temperature),PASS,52.9,,bf458058,f0d31c22
+a_design_70,C129,GCM033R71A103KA03D,72.19,125,operating (capacitor temperature),PASS,52.81,,bf458058,f0d31c22
+a_design_70,C130,GCM033C71A104KE02D,72.09,125,operating (capacitor temperature),PASS,52.91,,bf458058,f0d31c22
+a_design_70,C131,GCM033R71A103KA03D,72.71,125,operating (capacitor temperature),PASS,52.29,,bf458058,f0d31c22
+a_design_70,C132,GCM033C71A104KE02D,72.68,125,operating (capacitor temperature),PASS,52.32,,bf458058,f0d31c22
+a_design_70,C133,GCM033R71A103KA03D,72.64,125,operating (capacitor temperature),PASS,52.36,,bf458058,f0d31c22
+a_design_70,C134,GCM033C71A104KE02D,72.52,125,operating (capacitor temperature),PASS,52.48,,bf458058,f0d31c22
+a_design_70,C135,GCM033R71A103KA03D,71.96,125,operating (capacitor temperature),PASS,53.04,,bf458058,f0d31c22
+a_design_70,C136,GCM033C71A104KE02D,71.9,125,operating (capacitor temperature),PASS,53.1,,bf458058,f0d31c22
+a_design_70,C137,GCM033R71A103KA03D,72.7,125,operating (capacitor temperature),PASS,52.3,,bf458058,f0d31c22
+a_design_70,C138,GCM033C71A104KE02D,72.03,125,operating (capacitor temperature),PASS,52.97,,bf458058,f0d31c22
+a_design_70,C139,GCM033R71A103KA03D,72.2,125,operating (capacitor temperature),PASS,52.8,,bf458058,f0d31c22
+a_design_70,C140,GCM033C71A104KE02D,72.08,125,operating (capacitor temperature),PASS,52.92,,bf458058,f0d31c22
+a_design_70,C141,GCM033R71A103KA03D,72.17,125,operating (capacitor temperature),PASS,52.83,,bf458058,f0d31c22
+a_design_70,C142,GCM033C71A104KE02D,72.21,125,operating (capacitor temperature),PASS,52.79,,bf458058,f0d31c22
+a_design_70,C143,GCM033R71A103KA03D,72.01,125,operating (capacitor temperature),PASS,52.99,,bf458058,f0d31c22
+a_design_70,C144,GCM033C71A104KE02D,72.24,125,operating (capacitor temperature),PASS,52.76,,bf458058,f0d31c22
+a_design_70,C145,GCM033R71A103KA03D,72.08,125,operating (capacitor temperature),PASS,52.92,,bf458058,f0d31c22
+a_design_70,C146,GCM033C71A104KE02D,71.74,125,operating (capacitor temperature),PASS,53.26,,bf458058,f0d31c22
+a_design_70,C147,GCM033R71A103KA03D,71.77,125,operating (capacitor temperature),PASS,53.23,,bf458058,f0d31c22
+a_design_70,C148,GCM033C71A104KE02D,71.93,125,operating (capacitor temperature),PASS,53.07,,bf458058,f0d31c22
+a_design_70,C149,GCM155R71C104KA55D,72.36,125,operating (capacitor temperature),PASS,52.64,,bf458058,f0d31c22
+a_design_70,C150,GCM155C71A105KE38D,72.36,125,operating (capacitor temperature),PASS,52.64,,bf458058,f0d31c22
+a_design_70,C151,GRT21BD71A226ME13L,72.52,125,operating (capacitor temperature),PASS,52.48,,bf458058,f0d31c22
+a_design_70,C152,GCM155R71C104KA55D,72.26,125,operating (capacitor temperature),PASS,52.74,,bf458058,f0d31c22
+a_design_70,C153,GCM155C71A105KE38D,72.72,125,operating (capacitor temperature),PASS,52.28,,bf458058,f0d31c22
+a_design_70,C154,GRT21BD71A226ME13L,72.44,125,operating (capacitor temperature),PASS,52.56,,bf458058,f0d31c22
+a_design_70,C155,GCM155C71A105KE38D,72.23,125,operating (capacitor temperature),PASS,52.77,,bf458058,f0d31c22
+a_design_70,C156,GCM155C71A105KE38D,72.23,125,operating (capacitor temperature),PASS,52.77,,bf458058,f0d31c22
+a_design_70,C157,GCM21BR71A106KE22L,72.87,125,operating (capacitor temperature),PASS,52.13,,bf458058,f0d31c22
+a_design_70,C158,GCM155C71A105KE38D,72.3,125,operating (capacitor temperature),PASS,52.7,,bf458058,f0d31c22
+a_design_70,C159,GCM21BR71A106KE22L,72.43,125,operating (capacitor temperature),PASS,52.57,,bf458058,f0d31c22
+a_design_70,C160,GCM155C71A105KE38D,72.84,125,operating (capacitor temperature),PASS,52.16,,bf458058,f0d31c22
+a_design_70,C161,GCM21BR71A106KE22L,72.44,125,operating (capacitor temperature),PASS,52.56,,bf458058,f0d31c22
+a_design_70,C162,GCM21BR71A106KE22L,72.4,125,operating (capacitor temperature),PASS,52.6,,bf458058,f0d31c22
+a_design_70,C163,GCM155R71C104KA55D,72.49,125,operating (capacitor temperature),PASS,52.51,,bf458058,f0d31c22
+a_design_70,C164,GCM155R71H103KA55D,72.34,125,operating (capacitor temperature),PASS,52.66,,bf458058,f0d31c22
+a_design_70,C165,GCM155R71E223KA55D,73.45,125,operating (capacitor temperature),PASS,51.55,,bf458058,f0d31c22
+a_design_70,C166,GCM155R71E104KE02D,73.19,125,operating (capacitor temperature),PASS,51.81,,bf458058,f0d31c22
+a_design_70,C167,GRT21BC71E106KE13L,72.84,125,operating (capacitor temperature),PASS,52.16,,bf458058,f0d31c22
+a_design_70,C168,GRT21BD71A226ME13L,73.01,125,operating (capacitor temperature),PASS,51.99,,bf458058,f0d31c22
+a_design_70,C169,GRT21BD71A226ME13L,72.93,125,operating (capacitor temperature),PASS,52.07,,bf458058,f0d31c22
+a_design_70,C170,GCM155R71H103KA55D,73.36,125,operating (capacitor temperature),PASS,51.64,,bf458058,f0d31c22
+a_design_70,C171,GRT21BD71A226ME13L,72.4,125,operating (capacitor temperature),PASS,52.6,,bf458058,f0d31c22
+a_design_70,C172,GRT21BD71A226ME13L,72.26,125,operating (capacitor temperature),PASS,52.74,,bf458058,f0d31c22
+a_design_70,C173,GCM21BR71A106KE22L,72.23,125,operating (capacitor temperature),PASS,52.77,,bf458058,f0d31c22
+a_design_70,C174,GCM1555C1H100JA16D,73.41,125,operating (capacitor temperature),PASS,51.59,,bf458058,f0d31c22
+a_design_70,C175,GRT21BD71A226ME13L,72.78,125,operating (capacitor temperature),PASS,52.22,,bf458058,f0d31c22
+a_design_70,C176,GCM155R71H103KA55D,73.92,125,operating (capacitor temperature),PASS,51.08,,bf458058,f0d31c22
+a_design_70,C177,GRT21BD71A226ME13L,72.73,125,operating (capacitor temperature),PASS,52.27,,bf458058,f0d31c22
+a_design_70,C178,GRT21BD71A226ME13L,72.23,125,operating (capacitor temperature),PASS,52.77,,bf458058,f0d31c22
+a_design_70,C179,GRT21BD71A226ME13L,72.27,125,operating (capacitor temperature),PASS,52.73,,bf458058,f0d31c22
+a_design_70,C180,GCM1555C1H100JA16D,74.02,125,operating (capacitor temperature),PASS,50.98,,bf458058,f0d31c22
+a_design_70,C2001,GCM188R71H104KA57D,71.99,125,operating (capacitor temperature),PASS,53.01,,bf458058,f0d31c22
+a_design_70,C2002,GCM188R71H103KA37D,72.2,125,operating (capacitor temperature),PASS,52.8,,bf458058,f0d31c22
+a_design_70,C2003,GCM033C71A104KE02D,73.27,125,operating (capacitor temperature),PASS,51.73,,bf458058,f0d31c22
+a_design_70,C2004,GCM033C71A104KE02D,73.29,125,operating (capacitor temperature),PASS,51.71,,bf458058,f0d31c22
+a_design_70,C2005,GCM033C71A104KE02D,73.32,125,operating (capacitor temperature),PASS,51.68,,bf458058,f0d31c22
+a_design_70,C2006,GCM033C71A104KE02D,73.35,125,operating (capacitor temperature),PASS,51.65,,bf458058,f0d31c22
+a_design_70,C2007,GCM155R71C104KA55D,72.79,125,operating (capacitor temperature),PASS,52.21,,bf458058,f0d31c22
+a_design_70,C2008,GCM155R71C104KA55D,73.21,125,operating (capacitor temperature),PASS,51.79,,bf458058,f0d31c22
+a_design_70,C201,GCM155C71A105KE38D,73.33,125,operating (capacitor temperature),PASS,51.67,,bf458058,f0d31c22
+a_design_70,C202,GCM155C71A105KE38D,71.92,125,operating (capacitor temperature),PASS,53.08,,bf458058,f0d31c22
+a_design_70,C203,GCM1555C1H6R0DA16D,73.15,125,operating (capacitor temperature),PASS,51.85,,bf458058,f0d31c22
+a_design_70,C204,GCM1555C1H6R0DA16D,72.82,125,operating (capacitor temperature),PASS,52.18,,bf458058,f0d31c22
+a_design_70,C205,GCM033R71E102KA03D,72.78,125,operating (capacitor temperature),PASS,52.22,,bf458058,f0d31c22
+a_design_70,C206,GCM033R71A103KA03D,72.6,125,operating (capacitor temperature),PASS,52.4,,bf458058,f0d31c22
+a_design_70,C207,GCM033R71E102KA03D,72.15,125,operating (capacitor temperature),PASS,52.85,,bf458058,f0d31c22
+a_design_70,C208,GCM033R71A103KA03D,72.49,125,operating (capacitor temperature),PASS,52.51,,bf458058,f0d31c22
+a_design_70,C209,GCM033R71E102KA03D,72.41,125,operating (capacitor temperature),PASS,52.59,,bf458058,f0d31c22
+a_design_70,C210,GCM033R71A103KA03D,72.23,125,operating (capacitor temperature),PASS,52.77,,bf458058,f0d31c22
+a_design_70,C211,GCM033R71E102KA03D,72.28,125,operating (capacitor temperature),PASS,52.72,,bf458058,f0d31c22
+a_design_70,C212,GCM033R71A103KA03D,72.18,125,operating (capacitor temperature),PASS,52.82,,bf458058,f0d31c22
+a_design_70,C213,GCM033R71E102KA03D,72.6,125,operating (capacitor temperature),PASS,52.4,,bf458058,f0d31c22
+a_design_70,C214,GCM033R71A103KA03D,72.43,125,operating (capacitor temperature),PASS,52.57,,bf458058,f0d31c22
+a_design_70,C215,GCM033R71E102KA03D,72.8,125,operating (capacitor temperature),PASS,52.2,,bf458058,f0d31c22
+a_design_70,C216,GCM033R71A103KA03D,72.67,125,operating (capacitor temperature),PASS,52.33,,bf458058,f0d31c22
+a_design_70,C217,GCM033R71E102KA03D,72.48,125,operating (capacitor temperature),PASS,52.52,,bf458058,f0d31c22
+a_design_70,C218,GCM033R71A103KA03D,72.03,125,operating (capacitor temperature),PASS,52.97,,bf458058,f0d31c22
+a_design_70,C219,GCM033R71E102KA03D,72.36,125,operating (capacitor temperature),PASS,52.64,,bf458058,f0d31c22
+a_design_70,C220,GCM033R71A103KA03D,72.08,125,operating (capacitor temperature),PASS,52.92,,bf458058,f0d31c22
+a_design_70,C221,GCM033R71E102KA03D,72.21,125,operating (capacitor temperature),PASS,52.79,,bf458058,f0d31c22
+a_design_70,C222,GCM033R71A103KA03D,72.21,125,operating (capacitor temperature),PASS,52.79,,bf458058,f0d31c22
+a_design_70,C223,GCM033R71E102KA03D,72.32,125,operating (capacitor temperature),PASS,52.68,,bf458058,f0d31c22
+a_design_70,C224,GCM033R71A103KA03D,72.39,125,operating (capacitor temperature),PASS,52.61,,bf458058,f0d31c22
+a_design_70,C225,GCM033R71A103KA03D,72.36,125,operating (capacitor temperature),PASS,52.64,,bf458058,f0d31c22
+a_design_70,C226,GCM033C71A104KE02D,72.29,125,operating (capacitor temperature),PASS,52.71,,bf458058,f0d31c22
+a_design_70,C227,GCM033R71A103KA03D,72.31,125,operating (capacitor temperature),PASS,52.69,,bf458058,f0d31c22
+a_design_70,C228,GCM033C71A104KE02D,72.1,125,operating (capacitor temperature),PASS,52.9,,bf458058,f0d31c22
+a_design_70,C229,GCM033R71A103KA03D,72.53,125,operating (capacitor temperature),PASS,52.47,,bf458058,f0d31c22
+a_design_70,C230,GCM033C71A104KE02D,72.26,125,operating (capacitor temperature),PASS,52.74,,bf458058,f0d31c22
+a_design_70,C231,GCM033R71A103KA03D,72.78,125,operating (capacitor temperature),PASS,52.22,,bf458058,f0d31c22
+a_design_70,C232,GCM033C71A104KE02D,72.83,125,operating (capacitor temperature),PASS,52.17,,bf458058,f0d31c22
+a_design_70,C233,GCM033R71A103KA03D,72.6,125,operating (capacitor temperature),PASS,52.4,,bf458058,f0d31c22
+a_design_70,C234,GCM033C71A104KE02D,72.46,125,operating (capacitor temperature),PASS,52.54,,bf458058,f0d31c22
+a_design_70,C235,GCM033R71A103KA03D,72.1,125,operating (capacitor temperature),PASS,52.9,,bf458058,f0d31c22
+a_design_70,C236,GCM033C71A104KE02D,72.12,125,operating (capacitor temperature),PASS,52.88,,bf458058,f0d31c22
+a_design_70,C237,GCM033R71A103KA03D,72.35,125,operating (capacitor temperature),PASS,52.65,,bf458058,f0d31c22
+a_design_70,C238,GCM033C71A104KE02D,72.0,125,operating (capacitor temperature),PASS,53.0,,bf458058,f0d31c22
+a_design_70,C239,GCM033R71A103KA03D,72.3,125,operating (capacitor temperature),PASS,52.7,,bf458058,f0d31c22
+a_design_70,C240,GCM033C71A104KE02D,72.11,125,operating (capacitor temperature),PASS,52.89,,bf458058,f0d31c22
+a_design_70,C241,GCM033R71A103KA03D,71.96,125,operating (capacitor temperature),PASS,53.04,,bf458058,f0d31c22
+a_design_70,C242,GCM033C71A104KE02D,72.17,125,operating (capacitor temperature),PASS,52.83,,bf458058,f0d31c22
+a_design_70,C243,GCM033R71A103KA03D,72.14,125,operating (capacitor temperature),PASS,52.86,,bf458058,f0d31c22
+a_design_70,C244,GCM033C71A104KE02D,72.41,125,operating (capacitor temperature),PASS,52.59,,bf458058,f0d31c22
+a_design_70,C245,GCM033R71A103KA03D,72.21,125,operating (capacitor temperature),PASS,52.79,,bf458058,f0d31c22
+a_design_70,C246,GCM033C71A104KE02D,71.91,125,operating (capacitor temperature),PASS,53.09,,bf458058,f0d31c22
+a_design_70,C247,GCM033R71A103KA03D,71.82,125,operating (capacitor temperature),PASS,53.18,,bf458058,f0d31c22
+a_design_70,C248,GCM033C71A104KE02D,71.92,125,operating (capacitor temperature),PASS,53.08,,bf458058,f0d31c22
+a_design_70,C249,GCM155R71C104KA55D,72.55,125,operating (capacitor temperature),PASS,52.45,,bf458058,f0d31c22
+a_design_70,C250,GCM155C71A105KE38D,72.53,125,operating (capacitor temperature),PASS,52.47,,bf458058,f0d31c22
+a_design_70,C251,GRT21BD71A226ME13L,72.74,125,operating (capacitor temperature),PASS,52.26,,bf458058,f0d31c22
+a_design_70,C252,GCM155R71C104KA55D,72.45,125,operating (capacitor temperature),PASS,52.55,,bf458058,f0d31c22
+a_design_70,C253,GCM155C71A105KE38D,72.74,125,operating (capacitor temperature),PASS,52.26,,bf458058,f0d31c22
+a_design_70,C254,GRT21BD71A226ME13L,72.6,125,operating (capacitor temperature),PASS,52.4,,bf458058,f0d31c22
+a_design_70,C255,GCM155C71A105KE38D,72.46,125,operating (capacitor temperature),PASS,52.54,,bf458058,f0d31c22
+a_design_70,C256,GCM155C71A105KE38D,72.6,125,operating (capacitor temperature),PASS,52.4,,bf458058,f0d31c22
+a_design_70,C257,GCM21BR71A106KE22L,73.2,125,operating (capacitor temperature),PASS,51.8,,bf458058,f0d31c22
+a_design_70,C258,GCM155C71A105KE38D,72.34,125,operating (capacitor temperature),PASS,52.66,,bf458058,f0d31c22
+a_design_70,C259,GCM21BR71A106KE22L,72.53,125,operating (capacitor temperature),PASS,52.47,,bf458058,f0d31c22
+a_design_70,C260,GCM155C71A105KE38D,73.2,125,operating (capacitor temperature),PASS,51.8,,bf458058,f0d31c22
+a_design_70,C261,GCM21BR71A106KE22L,73.0,125,operating (capacitor temperature),PASS,52.0,,bf458058,f0d31c22
+a_design_70,C262,GCM21BR71A106KE22L,72.87,125,operating (capacitor temperature),PASS,52.13,,bf458058,f0d31c22
+a_design_70,C263,GCM155R71C104KA55D,72.98,125,operating (capacitor temperature),PASS,52.02,,bf458058,f0d31c22
+a_design_70,C264,GCM155R71H103KA55D,72.95,125,operating (capacitor temperature),PASS,52.05,,bf458058,f0d31c22
+a_design_70,C265,GCM155R71E223KA55D,72.74,125,operating (capacitor temperature),PASS,52.26,,bf458058,f0d31c22
+a_design_70,C266,GCM155R71E104KE02D,72.84,125,operating (capacitor temperature),PASS,52.16,,bf458058,f0d31c22
+a_design_70,C267,GRT21BC71E106KE13L,72.73,125,operating (capacitor temperature),PASS,52.27,,bf458058,f0d31c22
+a_design_70,C268,GRT21BD71A226ME13L,72.65,125,operating (capacitor temperature),PASS,52.35,,bf458058,f0d31c22
+a_design_70,C269,GRT21BD71A226ME13L,72.49,125,operating (capacitor temperature),PASS,52.51,,bf458058,f0d31c22
+a_design_70,C270,GCM155R71H103KA55D,73.44,125,operating (capacitor temperature),PASS,51.56,,bf458058,f0d31c22
+a_design_70,C271,GRT21BD71A226ME13L,72.57,125,operating (capacitor temperature),PASS,52.43,,bf458058,f0d31c22
+a_design_70,C272,GRT21BD71A226ME13L,72.57,125,operating (capacitor temperature),PASS,52.43,,bf458058,f0d31c22
+a_design_70,C273,GCM21BR71A106KE22L,72.58,125,operating (capacitor temperature),PASS,52.42,,bf458058,f0d31c22
+a_design_70,C274,GCM1555C1H100JA16D,73.17,125,operating (capacitor temperature),PASS,51.83,,bf458058,f0d31c22
+a_design_70,C275,GRT21BD71A226ME13L,72.58,125,operating (capacitor temperature),PASS,52.42,,bf458058,f0d31c22
+a_design_70,C276,GCM155R71H103KA55D,74.06,125,operating (capacitor temperature),PASS,50.94,,bf458058,f0d31c22
+a_design_70,C277,GRT21BD71A226ME13L,72.77,125,operating (capacitor temperature),PASS,52.23,,bf458058,f0d31c22
+a_design_70,C278,GRT21BD71A226ME13L,72.32,125,operating (capacitor temperature),PASS,52.68,,bf458058,f0d31c22
+a_design_70,C279,GRT21BD71A226ME13L,72.36,125,operating (capacitor temperature),PASS,52.64,,bf458058,f0d31c22
+a_design_70,C280,GCM1555C1H100JA16D,74.1,125,operating (capacitor temperature),PASS,50.9,,bf458058,f0d31c22
+a_design_70,C3001,GCM188R71H104KA57D,77.06,125,operating (capacitor temperature),PASS,47.94,,bf458058,f0d31c22
+a_design_70,C3002,GCM188R71H103KA37D,77.0,125,operating (capacitor temperature),PASS,48.0,,bf458058,f0d31c22
+a_design_70,C3003,GCM033C71A104KE02D,76.9,125,operating (capacitor temperature),PASS,48.1,,bf458058,f0d31c22
+a_design_70,C3004,GCM033C71A104KE02D,76.9,125,operating (capacitor temperature),PASS,48.1,,bf458058,f0d31c22
+a_design_70,C3005,GCM033C71A104KE02D,76.82,125,operating (capacitor temperature),PASS,48.18,,bf458058,f0d31c22
+a_design_70,C3006,GCM033C71A104KE02D,76.86,125,operating (capacitor temperature),PASS,48.14,,bf458058,f0d31c22
+a_design_70,C3007,GCM155R71C104KA55D,76.18,125,operating (capacitor temperature),PASS,48.82,,bf458058,f0d31c22
+a_design_70,C3008,GCM155R71C104KA55D,76.1,125,operating (capacitor temperature),PASS,48.9,,bf458058,f0d31c22
+a_design_70,C3009,GRT21BD71A226ME13L,75.62,125,operating (capacitor temperature),PASS,49.38,,bf458058,f0d31c22
+a_design_70,C3010,GCM155R71C104KA55D,76.25,125,operating (capacitor temperature),PASS,48.75,,bf458058,f0d31c22
+a_design_70,C3011,KEMET T598D157M010ATE045,76.9,125,Tc (category temperature),PASS,48.1,,bf458058,f0d31c22
+a_design_70,C3012,GCM155R71C104KA55D,76.38,125,operating (capacitor temperature),PASS,48.62,,bf458058,f0d31c22
+a_design_70,C3013,GCM155R71C104KA55D,75.3,125,operating (capacitor temperature),PASS,49.7,,bf458058,f0d31c22
+a_design_70,C4001,GCM188R71H104KA57D,77.33,125,operating (capacitor temperature),PASS,47.67,,bf458058,f0d31c22
+a_design_70,C4002,GCM188R71H103KA37D,77.21,125,operating (capacitor temperature),PASS,47.79,,bf458058,f0d31c22
+a_design_70,C4003,GCM033C71A104KE02D,77.79,125,operating (capacitor temperature),PASS,47.21,,bf458058,f0d31c22
+a_design_70,C4004,GCM033C71A104KE02D,77.8,125,operating (capacitor temperature),PASS,47.2,,bf458058,f0d31c22
+a_design_70,C4005,GCM033C71A104KE02D,77.82,125,operating (capacitor temperature),PASS,47.18,,bf458058,f0d31c22
+a_design_70,C4006,GCM033C71A104KE02D,77.83,125,operating (capacitor temperature),PASS,47.17,,bf458058,f0d31c22
+a_design_70,C4007,GCM155R71C104KA55D,76.81,125,operating (capacitor temperature),PASS,48.19,,bf458058,f0d31c22
+a_design_70,C4008,GCM155R71C104KA55D,76.96,125,operating (capacitor temperature),PASS,48.04,,bf458058,f0d31c22
+a_design_70,C4009,GRT21BD71A226ME13L,76.61,125,operating (capacitor temperature),PASS,48.39,,bf458058,f0d31c22
+a_design_70,C4010,GCM155R71C104KA55D,76.18,125,operating (capacitor temperature),PASS,48.82,,bf458058,f0d31c22
+a_design_70,C4011,KEMET T598D157M010ATE045,77.21,125,Tc (category temperature),PASS,47.79,,bf458058,f0d31c22
+a_design_70,C4012,GCM155R71C104KA55D,77.55,125,operating (capacitor temperature),PASS,47.45,,bf458058,f0d31c22
+a_design_70,C4013,GCM155R71C104KA55D,76.01,125,operating (capacitor temperature),PASS,48.99,,bf458058,f0d31c22
+a_design_70,C5001,GCM188R71H104KA57D,76.84,125,operating (capacitor temperature),PASS,48.16,,bf458058,f0d31c22
+a_design_70,C5002,GCM188R71H103KA37D,76.77,125,operating (capacitor temperature),PASS,48.23,,bf458058,f0d31c22
+a_design_70,C5003,GCM033C71A104KE02D,77.38,125,operating (capacitor temperature),PASS,47.62,,bf458058,f0d31c22
+a_design_70,C5004,GCM033C71A104KE02D,77.39,125,operating (capacitor temperature),PASS,47.61,,bf458058,f0d31c22
+a_design_70,C5005,GCM033C71A104KE02D,77.43,125,operating (capacitor temperature),PASS,47.57,,bf458058,f0d31c22
+a_design_70,C5006,GCM033C71A104KE02D,77.43,125,operating (capacitor temperature),PASS,47.57,,bf458058,f0d31c22
+a_design_70,C5007,GCM155R71C104KA55D,76.37,125,operating (capacitor temperature),PASS,48.63,,bf458058,f0d31c22
+a_design_70,C5008,GCM155R71C104KA55D,76.84,125,operating (capacitor temperature),PASS,48.16,,bf458058,f0d31c22
+a_design_70,C5009,GRT21BD71A226ME13L,76.44,125,operating (capacitor temperature),PASS,48.56,,bf458058,f0d31c22
+a_design_70,C5010,GCM155R71C104KA55D,75.69,125,operating (capacitor temperature),PASS,49.31,,bf458058,f0d31c22
+a_design_70,C5011,KEMET T598D157M010ATE045,76.89,125,Tc (category temperature),PASS,48.11,,bf458058,f0d31c22
+a_design_70,C5012,GCM155R71C104KA55D,77.58,125,operating (capacitor temperature),PASS,47.42,,bf458058,f0d31c22
+a_design_70,C5013,GCM155R71C104KA55D,76.02,125,operating (capacitor temperature),PASS,48.98,,bf458058,f0d31c22
+a_design_70,C6001,GCM188R71H104KA57D,78.47,125,operating (capacitor temperature),PASS,46.53,,bf458058,f0d31c22
+a_design_70,C6002,GCM188R71H103KA37D,78.42,125,operating (capacitor temperature),PASS,46.58,,bf458058,f0d31c22
+a_design_70,C6003,GCM033C71A104KE02D,78.2,125,operating (capacitor temperature),PASS,46.8,,bf458058,f0d31c22
+a_design_70,C6004,GCM033C71A104KE02D,78.2,125,operating (capacitor temperature),PASS,46.8,,bf458058,f0d31c22
+a_design_70,C6005,GCM033C71A104KE02D,78.14,125,operating (capacitor temperature),PASS,46.86,,bf458058,f0d31c22
+a_design_70,C6006,GCM033C71A104KE02D,78.16,125,operating (capacitor temperature),PASS,46.84,,bf458058,f0d31c22
+a_design_70,C6007,GCM155R71C104KA55D,77.43,125,operating (capacitor temperature),PASS,47.57,,bf458058,f0d31c22
+a_design_70,C6008,GCM155R71C104KA55D,77.44,125,operating (capacitor temperature),PASS,47.56,,bf458058,f0d31c22
+a_design_70,C6009,GRT21BD71A226ME13L,76.75,125,operating (capacitor temperature),PASS,48.25,,bf458058,f0d31c22
+a_design_70,C6010,GCM155R71C104KA55D,77.52,125,operating (capacitor temperature),PASS,47.48,,bf458058,f0d31c22
+a_design_70,C6011,KEMET T598D157M010ATE045,78.25,125,Tc (category temperature),PASS,46.75,,bf458058,f0d31c22
+a_design_70,C6012,GCM155R71C104KA55D,77.54,125,operating (capacitor temperature),PASS,47.46,,bf458058,f0d31c22
+a_design_70,C6013,GCM155R71C104KA55D,76.46,125,operating (capacitor temperature),PASS,48.54,,bf458058,f0d31c22
+a_design_70,C7001,GCM188R71H104KA57D,79.12,125,operating (capacitor temperature),PASS,45.88,,bf458058,f0d31c22
+a_design_70,C7002,GCM188R71H103KA37D,79.03,125,operating (capacitor temperature),PASS,45.97,,bf458058,f0d31c22
+a_design_70,C7003,GCM033C71A104KE02D,79.36,125,operating (capacitor temperature),PASS,45.64,,bf458058,f0d31c22
+a_design_70,C7004,GCM033C71A104KE02D,79.38,125,operating (capacitor temperature),PASS,45.62,,bf458058,f0d31c22
+a_design_70,C7005,GCM033C71A104KE02D,79.37,125,operating (capacitor temperature),PASS,45.63,,bf458058,f0d31c22
+a_design_70,C7006,GCM033C71A104KE02D,79.38,125,operating (capacitor temperature),PASS,45.62,,bf458058,f0d31c22
+a_design_70,C7007,GCM155R71C104KA55D,78.45,125,operating (capacitor temperature),PASS,46.55,,bf458058,f0d31c22
+a_design_70,C7008,GCM155R71C104KA55D,78.52,125,operating (capacitor temperature),PASS,46.48,,bf458058,f0d31c22
+a_design_70,C7009,GRT21BD71A226ME13L,78.03,125,operating (capacitor temperature),PASS,46.97,,bf458058,f0d31c22
+a_design_70,C7010,GCM155R71C104KA55D,77.5,125,operating (capacitor temperature),PASS,47.5,,bf458058,f0d31c22
+a_design_70,C7011,KEMET T598D157M010ATE045,78.98,125,Tc (category temperature),PASS,46.02,,bf458058,f0d31c22
+a_design_70,C7012,GCM155R71C104KA55D,79.09,125,operating (capacitor temperature),PASS,45.91,,bf458058,f0d31c22
+a_design_70,C7013,GCM155R71C104KA55D,77.51,125,operating (capacitor temperature),PASS,47.49,,bf458058,f0d31c22
+a_design_70,C8001,GCM188R71H104KA57D,78.62,125,operating (capacitor temperature),PASS,46.38,,bf458058,f0d31c22
+a_design_70,C8002,GCM188R71H103KA37D,78.52,125,operating (capacitor temperature),PASS,46.48,,bf458058,f0d31c22
+a_design_70,C8003,GCM033C71A104KE02D,79.54,125,operating (capacitor temperature),PASS,45.46,,bf458058,f0d31c22
+a_design_70,C8004,GCM033C71A104KE02D,79.56,125,operating (capacitor temperature),PASS,45.44,,bf458058,f0d31c22
+a_design_70,C8005,GCM033C71A104KE02D,79.57,125,operating (capacitor temperature),PASS,45.43,,bf458058,f0d31c22
+a_design_70,C8006,GCM033C71A104KE02D,79.59,125,operating (capacitor temperature),PASS,45.41,,bf458058,f0d31c22
+a_design_70,C8007,GCM155R71C104KA55D,78.7,125,operating (capacitor temperature),PASS,46.3,,bf458058,f0d31c22
+a_design_70,C8008,GCM155R71C104KA55D,79.14,125,operating (capacitor temperature),PASS,45.86,,bf458058,f0d31c22
+a_design_70,C8009,GRT21BD71A226ME13L,78.65,125,operating (capacitor temperature),PASS,46.35,,bf458058,f0d31c22
+a_design_70,C8010,GCM155R71C104KA55D,77.98,125,operating (capacitor temperature),PASS,47.02,,bf458058,f0d31c22
+a_design_70,C8011,KEMET T598D157M010ATE045,78.64,125,Tc (category temperature),PASS,46.36,,bf458058,f0d31c22
+a_design_70,C8012,GCM155R71C104KA55D,78.91,125,operating (capacitor temperature),PASS,46.09,,bf458058,f0d31c22
+a_design_70,C8013,GCM155R71C104KA55D,78.39,125,operating (capacitor temperature),PASS,46.61,,bf458058,f0d31c22
+a_design_70,C901,GCM155R71C104KA55D,72.66,125,operating (capacitor temperature),PASS,52.34,,bf458058,f0d31c22
+a_design_70,C902,GCM155R71C104KA55D,72.59,125,operating (capacitor temperature),PASS,52.41,,bf458058,f0d31c22
+a_design_70,D101,TPD4E02B04QDQARQ1,72.69,125,Ta,PASS,52.31,,bf458058,f0d31c22
+a_design_70,D102,TPD4E02B04QDQARQ1,72.54,125,Ta,PASS,52.46,,bf458058,f0d31c22
+a_design_70,D103,TPD4E05U06QDQARQ1,72.64,125,Ta,PASS,52.36,,bf458058,f0d31c22
+a_design_70,D104,TPD1E10B06QDPYRQ1,72.57,125,Ta,PASS,52.43,,bf458058,f0d31c22
+a_design_70,D201,TPD4E02B04QDQARQ1,72.42,125,Ta,PASS,52.58,,bf458058,f0d31c22
+a_design_70,D202,TPD4E02B04QDQARQ1,72.36,125,Ta,PASS,52.64,,bf458058,f0d31c22
+a_design_70,D203,TPD4E05U06QDQARQ1,72.41,125,Ta,PASS,52.59,,bf458058,f0d31c22
+a_design_70,D204,TPD1E10B06QDPYRQ1,72.23,125,Ta,PASS,52.77,,bf458058,f0d31c22
+a_design_70,D301,TPD4E02B04QDQARQ1,76.59,125,Ta,PASS,48.41,,bf458058,f0d31c22
+a_design_70,D302,TPD4E02B04QDQARQ1,76.36,125,Ta,PASS,48.64,,bf458058,f0d31c22
+a_design_70,D303,TPD4E05U06QDQARQ1,76.49,125,Ta,PASS,48.51,,bf458058,f0d31c22
+a_design_70,D304,TPD1E10B06QDPYRQ1,76.79,125,Ta,PASS,48.21,,bf458058,f0d31c22
+a_design_70,D401,TPD4E02B04QDQARQ1,77.28,125,Ta,PASS,47.72,,bf458058,f0d31c22
+a_design_70,D402,TPD4E02B04QDQARQ1,77.28,125,Ta,PASS,47.72,,bf458058,f0d31c22
+a_design_70,D403,TPD4E05U06QDQARQ1,77.25,125,Ta,PASS,47.75,,bf458058,f0d31c22
+a_design_70,D404,TPD1E10B06QDPYRQ1,77.17,125,Ta,PASS,47.83,,bf458058,f0d31c22
+a_design_70,D501,TPD4E02B04QDQARQ1,76.95,125,Ta,PASS,48.05,,bf458058,f0d31c22
+a_design_70,D502,TPD4E02B04QDQARQ1,77.19,125,Ta,PASS,47.81,,bf458058,f0d31c22
+a_design_70,D503,TPD4E05U06QDQARQ1,77.07,125,Ta,PASS,47.93,,bf458058,f0d31c22
+a_design_70,D504,TPD1E10B06QDPYRQ1,76.91,125,Ta,PASS,48.09,,bf458058,f0d31c22
+a_design_70,D601,TPD4E02B04QDQARQ1,77.86,125,Ta,PASS,47.14,,bf458058,f0d31c22
+a_design_70,D602,TPD4E02B04QDQARQ1,77.64,125,Ta,PASS,47.36,,bf458058,f0d31c22
+a_design_70,D603,TPD4E05U06QDQARQ1,77.77,125,Ta,PASS,47.23,,bf458058,f0d31c22
+a_design_70,D604,TPD1E10B06QDPYRQ1,77.32,125,Ta,PASS,47.68,,bf458058,f0d31c22
+a_design_70,D701,TPD4E02B04QDQARQ1,78.89,125,Ta,PASS,46.11,,bf458058,f0d31c22
+a_design_70,D702,TPD4E02B04QDQARQ1,78.79,125,Ta,PASS,46.21,,bf458058,f0d31c22
+a_design_70,D703,TPD4E05U06QDQARQ1,78.83,125,Ta,PASS,46.17,,bf458058,f0d31c22
+a_design_70,D704,TPD1E10B06QDPYRQ1,78.88,125,Ta,PASS,46.12,,bf458058,f0d31c22
+a_design_70,D801,TPD4E02B04QDQARQ1,79.04,125,Ta,PASS,45.96,,bf458058,f0d31c22
+a_design_70,D802,TPD4E02B04QDQARQ1,79.17,125,Ta,PASS,45.83,,bf458058,f0d31c22
+a_design_70,D803,TPD4E05U06QDQARQ1,79.1,125,Ta,PASS,45.9,,bf458058,f0d31c22
+a_design_70,D804,TPD1E10B06QDPYRQ1,79.47,125,Ta,PASS,45.53,,bf458058,f0d31c22
+a_design_70,D9,SMBJ6.0A,73.02,150,Tj,PASS,76.98,,bf458058,f0d31c22
+a_design_70,FB101,Murata BLM21PG221SN1D,72.44,125,Ta (operating),PASS,52.56,,bf458058,f0d31c22
+a_design_70,FB102,Murata BLM21PG221SN1D,72.57,125,Ta (operating),PASS,52.43,,bf458058,f0d31c22
+a_design_70,FB201,Murata BLM21PG221SN1D,72.82,125,Ta (operating),PASS,52.18,,bf458058,f0d31c22
+a_design_70,FB202,Murata BLM21PG221SN1D,72.63,125,Ta (operating),PASS,52.37,,bf458058,f0d31c22
+a_design_70,J1,Molex 105450-0101,72.48,85,operating (ambient/terminal not stated),PASS,12.52,,bf458058,f0d31c22
+a_design_70,J10,Molex 43045-2012,72.79,105,"operating, includes 30 K contact rise",PASS,32.21,,bf458058,f0d31c22
+a_design_70,J11,Molex 43045-1412,77.8,105,"operating, includes 30 K contact rise",PASS,27.2,,bf458058,f0d31c22
+a_design_70,J2,Molex 105450-0101,72.2,85,operating (ambient/terminal not stated),PASS,12.8,,bf458058,f0d31c22
+a_design_70,J3,Molex 105450-0101,76.66,85,operating (ambient/terminal not stated),PASS,8.34,,bf458058,f0d31c22
+a_design_70,J4,Molex 105450-0101,77.61,85,operating (ambient/terminal not stated),PASS,7.39,,bf458058,f0d31c22
+a_design_70,J5,Molex 105450-0101,77.49,85,operating (ambient/terminal not stated),PASS,7.51,,bf458058,f0d31c22
+a_design_70,J6,Molex 105450-0101,77.94,85,operating (ambient/terminal not stated),PASS,7.06,,bf458058,f0d31c22
+a_design_70,J7,Molex 105450-0101,78.87,85,operating (ambient/terminal not stated),PASS,6.13,,bf458058,f0d31c22
+a_design_70,J8,Molex 105450-0101,79.47,85,operating (ambient/terminal not stated),PASS,5.53,,bf458058,f0d31c22
+a_design_70,J9,Molex 43045-0412,74.72,105,"operating, includes 30 K contact rise",PASS,30.28,,bf458058,f0d31c22
+a_design_70,L101,Coilcraft XEL4030-471MEB,73.85,125,Ta,PASS,51.15,,bf458058,f0d31c22
+a_design_70,L102,Coilcraft XEL4030-471MEB,74.81,125,Ta,PASS,50.19,,bf458058,f0d31c22
+a_design_70,L201,Coilcraft XEL4030-471MEB,73.88,125,Ta,PASS,51.12,,bf458058,f0d31c22
+a_design_70,L202,Coilcraft XEL4030-471MEB,74.88,125,Ta,PASS,50.12,,bf458058,f0d31c22
+a_design_70,R1001,ERJ3EKF1004V,72.34,155,Tc (category),PASS,82.66,,bf458058,f0d31c22
+a_design_70,R1002,ERJ-PA2D8873X,73.13,155,Tc (category),PASS,81.87,,bf458058,f0d31c22
+a_design_70,R1003,ERJ2RKF2003X,72.76,155,Tc (category),PASS,82.24,,bf458058,f0d31c22
+a_design_70,R101,ERJ2RKF1002X,72.3,155,Tc (category),PASS,82.7,,bf458058,f0d31c22
+a_design_70,R102,ERJ2RKF1002X,72.18,155,Tc (category),PASS,82.82,,bf458058,f0d31c22
+a_design_70,R103,ERJ2RKF1002X,73.64,155,Tc (category),PASS,81.36,,bf458058,f0d31c22
+a_design_70,R104,ERJ2RKF1002X,72.27,155,Tc (category),PASS,82.73,,bf458058,f0d31c22
+a_design_70,R105,ERJ2RKF1002X,72.26,155,Tc (category),PASS,82.74,,bf458058,f0d31c22
+a_design_70,R106,ERJ2RKF1002X,72.21,155,Tc (category),PASS,82.79,,bf458058,f0d31c22
+a_design_70,R107,ERJ2RKF1002X,73.37,155,Tc (category),PASS,81.63,,bf458058,f0d31c22
+a_design_70,R108,ERJ2RKF1002X,72.52,155,Tc (category),PASS,82.48,,bf458058,f0d31c22
+a_design_70,R109,ERJ2RKF1002X,72.65,155,Tc (category),PASS,82.35,,bf458058,f0d31c22
+a_design_70,R110,ERJ2RKF1002X,72.47,155,Tc (category),PASS,82.53,,bf458058,f0d31c22
+a_design_70,R111,ERJ2RKF1002X,72.95,155,Tc (category),PASS,82.05,,bf458058,f0d31c22
+a_design_70,R112,ERJ2RKF1002X,72.81,155,Tc (category),PASS,82.19,,bf458058,f0d31c22
+a_design_70,R113,ERJ2RKF1002X,72.24,155,Tc (category),PASS,82.76,,bf458058,f0d31c22
+a_design_70,R114,ERJ2RKF1002X,72.4,155,Tc (category),PASS,82.6,,bf458058,f0d31c22
+a_design_70,R115,ERJ2RKF1002X,72.3,155,Tc (category),PASS,82.7,,bf458058,f0d31c22
+a_design_70,R116,ERJ2RKF1002X,72.37,155,Tc (category),PASS,82.63,,bf458058,f0d31c22
+a_design_70,R117,ERJ2RKF1002X,72.28,155,Tc (category),PASS,82.72,,bf458058,f0d31c22
+a_design_70,R118,ERJ2RKF6041X,72.32,155,Tc (category),PASS,82.68,,bf458058,f0d31c22
+a_design_70,R119,ERJ2RKF2000X,72.23,155,Tc (category),PASS,82.77,,bf458058,f0d31c22
+a_design_70,R120,ERJ2RKF2202X,72.26,155,Tc (category),PASS,82.74,,bf458058,f0d31c22
+a_design_70,R121,ERJ2RKF1002X,72.21,155,Tc (category),PASS,82.79,,bf458058,f0d31c22
+a_design_70,R122,ERJ2RKF1002X,72.16,155,Tc (category),PASS,82.84,,bf458058,f0d31c22
+a_design_70,R123,ERJ2GE0R00X,72.18,155,Tc (category),PASS,82.82,,bf458058,f0d31c22
+a_design_70,R124,ERJ2GE0R00X,72.18,155,Tc (category),PASS,82.82,,bf458058,f0d31c22
+a_design_70,R125,ERJ2RKF9092X,73.31,155,Tc (category),PASS,81.69,,bf458058,f0d31c22
+a_design_70,R126,ERJ2RKF6981X,72.94,155,Tc (category),PASS,82.06,,bf458058,f0d31c22
+a_design_70,R127,ERJ2RKF2002X,73.27,155,Tc (category),PASS,81.73,,bf458058,f0d31c22
+a_design_70,R128,ERJ2RKF4422X,73.15,155,Tc (category),PASS,81.85,,bf458058,f0d31c22
+a_design_70,R129,ERJ2RKF6802X,72.77,155,Tc (category),PASS,82.23,,bf458058,f0d31c22
+a_design_70,R130,ERJ2RKF6802X,72.94,155,Tc (category),PASS,82.06,,bf458058,f0d31c22
+a_design_70,R131,ERJ2RKF8872X,72.94,155,Tc (category),PASS,82.06,,bf458058,f0d31c22
+a_design_70,R132,ERJ2RKF1962X,73.11,155,Tc (category),PASS,81.89,,bf458058,f0d31c22
+a_design_70,R2001,ERJ3EKF1004V,71.94,155,Tc (category),PASS,83.06,,bf458058,f0d31c22
+a_design_70,R2002,ERJ-PA2D8873X,73.1,155,Tc (category),PASS,81.9,,bf458058,f0d31c22
+a_design_70,R2003,ERJ2RKF2003X,72.46,155,Tc (category),PASS,82.54,,bf458058,f0d31c22
+a_design_70,R201,ERJ2RKF1002X,72.87,155,Tc (category),PASS,82.13,,bf458058,f0d31c22
+a_design_70,R202,ERJ2RKF1002X,72.51,155,Tc (category),PASS,82.49,,bf458058,f0d31c22
+a_design_70,R203,ERJ2RKF1002X,73.8,155,Tc (category),PASS,81.2,,bf458058,f0d31c22
+a_design_70,R204,ERJ2RKF1002X,72.95,155,Tc (category),PASS,82.05,,bf458058,f0d31c22
+a_design_70,R205,ERJ2RKF1002X,72.78,155,Tc (category),PASS,82.22,,bf458058,f0d31c22
+a_design_70,R206,ERJ2RKF1002X,72.63,155,Tc (category),PASS,82.37,,bf458058,f0d31c22
+a_design_70,R207,ERJ2RKF1002X,73.46,155,Tc (category),PASS,81.54,,bf458058,f0d31c22
+a_design_70,R208,ERJ2RKF1002X,72.56,155,Tc (category),PASS,82.44,,bf458058,f0d31c22
+a_design_70,R209,ERJ2RKF1002X,73.1,155,Tc (category),PASS,81.9,,bf458058,f0d31c22
+a_design_70,R210,ERJ2RKF1002X,72.99,155,Tc (category),PASS,82.01,,bf458058,f0d31c22
+a_design_70,R211,ERJ2RKF1002X,73.31,155,Tc (category),PASS,81.69,,bf458058,f0d31c22
+a_design_70,R212,ERJ2RKF1002X,72.8,155,Tc (category),PASS,82.2,,bf458058,f0d31c22
+a_design_70,R213,ERJ2RKF1002X,72.93,155,Tc (category),PASS,82.07,,bf458058,f0d31c22
+a_design_70,R214,ERJ2RKF1002X,72.43,155,Tc (category),PASS,82.57,,bf458058,f0d31c22
+a_design_70,R215,ERJ2RKF1002X,72.34,155,Tc (category),PASS,82.66,,bf458058,f0d31c22
+a_design_70,R216,ERJ2RKF1002X,72.44,155,Tc (category),PASS,82.56,,bf458058,f0d31c22
+a_design_70,R217,ERJ2RKF1002X,72.34,155,Tc (category),PASS,82.66,,bf458058,f0d31c22
+a_design_70,R218,ERJ2RKF6041X,72.48,155,Tc (category),PASS,82.52,,bf458058,f0d31c22
+a_design_70,R219,ERJ2RKF2000X,72.86,155,Tc (category),PASS,82.14,,bf458058,f0d31c22
+a_design_70,R220,ERJ2RKF2202X,72.97,155,Tc (category),PASS,82.03,,bf458058,f0d31c22
+a_design_70,R221,ERJ2RKF1002X,72.43,155,Tc (category),PASS,82.57,,bf458058,f0d31c22
+a_design_70,R222,ERJ2RKF1002X,72.46,155,Tc (category),PASS,82.54,,bf458058,f0d31c22
+a_design_70,R223,ERJ2GE0R00X,72.57,155,Tc (category),PASS,82.43,,bf458058,f0d31c22
+a_design_70,R224,ERJ2GE0R00X,72.4,155,Tc (category),PASS,82.6,,bf458058,f0d31c22
+a_design_70,R225,ERJ2RKF9092X,72.72,155,Tc (category),PASS,82.28,,bf458058,f0d31c22
+a_design_70,R226,ERJ2RKF6981X,72.57,155,Tc (category),PASS,82.43,,bf458058,f0d31c22
+a_design_70,R227,ERJ2RKF2002X,72.58,155,Tc (category),PASS,82.42,,bf458058,f0d31c22
+a_design_70,R228,ERJ2RKF4422X,72.59,155,Tc (category),PASS,82.41,,bf458058,f0d31c22
+a_design_70,R229,ERJ2RKF6802X,72.83,155,Tc (category),PASS,82.17,,bf458058,f0d31c22
+a_design_70,R230,ERJ2RKF6802X,72.72,155,Tc (category),PASS,82.28,,bf458058,f0d31c22
+a_design_70,R231,ERJ2RKF8872X,73.1,155,Tc (category),PASS,81.9,,bf458058,f0d31c22
+a_design_70,R232,ERJ2RKF1962X,73.18,155,Tc (category),PASS,81.82,,bf458058,f0d31c22
+a_design_70,R3001,ERJ3EKF1004V,77.1,155,Tc (category),PASS,77.9,,bf458058,f0d31c22
+a_design_70,R3002,ERJ-PA2D8873X,76.27,155,Tc (category),PASS,78.73,,bf458058,f0d31c22
+a_design_70,R3003,ERJ2RKF2003X,75.14,155,Tc (category),PASS,79.86,,bf458058,f0d31c22
+a_design_70,R3004,ERJ2RKF4701X,75.31,155,Tc (category),PASS,79.69,,bf458058,f0d31c22
+a_design_70,R3005,ERJ2RKF2003X,74.81,155,Tc (category),PASS,80.19,,bf458058,f0d31c22
+a_design_70,R3006,ERJ2RKF6492X,72.28,155,Tc (category),PASS,82.72,,bf458058,f0d31c22
+a_design_70,R3007,ERJ6ENF1501V,77.74,155,Tc (category),PASS,77.26,,bf458058,f0d31c22
+a_design_70,R3008,ERJ2RKF1002X,72.59,155,Tc (category),PASS,82.41,,bf458058,f0d31c22
+a_design_70,R3009,ERJ2RKF1003X,72.2,155,Tc (category),PASS,82.8,,bf458058,f0d31c22
+a_design_70,R3010,ERJ2RKF1002X,72.44,155,Tc (category),PASS,82.56,,bf458058,f0d31c22
+a_design_70,R4001,ERJ3EKF1004V,77.24,155,Tc (category),PASS,77.76,,bf458058,f0d31c22
+a_design_70,R4002,ERJ-PA2D8873X,75.68,155,Tc (category),PASS,79.32,,bf458058,f0d31c22
+a_design_70,R4003,ERJ2RKF2003X,75.7,155,Tc (category),PASS,79.3,,bf458058,f0d31c22
+a_design_70,R4004,ERJ2RKF4701X,75.69,155,Tc (category),PASS,79.31,,bf458058,f0d31c22
+a_design_70,R4005,ERJ2RKF2003X,75.54,155,Tc (category),PASS,79.46,,bf458058,f0d31c22
+a_design_70,R4006,ERJ2RKF6492X,72.28,155,Tc (category),PASS,82.72,,bf458058,f0d31c22
+a_design_70,R4007,ERJ6ENF1501V,80.05,155,Tc (category),PASS,74.95,,bf458058,f0d31c22
+a_design_70,R4008,ERJ2RKF1002X,72.26,155,Tc (category),PASS,82.74,,bf458058,f0d31c22
+a_design_70,R4009,ERJ2RKF1003X,72.34,155,Tc (category),PASS,82.66,,bf458058,f0d31c22
+a_design_70,R4010,ERJ2RKF1002X,72.43,155,Tc (category),PASS,82.57,,bf458058,f0d31c22
+a_design_70,R5001,ERJ3EKF1004V,76.92,155,Tc (category),PASS,78.08,,bf458058,f0d31c22
+a_design_70,R5002,ERJ-PA2D8873X,75.61,155,Tc (category),PASS,79.39,,bf458058,f0d31c22
+a_design_70,R5003,ERJ2RKF2003X,75.77,155,Tc (category),PASS,79.23,,bf458058,f0d31c22
+a_design_70,R5004,ERJ2RKF4701X,75.42,155,Tc (category),PASS,79.58,,bf458058,f0d31c22
+a_design_70,R5005,ERJ2RKF2003X,75.47,155,Tc (category),PASS,79.53,,bf458058,f0d31c22
+a_design_70,R5006,ERJ2RKF6492X,72.51,155,Tc (category),PASS,82.49,,bf458058,f0d31c22
+a_design_70,R5007,ERJ6ENF1501V,80.05,155,Tc (category),PASS,74.95,,bf458058,f0d31c22
+a_design_70,R5008,ERJ2RKF1002X,72.49,155,Tc (category),PASS,82.51,,bf458058,f0d31c22
+a_design_70,R5009,ERJ2RKF1003X,72.89,155,Tc (category),PASS,82.11,,bf458058,f0d31c22
+a_design_70,R5010,ERJ2RKF1002X,72.33,155,Tc (category),PASS,82.67,,bf458058,f0d31c22
+a_design_70,R6001,ERJ3EKF1004V,78.58,155,Tc (category),PASS,76.42,,bf458058,f0d31c22
+a_design_70,R6002,ERJ-PA2D8873X,77.77,155,Tc (category),PASS,77.23,,bf458058,f0d31c22
+a_design_70,R6003,ERJ2RKF2003X,76.3,155,Tc (category),PASS,78.7,,bf458058,f0d31c22
+a_design_70,R6004,ERJ2RKF4701X,76.41,155,Tc (category),PASS,78.59,,bf458058,f0d31c22
+a_design_70,R6005,ERJ2RKF2003X,76.05,155,Tc (category),PASS,78.95,,bf458058,f0d31c22
+a_design_70,R6006,ERJ2RKF6492X,73.01,155,Tc (category),PASS,81.99,,bf458058,f0d31c22
+a_design_70,R6007,ERJ6ENF1501V,78.55,155,Tc (category),PASS,76.45,,bf458058,f0d31c22
+a_design_70,R6008,ERJ2RKF1002X,73.1,155,Tc (category),PASS,81.9,,bf458058,f0d31c22
+a_design_70,R6009,ERJ2RKF1003X,73.02,155,Tc (category),PASS,81.98,,bf458058,f0d31c22
+a_design_70,R6010,ERJ2RKF1002X,73.03,155,Tc (category),PASS,81.97,,bf458058,f0d31c22
+a_design_70,R7001,ERJ3EKF1004V,79.06,155,Tc (category),PASS,75.94,,bf458058,f0d31c22
+a_design_70,R7002,ERJ-PA2D8873X,77.24,155,Tc (category),PASS,77.76,,bf458058,f0d31c22
+a_design_70,R7003,ERJ2RKF2003X,77.35,155,Tc (category),PASS,77.65,,bf458058,f0d31c22
+a_design_70,R7004,ERJ2RKF4701X,77.22,155,Tc (category),PASS,77.78,,bf458058,f0d31c22
+a_design_70,R7005,ERJ2RKF2003X,76.92,155,Tc (category),PASS,78.08,,bf458058,f0d31c22
+a_design_70,R7006,ERJ2RKF6492X,72.37,155,Tc (category),PASS,82.63,,bf458058,f0d31c22
+a_design_70,R7007,ERJ6ENF1501V,81.54,155,Tc (category),PASS,73.46,,bf458058,f0d31c22
+a_design_70,R7008,ERJ2RKF1002X,72.31,155,Tc (category),PASS,82.69,,bf458058,f0d31c22
+a_design_70,R7009,ERJ2RKF1003X,72.47,155,Tc (category),PASS,82.53,,bf458058,f0d31c22
+a_design_70,R7010,ERJ2RKF1002X,72.45,155,Tc (category),PASS,82.55,,bf458058,f0d31c22
+a_design_70,R8001,ERJ3EKF1004V,78.42,155,Tc (category),PASS,76.58,,bf458058,f0d31c22
+a_design_70,R8002,ERJ-PA2D8873X,77.99,155,Tc (category),PASS,77.01,,bf458058,f0d31c22
+a_design_70,R8003,ERJ2RKF2003X,78.16,155,Tc (category),PASS,76.84,,bf458058,f0d31c22
+a_design_70,R8004,ERJ2RKF4701X,77.7,155,Tc (category),PASS,77.3,,bf458058,f0d31c22
+a_design_70,R8005,ERJ2RKF2003X,77.72,155,Tc (category),PASS,77.28,,bf458058,f0d31c22
+a_design_70,R8006,ERJ2RKF6492X,72.8,155,Tc (category),PASS,82.2,,bf458058,f0d31c22
+a_design_70,R8007,ERJ6ENF1501V,82.04,155,Tc (category),PASS,72.96,,bf458058,f0d31c22
+a_design_70,R8008,ERJ2RKF1002X,72.7,155,Tc (category),PASS,82.3,,bf458058,f0d31c22
+a_design_70,R8009,ERJ2RKF1003X,73.26,155,Tc (category),PASS,81.74,,bf458058,f0d31c22
+a_design_70,R8010,ERJ2RKF1002X,72.35,155,Tc (category),PASS,82.65,,bf458058,f0d31c22
+a_design_70,R901,ERJ2RKF68R0X,71.76,155,Tc (category),PASS,83.24,,bf458058,f0d31c22
+a_design_70,R902,ERJ2RKF68R0X,72.23,155,Tc (category),PASS,82.77,,bf458058,f0d31c22
+a_design_70,R903,ERJ2RKF68R0X,72.64,155,Tc (category),PASS,82.36,,bf458058,f0d31c22
+a_design_70,R904,ERJ2RKF68R0X,71.85,155,Tc (category),PASS,83.15,,bf458058,f0d31c22
+a_design_70,R905,ERJ2RKF68R0X,72.3,155,Tc (category),PASS,82.7,,bf458058,f0d31c22
+a_design_70,R906,ERJ2RKF68R0X,72.7,155,Tc (category),PASS,82.3,,bf458058,f0d31c22
+a_design_70,R907,ERJ2RKF1003X,72.04,155,Tc (category),PASS,82.96,,bf458058,f0d31c22
+a_design_70,R908,ERJ2RKF1001X,73.12,155,Tc (category),PASS,81.88,,bf458058,f0d31c22
+a_design_70,R909,ERJ2RKF1003X,72.46,155,Tc (category),PASS,82.54,,bf458058,f0d31c22
+a_design_70,R910,ERJ2RKF1001X,73.2,155,Tc (category),PASS,81.8,,bf458058,f0d31c22
+a_design_70,R911,ERJ2RKF1003X,72.75,155,Tc (category),PASS,82.25,,bf458058,f0d31c22
+a_design_70,R912,ERJ2RKF1001X,73.13,155,Tc (category),PASS,81.87,,bf458058,f0d31c22
+a_design_70,R913,ERJ2RKF1003X,72.11,155,Tc (category),PASS,82.89,,bf458058,f0d31c22
+a_design_70,R914,ERJ2RKF1001X,73.16,155,Tc (category),PASS,81.84,,bf458058,f0d31c22
+a_design_70,R915,ERJ2RKF1003X,72.55,155,Tc (category),PASS,82.45,,bf458058,f0d31c22
+a_design_70,R916,ERJ2RKF1001X,73.24,155,Tc (category),PASS,81.76,,bf458058,f0d31c22
+a_design_70,R917,ERJ2RKF1003X,72.77,155,Tc (category),PASS,82.23,,bf458058,f0d31c22
+a_design_70,R918,ERJ2RKF1001X,73.25,155,Tc (category),PASS,81.75,,bf458058,f0d31c22
+a_design_70,R919,ERJ2RKF1003X,72.73,155,Tc (category),PASS,82.27,,bf458058,f0d31c22
+a_design_70,U1,CYUSB3314-88LTXS,90.57,105,Ta (conflicting: see note),UNMEASURED,14.43,sheet states TA 85 (p45) and operating 105 (p41); temperature is between them,bf458058,f0d31c22
+a_design_70,U2,CYUSB3314-88LTXS,90.87,105,Ta (conflicting: see note),UNMEASURED,14.13,sheet states TA 85 (p45) and operating 105 (p41); temperature is between them,bf458058,f0d31c22
+a_design_70,U3,TPS25940AQRVCRQ1,73.85,125,Tj,PASS,51.15,,bf458058,f0d31c22
+a_design_70,U4,TPS25940AQRVCRQ1,74.12,125,Tj,PASS,50.88,,bf458058,f0d31c22
+a_design_70,U5,TPS62813QWRWYRQ1,74.97,125,Tj,PASS,50.03,,bf458058,f0d31c22
+a_design_70,U6,TPS62813QWRWYRQ1,74.68,125,Tj,PASS,50.32,,bf458058,f0d31c22
+a_design_70,U7,TPS62813QWRWYRQ1,76.3,125,Tj,PASS,48.7,,bf458058,f0d31c22
+a_design_70,U8,TPS62813QWRWYRQ1,76.35,125,Tj,PASS,48.65,,bf458058,f0d31c22
+a_design_70,UG3,SN74LVC1G02BDBVRQ1,72.37,125,Ta,PASS,52.63,,bf458058,f0d31c22
+a_design_70,UG4,SN74LVC1G02BDBVRQ1,72.98,125,Ta,PASS,52.02,,bf458058,f0d31c22
+a_design_70,UG5,SN74LVC1G02BDBVRQ1,72.65,125,Ta,PASS,52.35,,bf458058,f0d31c22
+a_design_70,UG6,SN74LVC1G02BDBVRQ1,73.0,125,Ta,PASS,52.0,,bf458058,f0d31c22
+a_design_70,UG7,SN74LVC1G02BDBVRQ1,73.18,125,Ta,PASS,51.82,,bf458058,f0d31c22
+a_design_70,UG8,SN74LVC1G02BDBVRQ1,73.03,125,Ta,PASS,51.97,,bf458058,f0d31c22
+a_design_70,UM1,HD3SS3220IRNHR,75.68,85,Ta,PASS,9.32,,bf458058,f0d31c22
+a_design_70,UM2,HD3SS3220IRNHR,75.46,85,Ta,PASS,9.54,,bf458058,f0d31c22
+a_design_70,UM3,HD3SS3220IRNHR,77.72,85,Ta,PASS,7.28,,bf458058,f0d31c22
+a_design_70,UM4,HD3SS3220IRNHR,79.41,85,Ta,PASS,5.59,,bf458058,f0d31c22
+a_design_70,UM5,HD3SS3220IRNHR,79.62,85,Ta,PASS,5.38,,bf458058,f0d31c22
+a_design_70,UM6,HD3SS3220IRNHR,79.03,85,Ta,PASS,5.97,,bf458058,f0d31c22
+a_design_70,UM7,HD3SS3220IRNHR,81.11,85,Ta,PASS,3.89,,bf458058,f0d31c22
+a_design_70,UM8,HD3SS3220IRNHR,80.53,85,Ta,PASS,4.47,,bf458058,f0d31c22
+a_design_70,UP3,TPS2553QDBVRQ1,72.69,125,Tj,PASS,52.31,,bf458058,f0d31c22
+a_design_70,UP4,TPS2553QDBVRQ1,73.01,125,Tj,PASS,51.99,,bf458058,f0d31c22
+a_design_70,UP5,TPS2553QDBVRQ1,73.08,125,Tj,PASS,51.92,,bf458058,f0d31c22
+a_design_70,UP6,TPS2553QDBVRQ1,73.38,125,Tj,PASS,51.62,,bf458058,f0d31c22
+a_design_70,UP7,TPS2553QDBVRQ1,73.09,125,Tj,PASS,51.91,,bf458058,f0d31c22
+a_design_70,UP8,TPS2553QDBVRQ1,73.37,125,Tj,PASS,51.63,,bf458058,f0d31c22
+a_design_70,US1,SN74LVC244AQPWRQ1,73.27,125,Ta,PASS,51.73,,bf458058,f0d31c22
+a_design_70,US2,SN74LVC244AQPWRQ1,73.72,125,Ta,PASS,51.28,,bf458058,f0d31c22
+a_design_70,Y1,Murata XRCGE26M000FXA2AR0,73.01,125,not cited,UNMEASURED,51.99,part data sheet not obtained,bf458058,f0d31c22
+a_design_70,Y2,Murata XRCGE26M000FXA2AR0,73.18,125,not cited,UNMEASURED,51.82,part data sheet not obtained,bf458058,f0d31c22
+a_design_85,C1001,GCM188R71H104KA57D,87.35,125,operating (capacitor temperature),PASS,37.65,,bf458058,f0d31c22
+a_design_85,C1002,GCM188R71H103KA37D,87.5,125,operating (capacitor temperature),PASS,37.5,,bf458058,f0d31c22
+a_design_85,C1003,GCM033C71A104KE02D,88.52,125,operating (capacitor temperature),PASS,36.48,,bf458058,f0d31c22
+a_design_85,C1004,GCM033C71A104KE02D,88.53,125,operating (capacitor temperature),PASS,36.47,,bf458058,f0d31c22
+a_design_85,C1005,GCM033C71A104KE02D,88.48,125,operating (capacitor temperature),PASS,36.52,,bf458058,f0d31c22
+a_design_85,C1006,GCM033C71A104KE02D,88.54,125,operating (capacitor temperature),PASS,36.46,,bf458058,f0d31c22
+a_design_85,C1007,GCM155R71C104KA55D,88.03,125,operating (capacitor temperature),PASS,36.97,,bf458058,f0d31c22
+a_design_85,C1008,GCM155R71C104KA55D,88.23,125,operating (capacitor temperature),PASS,36.77,,bf458058,f0d31c22
+a_design_85,C101,GCM155C71A105KE38D,87.82,125,operating (capacitor temperature),PASS,37.18,,bf458058,f0d31c22
+a_design_85,C102,GCM155C71A105KE38D,87.29,125,operating (capacitor temperature),PASS,37.71,,bf458058,f0d31c22
+a_design_85,C103,GCM1555C1H6R0DA16D,88.04,125,operating (capacitor temperature),PASS,36.96,,bf458058,f0d31c22
+a_design_85,C104,GCM1555C1H6R0DA16D,87.63,125,operating (capacitor temperature),PASS,37.37,,bf458058,f0d31c22
+a_design_85,C105,GCM033R71E102KA03D,87.15,125,operating (capacitor temperature),PASS,37.85,,bf458058,f0d31c22
+a_design_85,C106,GCM033R71A103KA03D,87.3,125,operating (capacitor temperature),PASS,37.7,,bf458058,f0d31c22
+a_design_85,C107,GCM033R71E102KA03D,87.15,125,operating (capacitor temperature),PASS,37.85,,bf458058,f0d31c22
+a_design_85,C108,GCM033R71A103KA03D,87.21,125,operating (capacitor temperature),PASS,37.79,,bf458058,f0d31c22
+a_design_85,C109,GCM033R71E102KA03D,87.2,125,operating (capacitor temperature),PASS,37.8,,bf458058,f0d31c22
+a_design_85,C110,GCM033R71A103KA03D,87.07,125,operating (capacitor temperature),PASS,37.93,,bf458058,f0d31c22
+a_design_85,C111,GCM033R71E102KA03D,87.38,125,operating (capacitor temperature),PASS,37.62,,bf458058,f0d31c22
+a_design_85,C112,GCM033R71A103KA03D,87.21,125,operating (capacitor temperature),PASS,37.79,,bf458058,f0d31c22
+a_design_85,C113,GCM033R71E102KA03D,87.52,125,operating (capacitor temperature),PASS,37.48,,bf458058,f0d31c22
+a_design_85,C114,GCM033R71A103KA03D,87.38,125,operating (capacitor temperature),PASS,37.62,,bf458058,f0d31c22
+a_design_85,C115,GCM033R71E102KA03D,87.43,125,operating (capacitor temperature),PASS,37.57,,bf458058,f0d31c22
+a_design_85,C116,GCM033R71A103KA03D,87.59,125,operating (capacitor temperature),PASS,37.41,,bf458058,f0d31c22
+a_design_85,C117,GCM033R71E102KA03D,87.12,125,operating (capacitor temperature),PASS,37.88,,bf458058,f0d31c22
+a_design_85,C118,GCM033R71A103KA03D,86.91,125,operating (capacitor temperature),PASS,38.09,,bf458058,f0d31c22
+a_design_85,C119,GCM033R71E102KA03D,86.97,125,operating (capacitor temperature),PASS,38.03,,bf458058,f0d31c22
+a_design_85,C120,GCM033R71A103KA03D,86.93,125,operating (capacitor temperature),PASS,38.07,,bf458058,f0d31c22
+a_design_85,C121,GCM033R71E102KA03D,87.08,125,operating (capacitor temperature),PASS,37.92,,bf458058,f0d31c22
+a_design_85,C122,GCM033R71A103KA03D,86.84,125,operating (capacitor temperature),PASS,38.16,,bf458058,f0d31c22
+a_design_85,C123,GCM033R71E102KA03D,87.25,125,operating (capacitor temperature),PASS,37.75,,bf458058,f0d31c22
+a_design_85,C124,GCM033R71A103KA03D,87.22,125,operating (capacitor temperature),PASS,37.78,,bf458058,f0d31c22
+a_design_85,C125,GCM033R71A103KA03D,87.48,125,operating (capacitor temperature),PASS,37.52,,bf458058,f0d31c22
+a_design_85,C126,GCM033C71A104KE02D,87.13,125,operating (capacitor temperature),PASS,37.87,,bf458058,f0d31c22
+a_design_85,C127,GCM033R71A103KA03D,87.22,125,operating (capacitor temperature),PASS,37.78,,bf458058,f0d31c22
+a_design_85,C128,GCM033C71A104KE02D,87.09,125,operating (capacitor temperature),PASS,37.91,,bf458058,f0d31c22
+a_design_85,C129,GCM033R71A103KA03D,87.19,125,operating (capacitor temperature),PASS,37.81,,bf458058,f0d31c22
+a_design_85,C130,GCM033C71A104KE02D,87.09,125,operating (capacitor temperature),PASS,37.91,,bf458058,f0d31c22
+a_design_85,C131,GCM033R71A103KA03D,87.71,125,operating (capacitor temperature),PASS,37.29,,bf458058,f0d31c22
+a_design_85,C132,GCM033C71A104KE02D,87.67,125,operating (capacitor temperature),PASS,37.33,,bf458058,f0d31c22
+a_design_85,C133,GCM033R71A103KA03D,87.63,125,operating (capacitor temperature),PASS,37.37,,bf458058,f0d31c22
+a_design_85,C134,GCM033C71A104KE02D,87.52,125,operating (capacitor temperature),PASS,37.48,,bf458058,f0d31c22
+a_design_85,C135,GCM033R71A103KA03D,86.96,125,operating (capacitor temperature),PASS,38.04,,bf458058,f0d31c22
+a_design_85,C136,GCM033C71A104KE02D,86.9,125,operating (capacitor temperature),PASS,38.1,,bf458058,f0d31c22
+a_design_85,C137,GCM033R71A103KA03D,87.7,125,operating (capacitor temperature),PASS,37.3,,bf458058,f0d31c22
+a_design_85,C138,GCM033C71A104KE02D,87.02,125,operating (capacitor temperature),PASS,37.98,,bf458058,f0d31c22
+a_design_85,C139,GCM033R71A103KA03D,87.2,125,operating (capacitor temperature),PASS,37.8,,bf458058,f0d31c22
+a_design_85,C140,GCM033C71A104KE02D,87.08,125,operating (capacitor temperature),PASS,37.92,,bf458058,f0d31c22
+a_design_85,C141,GCM033R71A103KA03D,87.17,125,operating (capacitor temperature),PASS,37.83,,bf458058,f0d31c22
+a_design_85,C142,GCM033C71A104KE02D,87.21,125,operating (capacitor temperature),PASS,37.79,,bf458058,f0d31c22
+a_design_85,C143,GCM033R71A103KA03D,87.0,125,operating (capacitor temperature),PASS,38.0,,bf458058,f0d31c22
+a_design_85,C144,GCM033C71A104KE02D,87.23,125,operating (capacitor temperature),PASS,37.77,,bf458058,f0d31c22
+a_design_85,C145,GCM033R71A103KA03D,87.08,125,operating (capacitor temperature),PASS,37.92,,bf458058,f0d31c22
+a_design_85,C146,GCM033C71A104KE02D,86.74,125,operating (capacitor temperature),PASS,38.26,,bf458058,f0d31c22
+a_design_85,C147,GCM033R71A103KA03D,86.77,125,operating (capacitor temperature),PASS,38.23,,bf458058,f0d31c22
+a_design_85,C148,GCM033C71A104KE02D,86.93,125,operating (capacitor temperature),PASS,38.07,,bf458058,f0d31c22
+a_design_85,C149,GCM155R71C104KA55D,87.36,125,operating (capacitor temperature),PASS,37.64,,bf458058,f0d31c22
+a_design_85,C150,GCM155C71A105KE38D,87.36,125,operating (capacitor temperature),PASS,37.64,,bf458058,f0d31c22
+a_design_85,C151,GRT21BD71A226ME13L,87.52,125,operating (capacitor temperature),PASS,37.48,,bf458058,f0d31c22
+a_design_85,C152,GCM155R71C104KA55D,87.26,125,operating (capacitor temperature),PASS,37.74,,bf458058,f0d31c22
+a_design_85,C153,GCM155C71A105KE38D,87.72,125,operating (capacitor temperature),PASS,37.28,,bf458058,f0d31c22
+a_design_85,C154,GRT21BD71A226ME13L,87.43,125,operating (capacitor temperature),PASS,37.57,,bf458058,f0d31c22
+a_design_85,C155,GCM155C71A105KE38D,87.23,125,operating (capacitor temperature),PASS,37.77,,bf458058,f0d31c22
+a_design_85,C156,GCM155C71A105KE38D,87.22,125,operating (capacitor temperature),PASS,37.78,,bf458058,f0d31c22
+a_design_85,C157,GCM21BR71A106KE22L,87.87,125,operating (capacitor temperature),PASS,37.13,,bf458058,f0d31c22
+a_design_85,C158,GCM155C71A105KE38D,87.29,125,operating (capacitor temperature),PASS,37.71,,bf458058,f0d31c22
+a_design_85,C159,GCM21BR71A106KE22L,87.43,125,operating (capacitor temperature),PASS,37.57,,bf458058,f0d31c22
+a_design_85,C160,GCM155C71A105KE38D,87.83,125,operating (capacitor temperature),PASS,37.17,,bf458058,f0d31c22
+a_design_85,C161,GCM21BR71A106KE22L,87.44,125,operating (capacitor temperature),PASS,37.56,,bf458058,f0d31c22
+a_design_85,C162,GCM21BR71A106KE22L,87.39,125,operating (capacitor temperature),PASS,37.61,,bf458058,f0d31c22
+a_design_85,C163,GCM155R71C104KA55D,87.48,125,operating (capacitor temperature),PASS,37.52,,bf458058,f0d31c22
+a_design_85,C164,GCM155R71H103KA55D,87.34,125,operating (capacitor temperature),PASS,37.66,,bf458058,f0d31c22
+a_design_85,C165,GCM155R71E223KA55D,88.44,125,operating (capacitor temperature),PASS,36.56,,bf458058,f0d31c22
+a_design_85,C166,GCM155R71E104KE02D,88.19,125,operating (capacitor temperature),PASS,36.81,,bf458058,f0d31c22
+a_design_85,C167,GRT21BC71E106KE13L,87.83,125,operating (capacitor temperature),PASS,37.17,,bf458058,f0d31c22
+a_design_85,C168,GRT21BD71A226ME13L,88.0,125,operating (capacitor temperature),PASS,37.0,,bf458058,f0d31c22
+a_design_85,C169,GRT21BD71A226ME13L,87.92,125,operating (capacitor temperature),PASS,37.08,,bf458058,f0d31c22
+a_design_85,C170,GCM155R71H103KA55D,88.35,125,operating (capacitor temperature),PASS,36.65,,bf458058,f0d31c22
+a_design_85,C171,GRT21BD71A226ME13L,87.39,125,operating (capacitor temperature),PASS,37.61,,bf458058,f0d31c22
+a_design_85,C172,GRT21BD71A226ME13L,87.25,125,operating (capacitor temperature),PASS,37.75,,bf458058,f0d31c22
+a_design_85,C173,GCM21BR71A106KE22L,87.23,125,operating (capacitor temperature),PASS,37.77,,bf458058,f0d31c22
+a_design_85,C174,GCM1555C1H100JA16D,88.4,125,operating (capacitor temperature),PASS,36.6,,bf458058,f0d31c22
+a_design_85,C175,GRT21BD71A226ME13L,87.77,125,operating (capacitor temperature),PASS,37.23,,bf458058,f0d31c22
+a_design_85,C176,GCM155R71H103KA55D,88.92,125,operating (capacitor temperature),PASS,36.08,,bf458058,f0d31c22
+a_design_85,C177,GRT21BD71A226ME13L,87.72,125,operating (capacitor temperature),PASS,37.28,,bf458058,f0d31c22
+a_design_85,C178,GRT21BD71A226ME13L,87.22,125,operating (capacitor temperature),PASS,37.78,,bf458058,f0d31c22
+a_design_85,C179,GRT21BD71A226ME13L,87.26,125,operating (capacitor temperature),PASS,37.74,,bf458058,f0d31c22
+a_design_85,C180,GCM1555C1H100JA16D,89.02,125,operating (capacitor temperature),PASS,35.98,,bf458058,f0d31c22
+a_design_85,C2001,GCM188R71H104KA57D,86.98,125,operating (capacitor temperature),PASS,38.02,,bf458058,f0d31c22
+a_design_85,C2002,GCM188R71H103KA37D,87.18,125,operating (capacitor temperature),PASS,37.82,,bf458058,f0d31c22
+a_design_85,C2003,GCM033C71A104KE02D,88.25,125,operating (capacitor temperature),PASS,36.75,,bf458058,f0d31c22
+a_design_85,C2004,GCM033C71A104KE02D,88.28,125,operating (capacitor temperature),PASS,36.72,,bf458058,f0d31c22
+a_design_85,C2005,GCM033C71A104KE02D,88.31,125,operating (capacitor temperature),PASS,36.69,,bf458058,f0d31c22
+a_design_85,C2006,GCM033C71A104KE02D,88.33,125,operating (capacitor temperature),PASS,36.67,,bf458058,f0d31c22
+a_design_85,C2007,GCM155R71C104KA55D,87.77,125,operating (capacitor temperature),PASS,37.23,,bf458058,f0d31c22
+a_design_85,C2008,GCM155R71C104KA55D,88.19,125,operating (capacitor temperature),PASS,36.81,,bf458058,f0d31c22
+a_design_85,C201,GCM155C71A105KE38D,88.32,125,operating (capacitor temperature),PASS,36.68,,bf458058,f0d31c22
+a_design_85,C202,GCM155C71A105KE38D,86.9,125,operating (capacitor temperature),PASS,38.1,,bf458058,f0d31c22
+a_design_85,C203,GCM1555C1H6R0DA16D,88.14,125,operating (capacitor temperature),PASS,36.86,,bf458058,f0d31c22
+a_design_85,C204,GCM1555C1H6R0DA16D,87.81,125,operating (capacitor temperature),PASS,37.19,,bf458058,f0d31c22
+a_design_85,C205,GCM033R71E102KA03D,87.78,125,operating (capacitor temperature),PASS,37.22,,bf458058,f0d31c22
+a_design_85,C206,GCM033R71A103KA03D,87.59,125,operating (capacitor temperature),PASS,37.41,,bf458058,f0d31c22
+a_design_85,C207,GCM033R71E102KA03D,87.15,125,operating (capacitor temperature),PASS,37.85,,bf458058,f0d31c22
+a_design_85,C208,GCM033R71A103KA03D,87.48,125,operating (capacitor temperature),PASS,37.52,,bf458058,f0d31c22
+a_design_85,C209,GCM033R71E102KA03D,87.41,125,operating (capacitor temperature),PASS,37.59,,bf458058,f0d31c22
+a_design_85,C210,GCM033R71A103KA03D,87.22,125,operating (capacitor temperature),PASS,37.78,,bf458058,f0d31c22
+a_design_85,C211,GCM033R71E102KA03D,87.28,125,operating (capacitor temperature),PASS,37.72,,bf458058,f0d31c22
+a_design_85,C212,GCM033R71A103KA03D,87.17,125,operating (capacitor temperature),PASS,37.83,,bf458058,f0d31c22
+a_design_85,C213,GCM033R71E102KA03D,87.6,125,operating (capacitor temperature),PASS,37.4,,bf458058,f0d31c22
+a_design_85,C214,GCM033R71A103KA03D,87.43,125,operating (capacitor temperature),PASS,37.57,,bf458058,f0d31c22
+a_design_85,C215,GCM033R71E102KA03D,87.79,125,operating (capacitor temperature),PASS,37.21,,bf458058,f0d31c22
+a_design_85,C216,GCM033R71A103KA03D,87.67,125,operating (capacitor temperature),PASS,37.33,,bf458058,f0d31c22
+a_design_85,C217,GCM033R71E102KA03D,87.47,125,operating (capacitor temperature),PASS,37.53,,bf458058,f0d31c22
+a_design_85,C218,GCM033R71A103KA03D,87.02,125,operating (capacitor temperature),PASS,37.98,,bf458058,f0d31c22
+a_design_85,C219,GCM033R71E102KA03D,87.35,125,operating (capacitor temperature),PASS,37.65,,bf458058,f0d31c22
+a_design_85,C220,GCM033R71A103KA03D,87.07,125,operating (capacitor temperature),PASS,37.93,,bf458058,f0d31c22
+a_design_85,C221,GCM033R71E102KA03D,87.21,125,operating (capacitor temperature),PASS,37.79,,bf458058,f0d31c22
+a_design_85,C222,GCM033R71A103KA03D,87.2,125,operating (capacitor temperature),PASS,37.8,,bf458058,f0d31c22
+a_design_85,C223,GCM033R71E102KA03D,87.32,125,operating (capacitor temperature),PASS,37.68,,bf458058,f0d31c22
+a_design_85,C224,GCM033R71A103KA03D,87.38,125,operating (capacitor temperature),PASS,37.62,,bf458058,f0d31c22
+a_design_85,C225,GCM033R71A103KA03D,87.35,125,operating (capacitor temperature),PASS,37.65,,bf458058,f0d31c22
+a_design_85,C226,GCM033C71A104KE02D,87.28,125,operating (capacitor temperature),PASS,37.72,,bf458058,f0d31c22
+a_design_85,C227,GCM033R71A103KA03D,87.3,125,operating (capacitor temperature),PASS,37.7,,bf458058,f0d31c22
+a_design_85,C228,GCM033C71A104KE02D,87.1,125,operating (capacitor temperature),PASS,37.9,,bf458058,f0d31c22
+a_design_85,C229,GCM033R71A103KA03D,87.52,125,operating (capacitor temperature),PASS,37.48,,bf458058,f0d31c22
+a_design_85,C230,GCM033C71A104KE02D,87.26,125,operating (capacitor temperature),PASS,37.74,,bf458058,f0d31c22
+a_design_85,C231,GCM033R71A103KA03D,87.77,125,operating (capacitor temperature),PASS,37.23,,bf458058,f0d31c22
+a_design_85,C232,GCM033C71A104KE02D,87.82,125,operating (capacitor temperature),PASS,37.18,,bf458058,f0d31c22
+a_design_85,C233,GCM033R71A103KA03D,87.59,125,operating (capacitor temperature),PASS,37.41,,bf458058,f0d31c22
+a_design_85,C234,GCM033C71A104KE02D,87.45,125,operating (capacitor temperature),PASS,37.55,,bf458058,f0d31c22
+a_design_85,C235,GCM033R71A103KA03D,87.1,125,operating (capacitor temperature),PASS,37.9,,bf458058,f0d31c22
+a_design_85,C236,GCM033C71A104KE02D,87.12,125,operating (capacitor temperature),PASS,37.88,,bf458058,f0d31c22
+a_design_85,C237,GCM033R71A103KA03D,87.35,125,operating (capacitor temperature),PASS,37.65,,bf458058,f0d31c22
+a_design_85,C238,GCM033C71A104KE02D,87.0,125,operating (capacitor temperature),PASS,38.0,,bf458058,f0d31c22
+a_design_85,C239,GCM033R71A103KA03D,87.29,125,operating (capacitor temperature),PASS,37.71,,bf458058,f0d31c22
+a_design_85,C240,GCM033C71A104KE02D,87.11,125,operating (capacitor temperature),PASS,37.89,,bf458058,f0d31c22
+a_design_85,C241,GCM033R71A103KA03D,86.95,125,operating (capacitor temperature),PASS,38.05,,bf458058,f0d31c22
+a_design_85,C242,GCM033C71A104KE02D,87.17,125,operating (capacitor temperature),PASS,37.83,,bf458058,f0d31c22
+a_design_85,C243,GCM033R71A103KA03D,87.13,125,operating (capacitor temperature),PASS,37.87,,bf458058,f0d31c22
+a_design_85,C244,GCM033C71A104KE02D,87.4,125,operating (capacitor temperature),PASS,37.6,,bf458058,f0d31c22
+a_design_85,C245,GCM033R71A103KA03D,87.2,125,operating (capacitor temperature),PASS,37.8,,bf458058,f0d31c22
+a_design_85,C246,GCM033C71A104KE02D,86.9,125,operating (capacitor temperature),PASS,38.1,,bf458058,f0d31c22
+a_design_85,C247,GCM033R71A103KA03D,86.81,125,operating (capacitor temperature),PASS,38.19,,bf458058,f0d31c22
+a_design_85,C248,GCM033C71A104KE02D,86.92,125,operating (capacitor temperature),PASS,38.08,,bf458058,f0d31c22
+a_design_85,C249,GCM155R71C104KA55D,87.54,125,operating (capacitor temperature),PASS,37.46,,bf458058,f0d31c22
+a_design_85,C250,GCM155C71A105KE38D,87.52,125,operating (capacitor temperature),PASS,37.48,,bf458058,f0d31c22
+a_design_85,C251,GRT21BD71A226ME13L,87.73,125,operating (capacitor temperature),PASS,37.27,,bf458058,f0d31c22
+a_design_85,C252,GCM155R71C104KA55D,87.44,125,operating (capacitor temperature),PASS,37.56,,bf458058,f0d31c22
+a_design_85,C253,GCM155C71A105KE38D,87.74,125,operating (capacitor temperature),PASS,37.26,,bf458058,f0d31c22
+a_design_85,C254,GRT21BD71A226ME13L,87.59,125,operating (capacitor temperature),PASS,37.41,,bf458058,f0d31c22
+a_design_85,C255,GCM155C71A105KE38D,87.45,125,operating (capacitor temperature),PASS,37.55,,bf458058,f0d31c22
+a_design_85,C256,GCM155C71A105KE38D,87.58,125,operating (capacitor temperature),PASS,37.42,,bf458058,f0d31c22
+a_design_85,C257,GCM21BR71A106KE22L,88.19,125,operating (capacitor temperature),PASS,36.81,,bf458058,f0d31c22
+a_design_85,C258,GCM155C71A105KE38D,87.34,125,operating (capacitor temperature),PASS,37.66,,bf458058,f0d31c22
+a_design_85,C259,GCM21BR71A106KE22L,87.53,125,operating (capacitor temperature),PASS,37.47,,bf458058,f0d31c22
+a_design_85,C260,GCM155C71A105KE38D,88.18,125,operating (capacitor temperature),PASS,36.82,,bf458058,f0d31c22
+a_design_85,C261,GCM21BR71A106KE22L,87.98,125,operating (capacitor temperature),PASS,37.02,,bf458058,f0d31c22
+a_design_85,C262,GCM21BR71A106KE22L,87.85,125,operating (capacitor temperature),PASS,37.15,,bf458058,f0d31c22
+a_design_85,C263,GCM155R71C104KA55D,87.95,125,operating (capacitor temperature),PASS,37.05,,bf458058,f0d31c22
+a_design_85,C264,GCM155R71H103KA55D,87.93,125,operating (capacitor temperature),PASS,37.07,,bf458058,f0d31c22
+a_design_85,C265,GCM155R71E223KA55D,87.72,125,operating (capacitor temperature),PASS,37.28,,bf458058,f0d31c22
+a_design_85,C266,GCM155R71E104KE02D,87.83,125,operating (capacitor temperature),PASS,37.17,,bf458058,f0d31c22
+a_design_85,C267,GRT21BC71E106KE13L,87.71,125,operating (capacitor temperature),PASS,37.29,,bf458058,f0d31c22
+a_design_85,C268,GRT21BD71A226ME13L,87.63,125,operating (capacitor temperature),PASS,37.37,,bf458058,f0d31c22
+a_design_85,C269,GRT21BD71A226ME13L,87.47,125,operating (capacitor temperature),PASS,37.53,,bf458058,f0d31c22
+a_design_85,C270,GCM155R71H103KA55D,88.43,125,operating (capacitor temperature),PASS,36.57,,bf458058,f0d31c22
+a_design_85,C271,GRT21BD71A226ME13L,87.55,125,operating (capacitor temperature),PASS,37.45,,bf458058,f0d31c22
+a_design_85,C272,GRT21BD71A226ME13L,87.55,125,operating (capacitor temperature),PASS,37.45,,bf458058,f0d31c22
+a_design_85,C273,GCM21BR71A106KE22L,87.56,125,operating (capacitor temperature),PASS,37.44,,bf458058,f0d31c22
+a_design_85,C274,GCM1555C1H100JA16D,88.16,125,operating (capacitor temperature),PASS,36.84,,bf458058,f0d31c22
+a_design_85,C275,GRT21BD71A226ME13L,87.56,125,operating (capacitor temperature),PASS,37.44,,bf458058,f0d31c22
+a_design_85,C276,GCM155R71H103KA55D,89.05,125,operating (capacitor temperature),PASS,35.95,,bf458058,f0d31c22
+a_design_85,C277,GRT21BD71A226ME13L,87.76,125,operating (capacitor temperature),PASS,37.24,,bf458058,f0d31c22
+a_design_85,C278,GRT21BD71A226ME13L,87.31,125,operating (capacitor temperature),PASS,37.69,,bf458058,f0d31c22
+a_design_85,C279,GRT21BD71A226ME13L,87.36,125,operating (capacitor temperature),PASS,37.64,,bf458058,f0d31c22
+a_design_85,C280,GCM1555C1H100JA16D,89.1,125,operating (capacitor temperature),PASS,35.9,,bf458058,f0d31c22
+a_design_85,C3001,GCM188R71H104KA57D,91.97,125,operating (capacitor temperature),PASS,33.03,,bf458058,f0d31c22
+a_design_85,C3002,GCM188R71H103KA37D,91.91,125,operating (capacitor temperature),PASS,33.09,,bf458058,f0d31c22
+a_design_85,C3003,GCM033C71A104KE02D,91.82,125,operating (capacitor temperature),PASS,33.18,,bf458058,f0d31c22
+a_design_85,C3004,GCM033C71A104KE02D,91.83,125,operating (capacitor temperature),PASS,33.17,,bf458058,f0d31c22
+a_design_85,C3005,GCM033C71A104KE02D,91.75,125,operating (capacitor temperature),PASS,33.25,,bf458058,f0d31c22
+a_design_85,C3006,GCM033C71A104KE02D,91.79,125,operating (capacitor temperature),PASS,33.21,,bf458058,f0d31c22
+a_design_85,C3007,GCM155R71C104KA55D,91.1,125,operating (capacitor temperature),PASS,33.9,,bf458058,f0d31c22
+a_design_85,C3008,GCM155R71C104KA55D,91.03,125,operating (capacitor temperature),PASS,33.97,,bf458058,f0d31c22
+a_design_85,C3009,GRT21BD71A226ME13L,90.56,125,operating (capacitor temperature),PASS,34.44,,bf458058,f0d31c22
+a_design_85,C3010,GCM155R71C104KA55D,91.19,125,operating (capacitor temperature),PASS,33.81,,bf458058,f0d31c22
+a_design_85,C3011,KEMET T598D157M010ATE045,91.81,125,Tc (category temperature),PASS,33.19,,bf458058,f0d31c22
+a_design_85,C3012,GCM155R71C104KA55D,91.3,125,operating (capacitor temperature),PASS,33.7,,bf458058,f0d31c22
+a_design_85,C3013,GCM155R71C104KA55D,90.24,125,operating (capacitor temperature),PASS,34.76,,bf458058,f0d31c22
+a_design_85,C4001,GCM188R71H104KA57D,92.23,125,operating (capacitor temperature),PASS,32.77,,bf458058,f0d31c22
+a_design_85,C4002,GCM188R71H103KA37D,92.12,125,operating (capacitor temperature),PASS,32.88,,bf458058,f0d31c22
+a_design_85,C4003,GCM033C71A104KE02D,92.7,125,operating (capacitor temperature),PASS,32.3,,bf458058,f0d31c22
+a_design_85,C4004,GCM033C71A104KE02D,92.71,125,operating (capacitor temperature),PASS,32.29,,bf458058,f0d31c22
+a_design_85,C4005,GCM033C71A104KE02D,92.74,125,operating (capacitor temperature),PASS,32.26,,bf458058,f0d31c22
+a_design_85,C4006,GCM033C71A104KE02D,92.74,125,operating (capacitor temperature),PASS,32.26,,bf458058,f0d31c22
+a_design_85,C4007,GCM155R71C104KA55D,91.73,125,operating (capacitor temperature),PASS,33.27,,bf458058,f0d31c22
+a_design_85,C4008,GCM155R71C104KA55D,91.88,125,operating (capacitor temperature),PASS,33.12,,bf458058,f0d31c22
+a_design_85,C4009,GRT21BD71A226ME13L,91.54,125,operating (capacitor temperature),PASS,33.46,,bf458058,f0d31c22
+a_design_85,C4010,GCM155R71C104KA55D,91.11,125,operating (capacitor temperature),PASS,33.89,,bf458058,f0d31c22
+a_design_85,C4011,KEMET T598D157M010ATE045,92.11,125,Tc (category temperature),PASS,32.89,,bf458058,f0d31c22
+a_design_85,C4012,GCM155R71C104KA55D,92.46,125,operating (capacitor temperature),PASS,32.54,,bf458058,f0d31c22
+a_design_85,C4013,GCM155R71C104KA55D,90.93,125,operating (capacitor temperature),PASS,34.07,,bf458058,f0d31c22
+a_design_85,C5001,GCM188R71H104KA57D,91.74,125,operating (capacitor temperature),PASS,33.26,,bf458058,f0d31c22
+a_design_85,C5002,GCM188R71H103KA37D,91.67,125,operating (capacitor temperature),PASS,33.33,,bf458058,f0d31c22
+a_design_85,C5003,GCM033C71A104KE02D,92.29,125,operating (capacitor temperature),PASS,32.71,,bf458058,f0d31c22
+a_design_85,C5004,GCM033C71A104KE02D,92.31,125,operating (capacitor temperature),PASS,32.69,,bf458058,f0d31c22
+a_design_85,C5005,GCM033C71A104KE02D,92.35,125,operating (capacitor temperature),PASS,32.65,,bf458058,f0d31c22
+a_design_85,C5006,GCM033C71A104KE02D,92.35,125,operating (capacitor temperature),PASS,32.65,,bf458058,f0d31c22
+a_design_85,C5007,GCM155R71C104KA55D,91.29,125,operating (capacitor temperature),PASS,33.71,,bf458058,f0d31c22
+a_design_85,C5008,GCM155R71C104KA55D,91.75,125,operating (capacitor temperature),PASS,33.25,,bf458058,f0d31c22
+a_design_85,C5009,GRT21BD71A226ME13L,91.36,125,operating (capacitor temperature),PASS,33.64,,bf458058,f0d31c22
+a_design_85,C5010,GCM155R71C104KA55D,90.61,125,operating (capacitor temperature),PASS,34.39,,bf458058,f0d31c22
+a_design_85,C5011,KEMET T598D157M010ATE045,91.78,125,Tc (category temperature),PASS,33.22,,bf458058,f0d31c22
+a_design_85,C5012,GCM155R71C104KA55D,92.48,125,operating (capacitor temperature),PASS,32.52,,bf458058,f0d31c22
+a_design_85,C5013,GCM155R71C104KA55D,90.94,125,operating (capacitor temperature),PASS,34.06,,bf458058,f0d31c22
+a_design_85,C6001,GCM188R71H104KA57D,93.33,125,operating (capacitor temperature),PASS,31.67,,bf458058,f0d31c22
+a_design_85,C6002,GCM188R71H103KA37D,93.28,125,operating (capacitor temperature),PASS,31.72,,bf458058,f0d31c22
+a_design_85,C6003,GCM033C71A104KE02D,93.09,125,operating (capacitor temperature),PASS,31.91,,bf458058,f0d31c22
+a_design_85,C6004,GCM033C71A104KE02D,93.09,125,operating (capacitor temperature),PASS,31.91,,bf458058,f0d31c22
+a_design_85,C6005,GCM033C71A104KE02D,93.03,125,operating (capacitor temperature),PASS,31.97,,bf458058,f0d31c22
+a_design_85,C6006,GCM033C71A104KE02D,93.05,125,operating (capacitor temperature),PASS,31.95,,bf458058,f0d31c22
+a_design_85,C6007,GCM155R71C104KA55D,92.33,125,operating (capacitor temperature),PASS,32.67,,bf458058,f0d31c22
+a_design_85,C6008,GCM155R71C104KA55D,92.34,125,operating (capacitor temperature),PASS,32.66,,bf458058,f0d31c22
+a_design_85,C6009,GRT21BD71A226ME13L,91.65,125,operating (capacitor temperature),PASS,33.35,,bf458058,f0d31c22
+a_design_85,C6010,GCM155R71C104KA55D,92.42,125,operating (capacitor temperature),PASS,32.58,,bf458058,f0d31c22
+a_design_85,C6011,KEMET T598D157M010ATE045,93.12,125,Tc (category temperature),PASS,31.88,,bf458058,f0d31c22
+a_design_85,C6012,GCM155R71C104KA55D,92.44,125,operating (capacitor temperature),PASS,32.56,,bf458058,f0d31c22
+a_design_85,C6013,GCM155R71C104KA55D,91.37,125,operating (capacitor temperature),PASS,33.63,,bf458058,f0d31c22
+a_design_85,C7001,GCM188R71H104KA57D,93.96,125,operating (capacitor temperature),PASS,31.04,,bf458058,f0d31c22
+a_design_85,C7002,GCM188R71H103KA37D,93.86,125,operating (capacitor temperature),PASS,31.14,,bf458058,f0d31c22
+a_design_85,C7003,GCM033C71A104KE02D,94.21,125,operating (capacitor temperature),PASS,30.79,,bf458058,f0d31c22
+a_design_85,C7004,GCM033C71A104KE02D,94.24,125,operating (capacitor temperature),PASS,30.76,,bf458058,f0d31c22
+a_design_85,C7005,GCM033C71A104KE02D,94.23,125,operating (capacitor temperature),PASS,30.77,,bf458058,f0d31c22
+a_design_85,C7006,GCM033C71A104KE02D,94.24,125,operating (capacitor temperature),PASS,30.76,,bf458058,f0d31c22
+a_design_85,C7007,GCM155R71C104KA55D,93.31,125,operating (capacitor temperature),PASS,31.69,,bf458058,f0d31c22
+a_design_85,C7008,GCM155R71C104KA55D,93.39,125,operating (capacitor temperature),PASS,31.61,,bf458058,f0d31c22
+a_design_85,C7009,GRT21BD71A226ME13L,92.91,125,operating (capacitor temperature),PASS,32.09,,bf458058,f0d31c22
+a_design_85,C7010,GCM155R71C104KA55D,92.38,125,operating (capacitor temperature),PASS,32.62,,bf458058,f0d31c22
+a_design_85,C7011,KEMET T598D157M010ATE045,93.82,125,Tc (category temperature),PASS,31.18,,bf458058,f0d31c22
+a_design_85,C7012,GCM155R71C104KA55D,93.95,125,operating (capacitor temperature),PASS,31.05,,bf458058,f0d31c22
+a_design_85,C7013,GCM155R71C104KA55D,92.39,125,operating (capacitor temperature),PASS,32.61,,bf458058,f0d31c22
+a_design_85,C8001,GCM188R71H104KA57D,93.45,125,operating (capacitor temperature),PASS,31.55,,bf458058,f0d31c22
+a_design_85,C8002,GCM188R71H103KA37D,93.35,125,operating (capacitor temperature),PASS,31.65,,bf458058,f0d31c22
+a_design_85,C8003,GCM033C71A104KE02D,94.38,125,operating (capacitor temperature),PASS,30.62,,bf458058,f0d31c22
+a_design_85,C8004,GCM033C71A104KE02D,94.4,125,operating (capacitor temperature),PASS,30.6,,bf458058,f0d31c22
+a_design_85,C8005,GCM033C71A104KE02D,94.4,125,operating (capacitor temperature),PASS,30.6,,bf458058,f0d31c22
+a_design_85,C8006,GCM033C71A104KE02D,94.42,125,operating (capacitor temperature),PASS,30.58,,bf458058,f0d31c22
+a_design_85,C8007,GCM155R71C104KA55D,93.54,125,operating (capacitor temperature),PASS,31.46,,bf458058,f0d31c22
+a_design_85,C8008,GCM155R71C104KA55D,93.98,125,operating (capacitor temperature),PASS,31.02,,bf458058,f0d31c22
+a_design_85,C8009,GRT21BD71A226ME13L,93.5,125,operating (capacitor temperature),PASS,31.5,,bf458058,f0d31c22
+a_design_85,C8010,GCM155R71C104KA55D,92.83,125,operating (capacitor temperature),PASS,32.17,,bf458058,f0d31c22
+a_design_85,C8011,KEMET T598D157M010ATE045,93.48,125,Tc (category temperature),PASS,31.52,,bf458058,f0d31c22
+a_design_85,C8012,GCM155R71C104KA55D,93.74,125,operating (capacitor temperature),PASS,31.26,,bf458058,f0d31c22
+a_design_85,C8013,GCM155R71C104KA55D,93.23,125,operating (capacitor temperature),PASS,31.77,,bf458058,f0d31c22
+a_design_85,C901,GCM155R71C104KA55D,87.64,125,operating (capacitor temperature),PASS,37.36,,bf458058,f0d31c22
+a_design_85,C902,GCM155R71C104KA55D,87.57,125,operating (capacitor temperature),PASS,37.43,,bf458058,f0d31c22
+a_design_85,D101,TPD4E02B04QDQARQ1,87.68,125,Ta,PASS,37.32,,bf458058,f0d31c22
+a_design_85,D102,TPD4E02B04QDQARQ1,87.52,125,Ta,PASS,37.48,,bf458058,f0d31c22
+a_design_85,D103,TPD4E05U06QDQARQ1,87.62,125,Ta,PASS,37.38,,bf458058,f0d31c22
+a_design_85,D104,TPD1E10B06QDPYRQ1,87.55,125,Ta,PASS,37.45,,bf458058,f0d31c22
+a_design_85,D201,TPD4E02B04QDQARQ1,87.41,125,Ta,PASS,37.59,,bf458058,f0d31c22
+a_design_85,D202,TPD4E02B04QDQARQ1,87.35,125,Ta,PASS,37.65,,bf458058,f0d31c22
+a_design_85,D203,TPD4E05U06QDQARQ1,87.39,125,Ta,PASS,37.61,,bf458058,f0d31c22
+a_design_85,D204,TPD1E10B06QDPYRQ1,87.21,125,Ta,PASS,37.79,,bf458058,f0d31c22
+a_design_85,D301,TPD4E02B04QDQARQ1,91.51,125,Ta,PASS,33.49,,bf458058,f0d31c22
+a_design_85,D302,TPD4E02B04QDQARQ1,91.29,125,Ta,PASS,33.71,,bf458058,f0d31c22
+a_design_85,D303,TPD4E05U06QDQARQ1,91.41,125,Ta,PASS,33.59,,bf458058,f0d31c22
+a_design_85,D304,TPD1E10B06QDPYRQ1,91.72,125,Ta,PASS,33.28,,bf458058,f0d31c22
+a_design_85,D401,TPD4E02B04QDQARQ1,92.19,125,Ta,PASS,32.81,,bf458058,f0d31c22
+a_design_85,D402,TPD4E02B04QDQARQ1,92.19,125,Ta,PASS,32.81,,bf458058,f0d31c22
+a_design_85,D403,TPD4E05U06QDQARQ1,92.16,125,Ta,PASS,32.84,,bf458058,f0d31c22
+a_design_85,D404,TPD1E10B06QDPYRQ1,92.07,125,Ta,PASS,32.93,,bf458058,f0d31c22
+a_design_85,D501,TPD4E02B04QDQARQ1,91.85,125,Ta,PASS,33.15,,bf458058,f0d31c22
+a_design_85,D502,TPD4E02B04QDQARQ1,92.1,125,Ta,PASS,32.9,,bf458058,f0d31c22
+a_design_85,D503,TPD4E05U06QDQARQ1,91.98,125,Ta,PASS,33.02,,bf458058,f0d31c22
+a_design_85,D504,TPD1E10B06QDPYRQ1,91.81,125,Ta,PASS,33.19,,bf458058,f0d31c22
+a_design_85,D601,TPD4E02B04QDQARQ1,92.74,125,Ta,PASS,32.26,,bf458058,f0d31c22
+a_design_85,D602,TPD4E02B04QDQARQ1,92.53,125,Ta,PASS,32.47,,bf458058,f0d31c22
+a_design_85,D603,TPD4E05U06QDQARQ1,92.65,125,Ta,PASS,32.35,,bf458058,f0d31c22
+a_design_85,D604,TPD1E10B06QDPYRQ1,92.21,125,Ta,PASS,32.79,,bf458058,f0d31c22
+a_design_85,D701,TPD4E02B04QDQARQ1,93.74,125,Ta,PASS,31.26,,bf458058,f0d31c22
+a_design_85,D702,TPD4E02B04QDQARQ1,93.64,125,Ta,PASS,31.36,,bf458058,f0d31c22
+a_design_85,D703,TPD4E05U06QDQARQ1,93.69,125,Ta,PASS,31.31,,bf458058,f0d31c22
+a_design_85,D704,TPD1E10B06QDPYRQ1,93.72,125,Ta,PASS,31.28,,bf458058,f0d31c22
+a_design_85,D801,TPD4E02B04QDQARQ1,93.87,125,Ta,PASS,31.13,,bf458058,f0d31c22
+a_design_85,D802,TPD4E02B04QDQARQ1,94.01,125,Ta,PASS,30.99,,bf458058,f0d31c22
+a_design_85,D803,TPD4E05U06QDQARQ1,93.94,125,Ta,PASS,31.06,,bf458058,f0d31c22
+a_design_85,D804,TPD1E10B06QDPYRQ1,94.3,125,Ta,PASS,30.7,,bf458058,f0d31c22
+a_design_85,D9,SMBJ6.0A,88.01,150,Tj,PASS,61.99,,bf458058,f0d31c22
+a_design_85,FB101,Murata BLM21PG221SN1D,87.43,125,Ta (operating),PASS,37.57,,bf458058,f0d31c22
+a_design_85,FB102,Murata BLM21PG221SN1D,87.56,125,Ta (operating),PASS,37.44,,bf458058,f0d31c22
+a_design_85,FB201,Murata BLM21PG221SN1D,87.81,125,Ta (operating),PASS,37.19,,bf458058,f0d31c22
+a_design_85,FB202,Murata BLM21PG221SN1D,87.62,125,Ta (operating),PASS,37.38,,bf458058,f0d31c22
+a_design_85,J1,Molex 105450-0101,87.46,85,operating (ambient/terminal not stated),FAIL,-2.46,,bf458058,f0d31c22
+a_design_85,J10,Molex 43045-2012,87.75,105,"operating, includes 30 K contact rise",PASS,17.25,,bf458058,f0d31c22
+a_design_85,J11,Molex 43045-1412,92.65,105,"operating, includes 30 K contact rise",PASS,12.35,,bf458058,f0d31c22
+a_design_85,J2,Molex 105450-0101,87.19,85,operating (ambient/terminal not stated),FAIL,-2.19,,bf458058,f0d31c22
+a_design_85,J3,Molex 105450-0101,91.57,85,operating (ambient/terminal not stated),FAIL,-6.57,,bf458058,f0d31c22
+a_design_85,J4,Molex 105450-0101,92.52,85,operating (ambient/terminal not stated),FAIL,-7.52,,bf458058,f0d31c22
+a_design_85,J5,Molex 105450-0101,92.4,85,operating (ambient/terminal not stated),FAIL,-7.4,,bf458058,f0d31c22
+a_design_85,J6,Molex 105450-0101,92.81,85,operating (ambient/terminal not stated),FAIL,-7.81,,bf458058,f0d31c22
+a_design_85,J7,Molex 105450-0101,93.71,85,operating (ambient/terminal not stated),FAIL,-8.71,,bf458058,f0d31c22
+a_design_85,J8,Molex 105450-0101,94.3,85,operating (ambient/terminal not stated),FAIL,-9.3,,bf458058,f0d31c22
+a_design_85,J9,Molex 43045-0412,89.71,105,"operating, includes 30 K contact rise",PASS,15.29,,bf458058,f0d31c22
+a_design_85,L101,Coilcraft XEL4030-471MEB,88.85,125,Ta,PASS,36.15,,bf458058,f0d31c22
+a_design_85,L102,Coilcraft XEL4030-471MEB,89.8,125,Ta,PASS,35.2,,bf458058,f0d31c22
+a_design_85,L201,Coilcraft XEL4030-471MEB,88.86,125,Ta,PASS,36.14,,bf458058,f0d31c22
+a_design_85,L202,Coilcraft XEL4030-471MEB,89.88,125,Ta,PASS,35.12,,bf458058,f0d31c22
+a_design_85,R1001,ERJ3EKF1004V,87.32,155,Tc (category),PASS,67.68,,bf458058,f0d31c22
+a_design_85,R1002,ERJ-PA2D8873X,88.12,155,Tc (category),PASS,66.88,,bf458058,f0d31c22
+a_design_85,R1003,ERJ2RKF2003X,87.75,155,Tc (category),PASS,67.25,,bf458058,f0d31c22
+a_design_85,R101,ERJ2RKF1002X,87.29,155,Tc (category),PASS,67.71,,bf458058,f0d31c22
+a_design_85,R102,ERJ2RKF1002X,87.18,155,Tc (category),PASS,67.82,,bf458058,f0d31c22
+a_design_85,R103,ERJ2RKF1002X,88.63,155,Tc (category),PASS,66.37,,bf458058,f0d31c22
+a_design_85,R104,ERJ2RKF1002X,87.26,155,Tc (category),PASS,67.74,,bf458058,f0d31c22
+a_design_85,R105,ERJ2RKF1002X,87.26,155,Tc (category),PASS,67.74,,bf458058,f0d31c22
+a_design_85,R106,ERJ2RKF1002X,87.21,155,Tc (category),PASS,67.79,,bf458058,f0d31c22
+a_design_85,R107,ERJ2RKF1002X,88.36,155,Tc (category),PASS,66.64,,bf458058,f0d31c22
+a_design_85,R108,ERJ2RKF1002X,87.52,155,Tc (category),PASS,67.48,,bf458058,f0d31c22
+a_design_85,R109,ERJ2RKF1002X,87.64,155,Tc (category),PASS,67.36,,bf458058,f0d31c22
+a_design_85,R110,ERJ2RKF1002X,87.46,155,Tc (category),PASS,67.54,,bf458058,f0d31c22
+a_design_85,R111,ERJ2RKF1002X,87.94,155,Tc (category),PASS,67.06,,bf458058,f0d31c22
+a_design_85,R112,ERJ2RKF1002X,87.8,155,Tc (category),PASS,67.2,,bf458058,f0d31c22
+a_design_85,R113,ERJ2RKF1002X,87.23,155,Tc (category),PASS,67.77,,bf458058,f0d31c22
+a_design_85,R114,ERJ2RKF1002X,87.4,155,Tc (category),PASS,67.6,,bf458058,f0d31c22
+a_design_85,R115,ERJ2RKF1002X,87.29,155,Tc (category),PASS,67.71,,bf458058,f0d31c22
+a_design_85,R116,ERJ2RKF1002X,87.36,155,Tc (category),PASS,67.64,,bf458058,f0d31c22
+a_design_85,R117,ERJ2RKF1002X,87.28,155,Tc (category),PASS,67.72,,bf458058,f0d31c22
+a_design_85,R118,ERJ2RKF6041X,87.31,155,Tc (category),PASS,67.69,,bf458058,f0d31c22
+a_design_85,R119,ERJ2RKF2000X,87.22,155,Tc (category),PASS,67.78,,bf458058,f0d31c22
+a_design_85,R120,ERJ2RKF2202X,87.25,155,Tc (category),PASS,67.75,,bf458058,f0d31c22
+a_design_85,R121,ERJ2RKF1002X,87.2,155,Tc (category),PASS,67.8,,bf458058,f0d31c22
+a_design_85,R122,ERJ2RKF1002X,87.16,155,Tc (category),PASS,67.84,,bf458058,f0d31c22
+a_design_85,R123,ERJ2GE0R00X,87.17,155,Tc (category),PASS,67.83,,bf458058,f0d31c22
+a_design_85,R124,ERJ2GE0R00X,87.18,155,Tc (category),PASS,67.82,,bf458058,f0d31c22
+a_design_85,R125,ERJ2RKF9092X,88.3,155,Tc (category),PASS,66.7,,bf458058,f0d31c22
+a_design_85,R126,ERJ2RKF6981X,87.93,155,Tc (category),PASS,67.07,,bf458058,f0d31c22
+a_design_85,R127,ERJ2RKF2002X,88.26,155,Tc (category),PASS,66.74,,bf458058,f0d31c22
+a_design_85,R128,ERJ2RKF4422X,88.14,155,Tc (category),PASS,66.86,,bf458058,f0d31c22
+a_design_85,R129,ERJ2RKF6802X,87.76,155,Tc (category),PASS,67.24,,bf458058,f0d31c22
+a_design_85,R130,ERJ2RKF6802X,87.94,155,Tc (category),PASS,67.06,,bf458058,f0d31c22
+a_design_85,R131,ERJ2RKF8872X,87.94,155,Tc (category),PASS,67.06,,bf458058,f0d31c22
+a_design_85,R132,ERJ2RKF1962X,88.1,155,Tc (category),PASS,66.9,,bf458058,f0d31c22
+a_design_85,R2001,ERJ3EKF1004V,86.93,155,Tc (category),PASS,68.07,,bf458058,f0d31c22
+a_design_85,R2002,ERJ-PA2D8873X,88.08,155,Tc (category),PASS,66.92,,bf458058,f0d31c22
+a_design_85,R2003,ERJ2RKF2003X,87.44,155,Tc (category),PASS,67.56,,bf458058,f0d31c22
+a_design_85,R201,ERJ2RKF1002X,87.85,155,Tc (category),PASS,67.15,,bf458058,f0d31c22
+a_design_85,R202,ERJ2RKF1002X,87.49,155,Tc (category),PASS,67.51,,bf458058,f0d31c22
+a_design_85,R203,ERJ2RKF1002X,88.79,155,Tc (category),PASS,66.21,,bf458058,f0d31c22
+a_design_85,R204,ERJ2RKF1002X,87.92,155,Tc (category),PASS,67.08,,bf458058,f0d31c22
+a_design_85,R205,ERJ2RKF1002X,87.76,155,Tc (category),PASS,67.24,,bf458058,f0d31c22
+a_design_85,R206,ERJ2RKF1002X,87.62,155,Tc (category),PASS,67.38,,bf458058,f0d31c22
+a_design_85,R207,ERJ2RKF1002X,88.45,155,Tc (category),PASS,66.55,,bf458058,f0d31c22
+a_design_85,R208,ERJ2RKF1002X,87.56,155,Tc (category),PASS,67.44,,bf458058,f0d31c22
+a_design_85,R209,ERJ2RKF1002X,88.08,155,Tc (category),PASS,66.92,,bf458058,f0d31c22
+a_design_85,R210,ERJ2RKF1002X,87.97,155,Tc (category),PASS,67.03,,bf458058,f0d31c22
+a_design_85,R211,ERJ2RKF1002X,88.3,155,Tc (category),PASS,66.7,,bf458058,f0d31c22
+a_design_85,R212,ERJ2RKF1002X,87.79,155,Tc (category),PASS,67.21,,bf458058,f0d31c22
+a_design_85,R213,ERJ2RKF1002X,87.9,155,Tc (category),PASS,67.1,,bf458058,f0d31c22
+a_design_85,R214,ERJ2RKF1002X,87.42,155,Tc (category),PASS,67.58,,bf458058,f0d31c22
+a_design_85,R215,ERJ2RKF1002X,87.34,155,Tc (category),PASS,67.66,,bf458058,f0d31c22
+a_design_85,R216,ERJ2RKF1002X,87.44,155,Tc (category),PASS,67.56,,bf458058,f0d31c22
+a_design_85,R217,ERJ2RKF1002X,87.33,155,Tc (category),PASS,67.67,,bf458058,f0d31c22
+a_design_85,R218,ERJ2RKF6041X,87.47,155,Tc (category),PASS,67.53,,bf458058,f0d31c22
+a_design_85,R219,ERJ2RKF2000X,87.83,155,Tc (category),PASS,67.17,,bf458058,f0d31c22
+a_design_85,R220,ERJ2RKF2202X,87.94,155,Tc (category),PASS,67.06,,bf458058,f0d31c22
+a_design_85,R221,ERJ2RKF1002X,87.42,155,Tc (category),PASS,67.58,,bf458058,f0d31c22
+a_design_85,R222,ERJ2RKF1002X,87.45,155,Tc (category),PASS,67.55,,bf458058,f0d31c22
+a_design_85,R223,ERJ2GE0R00X,87.55,155,Tc (category),PASS,67.45,,bf458058,f0d31c22
+a_design_85,R224,ERJ2GE0R00X,87.39,155,Tc (category),PASS,67.61,,bf458058,f0d31c22
+a_design_85,R225,ERJ2RKF9092X,87.7,155,Tc (category),PASS,67.3,,bf458058,f0d31c22
+a_design_85,R226,ERJ2RKF6981X,87.56,155,Tc (category),PASS,67.44,,bf458058,f0d31c22
+a_design_85,R227,ERJ2RKF2002X,87.57,155,Tc (category),PASS,67.43,,bf458058,f0d31c22
+a_design_85,R228,ERJ2RKF4422X,87.58,155,Tc (category),PASS,67.42,,bf458058,f0d31c22
+a_design_85,R229,ERJ2RKF6802X,87.81,155,Tc (category),PASS,67.19,,bf458058,f0d31c22
+a_design_85,R230,ERJ2RKF6802X,87.71,155,Tc (category),PASS,67.29,,bf458058,f0d31c22
+a_design_85,R231,ERJ2RKF8872X,88.09,155,Tc (category),PASS,66.91,,bf458058,f0d31c22
+a_design_85,R232,ERJ2RKF1962X,88.17,155,Tc (category),PASS,66.83,,bf458058,f0d31c22
+a_design_85,R3001,ERJ3EKF1004V,92.01,155,Tc (category),PASS,62.99,,bf458058,f0d31c22
+a_design_85,R3002,ERJ-PA2D8873X,91.2,155,Tc (category),PASS,63.8,,bf458058,f0d31c22
+a_design_85,R3003,ERJ2RKF2003X,90.07,155,Tc (category),PASS,64.93,,bf458058,f0d31c22
+a_design_85,R3004,ERJ2RKF4701X,90.24,155,Tc (category),PASS,64.76,,bf458058,f0d31c22
+a_design_85,R3005,ERJ2RKF2003X,89.75,155,Tc (category),PASS,65.25,,bf458058,f0d31c22
+a_design_85,R3006,ERJ2RKF6492X,87.27,155,Tc (category),PASS,67.73,,bf458058,f0d31c22
+a_design_85,R3007,ERJ6ENF1501V,92.67,155,Tc (category),PASS,62.33,,bf458058,f0d31c22
+a_design_85,R3008,ERJ2RKF1002X,87.58,155,Tc (category),PASS,67.42,,bf458058,f0d31c22
+a_design_85,R3009,ERJ2RKF1003X,87.19,155,Tc (category),PASS,67.81,,bf458058,f0d31c22
+a_design_85,R3010,ERJ2RKF1002X,87.43,155,Tc (category),PASS,67.57,,bf458058,f0d31c22
+a_design_85,R4001,ERJ3EKF1004V,92.14,155,Tc (category),PASS,62.86,,bf458058,f0d31c22
+a_design_85,R4002,ERJ-PA2D8873X,90.61,155,Tc (category),PASS,64.39,,bf458058,f0d31c22
+a_design_85,R4003,ERJ2RKF2003X,90.62,155,Tc (category),PASS,64.38,,bf458058,f0d31c22
+a_design_85,R4004,ERJ2RKF4701X,90.61,155,Tc (category),PASS,64.39,,bf458058,f0d31c22
+a_design_85,R4005,ERJ2RKF2003X,90.46,155,Tc (category),PASS,64.54,,bf458058,f0d31c22
+a_design_85,R4006,ERJ2RKF6492X,87.27,155,Tc (category),PASS,67.73,,bf458058,f0d31c22
+a_design_85,R4007,ERJ6ENF1501V,94.96,155,Tc (category),PASS,60.04,,bf458058,f0d31c22
+a_design_85,R4008,ERJ2RKF1002X,87.25,155,Tc (category),PASS,67.75,,bf458058,f0d31c22
+a_design_85,R4009,ERJ2RKF1003X,87.33,155,Tc (category),PASS,67.67,,bf458058,f0d31c22
+a_design_85,R4010,ERJ2RKF1002X,87.42,155,Tc (category),PASS,67.58,,bf458058,f0d31c22
+a_design_85,R5001,ERJ3EKF1004V,91.82,155,Tc (category),PASS,63.18,,bf458058,f0d31c22
+a_design_85,R5002,ERJ-PA2D8873X,90.54,155,Tc (category),PASS,64.46,,bf458058,f0d31c22
+a_design_85,R5003,ERJ2RKF2003X,90.7,155,Tc (category),PASS,64.3,,bf458058,f0d31c22
+a_design_85,R5004,ERJ2RKF4701X,90.35,155,Tc (category),PASS,64.65,,bf458058,f0d31c22
+a_design_85,R5005,ERJ2RKF2003X,90.39,155,Tc (category),PASS,64.61,,bf458058,f0d31c22
+a_design_85,R5006,ERJ2RKF6492X,87.5,155,Tc (category),PASS,67.5,,bf458058,f0d31c22
+a_design_85,R5007,ERJ6ENF1501V,94.96,155,Tc (category),PASS,60.04,,bf458058,f0d31c22
+a_design_85,R5008,ERJ2RKF1002X,87.48,155,Tc (category),PASS,67.52,,bf458058,f0d31c22
+a_design_85,R5009,ERJ2RKF1003X,87.88,155,Tc (category),PASS,67.12,,bf458058,f0d31c22
+a_design_85,R5010,ERJ2RKF1002X,87.32,155,Tc (category),PASS,67.68,,bf458058,f0d31c22
+a_design_85,R6001,ERJ3EKF1004V,93.44,155,Tc (category),PASS,61.56,,bf458058,f0d31c22
+a_design_85,R6002,ERJ-PA2D8873X,92.67,155,Tc (category),PASS,62.33,,bf458058,f0d31c22
+a_design_85,R6003,ERJ2RKF2003X,91.2,155,Tc (category),PASS,63.8,,bf458058,f0d31c22
+a_design_85,R6004,ERJ2RKF4701X,91.32,155,Tc (category),PASS,63.68,,bf458058,f0d31c22
+a_design_85,R6005,ERJ2RKF2003X,90.96,155,Tc (category),PASS,64.04,,bf458058,f0d31c22
+a_design_85,R6006,ERJ2RKF6492X,87.98,155,Tc (category),PASS,67.02,,bf458058,f0d31c22
+a_design_85,R6007,ERJ6ENF1501V,93.44,155,Tc (category),PASS,61.56,,bf458058,f0d31c22
+a_design_85,R6008,ERJ2RKF1002X,88.07,155,Tc (category),PASS,66.93,,bf458058,f0d31c22
+a_design_85,R6009,ERJ2RKF1003X,87.99,155,Tc (category),PASS,67.01,,bf458058,f0d31c22
+a_design_85,R6010,ERJ2RKF1002X,88.0,155,Tc (category),PASS,67.0,,bf458058,f0d31c22
+a_design_85,R7001,ERJ3EKF1004V,93.89,155,Tc (category),PASS,61.11,,bf458058,f0d31c22
+a_design_85,R7002,ERJ-PA2D8873X,92.12,155,Tc (category),PASS,62.88,,bf458058,f0d31c22
+a_design_85,R7003,ERJ2RKF2003X,92.22,155,Tc (category),PASS,62.78,,bf458058,f0d31c22
+a_design_85,R7004,ERJ2RKF4701X,92.1,155,Tc (category),PASS,62.9,,bf458058,f0d31c22
+a_design_85,R7005,ERJ2RKF2003X,91.8,155,Tc (category),PASS,63.2,,bf458058,f0d31c22
+a_design_85,R7006,ERJ2RKF6492X,87.36,155,Tc (category),PASS,67.64,,bf458058,f0d31c22
+a_design_85,R7007,ERJ6ENF1501V,96.4,155,Tc (category),PASS,58.6,,bf458058,f0d31c22
+a_design_85,R7008,ERJ2RKF1002X,87.3,155,Tc (category),PASS,67.7,,bf458058,f0d31c22
+a_design_85,R7009,ERJ2RKF1003X,87.47,155,Tc (category),PASS,67.53,,bf458058,f0d31c22
+a_design_85,R7010,ERJ2RKF1002X,87.44,155,Tc (category),PASS,67.56,,bf458058,f0d31c22
+a_design_85,R8001,ERJ3EKF1004V,93.25,155,Tc (category),PASS,61.75,,bf458058,f0d31c22
+a_design_85,R8002,ERJ-PA2D8873X,92.84,155,Tc (category),PASS,62.16,,bf458058,f0d31c22
+a_design_85,R8003,ERJ2RKF2003X,93.01,155,Tc (category),PASS,61.99,,bf458058,f0d31c22
+a_design_85,R8004,ERJ2RKF4701X,92.55,155,Tc (category),PASS,62.45,,bf458058,f0d31c22
+a_design_85,R8005,ERJ2RKF2003X,92.57,155,Tc (category),PASS,62.43,,bf458058,f0d31c22
+a_design_85,R8006,ERJ2RKF6492X,87.78,155,Tc (category),PASS,67.22,,bf458058,f0d31c22
+a_design_85,R8007,ERJ6ENF1501V,96.88,155,Tc (category),PASS,58.12,,bf458058,f0d31c22
+a_design_85,R8008,ERJ2RKF1002X,87.68,155,Tc (category),PASS,67.32,,bf458058,f0d31c22
+a_design_85,R8009,ERJ2RKF1003X,88.24,155,Tc (category),PASS,66.76,,bf458058,f0d31c22
+a_design_85,R8010,ERJ2RKF1002X,87.34,155,Tc (category),PASS,67.66,,bf458058,f0d31c22
+a_design_85,R901,ERJ2RKF68R0X,86.74,155,Tc (category),PASS,68.26,,bf458058,f0d31c22
+a_design_85,R902,ERJ2RKF68R0X,87.2,155,Tc (category),PASS,67.8,,bf458058,f0d31c22
+a_design_85,R903,ERJ2RKF68R0X,87.61,155,Tc (category),PASS,67.39,,bf458058,f0d31c22
+a_design_85,R904,ERJ2RKF68R0X,86.83,155,Tc (category),PASS,68.17,,bf458058,f0d31c22
+a_design_85,R905,ERJ2RKF68R0X,87.27,155,Tc (category),PASS,67.73,,bf458058,f0d31c22
+a_design_85,R906,ERJ2RKF68R0X,87.67,155,Tc (category),PASS,67.33,,bf458058,f0d31c22
+a_design_85,R907,ERJ2RKF1003X,87.01,155,Tc (category),PASS,67.99,,bf458058,f0d31c22
+a_design_85,R908,ERJ2RKF1001X,88.09,155,Tc (category),PASS,66.91,,bf458058,f0d31c22
+a_design_85,R909,ERJ2RKF1003X,87.43,155,Tc (category),PASS,67.57,,bf458058,f0d31c22
+a_design_85,R910,ERJ2RKF1001X,88.16,155,Tc (category),PASS,66.84,,bf458058,f0d31c22
+a_design_85,R911,ERJ2RKF1003X,87.72,155,Tc (category),PASS,67.28,,bf458058,f0d31c22
+a_design_85,R912,ERJ2RKF1001X,88.09,155,Tc (category),PASS,66.91,,bf458058,f0d31c22
+a_design_85,R913,ERJ2RKF1003X,87.09,155,Tc (category),PASS,67.91,,bf458058,f0d31c22
+a_design_85,R914,ERJ2RKF1001X,88.12,155,Tc (category),PASS,66.88,,bf458058,f0d31c22
+a_design_85,R915,ERJ2RKF1003X,87.52,155,Tc (category),PASS,67.48,,bf458058,f0d31c22
+a_design_85,R916,ERJ2RKF1001X,88.19,155,Tc (category),PASS,66.81,,bf458058,f0d31c22
+a_design_85,R917,ERJ2RKF1003X,87.74,155,Tc (category),PASS,67.26,,bf458058,f0d31c22
+a_design_85,R918,ERJ2RKF1001X,88.21,155,Tc (category),PASS,66.79,,bf458058,f0d31c22
+a_design_85,R919,ERJ2RKF1003X,87.7,155,Tc (category),PASS,67.3,,bf458058,f0d31c22
+a_design_85,U1,CYUSB3314-88LTXS,105.57,105,Ta (conflicting: see note),FAIL,-0.57,,bf458058,f0d31c22
+a_design_85,U2,CYUSB3314-88LTXS,105.86,105,Ta (conflicting: see note),FAIL,-0.86,,bf458058,f0d31c22
+a_design_85,U3,TPS25940AQRVCRQ1,88.84,125,Tj,PASS,36.16,,bf458058,f0d31c22
+a_design_85,U4,TPS25940AQRVCRQ1,89.1,125,Tj,PASS,35.9,,bf458058,f0d31c22
+a_design_85,U5,TPS62813QWRWYRQ1,89.96,125,Tj,PASS,35.04,,bf458058,f0d31c22
+a_design_85,U6,TPS62813QWRWYRQ1,89.67,125,Tj,PASS,35.33,,bf458058,f0d31c22
+a_design_85,U7,TPS62813QWRWYRQ1,91.3,125,Tj,PASS,33.7,,bf458058,f0d31c22
+a_design_85,U8,TPS62813QWRWYRQ1,91.35,125,Tj,PASS,33.65,,bf458058,f0d31c22
+a_design_85,UG3,SN74LVC1G02BDBVRQ1,87.36,125,Ta,PASS,37.64,,bf458058,f0d31c22
+a_design_85,UG4,SN74LVC1G02BDBVRQ1,87.98,125,Ta,PASS,37.02,,bf458058,f0d31c22
+a_design_85,UG5,SN74LVC1G02BDBVRQ1,87.63,125,Ta,PASS,37.37,,bf458058,f0d31c22
+a_design_85,UG6,SN74LVC1G02BDBVRQ1,87.98,125,Ta,PASS,37.02,,bf458058,f0d31c22
+a_design_85,UG7,SN74LVC1G02BDBVRQ1,88.17,125,Ta,PASS,36.83,,bf458058,f0d31c22
+a_design_85,UG8,SN74LVC1G02BDBVRQ1,88.01,125,Ta,PASS,36.99,,bf458058,f0d31c22
+a_design_85,UM1,HD3SS3220IRNHR,90.66,85,Ta,FAIL,-5.66,,bf458058,f0d31c22
+a_design_85,UM2,HD3SS3220IRNHR,90.45,85,Ta,FAIL,-5.45,,bf458058,f0d31c22
+a_design_85,UM3,HD3SS3220IRNHR,92.65,85,Ta,FAIL,-7.65,,bf458058,f0d31c22
+a_design_85,UM4,HD3SS3220IRNHR,94.33,85,Ta,FAIL,-9.33,,bf458058,f0d31c22
+a_design_85,UM5,HD3SS3220IRNHR,94.53,85,Ta,FAIL,-9.53,,bf458058,f0d31c22
+a_design_85,UM6,HD3SS3220IRNHR,93.93,85,Ta,FAIL,-8.93,,bf458058,f0d31c22
+a_design_85,UM7,HD3SS3220IRNHR,95.98,85,Ta,FAIL,-10.98,,bf458058,f0d31c22
+a_design_85,UM8,HD3SS3220IRNHR,95.37,85,Ta,FAIL,-10.37,,bf458058,f0d31c22
+a_design_85,UP3,TPS2553QDBVRQ1,87.68,125,Tj,PASS,37.32,,bf458058,f0d31c22
+a_design_85,UP4,TPS2553QDBVRQ1,88.0,125,Tj,PASS,37.0,,bf458058,f0d31c22
+a_design_85,UP5,TPS2553QDBVRQ1,88.07,125,Tj,PASS,36.93,,bf458058,f0d31c22
+a_design_85,UP6,TPS2553QDBVRQ1,88.36,125,Tj,PASS,36.64,,bf458058,f0d31c22
+a_design_85,UP7,TPS2553QDBVRQ1,88.08,125,Tj,PASS,36.92,,bf458058,f0d31c22
+a_design_85,UP8,TPS2553QDBVRQ1,88.35,125,Tj,PASS,36.65,,bf458058,f0d31c22
+a_design_85,US1,SN74LVC244AQPWRQ1,88.24,125,Ta,PASS,36.76,,bf458058,f0d31c22
+a_design_85,US2,SN74LVC244AQPWRQ1,88.68,125,Ta,PASS,36.32,,bf458058,f0d31c22
+a_design_85,Y1,Murata XRCGE26M000FXA2AR0,88.0,125,not cited,UNMEASURED,37.0,part data sheet not obtained,bf458058,f0d31c22
+a_design_85,Y2,Murata XRCGE26M000FXA2AR0,88.17,125,not cited,UNMEASURED,36.83,part data sheet not obtained,bf458058,f0d31c22

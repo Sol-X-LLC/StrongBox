@@ -1,0 +1,1005 @@
+{
+ "board": "T1004625-Orin-Camera-Connection.kicad_pcb",
+ "outer": [
+  [
+   0.3,
+   0.17
+  ],
+  [
+   0.21,
+   0.11
+  ],
+  [
+   0.15,
+   0.1
+  ],
+  [
+   0.145,
+   0.1
+  ]
+ ],
+ "inner": [
+  [
+   0.16,
+   0.125
+  ],
+  [
+   0.14,
+   0.1
+  ],
+  [
+   0.125,
+   0.1
+  ]
+ ],
+ "slide": [],
+ "clearance": 0.09,
+ "pairs": 72,
+ "coupled_mm": 3483.2,
+ "wide_mm": 2668.6,
+ "compact_mm": 757.2,
+ "neck_mm": 57.4,
+ "fan_mm": 612.9,
+ "wide_pct_of_coupled": 76.6,
+ "by_layer": {
+  "B.Cu:compact": 59.2,
+  "B.Cu:wide": 203.4,
+  "F.Cu:compact": 544.6,
+  "F.Cu:neck": 56.5,
+  "F.Cu:wide": 1191.3,
+  "In2.Cu:compact": 153.4,
+  "In2.Cu:neck": 0.9,
+  "In2.Cu:wide": 1273.8
+ },
+ "not_at_target_reasons_mm": {
+  "partner leg": 225.2,
+  "short run": 165.3,
+  "track": 108.3,
+  "via": 79.9,
+  "pad:J": 76.4,
+  "other pair": 45.5,
+  "pad:C": 40.8,
+  "pad:R": 23.0,
+  "pad:U": 22.3,
+  "pair-via": 11.0,
+  "pad:UG": 7.1,
+  "pad:UP": 4.1,
+  "no-track area": 3.1,
+  "pad:TP": 2.2,
+  "mate-via": 0.2,
+  "mate-track": 0.2
+ },
+ "per_pair": {
+  "DS3_D": {
+   "coupled_mm": 121.28,
+   "wide_mm": 118.43,
+   "compact_mm": 2.85,
+   "neck_mm": 0,
+   "fan_mm": 45.46,
+   "neck_reasons_mm": {
+    "short run": 1.15,
+    "partner leg": 0.9,
+    "via": 0.8
+   }
+  },
+  "DS3_HRX": {
+   "coupled_mm": 106.65,
+   "wide_mm": 99.88,
+   "compact_mm": 6.77,
+   "neck_mm": 0,
+   "fan_mm": 19.55,
+   "neck_reasons_mm": {
+    "partner leg": 1.79,
+    "short run": 3.19,
+    "via": 1.79
+   }
+  },
+  "DS3_HTX": {
+   "coupled_mm": 126.51,
+   "wide_mm": 99.41,
+   "compact_mm": 27.1,
+   "neck_mm": 0,
+   "fan_mm": 3.27,
+   "neck_reasons_mm": {
+    "short run": 4.44,
+    "partner leg": 8.52,
+    "track": 3.63,
+    "via": 2.4,
+    "pad:UG": 1.9,
+    "pad:C": 1.2,
+    "pad:R": 3.45,
+    "pad:UP": 0.75,
+    "pair-via": 0.8
+   }
+  },
+  "DS4_D": {
+   "coupled_mm": 143.76,
+   "wide_mm": 95.75,
+   "compact_mm": 47.82,
+   "neck_mm": 0.19,
+   "fan_mm": 31.72,
+   "neck_reasons_mm": {
+    "pair-via": 0.99,
+    "partner leg": 19.56,
+    "via": 3.01,
+    "short run": 9.54,
+    "other pair": 12.92,
+    "pad:U": 1.99
+   }
+  },
+  "DS4_HRX": {
+   "coupled_mm": 104.98,
+   "wide_mm": 94.85,
+   "compact_mm": 10.13,
+   "neck_mm": 0,
+   "fan_mm": 12.16,
+   "neck_reasons_mm": {
+    "short run": 2.94,
+    "via": 2.77,
+    "partner leg": 4.41
+   }
+  },
+  "DS4_HTX": {
+   "coupled_mm": 111.9,
+   "wide_mm": 78.08,
+   "compact_mm": 33.81,
+   "neck_mm": 0,
+   "fan_mm": 3.27,
+   "neck_reasons_mm": {
+    "via": 3.67,
+    "partner leg": 13.28,
+    "short run": 7.03,
+    "pad:R": 2.53,
+    "pad:C": 0.97,
+    "track": 5.94,
+    "pad:UG": 0.4
+   }
+  },
+  "DS5_D": {
+   "coupled_mm": 152.6,
+   "wide_mm": 129.35,
+   "compact_mm": 23.24,
+   "neck_mm": 0,
+   "fan_mm": 43.57,
+   "neck_reasons_mm": {
+    "partner leg": 4.7,
+    "short run": 9.11,
+    "via": 2.37,
+    "pad:U": 7.06
+   }
+  },
+  "DS5_HRX": {
+   "coupled_mm": 127.67,
+   "wide_mm": 95.2,
+   "compact_mm": 32.47,
+   "neck_mm": 0,
+   "fan_mm": 3.45,
+   "neck_reasons_mm": {
+    "partner leg": 10.85,
+    "pad:R": 2.68,
+    "track": 9.52,
+    "short run": 2.65,
+    "via": 3.24,
+    "pad:C": 1.16,
+    "no-track area": 2.38
+   }
+  },
+  "DS5_HTX": {
+   "coupled_mm": 124.9,
+   "wide_mm": 97.37,
+   "compact_mm": 27.53,
+   "neck_mm": 0,
+   "fan_mm": 4.4,
+   "neck_reasons_mm": {
+    "track": 3.46,
+    "partner leg": 7.5,
+    "via": 4.85,
+    "short run": 5.35,
+    "pad:R": 3.87,
+    "pad:TP": 0.77,
+    "pad:C": 1.73
+   }
+  },
+  "DS6_D": {
+   "coupled_mm": 118.08,
+   "wide_mm": 105.98,
+   "compact_mm": 12.1,
+   "neck_mm": 0,
+   "fan_mm": 43.86,
+   "neck_reasons_mm": {
+    "short run": 3.11,
+    "track": 2.8,
+    "pad:C": 1.18,
+    "mate-track": 0.2,
+    "partner leg": 2.97,
+    "via": 0.94,
+    "pair-via": 0.9
+   }
+  },
+  "DS6_HRX": {
+   "coupled_mm": 115.19,
+   "wide_mm": 81.91,
+   "compact_mm": 33.28,
+   "neck_mm": 0,
+   "fan_mm": 4.25,
+   "neck_reasons_mm": {
+    "partner leg": 14.48,
+    "short run": 4.29,
+    "via": 1.43,
+    "track": 7.16,
+    "pad:C": 0.58,
+    "pad:UP": 3.37,
+    "pad:UG": 1.36,
+    "pad:R": 0.6
+   }
+  },
+  "DS6_HTX": {
+   "coupled_mm": 106.7,
+   "wide_mm": 103.81,
+   "compact_mm": 2.89,
+   "neck_mm": 0,
+   "fan_mm": 15.63,
+   "neck_reasons_mm": {
+    "via": 0.4,
+    "partner leg": 1.35,
+    "other pair": 1.15
+   }
+  },
+  "DS7_D": {
+   "coupled_mm": 153.23,
+   "wide_mm": 139.16,
+   "compact_mm": 13.35,
+   "neck_mm": 0.72,
+   "fan_mm": 31.5,
+   "neck_reasons_mm": {
+    "short run": 4.54,
+    "via": 2.25,
+    "partner leg": 6.0,
+    "pad:U": 0.89,
+    "other pair": 0.4
+   }
+  },
+  "DS7_HRX": {
+   "coupled_mm": 118.11,
+   "wide_mm": 94.76,
+   "compact_mm": 23.35,
+   "neck_mm": 0,
+   "fan_mm": 3.27,
+   "neck_reasons_mm": {
+    "pad:C": 0.99,
+    "partner leg": 8.83,
+    "pair-via": 1.6,
+    "track": 4.62,
+    "short run": 4.0,
+    "pad:R": 1.57,
+    "via": 1.14,
+    "pad:TP": 0.59
+   }
+  },
+  "DS7_HTX": {
+   "coupled_mm": 115.91,
+   "wide_mm": 111.43,
+   "compact_mm": 4.48,
+   "neck_mm": 0,
+   "fan_mm": 9.81,
+   "neck_reasons_mm": {
+    "partner leg": 2.09,
+    "short run": 1.0,
+    "via": 1.39
+   }
+  },
+  "DS8_D": {
+   "coupled_mm": 160.12,
+   "wide_mm": 131.99,
+   "compact_mm": 28.13,
+   "neck_mm": 0,
+   "fan_mm": 45.6,
+   "neck_reasons_mm": {
+    "via": 2.36,
+    "short run": 10.41,
+    "partner leg": 6.4,
+    "pad:U": 8.0,
+    "no-track area": 0.37,
+    "track": 0.6
+   }
+  },
+  "DS8_HRX": {
+   "coupled_mm": 134.94,
+   "wide_mm": 103.97,
+   "compact_mm": 30.97,
+   "neck_mm": 0,
+   "fan_mm": 3.45,
+   "neck_reasons_mm": {
+    "short run": 4.85,
+    "partner leg": 9.08,
+    "pad:R": 3.26,
+    "pad:C": 1.25,
+    "track": 6.9,
+    "via": 4.82,
+    "pad:TP": 0.8
+   }
+  },
+  "DS8_HTX": {
+   "coupled_mm": 130.94,
+   "wide_mm": 109.82,
+   "compact_mm": 21.13,
+   "neck_mm": 0,
+   "fan_mm": 4.4,
+   "neck_reasons_mm": {
+    "short run": 5.28,
+    "pad:R": 2.92,
+    "via": 3.21,
+    "track": 2.2,
+    "partner leg": 6.52,
+    "pad:C": 1.0
+   }
+  },
+  "J1_RX1": {
+   "coupled_mm": 21.39,
+   "wide_mm": 10.06,
+   "compact_mm": 11.33,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "pad:J": 5.34,
+    "partner leg": 1.48,
+    "short run": 2.86,
+    "via": 0.18,
+    "track": 1.47
+   }
+  },
+  "J1_RX2": {
+   "coupled_mm": 20.26,
+   "wide_mm": 3.77,
+   "compact_mm": 9.72,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "other pair": 3.93,
+    "short run": 4.16,
+    "pad:C": 3.18,
+    "partner leg": 2.72,
+    "track": 0.3,
+    "via": 1.65,
+    "pair-via": 0.55
+   }
+  },
+  "J1_TX1": {
+   "coupled_mm": 9.16,
+   "wide_mm": 7.28,
+   "compact_mm": 1.88,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {
+    "partner leg": 0.94,
+    "track": 0.75,
+    "via": 0.19
+   }
+  },
+  "J1_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J1_TX2": {
+   "coupled_mm": 20.26,
+   "wide_mm": 7.86,
+   "compact_mm": 12.4,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "short run": 2.36,
+    "partner leg": 2.43,
+    "pad:J": 5.52,
+    "pair-via": 0.8,
+    "track": 1.29
+   }
+  },
+  "J1_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "J2_RX1": {
+   "coupled_mm": 21.39,
+   "wide_mm": 10.06,
+   "compact_mm": 11.33,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "pad:J": 5.34,
+    "partner leg": 1.48,
+    "short run": 2.86,
+    "via": 0.18,
+    "track": 1.47
+   }
+  },
+  "J2_RX2": {
+   "coupled_mm": 20.26,
+   "wide_mm": 3.77,
+   "compact_mm": 9.72,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "short run": 4.94,
+    "pair-via": 0.55,
+    "other pair": 3.93,
+    "pad:C": 3.18,
+    "partner leg": 2.14,
+    "track": 0.3,
+    "via": 1.46
+   }
+  },
+  "J2_TX1": {
+   "coupled_mm": 9.16,
+   "wide_mm": 7.28,
+   "compact_mm": 1.88,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {
+    "partner leg": 0.94,
+    "track": 0.75,
+    "via": 0.19
+   }
+  },
+  "J2_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J2_TX2": {
+   "coupled_mm": 20.26,
+   "wide_mm": 9.76,
+   "compact_mm": 10.5,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "pad:J": 5.52,
+    "partner leg": 1.63,
+    "track": 1.29,
+    "short run": 2.07
+   }
+  },
+  "J2_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "J3_RX1": {
+   "coupled_mm": 21.59,
+   "wide_mm": 12.7,
+   "compact_mm": 8.89,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "pad:J": 4.56,
+    "short run": 0.55,
+    "track": 3.14,
+    "via": 0.19,
+    "partner leg": 0.46
+   }
+  },
+  "J3_RX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 1.88,
+   "compact_mm": 11.41,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "other pair": 3.86,
+    "short run": 3.19,
+    "pad:C": 3.18,
+    "partner leg": 3.77,
+    "track": 1.05,
+    "via": 2.77,
+    "pair-via": 0.35
+   }
+  },
+  "J3_TX1": {
+   "coupled_mm": 9.25,
+   "wide_mm": 7.36,
+   "compact_mm": 1.88,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {
+    "partner leg": 0.94,
+    "track": 0.75,
+    "via": 0.19
+   }
+  },
+  "J3_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J3_TX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 9.56,
+   "compact_mm": 10.5,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "short run": 2.07,
+    "pad:J": 4.56,
+    "partner leg": 1.63,
+    "track": 2.25
+   }
+  },
+  "J3_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "J4_RX1": {
+   "coupled_mm": 21.59,
+   "wide_mm": 12.7,
+   "compact_mm": 8.89,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "track": 3.14,
+    "pad:J": 4.56,
+    "partner leg": 0.46,
+    "short run": 0.55,
+    "via": 0.19
+   }
+  },
+  "J4_RX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 3.76,
+   "compact_mm": 9.52,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "via": 1.9,
+    "track": 0.3,
+    "short run": 3.81,
+    "pair-via": 0.35,
+    "partner leg": 2.89,
+    "other pair": 3.86,
+    "pad:C": 3.18
+   }
+  },
+  "J4_TX1": {
+   "coupled_mm": 9.25,
+   "wide_mm": 7.36,
+   "compact_mm": 1.88,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {
+    "partner leg": 0.94,
+    "track": 0.75,
+    "via": 0.19
+   }
+  },
+  "J4_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J4_TX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 9.56,
+   "compact_mm": 10.5,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "pad:J": 4.56,
+    "track": 2.44,
+    "partner leg": 1.44,
+    "short run": 2.07
+   }
+  },
+  "J4_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "J5_RX1": {
+   "coupled_mm": 21.59,
+   "wide_mm": 3.45,
+   "compact_mm": 18.15,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "via": 0.38,
+    "partner leg": 5.3,
+    "pad:J": 4.56,
+    "short run": 1.81,
+    "track": 6.1
+   }
+  },
+  "J5_RX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 3.76,
+   "compact_mm": 9.52,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "other pair": 3.86,
+    "short run": 5.27,
+    "pad:C": 3.18,
+    "partner leg": 1.93,
+    "pair-via": 0.35,
+    "via": 1.41,
+    "track": 0.3
+   }
+  },
+  "J5_TX1": {
+   "coupled_mm": 9.25,
+   "wide_mm": 9.25,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {}
+  },
+  "J5_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J5_TX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 9.56,
+   "compact_mm": 10.5,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "short run": 2.07,
+    "partner leg": 1.44,
+    "pad:J": 4.56,
+    "track": 2.44
+   }
+  },
+  "J5_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "J6_RX1": {
+   "coupled_mm": 21.59,
+   "wide_mm": 12.7,
+   "compact_mm": 8.89,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "pad:J": 4.56,
+    "track": 3.14,
+    "short run": 0.55,
+    "partner leg": 0.46,
+    "via": 0.19
+   }
+  },
+  "J6_RX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 1.88,
+   "compact_mm": 11.41,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "pair-via": 0.35,
+    "partner leg": 3.77,
+    "via": 2.77,
+    "track": 1.05,
+    "short run": 3.19,
+    "other pair": 3.86,
+    "pad:C": 3.18
+   }
+  },
+  "J6_TX1": {
+   "coupled_mm": 9.25,
+   "wide_mm": 7.36,
+   "compact_mm": 1.88,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {
+    "partner leg": 0.94,
+    "track": 0.75,
+    "via": 0.19
+   }
+  },
+  "J6_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J6_TX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 7.78,
+   "compact_mm": 12.28,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "partner leg": 2.19,
+    "pad:J": 4.56,
+    "short run": 2.53,
+    "pad:R": 0.56,
+    "track": 2.44
+   }
+  },
+  "J6_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "J7_RX1": {
+   "coupled_mm": 21.59,
+   "wide_mm": 10.06,
+   "compact_mm": 11.53,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "pad:J": 4.56,
+    "short run": 1.53,
+    "partner leg": 1.2,
+    "via": 0.72,
+    "track": 3.53
+   }
+  },
+  "J7_RX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 3.76,
+   "compact_mm": 9.52,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "short run": 5.27,
+    "pair-via": 0.35,
+    "other pair": 3.86,
+    "partner leg": 1.93,
+    "via": 1.41,
+    "pad:C": 3.18,
+    "track": 0.3
+   }
+  },
+  "J7_TX1": {
+   "coupled_mm": 9.25,
+   "wide_mm": 7.36,
+   "compact_mm": 1.88,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {
+    "partner leg": 0.94,
+    "track": 0.75,
+    "via": 0.19
+   }
+  },
+  "J7_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J7_TX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 8.28,
+   "compact_mm": 11.78,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "short run": 2.88,
+    "pair-via": 0.28,
+    "partner leg": 1.62,
+    "pad:J": 4.56,
+    "track": 2.44
+   }
+  },
+  "J7_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "J8_RX1": {
+   "coupled_mm": 21.59,
+   "wide_mm": 11.55,
+   "compact_mm": 10.04,
+   "neck_mm": 0,
+   "fan_mm": 6.73,
+   "neck_reasons_mm": {
+    "pad:J": 4.56,
+    "short run": 1.2,
+    "via": 0.57,
+    "partner leg": 1.46,
+    "track": 2.25
+   }
+  },
+  "J8_RX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 3.76,
+   "compact_mm": 9.52,
+   "neck_mm": 6.77,
+   "fan_mm": 3.61,
+   "neck_reasons_mm": {
+    "short run": 5.27,
+    "pair-via": 0.35,
+    "track": 0.3,
+    "via": 1.41,
+    "other pair": 3.86,
+    "pad:C": 3.18,
+    "partner leg": 1.93
+   }
+  },
+  "J8_TX1": {
+   "coupled_mm": 9.25,
+   "wide_mm": 7.36,
+   "compact_mm": 1.88,
+   "neck_mm": 0,
+   "fan_mm": 3.97,
+   "neck_reasons_mm": {
+    "track": 0.75,
+    "via": 0.19,
+    "partner leg": 0.94
+   }
+  },
+  "J8_TX1_M": {
+   "coupled_mm": 4.3,
+   "wide_mm": 4.3,
+   "compact_mm": 0,
+   "neck_mm": 0,
+   "fan_mm": 0.93,
+   "neck_reasons_mm": {}
+  },
+  "J8_TX2": {
+   "coupled_mm": 20.06,
+   "wide_mm": 9.56,
+   "compact_mm": 10.5,
+   "neck_mm": 0,
+   "fan_mm": 3.99,
+   "neck_reasons_mm": {
+    "pad:J": 4.56,
+    "short run": 2.07,
+    "partner leg": 1.44,
+    "track": 2.44
+   }
+  },
+  "J8_TX2_M": {
+   "coupled_mm": 4.06,
+   "wide_mm": 3.77,
+   "compact_mm": 0,
+   "neck_mm": 0.29,
+   "fan_mm": 1.13,
+   "neck_reasons_mm": {
+    "short run": 0.29
+   }
+  },
+  "USA_D": {
+   "coupled_mm": 144.52,
+   "wide_mm": 97.43,
+   "compact_mm": 47.09,
+   "neck_mm": 0,
+   "fan_mm": 24.04,
+   "neck_reasons_mm": {
+    "mate-via": 0.21,
+    "via": 10.38,
+    "partner leg": 16.35,
+    "short run": 9.19,
+    "track": 1.16,
+    "pad:C": 3.72,
+    "pad:U": 4.36,
+    "pair-via": 1.73
+   }
+  },
+  "USA_HRX": {
+   "coupled_mm": 86.78,
+   "wide_mm": 68.55,
+   "compact_mm": 18.24,
+   "neck_mm": 0,
+   "fan_mm": 11.37,
+   "neck_reasons_mm": {
+    "partner leg": 8.33,
+    "track": 3.25,
+    "short run": 0.8,
+    "pad:UG": 3.45,
+    "via": 2.41
+   }
+  },
+  "USA_HTX": {
+   "coupled_mm": 78.99,
+   "wide_mm": 76.51,
+   "compact_mm": 2.48,
+   "neck_mm": 0,
+   "fan_mm": 16.71,
+   "neck_reasons_mm": {
+    "partner leg": 0.94,
+    "short run": 0.74,
+    "via": 0.8
+   }
+  },
+  "USB_D": {
+   "coupled_mm": 107.13,
+   "wide_mm": 97.54,
+   "compact_mm": 9.59,
+   "neck_mm": 0,
+   "fan_mm": 40.07,
+   "neck_reasons_mm": {
+    "partner leg": 3.72,
+    "no-track area": 0.38,
+    "short run": 3.14,
+    "via": 1.57,
+    "pair-via": 0.77
+   }
+  },
+  "USB_HRX": {
+   "coupled_mm": 80.59,
+   "wide_mm": 55.46,
+   "compact_mm": 25.13,
+   "neck_mm": 0,
+   "fan_mm": 13.17,
+   "neck_reasons_mm": {
+    "partner leg": 12.39,
+    "via": 2.67,
+    "track": 6.59,
+    "short run": 0.37,
+    "pad:R": 1.56,
+    "pad:C": 1.56
+   }
+  },
+  "USB_HTX": {
+   "coupled_mm": 76.85,
+   "wide_mm": 75.14,
+   "compact_mm": 1.71,
+   "neck_mm": 0,
+   "fan_mm": 16.06,
+   "neck_reasons_mm": {
+    "partner leg": 0.43,
+    "short run": 0.75,
+    "via": 0.53
+   }
+  }
+ }
+}

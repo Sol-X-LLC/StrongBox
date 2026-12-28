@@ -1,0 +1,61 @@
+{
+ "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "solver": "xs2d microstrip hmin 0.004 mm, nominal rows, no tolerance corner",
+ "layer": "outer",
+ "cases": [
+  {
+   "w_mm": 0.3,
+   "gap_mm": 0.17,
+   "zdiff_ohm": 89.06,
+   "envelope_mm": 0.77
+  },
+  {
+   "w_mm": 0.21,
+   "gap_mm": 0.11,
+   "zdiff_ohm": 89.53,
+   "envelope_mm": 0.53
+  },
+  {
+   "w_mm": 0.15,
+   "gap_mm": 0.1,
+   "zdiff_ohm": 95.39,
+   "envelope_mm": 0.4
+  },
+  {
+   "w_mm": 0.145,
+   "gap_mm": 0.1,
+   "zdiff_ohm": 96.25,
+   "envelope_mm": 0.39
+  },
+  {
+   "w_mm": 0.15,
+   "gap_mm": 0.09,
+   "zdiff_ohm": 91.57,
+   "envelope_mm": 0.39
+  },
+  {
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "zdiff_ohm": 100.68,
+   "envelope_mm": 0.39
+  },
+  {
+   "w_mm": 0.1,
+   "gap_mm": 0.12,
+   "zdiff_ohm": 113.07,
+   "envelope_mm": 0.32
+  },
+  {
+   "w_mm": 0.3,
+   "gap_mm": 0.2,
+   "zdiff_ohm": 92.46,
+   "envelope_mm": 0.8
+  },
+  {
+   "w_mm": 0.3,
+   "gap_mm": 0.1,
+   "zdiff_ohm": 76.91,
+   "envelope_mm": 0.7
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "label": "J1_TX2_coarse",
+ "evidence": "SIMULATED (openEMS v0.37.0 FDTD via si-wrapper 0.9.0 + gerber2ems; PEC copper, loss-free laminate)",
+ "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+ "stackup": "coarse-mesh rerun",
+ "port_z0_ohm": 45.0,
+ "f_start_GHz": 0.2,
+ "f_stop_GHz": 10.0,
+ "mesh": {
+  "cells": "0.65M",
+  "min_cell_um": [
+   37.3,
+   41.6,
+   25.5
+  ],
+  "grid": {
+   "inter_layers": 3,
+   "optimal": 75.0,
+   "diagonal": 75.0,
+   "perpendicular": 200.0,
+   "max": 500.0,
+   "margin": {
+    "xy": 1500.0,
+    "z": 2000.0,
+    "from_trace": true
+   },
+   "cell_ratio": {
+    "xy": 1.2,
+    "z": 1.5
+   }
+  },
+  "timesteps": 50387,
+  "excitations": 2,
+  "final_energy_db": -26.95,
+  "runtime_s": 171,
+  "ports_in_slice": 29
+ },
+ "sdd21_db": {
+  "1.25GHz": -0.046,
+  "2.5GHz": -0.122,
+  "5GHz": -0.143,
+  "7.5GHz": -0.061,
+  "10GHz": -0.3
+ },
+ "sdd11_db": {
+  "1.25GHz": -20.12,
+  "2.5GHz": -15.51,
+  "5GHz": -16.62
+ },
+ "sdd22_db": {
+  "1.25GHz": -20.12,
+  "2.5GHz": -15.51,
+  "5GHz": -16.62
+ },
+ "sdd11_worst_db_to_2p5GHz": [
+  -15.52,
+  2493200000.0
+ ],
+ "sdd11_worst_db_to_5GHz": [
+  -14.48,
+  3492800000.0
+ ],
+ "sdd22_worst_db_to_5GHz": [
+  -14.48,
+  3492800000.0
+ ],
+ "scd21_db": {
+  "1.25GHz": -39.12,
+  "2.5GHz": -32.89,
+  "5GHz": -27.61
+ },
+ "scd21_worst_db_to_5GHz": [
+  -25.62,
+  4708000000.0
+ ],
+ "phase_delay_p_ps": 88.87,
+ "phase_delay_n_ps": 85.77,
+ "intra_pair_skew_ps_phase": 3.1,
+ "tdt_delay_p_ps": 83.27,
+ "tdt_delay_n_ps": 79.9,
+ "intra_pair_skew_ps_tdt": 3.37,
+ "tdr_zdiff_ohm_50ps": {
+  "near_min": 83.2,
+  "near_max": 100.4,
+  "far_min": 83.2,
+  "far_max": 100.4
+ },
+ "deepest_sdd21_dip": {
+  "db": -0.3,
+  "f_GHz": 10.0
+ }
+}

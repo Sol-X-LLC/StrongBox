@@ -1,0 +1,6 @@
+shard,sandbox,status,rc,start_utc,end_utc,image,vcpu,mem_GiB,disk_GiB,quota_wait_s,cap_hits,create_s,upload_s,setup_s,solve_s,harvest_s,delete_s,total_s,deleted
+th-conv-back,7583b35b-b40c-4870-b25b-defaade2d935,ok,0,2026-12-26T00:40:50+00:00,2026-12-26T00:43:28+00:00,python:3.12-bookworm,2,4,3,0.0,,16.1,67.8,26.1,39.9,6.3,1.7,158.0,True
+th-rad-edgevia,8c797d15-482f-40e2-9500-fdd61d3e2a0f,ok,0,2026-12-26T00:40:50+00:00,2026-12-26T00:43:28+00:00,python:3.12-bookworm,2,4,3,0.0,,18.4,65.3,26.7,39.7,6.3,1.7,158.1,True
+th-ccx-b,c505f021-baaa-4b1f-9bfd-ebe45f0fcc89,ok,0,2026-12-26T00:40:50+00:00,2026-12-26T00:44:01+00:00,python:3.12-bookworm,2,4,3,0.0,,18.3,65.7,26.5,67.3,11.4,2.0,191.1,True
+th-main-holesnovia,e790fc90-ff9d-4a4b-a239-248e9a5e41d5,ok,0,2026-12-26T00:40:50+00:00,2026-12-26T00:44:01+00:00,python:3.12-bookworm,2,4,3,0.0,,16.8,67.6,27.2,66.4,11.3,2.1,191.2,True
+th-main-holesvia,83e369f6-c6c6-45b2-b6d7-a1bac06b5072,ok,0,2026-12-26T00:40:50+00:00,2026-12-26T00:44:26+00:00,python:3.12-bookworm,2,4,3,0.0,,18.5,69.0,26.5,92.7,8.4,1.7,216.8,True

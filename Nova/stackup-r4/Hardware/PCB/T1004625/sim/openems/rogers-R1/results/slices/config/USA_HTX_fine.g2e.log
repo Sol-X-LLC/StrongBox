@@ -1,0 +1,137 @@
+[05:49:30][INFO] Parsing config
+[05:49:30][INFO] Loading config from ./run_fine/slices/USA_HTX_Diff/simulation.json
+[05:49:30][INFO] Preprocessing board before simulation
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-F_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In1_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In2_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In3_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In4_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In5_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In6_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-B_Cu.gbr
+[05:49:30][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-Edge_Cuts.gbr
+[05:49:32][INFO] Parsing config
+[05:49:32][INFO] Loading config from ./run_fine/slices/USA_HTX_Diff/simulation.json
+[05:49:32][INFO] Creating geometry
+[05:49:32][INFO] Processing gerber files (may take a while for larger boards)
+[05:49:35][INFO] Substrate_0: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:49:35][INFO] Substrate_1: eps 3.550 tand 0.0027 at 2.5e+09 Hz -> kappa 0.001333 S/m
+[05:49:35][INFO] Substrate_2: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:49:35][INFO] Substrate_3: eps 3.550 tand 0.0027 at 2.5e+09 Hz -> kappa 0.001333 S/m
+[05:49:35][INFO] Substrate_4: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:49:35][INFO] Substrate_5: eps 3.550 tand 0.0027 at 2.5e+09 Hz -> kappa 0.001333 S/m
+[05:49:35][INFO] Substrate_6: eps 3.520 tand 0.0040 at 2.5e+09 Hz -> kappa 0.001958 S/m
+[05:49:35][INFO] Adding copper from gerber files
+[05:49:39][INFO] Adding metal mesh for F_Cu
+[05:49:39][INFO] Adding metal mesh for In1_Cu
+[05:49:39][INFO] Adding metal mesh for In2_Cu
+[05:49:39][INFO] Adding metal mesh for In3_Cu
+[05:49:39][INFO] Adding metal mesh for In4_Cu
+[05:49:39][INFO] Adding metal mesh for In5_Cu
+[05:49:39][INFO] Adding metal mesh for In6_Cu
+[05:49:39][INFO] Adding metal mesh for B_Cu
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-Edge_Cuts.gbr
+[05:49:39][INFO] Adding ports grid
+[05:49:39][INFO] Compiling grid
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-F_Cu.gbr
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In1_Cu.gbr
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In2_Cu.gbr
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In3_Cu.gbr
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In4_Cu.gbr
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In5_Cu.gbr
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-In6_Cu.gbr
+[05:49:39][INFO] Parsing gerber file: ./run_fine/slices/USA_HTX_Diff/fab/USA_HTX_Diff-B_Cu.gbr
+[05:49:39][INFO] ### Grid Generator: get nets of interest ###
+[05:49:39][INFO] ### Grid Generator: parse gerber files ###
+[05:49:39][INFO] ### Grid Generator: generate X axis ###
+ improvement from the last ten iterations.
+  q1 = fsolve(series_sum2, self.cell_ratio)[0]
+[05:49:39][INFO] ### Grid Generator: generate Y axis ###
+[05:49:39][INFO] ### Grid Generator: generate Z axis ###
+[05:49:39][INFO] Grid line count, x: 432, y: 140 z: 71. Total number of cells: ~4.29M
+[05:49:39][INFO] Minimal cell size, x: 19.400000, y: 19.400000 z: 12.500000 [um]
+[05:49:39][INFO] Max cell size ratio, x: 2.460064, y: 2.809278 z: 2.440000 
+[05:49:39][INFO] Adding substrates
+[05:49:39][INFO] Adding MUR boundary condition
+[05:49:39][INFO] Adding vias from excellon file
+[05:49:39][INFO] Adding ports
+[05:49:39][INFO] Saving geometry to ./run_fine/slices/USA_HTX_Diff/ems/geometry/geometry.xml
+[05:49:41][INFO] Parsing config
+[05:49:41][INFO] Loading config from ./run_fine/slices/USA_HTX_Diff/simulation.json
+[05:49:41][INFO] Running simulation
+[05:49:41][INFO] Loading geometry from ./run_fine/slices/USA_HTX_Diff/ems/geometry/geometry.xml
+[05:49:41][INFO] Simulating with excitation on port #0
+[05:49:41][INFO] Setting up ports
+[05:49:41][INFO] Starting simulation
+Note: limiting the default thread count to 2 of 96 visible CPUs (CPU affinity and/or a cgroup CPU quota)
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 432x140x71 --> 4.29408e+06 FDTD cells 
+FDTD timestep is: 3.31531e-14 s; Nyquist rate: 1508 timesteps @1.0001e+10 Hz
+Excitation signal length is: 17635 timesteps (5.84656e-10s)
+Max. number of timesteps: 102433 ( --> 5.80851 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+	You may want to choose a higher number of max. timesteps... 
+Time for 102433 iterations with 4294080.00 cells : 1888.71 sec
+Speed: 232.89 MCells/s 
+[06:22:17][INFO] Loading geometry from ./run_fine/slices/USA_HTX_Diff/ems/geometry/geometry.xml
+[06:22:17][INFO] Simulating with excitation on port #2
+[06:22:17][INFO] Setting up ports
+[06:22:17][INFO] Starting simulation
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 305df56
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: c46e320
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		vtk -- Version: 9.3.0
+		       compiled against: 9.3.0
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 432x140x71 --> 4294080.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 1508 timesteps @10001010659.00 Hz
+Excitation signal length is: 17635 timesteps (0.00s)
+Max. number of timesteps: 102433 ( --> 5.81 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+	You may want to choose a higher number of max. timesteps... 
+Time for 102433 iterations with 4294080.00 cells : 1969.48 sec
+Speed: 223.34 MCells/s 
+[06:56:10][INFO] Adding ports
+[06:56:10][INFO] Processing all data from simulation. Calculating S-parameters and impedance
+[06:56:12][INFO] Parsing config
+[06:56:12][INFO] Loading config from ./run_fine/slices/USA_HTX_Diff/simulation.json
+[06:56:12][INFO] Postprocessing
+[06:56:12][INFO] Processing all data from simulation. Calculating Delay & Impedance
+[06:56:12][INFO] Processing all data from simulation. Calculating differential S-parameters and impedance
+[06:56:12][INFO] Creating and filling SE matrix
+[06:56:12][INFO] Creating and filling SDD matrix
+[06:56:12][INFO] Saved touchstone data_se.s4p
+[06:56:12][INFO] Saved touchstone data_sdd.s2p
+[06:56:12][INFO] Rendering S-parameter plots
+[06:56:12][INFO] Rendering impedance plots
+[06:56:12][INFO] Rendering smith charts
+[06:56:12][INFO] Rendering differential pair S-parameter plots
+[06:56:13][INFO] Rendering differential pair impedance plots
+[06:56:13][INFO] Rendering trace delay plots
+[06:56:13][INFO] Calculate channel response
+RUNTIME_S=4004

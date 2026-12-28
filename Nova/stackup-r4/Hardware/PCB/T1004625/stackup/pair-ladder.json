@@ -1,0 +1,98 @@
+{
+ "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "construction": "R4",
+ "window_ohm": [
+  81,
+  99
+ ],
+ "evidence_class": "CALCULATED (2D quasi-static, one solver, one mesh); nominal only; nothing built or measured",
+ "solver": "stackup/solver/xs2d.py, hmin 0.004 mm",
+ "use": "tools/r4_widen.py takes the first rung that keeps clearance, both legs of a pair the same rung; per-pair lengths per rung: r4-widen-report.json",
+ "outer": {
+  "layers": [
+   "F.Cu",
+   "B.Cu"
+  ],
+  "rungs": [
+   {
+    "role": "target",
+    "width_mm": 0.3,
+    "gap_mm": 0.17,
+    "zdiff_ohm": 89.06,
+    "inside_window_nominal": true,
+    "tolerance_corners": "stackup lane solve of the target geometry (STACKUP.json geometry_90ohm)"
+   },
+   {
+    "role": "compact",
+    "width_mm": 0.21,
+    "gap_mm": 0.11,
+    "zdiff_ohm": 89.53,
+    "inside_window_nominal": true,
+    "tolerance_corners": "UNMEASURED"
+   },
+   {
+    "role": "compact",
+    "width_mm": 0.15,
+    "gap_mm": 0.1,
+    "zdiff_ohm": 95.39,
+    "inside_window_nominal": true,
+    "tolerance_corners": "UNMEASURED"
+   },
+   {
+    "role": "compact",
+    "width_mm": 0.145,
+    "gap_mm": 0.1,
+    "zdiff_ohm": 96.25,
+    "inside_window_nominal": true,
+    "tolerance_corners": "UNMEASURED"
+   },
+   {
+    "role": "routed neck",
+    "width_mm": 0.14,
+    "gap_mm": 0.11,
+    "zdiff_ohm": 100.68,
+    "inside_window_nominal": false,
+    "tolerance_corners": "UNMEASURED"
+   }
+  ]
+ },
+ "inner": {
+  "layers": [
+   "In2.Cu"
+  ],
+  "rungs": [
+   {
+    "role": "target",
+    "width_mm": 0.16,
+    "gap_mm": 0.125,
+    "zdiff_ohm": 89.38,
+    "inside_window_nominal": true,
+    "tolerance_corners": "stackup lane solve of the target geometry (STACKUP.json geometry_90ohm)"
+   },
+   {
+    "role": "compact",
+    "width_mm": 0.14,
+    "gap_mm": 0.1,
+    "zdiff_ohm": 88.85,
+    "inside_window_nominal": true,
+    "tolerance_corners": "UNMEASURED"
+   },
+   {
+    "role": "compact",
+    "width_mm": 0.125,
+    "gap_mm": 0.1,
+    "zdiff_ohm": 92.36,
+    "inside_window_nominal": true,
+    "tolerance_corners": "UNMEASURED"
+   },
+   {
+    "role": "routed neck",
+    "width_mm": 0.11,
+    "gap_mm": 0.13,
+    "zdiff_ohm": 103.27,
+    "inside_window_nominal": false,
+    "tolerance_corners": "UNMEASURED"
+   }
+  ]
+ }
+}

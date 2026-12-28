@@ -1,0 +1,10 @@
+Python 3.12.16
+matplotlib==3.11.2
+numpy==2.5.5
+pyamg==5.4.1
+scipy==1.18.1
+
+This is Version 2.20
+
+ii  calculix-ccx   2.20-1       amd64        Three-Dimensional Structural Finite Element Program
+7.0.0-44-generic x86_64

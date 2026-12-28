@@ -1,0 +1,163 @@
+{
+ "evidence_class": "CALCULATED / TOOL; nothing built or measured",
+ "pair": "DS3_HRX",
+ "status": "prepared, rule-clean, not applied: return loss of its two channels worse in the 2D cascade",
+ "base_board_sha256": "aad7a6f346eefe34b63608139d33439fe77152449ea29864f0a856435fa8b07d",
+ "inputs": {
+  "length_kept": "tools/r4_stub_replan_trial_ds3_hrx.json",
+  "direct": "tools/r4_stub_replan_trial_ds3_hrx_direct.json"
+ },
+ "columns": [
+  "variant",
+  "new_copper_per_leg_mm",
+  "channel_delay_ps",
+  "sdd11_rx1_rx2_db",
+  "sdd22_rx1_rx2_db",
+  "il_2p5GHz_rx1_rx2_db",
+  "channels_over_minus10_of_32",
+  "board_sha256_prefix"
+ ],
+ "rows": [
+  [
+   "before (In2)",
+   61.79,
+   399.8,
+   [
+    -13.05,
+    -12.98
+   ],
+   [
+    -11.91,
+    -12.89
+   ],
+   [
+    1.61,
+    1.6
+   ],
+   11,
+   "aad7a6f3"
+  ],
+  [
+   "direct, narrow (first try)",
+   62.45,
+   356.5,
+   [
+    -9.16,
+    -10.38
+   ],
+   [
+    -8.75,
+    -9.98
+   ],
+   [
+    1.85,
+    1.7
+   ],
+   12,
+   "21989d72"
+  ],
+  [
+   "direct",
+   61.84,
+   353.6,
+   [
+    -8.04,
+    -9.56
+   ],
+   [
+    -7.43,
+    -8.69
+   ],
+   [
+    2.07,
+    1.84
+   ],
+   13,
+   "9ae5999c"
+  ],
+  [
+   "L-shaped path",
+   68.17,
+   387.2,
+   [
+    -9.1,
+    -10.67
+   ],
+   [
+    -8.17,
+    -9.46
+   ],
+   [
+    1.89,
+    1.65
+   ],
+   12,
+   "a17fa59a"
+  ],
+  [
+   "length kept",
+   70.32,
+   398.7,
+   [
+    -10.14,
+    -11.73
+   ],
+   [
+    -9.02,
+    -10.39
+   ],
+   [
+    1.7,
+    1.51
+   ],
+   11,
+   "20719a2b"
+  ]
+ ],
+ "rule_checks_each_variant": {
+  "erc": 0,
+  "drc": 0,
+  "unconnected": 0,
+  "parity": 0,
+  "all_checks_on_warnings": 24,
+  "superspeed_vias_over_stub_limit": "16 -> 12 of 24"
+ },
+ "pair_to_power_leg_mm_inside_0p3_0p6": {
+  "direct": [
+   140.9,
+   407.1
+  ],
+  "length_kept": [
+   140.9,
+   413.6
+  ],
+  "record": [
+   141.8,
+   414.0
+  ]
+ },
+ "supply_feeds": {
+  "+1V2_A": {
+   "before": "bottom layer 0.50 mm, 0 vias",
+   "after": "In5 0.40 mm x 1.0 mm + 0.70 mm x 3.5 mm, 1 via per end (1 new, 1 existing)",
+   "cross_section_mm2": [
+    0.0215,
+    [
+     0.0072,
+     0.0126
+    ]
+   ],
+   "kept": false
+  },
+  "+5V_A": {
+   "before": "bottom layer 0.50 mm, 0 vias",
+   "after": "In5 1.50 mm x 4.0 mm, 2 vias per end (4 new)",
+   "cross_section_mm2": [
+    0.0215,
+    0.027
+   ],
+   "kept": true
+  }
+ },
+ "note": "board hashes of trial boards differ on every run (new track identifiers); the hashes above are the boards the numbers were read from"
+}

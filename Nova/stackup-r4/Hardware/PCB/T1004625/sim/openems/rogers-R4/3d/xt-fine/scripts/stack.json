@@ -1,0 +1,111 @@
+{
+ "schema": "t1004625-stackup/1",
+ "rows_sha256_definition": "sha256 of json.dumps([[name,type,t_mm,material,er,df] for each layer top to bottom], separators=(\",\",\":\")); copper rows carry null material/er/df",
+ "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "note": "layer rows only (the part the model reads), copied from the R4 stackup",
+ "layers": [
+  {
+   "name": "F.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "er": 3.5,
+   "df": 0.025
+  },
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t_mm": 0.043
+  },
+  {
+   "name": "dielectric 1",
+   "type": "prepreg",
+   "t_mm": 0.2,
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "name": "dielectric 2",
+   "type": "core",
+   "t_mm": 0.203,
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "name": "dielectric 3",
+   "type": "prepreg",
+   "t_mm": 0.187,
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In3.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "name": "dielectric 4",
+   "type": "core",
+   "t_mm": 0.203,
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In4.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "name": "dielectric 5",
+   "type": "prepreg",
+   "t_mm": 0.187,
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "In5.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "name": "dielectric 6",
+   "type": "core",
+   "t_mm": 0.203,
+   "er": 3.55,
+   "df": 0.0027
+  },
+  {
+   "name": "In6.Cu",
+   "type": "copper",
+   "t_mm": 0.018
+  },
+  {
+   "name": "dielectric 7",
+   "type": "prepreg",
+   "t_mm": 0.2,
+   "er": 3.52,
+   "df": 0.004
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t_mm": 0.043
+  },
+  {
+   "name": "B.Mask",
+   "type": "soldermask",
+   "t_mm": 0.02,
+   "er": 3.5,
+   "df": 0.025
+  }
+ ]
+}

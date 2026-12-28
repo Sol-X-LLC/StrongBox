@@ -1,0 +1,45 @@
+focal length = 1371 px, IFOV = 729 urad
+circular speed at 15 km = 1673 m/s
+
+phase      h[m]   GSD[m]  max_exp[ms](0.5px)  fps for <=30px flow  fps for 80% overlap
+PDI/TRN    15000   10.941       3.22                  5.2                 0.40
+braking     2000    1.459       4.86                  3.4                 0.27
+approach     500    0.365       6.08                  2.7                 0.21
+HDA          100    0.073       7.29                  2.3                 0.18
+terminal      10    0.007       3.65                  4.6                 0.36
+attitude rate  5 deg/s -> 120 px/s, fps for <=30px = 4.0, exp for 0.5px = 4.18 ms
+attitude rate 10 deg/s -> 239 px/s, fps for <=30px = 8.0, exp for 0.5px = 2.09 ms
+attitude rate 20 deg/s -> 479 px/s, fps for <=30px = 16.0, exp for 0.5px = 1.04 ms
+
+hazard: 0.30 m rock with 3 px -> max altitude 137 m
+stereo depth sigma at   10 m (B=1.5 m, 0.2 px): 0.010 m
+stereo depth sigma at   30 m (B=1.5 m, 0.2 px): 0.088 m
+stereo depth sigma at   50 m (B=1.5 m, 0.2 px): 0.243 m
+stereo depth sigma at  100 m (B=1.5 m, 0.2 px): 0.973 m
+stereo depth sigma at  300 m (B=1.5 m, 0.2 px): 8.753 m
+
+latency: nav-state error from unmodelled accel a over latency L = 0.5 a L^2 (IMU bridges)
+  L=0.1s: stale-position if NOT propagated at 2 m/s = 0.20 m; at 1700 m/s = 170 m; accel 3 m/s2 unmodelled = 0.015 m
+  L=0.2s: stale-position if NOT propagated at 2 m/s = 0.40 m; at 1700 m/s = 340 m; accel 3 m/s2 unmodelled = 0.060 m
+  L=0.5s: stale-position if NOT propagated at 2 m/s = 1.00 m; at 1700 m/s = 850 m; accel 3 m/s2 unmodelled = 0.375 m
+
+sync: allowed timing error dt
+  0.5 m at 1673 m/s -> 299 us
+  0.1 px at 10 deg/s -> 418 us
+
+data (6 cameras)
+  10 Hz: CSI payload 1.66 Gb/s, per camera 0.28 Gb/s; DRAM 16-bit 276 MB/s; 15 min log 187 GB
+  20 Hz: CSI payload 3.32 Gb/s, per camera 0.55 Gb/s; DRAM 16-bit 553 MB/s; 15 min log 373 GB
+
+power per subsystem [W] = (Jetson + 6*cam + capture + storage + misc)/eta
+  15 W mode: load 39 W, input 46 W, conversion heat in box 7 W, box dissipation 37 W
+  30 W mode: load 54 W, input 64 W, conversion heat in box 10 W, box dissipation 55 W
+  60 W mode: load 84 W, input 99 W, conversion heat in box 15 W, box dissipation 90 W
+
+cross-strap switch p=0.0: P(loss)=0.00090   isolated strings P(loss)=0.00090
+
+cross-strap switch p=0.002: P(loss)=0.00290   isolated strings P(loss)=0.00090
+
+cross-strap switch p=0.01: P(loss)=0.01089   isolated strings P(loss)=0.00090
+common-cause beta=0.02: adds 0.00060 (vs independent 0.00090)
+common-cause beta=0.1: adds 0.00300 (vs independent 0.00090)

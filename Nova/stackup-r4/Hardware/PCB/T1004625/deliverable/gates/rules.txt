@@ -1,0 +1,12 @@
+project rule sources (hashes, so a relaxed rule shows):
+7a1166c517b29726b5d2657f0cc1a29b52b6e7618def0dce7b2e7776eb9e8c75  T1004625-Orin-Camera-Connection.kicad_pro
+f89a3f568c91135428686123c9ca3b37844872b97ecdf54e079550c5161bb95d  T1004625-Orin-Camera-Connection.kicad_dru
+board rule_severities overrides: null
+board drc_exclusions: null
+erc rule_severities overrides: null
+erc_exclusions: null
+board constraints: {"min_clearance": 0.09, "min_connection": 0.0, "min_copper_edge_clearance": 0.25, "min_hole_clearance": 0.15, "min_hole_to_hole": 0.2, "min_silk_clearance": 0.0, "min_through_hole_diameter": 0.2, "min_track_width": 0.09, "min_via_annular_width": 0.1, "min_via_diameter": 0.4, "solder_mask_to_copper_clearance": 0.0}
+net classes: Default: track 0.1 clearance 0.09 dp 0.1/0.12 via 0.4/0.2; POWER: track 0.25 clearance 0.09 dp 0.1/0.12 via 0.4/0.2; USB3_SS_90R: track 0.3 clearance 0.09 dp 0.3/0.17 via 0.4/0.2; USB2_HS_90R: track 0.3 clearance 0.09 dp 0.3/0.17 via 0.4/0.2
+netclass patterns: 168
+text variables: {"STACKUP": "8L Rogers RO4003C core + RO4450F bondply, construction R4B, 1.655 mm, two press cycles, top-to-In2 blind vias; WORKING, plating and pressed thickness ASSUMED"}
+custom rule file (.kicad_dru): 1 file(s)

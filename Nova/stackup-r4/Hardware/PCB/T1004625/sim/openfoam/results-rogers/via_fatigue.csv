@@ -1,0 +1,25 @@
+drill_mm,vias_on_board,cycle,constant_set,Kd,plating_um,z_cte_dielectric_ppm_C,board_mm,barrel_stress_MPa,strain_range_pct,cycles_to_failure_calc,rows_sha256,board_sha256
+0.2,1434,0..+125 C,"A (recalled constants, UNVERIFIED)",1.0,20,47.07,1.62,173,0.354,79000,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"A (recalled constants, UNVERIFIED)",1.0,25,47.07,1.62,173,0.349,86000,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"A (recalled constants, UNVERIFIED)",2.5,20,47.07,1.62,173,0.885,1900,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"A (recalled constants, UNVERIFIED)",2.5,25,47.07,1.62,173,0.874,2000,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",1.0,20,47.07,1.62,252,0.344,20000,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",1.0,25,47.07,1.62,252,0.337,21000,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",2.5,20,47.07,1.62,252,0.861,1300,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",2.5,25,47.07,1.62,252,0.844,1400,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",1.0,20,47.07,1.62,173,0.365,66000,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",1.0,25,47.07,1.62,173,0.363,69000,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",2.5,20,47.07,1.62,173,0.912,1800,37776ac2,a1aa48c4
+0.2,1434,0..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",2.5,25,47.07,1.62,173,0.907,1800,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"A (recalled constants, UNVERIFIED)",1.0,20,47.07,1.62,174,0.474,18000,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"A (recalled constants, UNVERIFIED)",1.0,25,47.07,1.62,174,0.47,18000,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"A (recalled constants, UNVERIFIED)",2.5,20,47.07,1.62,174,1.186,870,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"A (recalled constants, UNVERIFIED)",2.5,25,47.07,1.62,174,1.174,890,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",1.0,20,47.07,1.62,253,0.464,6900,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",1.0,25,47.07,1.62,253,0.457,7300,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",2.5,20,47.07,1.62,253,1.161,660,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"B (copper E 124 GPa, yield 250 MPa, tangent 1.17 GPa: Brillhart/Hu/Teng IPC 2002)",2.5,25,47.07,1.62,253,1.144,680,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",1.0,20,47.07,1.62,174,0.485,16000,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",1.0,25,47.07,1.62,174,0.483,16000,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",2.5,20,47.07,1.62,174,1.213,820,37776ac2,a1aa48c4
+0.2,1434,-40..+125 C,"C (as A, laminate z modulus 7 GPa: ASSUMED sensitivity, not published)",2.5,25,47.07,1.62,174,1.207,830,37776ac2,a1aa48c4

@@ -1,0 +1,51 @@
+{
+ "G_parasitic_W_K": 0.0906,
+ "G_strap_W_K": 0.35,
+ "cases": {
+  "typ k x0.5": {
+   "Q_W": 1.99,
+   "plate_max_C": 50.0,
+   "sink_max_C": 24.9,
+   "sink_min_C_no_heater": -20.5
+  },
+  "typ k x1.0": {
+   "Q_W": 1.99,
+   "plate_max_C": 61.4,
+   "sink_max_C": 39.3,
+   "sink_min_C_no_heater": -20.5
+  },
+  "bga_limit k x0.5": {
+   "Q_W": 3.35,
+   "plate_max_C": 36.1,
+   "sink_max_C": 3.5,
+   "sink_min_C_no_heater": -24.4
+  },
+  "bga_limit k x1.0": {
+   "Q_W": 3.35,
+   "plate_max_C": 53.8,
+   "sink_max_C": 25.8,
+   "sink_min_C_no_heater": -24.4
+  },
+  "bound k x0.5": {
+   "Q_W": 4.75,
+   "plate_max_C": 13.8,
+   "sink_max_C": -28.6,
+   "sink_min_C_no_heater": -28.4
+  },
+  "bound k x1.0": {
+   "Q_W": 4.75,
+   "plate_max_C": 41.7,
+   "sink_max_C": 6.6,
+   "sink_min_C_no_heater": -28.4
+  }
+ },
+ "heater_demand_W_hubs_off": 13.22,
+ "heater_demand_W_hubs_on": 11.23,
+ "sink_min_C_heater_24V_hubs_off": -37.2,
+ "sink_min_C_heater_24V_hubs_on": -42.9,
+ "heat_capacity_J_K": 823,
+ "warmup_min_24V": 39.5,
+ "failed_on_32V_plate_C": 94.9,
+ "unpowered_max_sink_for_plate_80C": 68.4,
+ "tau_h": 0.52
+}

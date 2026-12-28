@@ -1,0 +1,249 @@
+{
+ "solved_on_board_sha256": "f774f3e482f9cf7f0511f3682088530aa686b1744441310dc587e86e516c9383",
+ "parts": 489,
+ "cases": {
+  "a_design_0": {
+   "plate_C": 0,
+   "U1": 18.33,
+   "U2": 19.6,
+   "hottest_mux": [
+    "UM7",
+    11.6
+   ],
+   "connectors": {
+    "J1": 2.5,
+    "J8": 10.1,
+    "J9": 4.7,
+    "J10": 2.9,
+    "J11": 8.4
+   },
+   "over_rating": 0,
+   "over_refs": [],
+   "hub_junction_est_C": {
+    "U1": {
+     "theta_6.9": 25.2,
+     "theta_1.62": 19.9
+    },
+    "U2": {
+     "theta_6.9": 26.5,
+     "theta_1.62": 21.2
+    }
+   },
+   "energy_closure": 1.36621825e-11,
+   "hottest_cell_C": 17.52,
+   "copper_loss_W": 0.04526,
+   "hubs_above_85": [],
+   "plate_limit_hub105": [
+    73.4,
+    "UM7"
+   ],
+   "plate_limit_hub85": [
+    65.4,
+    "U2"
+   ]
+  },
+  "a_design_70": {
+   "plate_C": 70,
+   "U1": 88.32,
+   "U2": 89.58,
+   "hottest_mux": [
+    "UM7",
+    81.08
+   ],
+   "connectors": {
+    "J1": 72.5,
+    "J8": 79.4,
+    "J9": 74.7,
+    "J10": 72.8,
+    "J11": 77.8
+   },
+   "over_rating": 0,
+   "over_refs": [],
+   "hub_junction_est_C": {
+    "U1": {
+     "theta_6.9": 95.2,
+     "theta_1.62": 89.9
+    },
+    "U2": {
+     "theta_6.9": 96.5,
+     "theta_1.62": 91.2
+    }
+   },
+   "energy_closure": -1.448285936e-12,
+   "hottest_cell_C": 87.5,
+   "copper_loss_W": 0.05877,
+   "hubs_above_85": [
+    "U1",
+    "U2"
+   ],
+   "plate_limit_hub105": [
+    73.92,
+    "UM7"
+   ],
+   "plate_limit_hub85": [
+    65.42,
+    "U2"
+   ]
+  },
+  "a_design_85": {
+   "plate_C": 85,
+   "U1": 103.31,
+   "U2": 104.57,
+   "hottest_mux": [
+    "UM7",
+    95.94
+   ],
+   "connectors": {
+    "J1": 87.5,
+    "J8": 94.3,
+    "J9": 89.7,
+    "J10": 87.7,
+    "J11": 92.6
+   },
+   "over_rating": 16,
+   "over_refs": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "UM1",
+    "UM2",
+    "UM3",
+    "UM4",
+    "UM5",
+    "UM6",
+    "UM7",
+    "UM8"
+   ],
+   "hub_junction_est_C": {
+    "U1": {
+     "theta_6.9": 110.2,
+     "theta_1.62": 104.9
+    },
+    "U2": {
+     "theta_6.9": 111.5,
+     "theta_1.62": 106.2
+    }
+   },
+   "energy_closure": 3.972377982e-12,
+   "hottest_cell_C": 102.49,
+   "copper_loss_W": 0.06167,
+   "hubs_above_85": [
+    "U1",
+    "U2"
+   ],
+   "plate_limit_hub105": [
+    74.06,
+    "UM7"
+   ],
+   "plate_limit_hub85": [
+    65.43,
+    "U2"
+   ]
+  },
+  "a_boundown_70": {
+   "plate_C": 70,
+   "U1": 97.95,
+   "U2": 99.9,
+   "hottest_mux": [
+    "UM7",
+    83.18
+   ],
+   "connectors": {
+    "J1": 74.2,
+    "J8": 81.9,
+    "J9": 85.7,
+    "J10": 74.5,
+    "J11": 80.0
+   },
+   "over_rating": 0,
+   "over_refs": [],
+   "hub_junction_est_C": {
+    "U1": {
+     "theta_6.9": 108.9,
+     "theta_1.62": 100.5
+    },
+    "U2": {
+     "theta_6.9": 110.8,
+     "theta_1.62": 102.5
+    }
+   },
+   "energy_closure": -8.334444246e-13,
+   "hottest_cell_C": 97.82,
+   "copper_loss_W": 0.2858,
+   "hubs_above_85": [
+    "U1",
+    "U2"
+   ],
+   "plate_limit_hub105": [
+    71.82,
+    "UM7"
+   ],
+   "plate_limit_hub85": [
+    55.1,
+    "U2"
+   ]
+  },
+  "a_usb900_5V_70": {
+   "plate_C": 70,
+   "U1": 89.65,
+   "U2": 90.91,
+   "hottest_mux": [
+    "UM8",
+    89.58
+   ],
+   "connectors": {
+    "J1": 77.5,
+    "J8": 89.6,
+    "J9": 109.5,
+    "J10": 77.4,
+    "J11": 86.6
+   },
+   "over_rating": 11,
+   "over_refs": [
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "UM4",
+    "UM5",
+    "UM6",
+    "UM7",
+    "UM8"
+   ],
+   "hub_junction_est_C": {
+    "U1": {
+     "theta_6.9": 96.5,
+     "theta_1.62": 91.3
+    },
+    "U2": {
+     "theta_6.9": 97.8,
+     "theta_1.62": 92.5
+    }
+   },
+   "energy_closure": 1.478173139e-11,
+   "hottest_cell_C": 109.51,
+   "copper_loss_W": 1.03072,
+   "hubs_above_85": [
+    "U1",
+    "U2"
+   ],
+   "plate_limit_hub105": [
+    65.42,
+    "J8"
+   ],
+   "plate_limit_hub85": [
+    64.09,
+    "U2"
+   ]
+  }
+ },
+ "parts_rated_below_105C": 16,
+ "parts_rated_below_125C": 21
+}

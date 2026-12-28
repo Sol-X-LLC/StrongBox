@@ -1,0 +1,17 @@
+diff -ruN a/src/si_wrapper/pcbslicer.py b/src/si_wrapper/pcbslicer.py
+--- a/src/si_wrapper/pcbslicer.py	2026-12-27 03:31:04.482413628 +0000
++++ b/src/si_wrapper/pcbslicer.py	2026-12-27 03:31:04.635106804 +0000
+@@ -524,9 +524,11 @@
+                     # no pads on other layer too
+                     multi_connected = True
+ 
++            # KiCad 10: PAD.GetParent() returns a bare BOARD_ITEM_CONTAINER (no GetReference); use the footprint accessor
++            pad_ref = pad.GetParentFootprint().GetReference()
+             if (
+-                (len(included_pads) and pad.GetParent().GetReference() in included_pads)
+-                or (len(excluded_pads) and pad.GetParent().GetReference() not in excluded_pads)
++                (len(included_pads) and pad_ref in included_pads)
++                or (len(excluded_pads) and pad_ref not in excluded_pads)
+                 or (len(included_pads) == 0 and len(excluded_pads) == 0)
+             ):
+                 pad_ports.append(

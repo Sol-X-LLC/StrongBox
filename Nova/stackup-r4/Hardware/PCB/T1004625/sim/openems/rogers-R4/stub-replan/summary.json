@@ -1,0 +1,168 @@
+{
+ "evidence_class": "CALCULATED / TOOL; nothing built or measured",
+ "base_board_sha256": "49fd5eef1ddced6e050883526c8bb141023b36e6884852bee164ffb441f20cd8",
+ "board_sha256": "ffeafc86abbd0e76fa5b4314f40bf4c96290e5503a611d13f113cbb759ab34f6",
+ "stackup_rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+ "kicad": "10.0.9",
+ "gates_standard": {
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_violations": 0,
+  "drc_types": {}
+ },
+ "gates_all_checks_on": {
+  "drc_violations": 24,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_violations": 0,
+  "drc_types": {
+   "track_not_centered_on_via": 22,
+   "footprint_type_mismatch": 2
+  }
+ },
+ "gates_all_checks_on_base": {
+  "drc_violations": 24,
+  "drc_types": {
+   "track_not_centered_on_via": 22,
+   "footprint_type_mismatch": 2
+  }
+ },
+ "superspeed_vias_over_stub_limit": {
+  "before": 24,
+  "after": 0,
+  "of": 24,
+  "limit_mm": 0.38,
+  "limit_source": "TI SLLSES1E",
+  "after_manual_replan": 16
+ },
+ "pairs_replanned": {
+  "USA_HTX": {
+   "stub_mm": [
+    1.083,
+    0.0
+   ],
+   "leg_p_mm_pad_to_pad": [
+    47.95,
+    46.26
+   ],
+   "replanned_leg_difference_mm": 0.036,
+   "il_db_2p5GHz_tx1_tx2": [
+    [
+     1.47,
+     1.87
+    ],
+    [
+     1.22,
+     1.59
+    ]
+   ],
+   "sdd11_worst_db_to_2p5GHz_tx1_tx2": [
+    [
+     -12.09,
+     -9.33
+    ],
+    [
+     -12.04,
+     -9.21
+    ]
+   ],
+   "new_neighbour": "USA (USB 2.0) on B.Cu, 3.5 mm closer than 0.70 mm, -47.6 dB (limit -34 dB)",
+   "nearest_ground_via_to_new_transition_mm": 1.22,
+   "moved": {
+    "C128": "0.35 mm, supply pad to hub pin 2.69 -> 2.36 mm",
+    "C115": "0.10 mm, 1.48 -> 1.38 mm"
+   }
+  },
+  "USB_HTX": {
+   "stub_mm": [
+    1.083,
+    0.0
+   ],
+   "replanned_leg_difference_mm": 0.074,
+   "leg_difference_note": "deliberate: offsets 0.08 mm of top-layer escape difference",
+   "il_db_2p5GHz_tx1_tx2": [
+    [
+     1.39,
+     1.7
+    ],
+    [
+     1.13,
+     1.45
+    ]
+   ],
+   "sdd11_worst_db_to_2p5GHz_tx1_tx2": [
+    [
+     -13.12,
+     -10.53
+    ],
+    [
+     -13.94,
+     -10.41
+    ]
+   ],
+   "sdd22_worst_db_to_2p5GHz_tx1_tx2": [
+    [
+     -12.05,
+     -9.71
+    ],
+    [
+     -14.56,
+     -10.52
+    ]
+   ],
+   "skew_ps_tx1_tx2": [
+    [
+     -0.1,
+     -0.02
+    ],
+    [
+     -0.06,
+     0.02
+    ]
+   ],
+   "new_neighbour": "none",
+   "vias_added_for_pair": 0,
+   "moved": {
+    "C215": "turned, 0.5 mm; supply pad to hub pin 12: 1.48 -> 1.16 mm",
+    "C228": "0.5 mm; supply pad to hub pin 8: 2.69 -> 3.57 mm; last 1.6 mm of supply track 0.25 -> 0.18 mm",
+    "DS7_EN": "bottom layer -> In2, same path, 0.10 mm, no via added"
+   },
+   "removed_vias": [
+    "GND (61.7, 93.0), served C228 only"
+   ],
+   "pair_to_power_leg_mm_inside_0p3_0p6": [
+    [
+     141.7,
+     405.0
+    ],
+    [
+     140.4,
+     401.9
+    ]
+   ]
+  }
+ },
+ "pairs_not_replanned": [],
+ "precheck": {
+  "base": "PASS 154 FAIL 108 UNMEASURED 65",
+  "after_first_round": "PASS 156 FAIL 108 UNMEASURED 66",
+  "after": "PASS 161 FAIL 103 UNMEASURED 66",
+  "after_manual_replan": "PASS 157 FAIL 107 UNMEASURED 66"
+ },
+ "pairs_prepared_not_applied": {
+  "DS3_HRX": "see ds3-hrx-trial.json"
+ },
+ "straight_bottom_layer_trial_violations": {
+  "DS3_HRX": 21,
+  "DS6_HTX": 23,
+  "DS4_HRX": 49,
+  "DS7_HTX": 61
+ },
+ "pairs_blind_via": [
+  "DS3_HRX",
+  "DS4_HRX",
+  "DS6_HTX",
+  "DS7_HTX"
+ ]
+}

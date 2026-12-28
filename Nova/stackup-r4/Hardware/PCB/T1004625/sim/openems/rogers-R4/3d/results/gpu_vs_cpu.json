@@ -1,0 +1,8 @@
+{
+ "fine_VIA_e1": {
+  "max_diff_le_2p5GHz": 0.017026585259564467,
+  "max_diff_to_10GHz": 0.03138351458269393,
+  "tol": 0.001,
+  "pass": false
+ }
+}

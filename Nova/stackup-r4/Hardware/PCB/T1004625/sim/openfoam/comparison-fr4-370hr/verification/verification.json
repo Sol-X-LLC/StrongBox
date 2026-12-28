@@ -1,0 +1,162 @@
+[
+ {
+  "test": "T1",
+  "quantity": "top-face temperature, C",
+  "analytic": 72.0802,
+  "openfoam": 72.08,
+  "error_pct": -0.0004,
+  "energy_closure": -3.552713679e-12
+ },
+ {
+  "test": "T2",
+  "quantity": "top-face temperature, C",
+  "analytic": 71.1348,
+  "openfoam": 71.13,
+  "error_pct": -0.0105,
+  "energy_closure": 1.740474431e-11
+ },
+ {
+  "test": "E1_straight_0.25_m05_arith",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 22.49,
+  "error_pct": -4.66,
+  "energy_closure": -3.592681708e-13
+ },
+ {
+  "test": "E1_straight_0.25_m05_series",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 22.592,
+  "error_pct": -4.22,
+  "energy_closure": 9.783285293e-13
+ },
+ {
+  "test": "E1_straight_0.25_m025_arith",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 22.967,
+  "error_pct": -2.64,
+  "energy_closure": -6.095901561e-12
+ },
+ {
+  "test": "E1_straight_0.25_m025_series",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 23.073,
+  "error_pct": -2.19,
+  "energy_closure": -6.212808046e-12
+ },
+ {
+  "test": "E1_straight_0.25_m0125_arith",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 23.007,
+  "error_pct": -2.47,
+  "energy_closure": 1.237721037e-11
+ },
+ {
+  "test": "E1_straight_0.25_m0125_series",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 23.101,
+  "error_pct": -2.07,
+  "energy_closure": 1.371125435e-11
+ },
+ {
+  "test": "E2_diag45_0.25_m05_arith",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 23.233,
+  "error_pct": -1.51,
+  "energy_closure": 6.035172362e-13
+ },
+ {
+  "test": "E2_diag45_0.25_m05_series",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 75.944,
+  "error_pct": 221.95,
+  "energy_closure": 9.843237336e-12
+ },
+ {
+  "test": "E2_diag45_0.25_m025_arith",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 23.538,
+  "error_pct": -0.21,
+  "energy_closure": -4.512501484e-12
+ },
+ {
+  "test": "E2_diag45_0.25_m025_series",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 43.452,
+  "error_pct": 84.21,
+  "energy_closure": -9.381384558e-14
+ },
+ {
+  "test": "E2_diag45_0.25_m0125_arith",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 23.588,
+  "error_pct": -0.0,
+  "energy_closure": 1.054334398e-11
+ },
+ {
+  "test": "E2_diag45_0.25_m0125_series",
+  "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 23.589,
+  "openfoam": 32.017,
+  "error_pct": 35.73,
+  "energy_closure": 8.404166252e-12
+ },
+ {
+  "test": "E3_diag45_2.0_m05_arith",
+  "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 2.949,
+  "openfoam": 2.901,
+  "error_pct": -1.61,
+  "energy_closure": 5.486278098e-12
+ },
+ {
+  "test": "E3_diag45_2.0_m05_series",
+  "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 2.949,
+  "openfoam": 3.253,
+  "error_pct": 10.32,
+  "energy_closure": 1.080113776e-11
+ },
+ {
+  "test": "E3_diag45_2.0_m025_arith",
+  "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 2.949,
+  "openfoam": 2.964,
+  "error_pct": 0.52,
+  "energy_closure": -6.094635907e-11
+ },
+ {
+  "test": "E3_diag45_2.0_m025_series",
+  "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 2.949,
+  "openfoam": 3.135,
+  "error_pct": 6.32,
+  "energy_closure": -7.307243699e-11
+ },
+ {
+  "test": "E3_diag45_2.0_m0125_arith",
+  "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 2.949,
+  "openfoam": 2.96,
+  "error_pct": 0.39,
+  "energy_closure": 3.081419564e-10
+ },
+ {
+  "test": "E3_diag45_2.0_m0125_series",
+  "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+  "analytic": 2.949,
+  "openfoam": 3.05,
+  "error_pct": 3.44,
+  "energy_closure": 2.770257357e-10
+ }
+]

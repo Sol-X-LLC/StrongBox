@@ -1,0 +1,23 @@
+* z
+I1 0 t AC 1
+Cpada t 0 5e-14
+Rda0 t a0m 0.5
+Lba0 a0m an0 1.2e-06
+Rba0 a0m an0 1800.0
+Cba0 a0m an0 0.08p
+Rl2a an0 am2 0.35
+L2a am2 aq 4.7e-06
+Cl2a am2 aq 0.21p
+Rd2a am2 aq 2k
+Rla aq al 0.288
+L1a al av 1e-05
+Rdampa al av 4.02k
+Cla al av 2.8p
+C1a av ac1 10u
+Resra ac1 0 0.01
+C2a av 0 10n
+.control
+ac dec 200 1Meg 3G
+wrdata z_onebead.dat v(t)
+.endc
+.end

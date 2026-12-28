@@ -1,0 +1,22 @@
+layer,type,thickness_mm,material,dk,df
+F.SilkS,Top Silk Screen,,,,
+F.Mask,Top Solder Mask,0.020,LPI solder mask,3.5,0.025
+F.Cu,copper,0.065,,,
+dielectric 1,prepreg,0.200,RO4450F,3.52,0.004
+In1.Cu,copper,0.018,,,
+dielectric 2,core,0.203,RO4003C,3.55,0.0027
+In2.Cu,copper,0.040,,,
+dielectric 3,prepreg,0.181,RO4450F,3.52,0.004
+In3.Cu,copper,0.018,,,
+dielectric 4,core,0.203,RO4003C,3.55,0.0027
+In4.Cu,copper,0.018,,,
+dielectric 5,prepreg,0.187,RO4450F,3.52,0.004
+In5.Cu,copper,0.018,,,
+dielectric 6,core,0.203,RO4003C,3.55,0.0027
+In6.Cu,copper,0.018,,,
+dielectric 7,prepreg,0.200,RO4450F,3.52,0.004
+B.Cu,copper,0.043,,,
+B.Mask,Bottom Solder Mask,0.020,LPI solder mask,3.5,0.025
+B.SilkS,Bottom Silk Screen,,,,
+TOTAL copper+dielectric,,1.616,,,
+TOTAL with solder mask,,1.656,,,

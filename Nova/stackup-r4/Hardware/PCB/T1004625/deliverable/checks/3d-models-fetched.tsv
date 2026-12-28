@@ -1,0 +1,22 @@
+model	source_ref	sha256	bytes	state
+Capacitor_SMD.3dshapes/C_0201_0603Metric.step	10.0.9	453afba1c6e8ad718c79c3b370606cdf345221d24ac8202778236e8b3bfb19c7	43984	present
+Capacitor_SMD.3dshapes/C_0402_1005Metric.step	10.0.9	03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2	43502	present
+Capacitor_SMD.3dshapes/C_0603_1608Metric.step	10.0.9	4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1	43450	present
+Capacitor_SMD.3dshapes/C_0805_2012Metric.step	10.0.9	9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c	43618	present
+Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step	10.0.9	1d578cc03d3128d635ae0205945d796d728d36c1e32e83d288ba1795bc01429b	171596	present
+Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical.step	-	-	-	NOT IN THE STOCK KiCad 3D LIBRARY (10.0.9: 404, 10.0.0: 404, master: 404)
+Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-1412_2x07_P3.00mm_Vertical.step	-	-	-	NOT IN THE STOCK KiCad 3D LIBRARY (10.0.9: 404, 10.0.0: 404, master: 404)
+Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-2012_2x10_P3.00mm_Vertical.step	-	-	-	NOT IN THE STOCK KiCad 3D LIBRARY (10.0.9: 404, 10.0.0: 404, master: 404)
+Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step	-	-	-	NOT IN THE STOCK KiCad 3D LIBRARY (10.0.9: 404, 10.0.0: 404, master: 404)
+Crystal.3dshapes/Crystal_SMD_2016-4Pin_2.0x1.6mm.step	10.0.9	eea7262e5781943394ac3ed4f9d076ea60a9856fdf5911f6ab502d1fcc1b0836	157317	present
+Diode_SMD.3dshapes/D_SMB.step	10.0.9	029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4	70508	present
+Inductor_SMD.3dshapes/L_0805_2012Metric.step	10.0.9	751a8ae26d20698bfe8303aa2fc7ec986a8b9a7154699b94bf2a13d4ad401425	43618	present
+Inductor_SMD.3dshapes/L_Coilcraft_XAL4030-XXX.step	10.0.9	e2a12083ff5c38e2a5f32d4d1a2382f2146318cbfaadf8855746ec608408eaf4	32292	present
+Package_DFN_QFN.3dshapes/Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm.step	-	-	-	NOT IN THE STOCK KiCad 3D LIBRARY (10.0.9: 404, 10.0.0: 404, master: 404)
+Package_DFN_QFN.3dshapes/Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm.step	10.0.9	f257536c2c62c3b774a8d2e72792a5e607e79f19c56edb5e8211258bed260d6c	52822	present
+Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step	10.0.9	97339947f3a7196470ec2f1d9f9b92bb2fc2ab66ad53be0cf105192585ef3c9a	273281	present
+Package_TO_SOT_SMD.3dshapes/SOT-23-5.step	10.0.9	720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7	87532	present
+Package_TO_SOT_SMD.3dshapes/SOT-23-6.step	10.0.9	c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635	99639	present
+Resistor_SMD.3dshapes/R_0402_1005Metric.step	10.0.9	91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb	40756	present
+Resistor_SMD.3dshapes/R_0603_1608Metric.step	10.0.9	1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861	40618	present
+Resistor_SMD.3dshapes/R_0805_2012Metric.step	10.0.9	ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2	40592	present

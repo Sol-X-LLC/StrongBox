@@ -1,0 +1,113 @@
+{
+ "stackup": "8L Rogers RO4003C core + RO4450F bondply, construction R1, 1.620 mm (1.6 nom +/-10 %), foil-bonded outer, single lamination; pressed thickness ASSUMED, fabricator confirmation owed",
+ "structures": [
+  {
+   "id": "FL30",
+   "layer": "F.Cu",
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "length_mm": 30.0,
+   "kind": "pair"
+  },
+  {
+   "id": "FL90",
+   "layer": "F.Cu",
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "length_mm": 90.0,
+   "kind": "pair"
+  },
+  {
+   "id": "BL30",
+   "layer": "B.Cu",
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "length_mm": 30.0,
+   "kind": "pair"
+  },
+  {
+   "id": "BL90",
+   "layer": "B.Cu",
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "length_mm": 90.0,
+   "kind": "pair"
+  },
+  {
+   "id": "I2L30",
+   "layer": "In2.Cu",
+   "w_mm": 0.11,
+   "gap_mm": 0.13,
+   "length_mm": 30.0,
+   "kind": "pair"
+  },
+  {
+   "id": "I2L90",
+   "layer": "In2.Cu",
+   "w_mm": 0.11,
+   "gap_mm": 0.13,
+   "length_mm": 90.0,
+   "kind": "pair"
+  },
+  {
+   "id": "I5L30",
+   "layer": "In5.Cu",
+   "w_mm": 0.11,
+   "gap_mm": 0.13,
+   "length_mm": 30.0,
+   "kind": "pair"
+  },
+  {
+   "id": "I5L90",
+   "layer": "In5.Cu",
+   "w_mm": 0.11,
+   "gap_mm": 0.13,
+   "length_mm": 90.0,
+   "kind": "pair"
+  },
+  {
+   "id": "UF",
+   "layer": "F.Cu",
+   "w_mm": 0.1,
+   "gap_mm": null,
+   "length_mm": 60.0,
+   "kind": "uncoupled"
+  },
+  {
+   "id": "UI5",
+   "layer": "In5.Cu",
+   "w_mm": 0.1,
+   "gap_mm": null,
+   "length_mm": 60.0,
+   "kind": "uncoupled"
+  },
+  {
+   "id": "VS",
+   "layer": "F.Cu/In2.Cu",
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "length_mm": 60.0,
+   "kind": "via stub"
+  },
+  {
+   "id": "VB",
+   "layer": "F.Cu/B.Cu",
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "length_mm": 60.0,
+   "kind": "via reference"
+  },
+  {
+   "id": "XA/XB",
+   "layer": "F.Cu",
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "length_mm": 21.5,
+   "kind": "crosstalk, pair gap 0.105"
+  }
+ ],
+ "size_mm": [
+  120.0,
+  112.0
+ ]
+}

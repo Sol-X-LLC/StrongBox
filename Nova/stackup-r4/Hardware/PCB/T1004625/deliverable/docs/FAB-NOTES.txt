@@ -1,0 +1,44 @@
+STATUS: design data only. NOT released for fabrication. Nothing has been built or measured.
+EXPORT CONTROL: classification (EAR 9A515 / ITAR) is UNRESOLVED. Do not send these files to any
+  fabricator, assembler or outside service until counsel has classified the design.
+1. Board: T1004625 Orin Camera Connection, 8 copper layers, 150 x 140 mm outline on Edge.Cuts.
+2. Finished thickness 1.6 mm nominal +-10 % (stored stackup sums to 1.656 mm incl. solder mask).
+   Pressed thicknesses and the stackup itself are NOT confirmed by any fabricator.
+3. Stackup: 8L Rogers RO4003C core + RO4450F bondply, construction R4B, 1.655 mm, two press cycles, top-to-
+   In2 blind vias; WORKING, plating and pressed thickness ASSUMED. Table at right.
+   MATERIAL IS A REQUIREMENT: Rogers RO4003C cores and Rogers RO4450F bondply only. No FR-4, no hybrid,
+   no equivalent substitution. A change of core thickness, ply count or press sequence needs written
+   approval of the design owner and a re-solve of the 90 ohm geometry.
+3a. Construction R4B: TWO press cycles (sequence in docs/STACKUP.json, press_sequence), RO4003C cores 0.203 / 0.203 / 0.203 mm,
+   two RO4450F plies in each of the
+   four bondply openings. Pressed bondply thickness over etched copper is the designer's ESTIMATE; the fabricator states it.
+   Second press cycle, blind-hole plating, fill and cap are ASSUMED: no fabricator has been asked.
+   PROPOSED (not agreed): pressed dielectric F-In1 and In6-B 0.200 +/-0.015 mm; In2-In3 0.181 +/-0.015 mm.
+3b. Rogers RO4400 bondply fabrication guidelines apply (press cycle, storage and shelf life, bake before
+   reflow). NOT agreed with any fabricator. No differential pair copper on In5.Cu (stackup rule IN5).
+3c. WORKING construction, not confirmed by any fabricator. Rogers technical-service review is owed before
+   release (more than six metal layers; Rogers PUB 92-005). Outer foil: Rogers CU4000, as the stackup rows carry
+   it (CU4000 LoPro is not chosen: about +0.009 mm per outer side). A foil change needs a re-solve.
+3d. Finished thickness all-worst 1.344..1.921 mm against 1.44..1.76 mm: FAIL. Signal layers 0.5 oz only.
+   All outer pads sit on RO4450F bondply: judge connector retention; full solder fill of the J1-J8 shell slots and J9-J11 pins.
+   90 ohm target geometry, nominal: outer 90.14, inner 89.57 ohm. Published-tolerance all-worst corner: outer 77.36..109.44,
+   inner 76.87..106.3 ohm: FAIL against 81..99 ohm.
+3e. OPEN OWNER DECISION: via aspect 8.3 against 7 in ECSS-Q-ST-70-12C (reference only). Solder mask and
+   legend ink not selected; mask over pair conductors 0.010..0.025 mm, never absent (PROPOSED).
+4. Controlled impedance: 90 ohm +/-10 % differential on F.Cu, In2.Cu and B.Cu (classes USB3_SS_90R, USB2_HS_90R),
+   TDR on coupon. Target geometry on R4B (2D, CALCULATED): F.Cu 0.28 / 0.19 mm = 90.14 ohm; In2.Cu 0.135 / 0.15 mm = 89.57 ohm;
+   B.Cu keeps 0.3 / 0.17 mm. Tolerances NOT agreed with any fabricator. Coupon is not on this board outline.
+4a. NOT ALL PAIR COPPER IS AT THE TARGET GEOMETRY: the share per class is in the geometry pre-check of this board
+   (audit/ in the design directory). Tolerance corners: root-sum-square outer 84.42..97.73, inner 83.52..96.26 ohm; all-worst FAIL (line 3d).
+5. Copper finish: ENIG. Solder mask both sides, vias tented. Silkscreen both sides.
+6. Design rules used: min track 0.09 mm, min clearance 0.09 mm, min via
+   diameter 0.4 mm, min drill 0.2 mm, annular 0.1 mm, hole-to-hole
+   0.2 mm, copper to edge 0.25 mm. These are advanced-capability values:
+   a fabricator DFM review has NOT been done.
+7. Vias: through vias and 16 blind vias from F.Cu to In2.Cu (drill 0.2 mm, depth 0.526 mm). No buried or micro vias.
+   No back-drilling is specified.
+7a. Rule checks in gates/ are with 4 ERC and 5 DRC check types switched off (gates/GATES.txt).
+   With all nine switched on, this board also gave ERC 0 / DRC 0 / unconnected 0 / parity 0.
+8. IPC class, bow/twist, cleanliness, marking, test (IPC-D-356 netlist supplied), panel: NOT decided.
+9. Operating target 0..+125 C (floor 0 C per owner) is NOT met by all parts; see FAB-READINESS-GAPS.md.
+Source: board sha256 e64ade02d51bd133..., git 3dc6afb6337a, KiCad 10.0.9.

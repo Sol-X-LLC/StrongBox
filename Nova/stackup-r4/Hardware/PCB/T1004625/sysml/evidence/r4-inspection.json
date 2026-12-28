@@ -1,0 +1,213 @@
+{
+ "J10_pads": 20,
+ "board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+ "cables": {
+  "W01 W02": "U3HLA01C12-010: 1.0m USB-A to USB-C dual screw-lock (C end), OD 6.3mm, min bend 12xOD (drawing rev A), Rp ",
+  "W03 W04 W05 W06 W07 W08": "U4S5C02C02-010: 1.0m USB-C to USB-C BOTH ends dual screw-lock, USB 3.2, 60W 20V/3A, OD 4.6mm TPE (drawing ",
+  "W09 W10 W11 W12 W13 W14": "CBL-S-M5-3P-PT-5M0-S: 5.0m shielded M5 3-pole sync pigtail, keep untrimmed equal length (~25ns); free end crimpe",
+  "W15": "CUSTOM-PWR-18AWG-1M (spec, not a vendor P/N): 1.0m max, unshielded, 4x 18AWG (2x +5V parallel, 2x GND parallel), Micro-Fit terminals, P-",
+  "W16": "CUSTOM-SYNC-TRUNK-1M (spec, not a vendor P/N): 1.0m max J11 to Orin J30, 14 conductors 26AWG spec, shielded; exact wire P/N TBD, spec -40"
+ },
+ "camera_vbus_uF": {
+  "VBUS_J3": 150.1,
+  "VBUS_J4": 150.1,
+  "VBUS_J5": 150.1,
+  "VBUS_J6": 150.1,
+  "VBUS_J7": 150.1,
+  "VBUS_J8": 150.1
+ },
+ "cc_nets": 16,
+ "cc_nets_with_resistor": [],
+ "connector_J9_J10_J11": {
+  "J10": "Molex_Micro-Fit_3.0_43045-2012_2x10_P3.00mm_Vertical",
+  "J11": "Molex_Micro-Fit_3.0_43045-1412_2x07_P3.00mm_Vertical",
+  "J9": "Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical"
+ },
+ "copper_layers": 8,
+ "dielectric_materials": [
+  "RO4003C",
+  "RO4450F"
+ ],
+ "esd_on_receptacle": {
+  "J1": [
+   "D101",
+   "D102",
+   "D103",
+   "D104"
+  ],
+  "J2": [
+   "D201",
+   "D202",
+   "D203",
+   "D204"
+  ],
+  "J3": [
+   "D301",
+   "D302",
+   "D303",
+   "D304"
+  ],
+  "J4": [
+   "D401",
+   "D402",
+   "D403",
+   "D404"
+  ],
+  "J5": [
+   "D501",
+   "D502",
+   "D503",
+   "D504"
+  ],
+  "J6": [
+   "D601",
+   "D602",
+   "D603",
+   "D604"
+  ],
+  "J7": [
+   "D701",
+   "D702",
+   "D703",
+   "D704"
+  ],
+  "J8": [
+   "D801",
+   "D802",
+   "D803",
+   "D804"
+  ]
+ },
+ "fiducials": [],
+ "harness_counts": {
+  "harness-sync-power.json": {
+   "bundles": 8,
+   "cableParts": 3,
+   "cables": 8,
+   "connectorParts": 6,
+   "connectors": 11,
+   "schematicNotes": 7,
+   "splices": 1,
+   "wires": 2
+  },
+  "harness-usb.json": {
+   "bundles": 8,
+   "cableParts": 2,
+   "cables": 8,
+   "connectorParts": 3,
+   "connectors": 16,
+   "schematicNotes": 7,
+   "splices": 0,
+   "wires": 0
+  },
+  "harness.json": {
+   "bundles": 16,
+   "cableParts": 5,
+   "cables": 16,
+   "connectorParts": 9,
+   "connectors": 27,
+   "schematicNotes": 7,
+   "splices": 1,
+   "wires": 2
+  }
+ },
+ "hs_pairs_found": 72,
+ "hs_pairs_unequal_layers": [],
+ "hs_pairs_unequal_vias": [
+  "DS3_DP",
+  "DS4_DP",
+  "DS5_DP",
+  "DS6_DP",
+  "DS7_DP",
+  "DS8_DP",
+  "USA_DP",
+  "USB_DP"
+ ],
+ "hs_signal_vias": 96,
+ "hs_via_nearest_gnd_max_mm": 3.086,
+ "hs_vias_over_1mm_from_gnd": 71,
+ "hubs": {
+  "U1": "CYUSB3314-88LTXS Hub A",
+  "U2": "CYUSB3314-88LTXS Hub B"
+ },
+ "inner_copper_t_mm": [
+  0.018
+ ],
+ "inner_copper_weights": [
+  "0.5 oz ED copper clad on the RO4003C core"
+ ],
+ "j9_bom_value": "PWR 5.2V IN",
+ "m3_holes": 25,
+ "min_via_annular_ring_mm": 0.1,
+ "reset_nets": {
+  "RESET_A_N": {
+   "C": {
+    "C101": "1uF"
+   },
+   "R": {
+    "R120": "22k 1%"
+   }
+  },
+  "RESET_B_N": {
+   "C": {
+    "C201": "1uF"
+   },
+   "R": {
+    "R220": "22k 1%"
+   }
+  }
+ },
+ "stackup_symmetric": true,
+ "sync_buffers": {
+  "US1": "SN74LVC244AQPWRQ1",
+  "US2": "SN74LVC244AQPWRQ1"
+ },
+ "title_comments": [
+  "PRELIMINARY - NOT FOR FABRICATION",
+  "dual CYUSB3314-88LTXS USB 3 hub",
+  "NOT fabrication-ready. See Notes.md."
+ ],
+ "title_rev": "B-PRELIM",
+ "upstream_caps": {
+  "C102": "1uF 10V",
+  "C202": "1uF 10V"
+ },
+ "usb_min_pitch_mm": 20.6,
+ "usb_receptacle_positions": {
+  "J1": [
+   4.33,
+   37.05
+  ],
+  "J2": [
+   4.33,
+   93.05
+  ],
+  "J3": [
+   145.66,
+   16.25
+  ],
+  "J4": [
+   145.66,
+   36.85
+  ],
+  "J5": [
+   145.66,
+   57.45
+  ],
+  "J6": [
+   145.66,
+   82.55
+  ],
+  "J7": [
+   145.66,
+   103.15
+  ],
+  "J8": [
+   145.66,
+   123.75
+  ]
+ },
+ "via_sizes": [
+  "0.4/0.2"
+ ]
+}

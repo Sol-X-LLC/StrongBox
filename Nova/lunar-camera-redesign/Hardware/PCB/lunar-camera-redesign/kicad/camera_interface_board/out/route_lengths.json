@@ -1,0 +1,249 @@
+{
+ "narrowed_inner_segments": 250,
+ "tuning": {
+  "CSIA": {
+   "worst_intra_pair_mm": 0.0,
+   "worst_pair_to_clock_mm": 0.66,
+   "mean_len_mm": {
+    "CSIA_CLK": 107.38,
+    "CSIA_D0": 106.71,
+    "CSIA_D1": 106.71,
+    "CSIA_D2": 106.91,
+    "CSIA_D3": 107.71
+   }
+  },
+  "CSIC": {
+   "worst_intra_pair_mm": 0.0,
+   "worst_pair_to_clock_mm": 1.0,
+   "mean_len_mm": {
+    "CSIC_CLK": 92.69,
+    "CSIC_D0": 92.69,
+    "CSIC_D1": 92.69,
+    "CSIC_D2": 93.69,
+    "CSIC_D3": 92.69
+   }
+  },
+  "CSIE": {
+   "worst_intra_pair_mm": 0.0,
+   "worst_pair_to_clock_mm": 1.0,
+   "mean_len_mm": {
+    "CSIE_CLK": 138.53,
+    "CSIE_D0": 138.53,
+    "CSIE_D1": 138.53,
+    "CSIE_D2": 139.53,
+    "CSIE_D3": 138.53
+   }
+  }
+ },
+ "csi_pairs": {
+  "CSIA_CLK": {
+   "p_mm": 107.38,
+   "n_mm": 107.38,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIA_D0": {
+   "p_mm": 106.71,
+   "n_mm": 106.71,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIA_D1": {
+   "p_mm": 106.71,
+   "n_mm": 106.71,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIA_D2": {
+   "p_mm": 106.91,
+   "n_mm": 106.91,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIA_D3": {
+   "p_mm": 107.71,
+   "n_mm": 107.71,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIC_CLK": {
+   "p_mm": 92.69,
+   "n_mm": 92.69,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIC_D0": {
+   "p_mm": 92.69,
+   "n_mm": 92.69,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIC_D1": {
+   "p_mm": 92.69,
+   "n_mm": 92.69,
+   "skew_mm": 0.0,
+   "vias": [
+    3,
+    2
+   ]
+  },
+  "CSIC_D2": {
+   "p_mm": 93.69,
+   "n_mm": 93.69,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIC_D3": {
+   "p_mm": 92.69,
+   "n_mm": 92.69,
+   "skew_mm": 0.0,
+   "vias": [
+    2,
+    2
+   ]
+  },
+  "CSIE_CLK": {
+   "p_mm": 138.53,
+   "n_mm": 138.53,
+   "skew_mm": 0.0,
+   "vias": [
+    3,
+    3
+   ]
+  },
+  "CSIE_D0": {
+   "p_mm": 138.53,
+   "n_mm": 138.53,
+   "skew_mm": 0.0,
+   "vias": [
+    3,
+    3
+   ]
+  },
+  "CSIE_D1": {
+   "p_mm": 138.53,
+   "n_mm": 138.53,
+   "skew_mm": 0.0,
+   "vias": [
+    3,
+    3
+   ]
+  },
+  "CSIE_D2": {
+   "p_mm": 139.53,
+   "n_mm": 139.53,
+   "skew_mm": 0.0,
+   "vias": [
+    3,
+    3
+   ]
+  },
+  "CSIE_D3": {
+   "p_mm": 138.53,
+   "n_mm": 138.53,
+   "skew_mm": 0.0,
+   "vias": [
+    3,
+    2
+   ]
+  }
+ },
+ "rf": {
+  "COAX1": {
+   "mm": 37.26,
+   "vias": 2
+  },
+  "COAX2": {
+   "mm": 43.63,
+   "vias": 2
+  },
+  "COAX3": {
+   "mm": 38.91,
+   "vias": 2
+  },
+  "COAX4": {
+   "mm": 41.97,
+   "vias": 2
+  },
+  "COAX5": {
+   "mm": 37.65,
+   "vias": 2
+  },
+  "COAX6": {
+   "mm": 41.37,
+   "vias": 2
+  },
+  "DES1_RIN0N": {
+   "mm": 12.32,
+   "vias": 2
+  },
+  "DES1_RIN1N": {
+   "mm": 8.76,
+   "vias": 2
+  },
+  "DES1_RIN1P": {
+   "mm": 5.86,
+   "vias": 2
+  },
+  "DES2_RIN0N": {
+   "mm": 10.69,
+   "vias": 2
+  },
+  "DES2_RIN0P": {
+   "mm": 7.95,
+   "vias": 2
+  },
+  "DES2_RIN1N": {
+   "mm": 8.6,
+   "vias": 2
+  },
+  "DES2_RIN1P": {
+   "mm": 5.68,
+   "vias": 2
+  },
+  "DES3_RIN0N": {
+   "mm": 9.79,
+   "vias": 2
+  },
+  "DES3_RIN0P": {
+   "mm": 8.21,
+   "vias": 2
+  },
+  "DES3_RIN1N": {
+   "mm": 8.5,
+   "vias": 2
+  },
+  "DES3_RIN1P": {
+   "mm": 5.91,
+   "vias": 2
+  },
+  "DES1_RIN0P": {
+   "mm": 5.65,
+   "vias": 2
+  }
+ }
+}

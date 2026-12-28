@@ -1,0 +1,17 @@
+{
+ "coarse_XT": {
+  "boundaries": {
+   "xmin": "PML_8",
+   "xmax": "PML_8",
+   "ymin": "PML_8",
+   "ymax": "PML_8",
+   "zmin": "PML_8",
+   "zmax": "PML_8"
+  },
+  "through_P_dB": -0.08,
+  "through_N_dB": -0.07,
+  "near_P_to_N_dB": -29.7,
+  "freq": "0.1 GHz",
+  "pass": true
+ }
+}

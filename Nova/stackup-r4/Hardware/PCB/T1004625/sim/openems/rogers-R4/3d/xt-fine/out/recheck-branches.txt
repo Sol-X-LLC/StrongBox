@@ -1,0 +1,8 @@
+r4-warn-20261227 commit f4fad3add82e board 266763e364b8 IDENTICAL
+r4-z-20261227 commit 327f3e766675 board 79121f189e86 DIFFERENT
+r4-mux-20261227 commit 8c6d80ddf320 board 266763e364b8 IDENTICAL
+r4-stub-20261227 commit d870359f2f33 board aad7a6f346ee DIFFERENT
+r4-stub-blindvia-20261227 commit 6b151038a593 board f3991a3ca848 DIFFERENT
+r4-rl-20261227 commit 8fc3a85f7ae8 board 49fd5eef1ddc IDENTICAL
+r4-rl-candidate-20261227 commit ec9a3b120785 board 49fd5eef1ddc IDENTICAL
+[dt exit=0 46.0s]

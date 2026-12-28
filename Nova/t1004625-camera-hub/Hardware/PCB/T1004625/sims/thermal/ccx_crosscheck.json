@@ -1,0 +1,109 @@
+{
+ "ccx_version": "This is Version 2.20",
+ "cases": [
+  {
+   "case": "x_novia",
+   "footprint_mm": 3.0,
+   "vias": false,
+   "bc": "holes",
+   "nodes": 251321,
+   "elements": 234784,
+   "R_sink_KW": 1.0,
+   "P_hub_W": 0.72,
+   "hubA": {
+    "fv_max_K": 61.56664979429109,
+    "ccx_max_K": 60.438509999999994,
+    "max_diff_pct": -1.8323878237007873,
+    "fv_mean_K": 56.33442722962198,
+    "ccx_mean_K": 54.60243166666666,
+    "mean_diff_pct": -3.0744886353341605
+   },
+   "hubB": {
+    "fv_max_K": 61.95590824284162,
+    "ccx_max_K": 60.8278425,
+    "max_diff_pct": -1.8207557194062418,
+    "fv_mean_K": 56.73404760033634,
+    "ccx_mean_K": 55.00211097222222,
+    "mean_diff_pct": -3.0527288310447487
+   }
+  },
+  {
+   "case": "x_via",
+   "footprint_mm": 3.0,
+   "vias": true,
+   "bc": "holes",
+   "nodes": 251321,
+   "elements": 234784,
+   "R_sink_KW": 1.0,
+   "P_hub_W": 0.72,
+   "hubA": {
+    "fv_max_K": 39.147920134685315,
+    "ccx_max_K": 38.30181,
+    "max_diff_pct": -2.1613156759652474,
+    "fv_mean_K": 38.12234862582063,
+    "ccx_mean_K": 37.24761868055556,
+    "mean_diff_pct": -2.2945331984939754
+   },
+   "hubB": {
+    "fv_max_K": 39.530916446128536,
+    "ccx_max_K": 38.68492,
+    "max_diff_pct": -2.1400881188308296,
+    "fv_mean_K": 38.515829460065916,
+    "ccx_mean_K": 37.64128465277778,
+    "mean_diff_pct": -2.270611381211163
+   }
+  },
+  {
+   "case": "x_8x8_edge",
+   "footprint_mm": 8.0,
+   "vias": false,
+   "bc": "edge",
+   "nodes": 251321,
+   "elements": 234784,
+   "R_sink_KW": 1.0,
+   "P_hub_W": 0.72,
+   "hubA": {
+    "fv_max_K": 20.940112540824128,
+    "ccx_max_K": 20.498365,
+    "max_diff_pct": -2.1095757721593555,
+    "fv_mean_K": 18.747175727622935,
+    "ccx_mean_K": 18.2530062890625,
+    "mean_diff_pct": -2.635967389116123
+   },
+   "hubB": {
+    "fv_max_K": 21.182280073042392,
+    "ccx_max_K": 20.73504,
+    "max_diff_pct": -2.1113877802587,
+    "fv_mean_K": 19.015129376604527,
+    "ccx_mean_K": 18.515930166015625,
+    "mean_diff_pct": -2.625273805410433
+   }
+  },
+  {
+   "case": "x_novia_dx1",
+   "footprint_mm": 3.0,
+   "vias": false,
+   "bc": "holes",
+   "nodes": 44576,
+   "elements": 39780,
+   "R_sink_KW": 1.0,
+   "P_hub_W": 0.72,
+   "hubA": {
+    "fv_max_K": 61.26086980138043,
+    "ccx_max_K": 56.12220000000001,
+    "max_diff_pct": -8.388176364522714,
+    "fv_mean_K": 55.2968996486207,
+    "ccx_mean_K": 51.31685423611111,
+    "mean_diff_pct": -7.197592338450143
+   },
+   "hubB": {
+    "fv_max_K": 61.64005484397919,
+    "ccx_max_K": 56.50242,
+    "max_diff_pct": -8.334896613871233,
+    "fv_mean_K": 55.69667384175276,
+    "ccx_mean_K": 51.71732,
+    "mean_diff_pct": -7.144688483658889
+   }
+  }
+ ]
+}

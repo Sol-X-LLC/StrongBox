@@ -1,0 +1,2 @@
+{"board_sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec", "leg_mm_inside": {"0.125": 9.8, "0.17": 36.8, "0.3": 133.8, "0.6": 380.1}, "lowest_mm": 0.095, "construction_rule_mm": 0.6, "construction_rule_verdict": "FAIL"}
+PASS: no worse than the record (0.6 mm rule itself: FAIL)

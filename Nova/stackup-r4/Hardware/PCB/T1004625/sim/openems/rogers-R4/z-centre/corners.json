@@ -1,0 +1,436 @@
+{
+ "outer R4_0.30/0.17 | published": {
+  "nominal": 89.22,
+  "rss": [
+   83.54,
+   96.93
+  ],
+  "all_worst": [
+   76.62,
+   108.76
+  ],
+  "span": 32.1,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.30/0.17 | fab_note": {
+  "nominal": 89.22,
+  "rss": [
+   85.43,
+   93.78
+  ],
+  "all_worst": [
+   81.25,
+   100.2
+  ],
+  "span": 19.0,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.30/0.17 | tight": {
+  "nominal": 89.22,
+  "rss": [
+   86.26,
+   93.02
+  ],
+  "all_worst": [
+   83.13,
+   98.37
+  ],
+  "span": 15.2,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.25/0.13 | published": {
+  "nominal": 89.15,
+  "rss": [
+   83.05,
+   98.41
+  ],
+  "all_worst": [
+   75.95,
+   111.29
+  ],
+  "span": 35.3,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.25/0.13 | fab_note": {
+  "nominal": 89.15,
+  "rss": [
+   84.88,
+   94.63
+  ],
+  "all_worst": [
+   80.25,
+   101.86
+  ],
+  "span": 21.6,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.25/0.13 | tight": {
+  "nominal": 89.15,
+  "rss": [
+   85.85,
+   93.74
+  ],
+  "all_worst": [
+   82.46,
+   99.75
+  ],
+  "span": 17.3,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.36/0.25 | published": {
+  "nominal": 89.08,
+  "rss": [
+   83.16,
+   95.85
+  ],
+  "all_worst": [
+   76.54,
+   106.64
+  ],
+  "span": 30.1,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.36/0.25 | fab_note": {
+  "nominal": 89.08,
+  "rss": [
+   85.37,
+   93.12
+  ],
+  "all_worst": [
+   81.74,
+   98.66
+  ],
+  "span": 16.9,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.36/0.25 | tight": {
+  "nominal": 89.08,
+  "rss": [
+   86.13,
+   92.43
+  ],
+  "all_worst": [
+   83.37,
+   97.05
+  ],
+  "span": 13.7,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.42/0.40 | published": {
+  "nominal": 88.05,
+  "rss": [
+   81.51,
+   94.71
+  ],
+  "all_worst": [
+   75.2,
+   104.56
+  ],
+  "span": 29.4,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.42/0.40 | fab_note": {
+  "nominal": 88.05,
+  "rss": [
+   84.1,
+   92.06
+  ],
+  "all_worst": [
+   81.0,
+   96.79
+  ],
+  "span": 15.8,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.42/0.40 | tight": {
+  "nominal": 88.05,
+  "rss": [
+   84.88,
+   91.36
+  ],
+  "all_worst": [
+   82.46,
+   95.33
+  ],
+  "span": 12.9,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.31/0.165 | published": {
+  "nominal": 87.38,
+  "rss": [
+   81.77,
+   94.95
+  ],
+  "all_worst": [
+   74.97,
+   106.55
+  ],
+  "span": 31.6,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.31/0.165 | fab_note": {
+  "nominal": 87.38,
+  "rss": [
+   83.65,
+   91.86
+  ],
+  "all_worst": [
+   79.54,
+   98.16
+  ],
+  "span": 18.6,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R4_0.31/0.165 | tight": {
+  "nominal": 87.38,
+  "rss": [
+   84.46,
+   91.12
+  ],
+  "all_worst": [
+   81.39,
+   96.36
+  ],
+  "span": 15.0,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.16/0.125 | published": {
+  "nominal": 89.68,
+  "rss": [
+   84.65,
+   95.17
+  ],
+  "all_worst": [
+   79.29,
+   103.35
+  ],
+  "span": 24.1,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.16/0.125 | fab_note": {
+  "nominal": 89.68,
+  "rss": [
+   85.9,
+   94.16
+  ],
+  "all_worst": [
+   82.56,
+   100.87
+  ],
+  "span": 18.3,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.16/0.125 | tight": {
+  "nominal": 89.68,
+  "rss": [
+   86.55,
+   93.61
+  ],
+  "all_worst": [
+   83.52,
+   99.84
+  ],
+  "span": 16.3,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.13/0.10 | published": {
+  "nominal": 91.53,
+  "rss": [
+   85.73,
+   98.1
+  ],
+  "all_worst": [
+   80.94,
+   106.45
+  ],
+  "span": 25.5,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.13/0.10 | fab_note": {
+  "nominal": 91.53,
+  "rss": [
+   87.2,
+   96.85
+  ],
+  "all_worst": [
+   84.01,
+   103.94
+  ],
+  "span": 19.9,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.13/0.10 | tight": {
+  "nominal": 91.53,
+  "rss": [
+   88.06,
+   96.14
+  ],
+  "all_worst": [
+   85.11,
+   102.73
+  ],
+  "span": 17.6,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.19/0.175 | published": {
+  "nominal": 89.33,
+  "rss": [
+   84.5,
+   94.21
+  ],
+  "all_worst": [
+   78.51,
+   102.53
+  ],
+  "span": 24.0,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.19/0.175 | fab_note": {
+  "nominal": 89.33,
+  "rss": [
+   85.68,
+   93.32
+  ],
+  "all_worst": [
+   82.19,
+   99.89
+  ],
+  "span": 17.7,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.19/0.175 | tight": {
+  "nominal": 89.33,
+  "rss": [
+   86.16,
+   92.91
+  ],
+  "all_worst": [
+   83.05,
+   98.96
+  ],
+  "span": 15.9,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.165/0.125 | published": {
+  "nominal": 88.6,
+  "rss": [
+   83.65,
+   93.98
+  ],
+  "all_worst": [
+   78.3,
+   102.08
+  ],
+  "span": 23.8,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.165/0.125 | fab_note": {
+  "nominal": 88.6,
+  "rss": [
+   84.88,
+   92.98
+  ],
+  "all_worst": [
+   81.56,
+   99.62
+  ],
+  "span": 18.1,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R4_0.165/0.125 | tight": {
+  "nominal": 88.6,
+  "rss": [
+   85.51,
+   92.46
+  ],
+  "all_worst": [
+   82.5,
+   98.6
+  ],
+  "span": 16.1,
+  "all_worst_verdict": "PASS",
+  "rss_verdict": "PASS"
+ },
+ "outer R6 | published": {
+  "nominal": 89.38,
+  "rss": [
+   83.89,
+   97.24
+  ],
+  "all_worst": [
+   79.44,
+   108.81
+  ],
+  "span": 29.4,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "outer R6 | fab_note": {
+  "nominal": 89.38,
+  "rss": [
+   84.56,
+   94.84
+  ],
+  "all_worst": [
+   80.72,
+   102.95
+  ],
+  "span": 22.2,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R6 | published": {
+  "nominal": 89.41,
+  "rss": [
+   84.34,
+   94.9
+  ],
+  "all_worst": [
+   78.85,
+   103.15
+  ],
+  "span": 24.3,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ },
+ "inner R6 | fab_note": {
+  "nominal": 89.41,
+  "rss": [
+   85.62,
+   93.88
+  ],
+  "all_worst": [
+   82.26,
+   100.61
+  ],
+  "span": 18.3,
+  "all_worst_verdict": "FAIL",
+  "rss_verdict": "PASS"
+ }
+}

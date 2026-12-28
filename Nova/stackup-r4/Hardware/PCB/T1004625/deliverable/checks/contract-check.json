@@ -1,0 +1,119 @@
+{
+ "boards": {
+  "new": {
+   "arcs": 0,
+   "census": {
+    "SuperSpeed|B.Cu": {
+     "contract": 140.51225798628747,
+     "coupled_off_geometry": 20.996544829808,
+     "mm": 173.66274353967358,
+     "near_GND": 171.22634573587308,
+     "near_no_copper": 2.436397803800496,
+     "no_mate_within_0.40": 12.15394072358058
+    },
+    "SuperSpeed|F.Cu": {
+     "contract": 1012.0993374603537,
+     "coupled_off_geometry": 751.9132412193908,
+     "mm": 2061.090146630747,
+     "near_GND": 2053.2866142763296,
+     "near_no_copper": 7.803532354448645,
+     "no_mate_within_0.40": 297.0775679508325
+    },
+    "SuperSpeed|In2.Cu": {
+     "contract": 406.8919459878703,
+     "coupled_off_geometry": 50.20133642334108,
+     "far_GND": 476.20350898087383,
+     "mm": 476.20350898087383,
+     "near_GND": 471.3596719808746,
+     "near_no_copper": 4.843836999999838,
+     "no_mate_within_0.40": 19.110226569653836
+    },
+    "USB2|B.Cu": {
+     "contract": 194.92677882040948,
+     "coupled_off_geometry": 70.1144375604204,
+     "mm": 338.926725652894,
+     "near_GND": 321.6054891371383,
+     "near_no_copper": 17.321236515752673,
+     "no_mate_within_0.40": 73.8855092720417
+    },
+    "USB2|F.Cu": {
+     "coupled_off_geometry": 61.339170400063715,
+     "mm": 93.0062197925601,
+     "near_GND": 74.41348344493925,
+     "near_no_copper": 18.592736347620722,
+     "no_mate_within_0.40": 31.66704939249594
+    },
+    "USB2|In2.Cu": {
+     "contract": 737.3745597601821,
+     "coupled_off_geometry": 131.60319391426006,
+     "far_GND": 968.8172988293607,
+     "far_no_copper": 11.329562055079345,
+     "mm": 980.1468608844427,
+     "near_GND": 968.8172988293607,
+     "near_no_copper": 11.329562055079345,
+     "no_mate_within_0.40": 111.16910720994488
+    }
+   },
+   "pair_copper_on_other_layers_mm": {},
+   "sha256": "e64ade02d51bd133e25f00ca29557363cdd5b5fa125a0bbcef060d36acae33ec",
+   "total": {
+    "contract": 2491.8048800151037,
+    "coupled_off_geometry": 1086.167924347284,
+    "mm": 4123.03620548119,
+    "near_GND": 4060.7089034045152,
+    "near_no_copper": 62.32730207670172,
+    "near_other_net": 0,
+    "no_mate_within_0.40": 545.0634011185493
+   }
+  }
+ },
+ "contract_from_si_geometry": {
+  "B.Cu": [
+   0.3,
+   0.17
+  ],
+  "F.Cu": [
+   0.28,
+   0.19
+  ],
+  "In2.Cu": [
+   0.135,
+   0.15
+  ]
+ },
+ "geometry_statements": [
+  [
+   "si-geometry.json outer",
+   "0.28",
+   "0.19"
+  ],
+  [
+   "si-geometry.json inner",
+   "0.135",
+   "0.15"
+  ],
+  [
+   ".kicad_pro net class USB3_SS_90R (one value for all layers)",
+   "0.3",
+   "0.17"
+  ],
+  [
+   ".kicad_pro net class USB2_HS_90R (one value for all layers)",
+   "0.3",
+   "0.17"
+  ],
+  [
+   "stackup/STACKUP.json geometry_90ohm outer",
+   "0.28",
+   "0.19"
+  ],
+  [
+   "stackup/STACKUP.json geometry_90ohm inner",
+   "0.135",
+   "0.15"
+  ]
+ ],
+ "layers_judged_against_the_previous_outer_geometry": [
+  "B.Cu"
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "stackup": "8L Isola 370HR high-Tg FR-4, 1.59 mm (1.6 nominal), foil-laminated outer, single lamination",
+ "cases": {
+  "ms": {
+   "w_mm": 0.14,
+   "gap_mm": 0.11,
+   "layer": "F.Cu",
+   "real": {
+    "zdiff_ohm": 88.84,
+    "levels": [
+     88.606,
+     88.732,
+     88.79
+    ],
+    "zodd": 44.395,
+    "zeven": 72.385,
+    "zcomm": 36.192,
+    "eeff_odd": 2.7794,
+    "eeff_even": 3.2537
+   },
+   "as_fdtd": {
+    "zdiff_ohm": 115.2,
+    "levels": [
+     114.465,
+     114.861,
+     115.042
+    ],
+    "zodd": 57.521,
+    "zeven": 80.006,
+    "zcomm": 40.003,
+    "eeff_odd": 2.6548,
+    "eeff_even": 3.1445
+   },
+   "as_fdtd_thick": {
+    "zdiff_ohm": 97.12,
+    "levels": [
+     96.75,
+     96.947,
+     97.038
+    ],
+    "zodd": 48.519,
+    "zeven": 75.23,
+    "zcomm": 37.615,
+    "eeff_odd": 2.3267,
+    "eeff_even": 3.0121
+   },
+   "loss": {
+    "1 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.0271,
+      "cond_smooth_dB_per_cm": 0.0364,
+      "total_dB_per_cm": 0.0635,
+      "q": 0.851
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.0258,
+      "cond_smooth_dB_per_cm": 0.0281,
+      "total_dB_per_cm": 0.0539,
+      "q": 0.828
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.0221,
+      "cond_smooth_dB_per_cm": 0.0333,
+      "total_dB_per_cm": 0.0554,
+      "q": 0.758
+     }
+    },
+    "2.5 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.0678,
+      "cond_smooth_dB_per_cm": 0.0575,
+      "total_dB_per_cm": 0.1253,
+      "q": 0.851
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.0645,
+      "cond_smooth_dB_per_cm": 0.0444,
+      "total_dB_per_cm": 0.1089,
+      "q": 0.828
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.0552,
+      "cond_smooth_dB_per_cm": 0.0526,
+      "total_dB_per_cm": 0.1078,
+      "q": 0.758
+     }
+    },
+    "5 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.1356,
+      "cond_smooth_dB_per_cm": 0.0813,
+      "total_dB_per_cm": 0.2169,
+      "q": 0.851
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.129,
+      "cond_smooth_dB_per_cm": 0.0628,
+      "total_dB_per_cm": 0.1918,
+      "q": 0.828
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.1105,
+      "cond_smooth_dB_per_cm": 0.0744,
+      "total_dB_per_cm": 0.1849,
+      "q": 0.758
+     }
+    },
+    "8 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.2169,
+      "cond_smooth_dB_per_cm": 0.1029,
+      "total_dB_per_cm": 0.3198,
+      "q": 0.851
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.2064,
+      "cond_smooth_dB_per_cm": 0.0794,
+      "total_dB_per_cm": 0.2858,
+      "q": 0.828
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.1768,
+      "cond_smooth_dB_per_cm": 0.0941,
+      "total_dB_per_cm": 0.2709,
+      "q": 0.758
+     }
+    }
+   }
+  },
+  "sl": {
+   "w_mm": 0.11,
+   "gap_mm": 0.13,
+   "layer": "In2.Cu",
+   "real": {
+    "zdiff_ohm": 88.81,
+    "levels": [
+     88.532,
+     88.697,
+     88.764
+    ],
+    "zodd": 44.382,
+    "zeven": 57.196,
+    "zcomm": 28.598,
+    "eeff_odd": 4.0049,
+    "eeff_even": 3.9979
+   },
+   "as_fdtd": {
+    "zdiff_ohm": 99.58,
+    "levels": [
+     98.989,
+     99.302,
+     99.448
+    ],
+    "zodd": 49.724,
+    "zeven": 60.954,
+    "zcomm": 30.477,
+    "eeff_odd": 4.0016,
+    "eeff_even": 3.9964
+   },
+   "as_fdtd_thick": {
+    "zdiff_ohm": 88.81,
+    "levels": [
+     88.532,
+     88.697,
+     88.764
+    ],
+    "zodd": 44.382,
+    "zeven": 57.196,
+    "zcomm": 28.598,
+    "eeff_odd": 4.0049,
+    "eeff_even": 3.9979
+   },
+   "loss": {
+    "1 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.0392,
+      "cond_smooth_dB_per_cm": 0.0542,
+      "total_dB_per_cm": 0.0934,
+      "q": 1.0
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.0391,
+      "cond_smooth_dB_per_cm": 0.0484,
+      "total_dB_per_cm": 0.0875,
+      "q": 1.0
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.0392,
+      "cond_smooth_dB_per_cm": 0.0542,
+      "total_dB_per_cm": 0.0934,
+      "q": 1.0
+     }
+    },
+    "2.5 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.0979,
+      "cond_smooth_dB_per_cm": 0.0857,
+      "total_dB_per_cm": 0.1836,
+      "q": 1.0
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.0979,
+      "cond_smooth_dB_per_cm": 0.0765,
+      "total_dB_per_cm": 0.1744,
+      "q": 1.0
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.0979,
+      "cond_smooth_dB_per_cm": 0.0857,
+      "total_dB_per_cm": 0.1836,
+      "q": 1.0
+     }
+    },
+    "5 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.1958,
+      "cond_smooth_dB_per_cm": 0.1212,
+      "total_dB_per_cm": 0.317,
+      "q": 1.0
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.1957,
+      "cond_smooth_dB_per_cm": 0.1082,
+      "total_dB_per_cm": 0.3039,
+      "q": 1.0
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.1958,
+      "cond_smooth_dB_per_cm": 0.1212,
+      "total_dB_per_cm": 0.317,
+      "q": 1.0
+     }
+    },
+    "8 GHz": {
+     "real": {
+      "diel_dB_per_cm": 0.3133,
+      "cond_smooth_dB_per_cm": 0.1533,
+      "total_dB_per_cm": 0.4666,
+      "q": 1.0
+     },
+     "as_fdtd": {
+      "diel_dB_per_cm": 0.3132,
+      "cond_smooth_dB_per_cm": 0.1368,
+      "total_dB_per_cm": 0.45,
+      "q": 1.0
+     },
+     "as_fdtd_thick": {
+      "diel_dB_per_cm": 0.3133,
+      "cond_smooth_dB_per_cm": 0.1533,
+      "total_dB_per_cm": 0.4666,
+      "q": 1.0
+     }
+    }
+   }
+  }
+ }
+}

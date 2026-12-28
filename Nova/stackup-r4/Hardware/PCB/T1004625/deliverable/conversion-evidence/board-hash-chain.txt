@@ -1,0 +1,24 @@
+r3 board as pushed to PR #4 (Xmas-Token-Maxxing d023507, same blob at 6174776): ffd338fcfd71203d28624ba08ff9f6045dbdad3173269f17e9f5bb363053e2f4
+after stackup/apply_stackup.py: 20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6  (72 differing lines: stackup block, thickness, STACKUP property)
+after deliverable/tree_tools.py title-block: 2e2462a90752efbad97190b6aa7bc2139cb4c488c27bf5f369b841785b45bf8a
+
+$ tree_tools.py same-except-title <r3 + stackup> <committed board>
+A 20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6
+B 2e2462a90752efbad97190b6aa7bc2139cb4c488c27bf5f369b841785b45bf8a
+without title block: A 20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6 B 20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6
+SAME-EXCEPT-TITLE: PASS (every byte outside the title block is identical: copper, zones, footprints, setup and stackup unchanged)
+
+$ diff <r3 + stackup> <committed board>
+9a10,18
+> 	(title_block
+> 		(title "T1004625 Orin Camera Connection")
+> 		(date "2026-12-25")
+> 		(rev "B-PRELIM")
+> 		(company "StrongBox / Lunar Lander GNC")
+> 		(comment 1 "PRELIMINARY - NOT FOR FABRICATION")
+> 		(comment 2 "dual CYUSB3314-88LTXI USB 3 hub")
+> 		(comment 3 "NOT fabrication-ready. See Notes.md.")
+> 	)
+
+$ diff <r3 as pushed> <r3 + stackup> | grep -v the stackup rows: lines outside (setup (stackup ...)), (general (thickness)) and (property STACKUP):
+identical outside those three items: True

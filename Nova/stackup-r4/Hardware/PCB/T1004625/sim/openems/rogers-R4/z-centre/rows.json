@@ -1,0 +1,144 @@
+{
+ "rows": [
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.1,
+   "gap_mm": 0.6,
+   "zdiff_ohm": 164.8,
+   "layer": "B.Cu",
+   "routed_mm": 18.3
+  },
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.11,
+   "gap_mm": 0.6,
+   "zdiff_ohm": 160.27,
+   "layer": "B.Cu",
+   "routed_mm": 2.4
+  },
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.18,
+   "gap_mm": 0.355,
+   "zdiff_ohm": 127.14,
+   "layer": "B.Cu",
+   "routed_mm": 0.0
+  },
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.25,
+   "gap_mm": 0.195,
+   "zdiff_ohm": 99.33,
+   "layer": "B.Cu",
+   "routed_mm": 0.1
+  },
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.1,
+   "gap_mm": 0.3,
+   "zdiff_ohm": 148.75,
+   "layer": "F.Cu",
+   "routed_mm": 5.3
+  },
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.17,
+   "gap_mm": 0.1,
+   "zdiff_ohm": 92.59,
+   "layer": "F.Cu",
+   "routed_mm": 25.4
+  },
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.18,
+   "gap_mm": 0.38,
+   "zdiff_ohm": 128.51,
+   "layer": "F.Cu",
+   "routed_mm": 0.3
+  },
+  {
+   "layer_kind": "ms",
+   "width_mm": 0.25,
+   "gap_mm": 0.145,
+   "zdiff_ohm": 92.06,
+   "layer": "F.Cu",
+   "routed_mm": 0.1
+  },
+  {
+   "layer_kind": "sl",
+   "width_mm": 0.15,
+   "gap_mm": 0.35,
+   "zdiff_ohm": 108.76,
+   "layer": "In2.Cu",
+   "routed_mm": 23.0
+  }
+ ],
+ "corners": {
+  "F.Cu 0.14/0.110": {
+   "nominal": 100.97,
+   "rss": [
+    92.54,
+    115.12
+   ],
+   "all_worst": [
+    84.69,
+    132.38
+   ]
+  },
+  "F.Cu 0.14/0.360": {
+   "nominal": 139.02,
+   "rss": [
+    130.51,
+    151.4
+   ],
+   "all_worst": [
+    119.93,
+    170.64
+   ]
+  },
+  "In2.Cu 0.11/0.390": {
+   "nominal": 124.3,
+   "rss": [
+    117.15,
+    131.73
+   ],
+   "all_worst": [
+    108.29,
+    144.27
+   ]
+  },
+  "F.Cu 0.17/0.100": {
+   "nominal": 92.47,
+   "rss": [
+    84.51,
+    105.39
+   ],
+   "all_worst": [
+    77.05,
+    121.0
+   ]
+  },
+  "F.Cu 0.30/0.200": {
+   "nominal": 92.61,
+   "rss": [
+    86.76,
+    100.2
+   ],
+   "all_worst": [
+    79.71,
+    112.09
+   ]
+  },
+  "In2.Cu 0.15/0.350": {
+   "nominal": 108.64,
+   "rss": [
+    102.42,
+    114.76
+   ],
+   "all_worst": [
+    94.53,
+    125.47
+   ]
+  }
+ }
+}

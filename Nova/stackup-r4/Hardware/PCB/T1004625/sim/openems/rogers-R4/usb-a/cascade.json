@@ -1,0 +1,268 @@
+{
+ "a_c03": {
+  "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+  "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "upstream": {
+   "RX1_J1_to_USA_HRX": [
+    -8.53,
+    -9.16,
+    1.11
+   ],
+   "TX1_USA_HTX_to_J1": [
+    -12.95,
+    -11.9,
+    1.0
+   ],
+   "RX1_J2_to_USB_HRX": [
+    -7.97,
+    -8.6,
+    1.3
+   ],
+   "TX1_USB_HTX_to_J2": [
+    -10.46,
+    -9.68,
+    1.18
+   ]
+  },
+  "post28": {
+   "n": 28,
+   "sdd11_over": 3,
+   "sdd22_over": 3,
+   "worst11": -7.97,
+   "worst22": -8.6
+  },
+  "all32": {
+   "n": 32,
+   "sdd11_over": 5,
+   "sdd22_over": 5
+  }
+ },
+ "a_c03_z100": {
+  "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+  "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "upstream": {
+   "RX1_J1_to_USA_HRX": [
+    -10.13,
+    -10.69,
+    0.96
+   ],
+   "TX1_USA_HTX_to_J1": [
+    -15.81,
+    -14.95,
+    0.85
+   ],
+   "RX1_J2_to_USB_HRX": [
+    -9.36,
+    -9.95,
+    1.11
+   ],
+   "TX1_USB_HTX_to_J2": [
+    -12.31,
+    -11.64,
+    1.0
+   ]
+  },
+  "post28": {
+   "n": 28,
+   "sdd11_over": 2,
+   "sdd22_over": 1,
+   "worst11": -9.36,
+   "worst22": -9.95
+  },
+  "all32": {
+   "n": 32,
+   "sdd11_over": 2,
+   "sdd22_over": 1
+  }
+ },
+ "a_c03_z80": {
+  "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+  "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "upstream": {
+   "RX1_J1_to_USA_HRX": [
+    -7.07,
+    -7.75,
+    1.34
+   ],
+   "TX1_USA_HTX_to_J1": [
+    -10.63,
+    -9.42,
+    1.23
+   ],
+   "RX1_J2_to_USB_HRX": [
+    -6.6,
+    -7.29,
+    1.58
+   ],
+   "TX1_USB_HTX_to_J2": [
+    -8.75,
+    -7.88,
+    1.46
+   ]
+  },
+  "post28": {
+   "n": 28,
+   "sdd11_over": 4,
+   "sdd22_over": 4,
+   "worst11": -6.6,
+   "worst22": -7.29
+  },
+  "all32": {
+   "n": 32,
+   "sdd11_over": 8,
+   "sdd22_over": 8
+  }
+ },
+ "a_c06": {
+  "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+  "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "upstream": {
+   "RX1_J1_to_USA_HRX": [
+    -6.96,
+    -7.68,
+    1.46
+   ],
+   "TX1_USA_HTX_to_J1": [
+    -10.59,
+    -9.34,
+    1.25
+   ],
+   "RX1_J2_to_USB_HRX": [
+    -6.41,
+    -7.14,
+    1.69
+   ],
+   "TX1_USB_HTX_to_J2": [
+    -8.55,
+    -7.64,
+    1.51
+   ]
+  },
+  "post28": {
+   "n": 28,
+   "sdd11_over": 4,
+   "sdd22_over": 4,
+   "worst11": -6.41,
+   "worst22": -7.14
+  },
+  "all32": {
+   "n": 32,
+   "sdd11_over": 8,
+   "sdd22_over": 8
+  }
+ },
+ "c_nomux": {
+  "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+  "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "upstream": {
+   "RX1_J1_to_USA_HRX": [
+    -9.97,
+    -10.47,
+    0.85
+   ],
+   "TX1_USA_HTX_to_J1": [
+    -14.28,
+    -13.57,
+    0.87
+   ],
+   "RX1_J2_to_USB_HRX": [
+    -9.47,
+    -9.98,
+    1.01
+   ],
+   "TX1_USB_HTX_to_J2": [
+    -12.44,
+    -11.91,
+    0.98
+   ]
+  },
+  "post28": {
+   "n": 28,
+   "sdd11_over": 3,
+   "sdd22_over": 1,
+   "worst11": -9.47,
+   "worst22": -9.98
+  },
+  "all32": {
+   "n": 32,
+   "sdd11_over": 3,
+   "sdd22_over": 1
+  }
+ },
+ "c_nomux_z80": {
+  "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+  "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "upstream": {
+   "RX1_J1_to_USA_HRX": [
+    -8.2,
+    -8.81,
+    1.07
+   ],
+   "TX1_USA_HTX_to_J1": [
+    -11.99,
+    -11.02,
+    1.06
+   ],
+   "RX1_J2_to_USB_HRX": [
+    -7.72,
+    -8.34,
+    1.28
+   ],
+   "TX1_USB_HTX_to_J2": [
+    -10.12,
+    -9.37,
+    1.22
+   ]
+  },
+  "post28": {
+   "n": 28,
+   "sdd11_over": 3,
+   "sdd22_over": 3,
+   "worst11": -7.72,
+   "worst22": -8.34
+  },
+  "all32": {
+   "n": 32,
+   "sdd11_over": 5,
+   "sdd22_over": 6
+  }
+ },
+ "today": {
+  "board_sha256": "88f9d731b73f5a434fd7dd8e0afffddd8d9be2650553b4ef2c58f95e5239b0d3",
+  "rows_sha256": "bf4580588b7c96ca767f9fa332f6c4438bcd0472abd927f0a56bfcbab875bfc6",
+  "upstream": {
+   "RX1_J1_to_USA_HRX": [
+    -10.65,
+    -10.92,
+    1.42
+   ],
+   "TX1_USA_HTX_to_J1": [
+    -12.09,
+    -12.13,
+    1.47
+   ],
+   "RX1_J2_to_USB_HRX": [
+    -12.64,
+    -13.33,
+    1.23
+   ],
+   "TX1_USB_HTX_to_J2": [
+    -13.12,
+    -12.05,
+    1.39
+   ]
+  },
+  "post28": {
+   "n": 28,
+   "sdd11_over": 1,
+   "sdd22_over": 0,
+   "worst11": -9.96,
+   "worst22": -10.01
+  },
+  "all32": {
+   "n": 32,
+   "sdd11_over": 2,
+   "sdd22_over": 2
+  }
+ }
+}

@@ -1,0 +1,753 @@
+{
+ "board_delta": {
+  "old": "23ebad302b6b4270c5258f06d2fc612ac25a25011f92e080388d23b22330a80c",
+  "new": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6",
+  "counts": {
+   "segments": [
+    7253,
+    7024
+   ],
+   "vias": [
+    1517,
+    1392
+   ],
+   "zones": [
+    36,
+    32
+   ],
+   "footprints": [
+    544,
+    544
+   ],
+   "holes": [
+    25,
+    25
+   ],
+   "guides": [
+    15,
+    15
+   ]
+  },
+  "layers": {
+   "F.Cu": {
+    "old_pct": 10.41,
+    "new_pct": 10.51,
+    "mean_abs_cell_diff_pct": 1.24
+   },
+   "In1.Cu": {
+    "old_pct": 93.51,
+    "new_pct": 93.56,
+    "mean_abs_cell_diff_pct": 0.3
+   },
+   "In2.Cu": {
+    "old_pct": 4.26,
+    "new_pct": 4.06,
+    "mean_abs_cell_diff_pct": 2.24
+   },
+   "In3.Cu": {
+    "old_pct": 93.51,
+    "new_pct": 93.56,
+    "mean_abs_cell_diff_pct": 0.3
+   },
+   "In4.Cu": {
+    "old_pct": 92.9,
+    "new_pct": 93.0,
+    "mean_abs_cell_diff_pct": 0.36
+   },
+   "In5.Cu": {
+    "old_pct": 11.43,
+    "new_pct": 11.48,
+    "mean_abs_cell_diff_pct": 1.48
+   },
+   "In6.Cu": {
+    "old_pct": 93.51,
+    "new_pct": 93.56,
+    "mean_abs_cell_diff_pct": 0.3
+   },
+   "B.Cu": {
+    "old_pct": 3.0,
+    "new_pct": 2.99,
+    "mean_abs_cell_diff_pct": 1.32
+   }
+  },
+  "nets": {
+   "+5V_A": {
+    "old": {
+     "track_mm": 208.3,
+     "squares": 455.2,
+     "widths": [
+      0.1,
+      0.25,
+      0.5,
+      0.559999,
+      0.56,
+      0.599999,
+      0.6
+     ],
+     "vias": 75,
+     "zone_fills": 12
+    },
+    "new": {
+     "track_mm": 208.3,
+     "squares": 455.2,
+     "widths": [
+      0.1,
+      0.25,
+      0.5,
+      0.559999,
+      0.56,
+      0.599999,
+      0.6
+     ],
+     "vias": 75,
+     "zone_fills": 12
+    }
+   },
+   "+5V_B": {
+    "old": {
+     "track_mm": 138.9,
+     "squares": 322.9,
+     "widths": [
+      0.1,
+      0.25,
+      0.559999,
+      0.56,
+      0.599999,
+      0.6
+     ],
+     "vias": 74,
+     "zone_fills": 9
+    },
+    "new": {
+     "track_mm": 138.9,
+     "squares": 322.9,
+     "widths": [
+      0.1,
+      0.25,
+      0.559999,
+      0.56,
+      0.599999,
+      0.6
+     ],
+     "vias": 74,
+     "zone_fills": 9
+    }
+   },
+   "+5V_IN": {
+    "old": {
+     "track_mm": 24.2,
+     "squares": 85.3,
+     "widths": [
+      0.1,
+      0.25,
+      0.559999,
+      0.56,
+      0.6
+     ],
+     "vias": 24,
+     "zone_fills": 1
+    },
+    "new": {
+     "track_mm": 24.2,
+     "squares": 85.3,
+     "widths": [
+      0.1,
+      0.25,
+      0.559999,
+      0.56,
+      0.6
+     ],
+     "vias": 24,
+     "zone_fills": 1
+    }
+   },
+   "GND": {
+    "old": {
+     "track_mm": 250.6,
+     "squares": 1222.9,
+     "widths": [
+      0.1,
+      0.14,
+      0.25
+     ],
+     "vias": 462,
+     "zone_fills": 10
+    },
+    "new": {
+     "track_mm": 343.5,
+     "squares": 1846.1,
+     "widths": [
+      0.1,
+      0.14,
+      0.2,
+      0.25
+     ],
+     "vias": 408,
+     "zone_fills": 6
+    }
+   },
+   "VBUS_DS_A": {
+    "old": {
+     "track_mm": 15.6,
+     "squares": 113.2,
+     "widths": [
+      0.1,
+      0.25
+     ],
+     "vias": 0,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 15.6,
+     "squares": 113.2,
+     "widths": [
+      0.1,
+      0.25
+     ],
+     "vias": 0,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_DS_B": {
+    "old": {
+     "track_mm": 15.6,
+     "squares": 113.2,
+     "widths": [
+      0.1,
+      0.25
+     ],
+     "vias": 2,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 15.6,
+     "squares": 113.2,
+     "widths": [
+      0.1,
+      0.25
+     ],
+     "vias": 2,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_J3": {
+    "old": {
+     "track_mm": 101.0,
+     "squares": 216.7,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 11,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 105.5,
+     "squares": 241.5,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 7,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_J4": {
+    "old": {
+     "track_mm": 122.5,
+     "squares": 268.0,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 10,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 123.3,
+     "squares": 279.4,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 9,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_J5": {
+    "old": {
+     "track_mm": 113.7,
+     "squares": 252.7,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 10,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 115.2,
+     "squares": 269.5,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 10,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_J6": {
+    "old": {
+     "track_mm": 96.2,
+     "squares": 210.8,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 10,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 97.9,
+     "squares": 224.0,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 8,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_J7": {
+    "old": {
+     "track_mm": 126.3,
+     "squares": 276.6,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 9,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 126.2,
+     "squares": 284.2,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 12,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_J8": {
+    "old": {
+     "track_mm": 112.1,
+     "squares": 242.9,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 8,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 111.1,
+     "squares": 246.6,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 9,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_US_A": {
+    "old": {
+     "track_mm": 72.7,
+     "squares": 191.1,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 9,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 73.5,
+     "squares": 201.8,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 9,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_US_B": {
+    "old": {
+     "track_mm": 72.0,
+     "squares": 188.4,
+     "widths": [
+      0.25,
+      0.6
+     ],
+     "vias": 9,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 73.5,
+     "squares": 201.8,
+     "widths": [
+      0.15,
+      0.25,
+      0.6
+     ],
+     "vias": 9,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_US_SNS_A": {
+    "old": {
+     "track_mm": 11.5,
+     "squares": 115.3,
+     "widths": [
+      0.1
+     ],
+     "vias": 0,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 11.5,
+     "squares": 115.3,
+     "widths": [
+      0.1
+     ],
+     "vias": 0,
+     "zone_fills": 0
+    }
+   },
+   "VBUS_US_SNS_B": {
+    "old": {
+     "track_mm": 11.5,
+     "squares": 115.3,
+     "widths": [
+      0.1
+     ],
+     "vias": 0,
+     "zone_fills": 0
+    },
+    "new": {
+     "track_mm": 11.5,
+     "squares": 115.3,
+     "widths": [
+      0.1
+     ],
+     "vias": 0,
+     "zone_fills": 0
+    }
+   }
+  },
+  "holes_moved": true,
+  "parts_moved_mm": {
+   "R3007": 5.299,
+   "R6007": 0.801,
+   "J6": 0.6,
+   "J5": 0.6,
+   "J7": 0.6,
+   "J2": 0.6,
+   "J4": 0.6,
+   "J1": 0.6,
+   "J8": 0.6,
+   "J3": 0.6,
+   "D202": 0.35,
+   "D101": 0.35,
+   "D402": 0.35,
+   "D601": 0.35,
+   "D501": 0.35
+  },
+  "n_parts_moved": 68,
+  "size": {
+   "old": [
+    150.0,
+    140.0
+   ],
+   "new": [
+    150.0,
+    140.0
+   ]
+  },
+  "stack_new": [
+   [
+    "F.Cu",
+    0.043,
+    ""
+   ],
+   [
+    "dielectric 1",
+    0.127,
+    "Isola 370HR"
+   ],
+   [
+    "In1.Cu",
+    0.018,
+    ""
+   ],
+   [
+    "dielectric 2",
+    0.102,
+    "Isola 370HR"
+   ],
+   [
+    "In2.Cu",
+    0.018,
+    ""
+   ],
+   [
+    "dielectric 3",
+    0.245,
+    "Isola 370HR"
+   ],
+   [
+    "In3.Cu",
+    0.018,
+    ""
+   ],
+   [
+    "dielectric 4",
+    0.406,
+    "Isola 370HR"
+   ],
+   [
+    "In4.Cu",
+    0.018,
+    ""
+   ],
+   [
+    "dielectric 5",
+    0.245,
+    "Isola 370HR"
+   ],
+   [
+    "In5.Cu",
+    0.018,
+    ""
+   ],
+   [
+    "dielectric 6",
+    0.102,
+    "Isola 370HR"
+   ],
+   [
+    "In6.Cu",
+    0.018,
+    ""
+   ],
+   [
+    "dielectric 7",
+    0.127,
+    "Isola 370HR"
+   ],
+   [
+    "B.Cu",
+    0.043,
+    ""
+   ]
+  ]
+ },
+ "power_totals_W": {
+  "typical": 1.891,
+  "design": 3.173,
+  "bound": 5.068,
+  "usb900": 5.136
+ },
+ "missing_cases": [],
+ "hand_network": {
+  "thermal_holes": 16,
+  "drill_mm": [
+   0.3
+  ],
+  "G_barrels_W_K": 0.07,
+  "R_upper_K_W_no_spreading_EPAD_column": 40.4,
+  "R_lower_K_W_full_spreading_to_18mm_pedestal": 8.89,
+  "openfoam_K_W_k1": 10.8,
+  "note": "openfoam figure includes ~1.2 W of neighbouring heat, so it is an upper estimate of the single-hub resistance",
+  "inside_bracket": true
+ },
+ "G_strap_W_K": 0.35,
+ "G_parasitic_W_K": 0.0841,
+ "plate_spreading": {
+  "note": "5 mm 6061 floor, k 167 W/m/K: radial spreading resistance from an 18 mm pedestal to ~80 mm, ln(b/a)/(2 pi k t)",
+  "R_K_W": 0.393
+ },
+ "verification": [
+  {
+   "test": "T1",
+   "quantity": "top-face temperature, C",
+   "analytic": 72.0802,
+   "openfoam": 72.08,
+   "error_pct": -0.0004,
+   "energy_closure": -3.552713679e-12
+  },
+  {
+   "test": "T2",
+   "quantity": "top-face temperature, C",
+   "analytic": 71.1348,
+   "openfoam": 71.13,
+   "error_pct": -0.0105,
+   "energy_closure": 1.740474431e-11
+  },
+  {
+   "test": "E1_straight_0.25_m05_arith",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 22.49,
+   "error_pct": -4.66,
+   "energy_closure": -3.592681708e-13
+  },
+  {
+   "test": "E1_straight_0.25_m05_series",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 22.592,
+   "error_pct": -4.22,
+   "energy_closure": 9.783285293e-13
+  },
+  {
+   "test": "E1_straight_0.25_m025_arith",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 22.967,
+   "error_pct": -2.64,
+   "energy_closure": -6.095901561e-12
+  },
+  {
+   "test": "E1_straight_0.25_m025_series",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 23.073,
+   "error_pct": -2.19,
+   "energy_closure": -6.212808046e-12
+  },
+  {
+   "test": "E1_straight_0.25_m0125_arith",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 23.007,
+   "error_pct": -2.47,
+   "energy_closure": 1.237721037e-11
+  },
+  {
+   "test": "E1_straight_0.25_m0125_series",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 23.101,
+   "error_pct": -2.07,
+   "energy_closure": 1.371125435e-11
+  },
+  {
+   "test": "E2_diag45_0.25_m05_arith",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 23.233,
+   "error_pct": -1.51,
+   "energy_closure": 6.035172362e-13
+  },
+  {
+   "test": "E2_diag45_0.25_m05_series",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 75.944,
+   "error_pct": 221.95,
+   "energy_closure": 9.843237336e-12
+  },
+  {
+   "test": "E2_diag45_0.25_m025_arith",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 23.538,
+   "error_pct": -0.21,
+   "energy_closure": -4.512501484e-12
+  },
+  {
+   "test": "E2_diag45_0.25_m025_series",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 43.452,
+   "error_pct": 84.21,
+   "energy_closure": -9.381384558e-14
+  },
+  {
+   "test": "E2_diag45_0.25_m0125_arith",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 23.588,
+   "error_pct": -0.0,
+   "energy_closure": 1.054334398e-11
+  },
+  {
+   "test": "E2_diag45_0.25_m0125_series",
+   "quantity": "resistance of a 0.25 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 23.589,
+   "openfoam": 32.017,
+   "error_pct": 35.73,
+   "energy_closure": 8.404166252e-12
+  },
+  {
+   "test": "E3_diag45_2.0_m05_arith",
+   "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 2.949,
+   "openfoam": 2.901,
+   "error_pct": -1.61,
+   "energy_closure": 5.486278098e-12
+  },
+  {
+   "test": "E3_diag45_2.0_m05_series",
+   "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 2.949,
+   "openfoam": 3.253,
+   "error_pct": 10.32,
+   "energy_closure": 1.080113776e-11
+  },
+  {
+   "test": "E3_diag45_2.0_m025_arith",
+   "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 2.949,
+   "openfoam": 2.964,
+   "error_pct": 0.52,
+   "energy_closure": -6.094635907e-11
+  },
+  {
+   "test": "E3_diag45_2.0_m025_series",
+   "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 2.949,
+   "openfoam": 3.135,
+   "error_pct": 6.32,
+   "energy_closure": -7.307243699e-11
+  },
+  {
+   "test": "E3_diag45_2.0_m0125_arith",
+   "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 2.949,
+   "openfoam": 2.96,
+   "error_pct": 0.39,
+   "energy_closure": 3.081419564e-10
+  },
+  {
+   "test": "E3_diag45_2.0_m0125_series",
+   "quantity": "resistance of a 2.0 mm x 12.00 mm F.Cu trace at 20 C, mohm",
+   "analytic": 2.949,
+   "openfoam": 3.05,
+   "error_pct": 3.44,
+   "energy_closure": 2.770257357e-10
+  }
+ ],
+ "board_sha256": "20a020b4e39cdbfe964caa6ddd450c97f4cb1d4a6e9ae796cc5c90eb4097fad6"
+}

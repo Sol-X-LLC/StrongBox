@@ -1,0 +1,25 @@
+schema errors: 52
+  27 x connectors/*/width: 180 is not one of [60, 90, 150, 210, 270, 390]
+  16 x cables/*: Additional properties are not allowed ('label' was unexpected)
+  8 x schematicNotes/*/width: 360 is not one of [60, 90, 150, 210, 270, 390]
+  1 x version: 1 was expected
+rule errors: 15
+  W01: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W02: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W03: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W04: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W05: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W06: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W07: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W08: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green', 'Blue', 'Yellow', 'Orange', 'Violet', 'Gray'] vs ['Red', 'Black', 'White', 'Green', 'White', 'Blue', 'White', 'Yellow', 'White']
+  W09: core count/colour differs from cable part ['Red', 'Black', 'White'] vs ['Black', 'White', 'Blue']
+  W10: core count/colour differs from cable part ['Red', 'Black', 'White'] vs ['Black', 'White', 'Blue']
+  W11: core count/colour differs from cable part ['Red', 'Black', 'White'] vs ['Black', 'White', 'Blue']
+  W12: core count/colour differs from cable part ['Red', 'Black', 'White'] vs ['Black', 'White', 'Blue']
+  W13: core count/colour differs from cable part ['Red', 'Black', 'White'] vs ['Black', 'White', 'Blue']
+  W14: core count/colour differs from cable part ['Red', 'Black', 'White'] vs ['Black', 'White', 'Blue']
+  W15: core count/colour differs from cable part ['Red', 'Black', 'White', 'Green'] vs ['Red', 'Red', 'Black', 'Black']
+connectors=27 cables=16 conductors(wires+cores+shields)=120 splices=0 unique_ids=472
+unwired cavities not marked N/C: ['J10_SHIELD_DRAIN', 'J10_SPARE']
+free-plan limit 100 connections (ToS): EXCEEDED (counting every conductor; the app's exact counting rule is not verified)
+[dt exit=1 0.5s]

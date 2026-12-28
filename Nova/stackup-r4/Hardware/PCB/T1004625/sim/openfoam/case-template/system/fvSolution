@@ -1,0 +1,6 @@
+FoamFile { version 2.0; format ascii; class dictionary; object fvSolution; }
+solvers
+{
+    T { solver GAMG; smoother DICGaussSeidel; tolerance 1e-11; relTol 0; maxIter 400; nCellsInCoarsestLevel 200; }
+    V { solver GAMG; smoother DICGaussSeidel; tolerance 1e-13; relTol 1e-8; maxIter 800; nCellsInCoarsestLevel 200; }
+}

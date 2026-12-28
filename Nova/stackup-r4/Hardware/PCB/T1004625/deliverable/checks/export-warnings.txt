@@ -1,0 +1,18 @@
+      8 File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step
+      2 File not found: ${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm.step
+      1 File not found: ${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-2012_2x10_P3.00mm_Vertical.step
+      1 File not found: ${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-1412_2x07_P3.00mm_Vertical.step
+      1 File not found: ${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical.step
+      1 Could not add 3D model for UM2.
+      1 Could not add 3D model for UM1.
+      1 Could not add 3D model for J9.
+      1 Could not add 3D model for J8.
+      1 Could not add 3D model for J7.
+      1 Could not add 3D model for J6.
+      1 Could not add 3D model for J5.
+      1 Could not add 3D model for J4.
+      1 Could not add 3D model for J3.
+      1 Could not add 3D model for J2.
+      1 Could not add 3D model for J11.
+      1 Could not add 3D model for J10.
+      1 Could not add 3D model for J1.
