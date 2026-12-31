@@ -8,10 +8,6 @@ Hollow Structural (Stainless) Steel (HSsS) and filled with [Central American Air
 
 Figure 0 - New [Solidcraft.io 3D Model of Strong Box](https://github.com/Sol-X-LLC/StrongBox/blob/main/StrongBoxDesign.sc)
 
-![Screenshot from 2024-03-24 06-37-03](https://github.com/OpenSourceIronman/StrongBox/assets/28512994/77e31ba7-474c-4e9c-bf7f-d38226069d7a)
-
-Figure 1 - Old DELETING JAN 1, 2027 [OnShape 3D Model](https://cad.onshape.com/documents/cacba11fc11218410109af04/w/7b08a85a08780e93463eb959/e/872990c4698391915117e37a?renderMode=0&uiState=66000f30184b572b8a06ffd5) of the internal Strong Box frame, 6 in x 6 in and 0.25 inch thick 304L HSS 
-
 <br> <br>
 
 ## The Air Plant One mission on the Strong Box platfoem by Sol-X LLC has three main objectives:
