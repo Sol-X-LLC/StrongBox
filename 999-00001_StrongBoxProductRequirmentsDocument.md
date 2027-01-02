@@ -31,6 +31,7 @@ Table 0 – Document version history <br>
 |Version |Date       |Author(s)     |Notes                                                                              |
 |--------|-----------|--------------|-----------------------------------------------------------------------------------|
 |A	     |2026-12-27 |Blaze Sanders |Initial document with skeleton based on Table of Contents                          |
+|B       |2027-01-01 |Arjun Srinivasan |Fixed duplicate IDs and MECH-003/004 typos, added MECH-008 and a mass budget   |
 
 <br><br>  
 
@@ -124,25 +125,37 @@ ELEC-004[Power]{Blaze S}: The nominal Strong Box voltage shall be 13.0 VDC (±0.
 
 <a id="sec-3-2-mechanical" name="sec-3-2-mechanical"></a>
 ### 3.2	Mechanical Requirements (MECH-###)
-MECH-001[Strength]{Blaze S}: The structural frame of Strong Box shall deflect less that 10 mm during impacts with solid surfaces at speed of 45 meters/sec (~100 miles/hr = 160 km/hr)
+MECH-001[Strength]{Blaze S}: The structural frame of Strong Box shall deflect less than 10 mm during impacts with solid surfaces at speed of 45 meters/sec (~100 miles/hr = 160 km/hr)
 > VERIFACTION: SolidCraft analysis using TODO
+> NOTE: This limit is for bending of the frame only. See MECH-008 for stopping distance.
 
-MECH-001[Strength]{Blaze S}: The Strong Box operating range shall be TODO (Automative), and survive storage in a range of TODO
+MECH-006[Strength]{Blaze S}: The Strong Box operating range shall be TODO (Automative), and survive storage in a range of TODO
 > VERIFACTION: SolidCraft analysis using TODO
 
 MECH-002[Power]{Blaze S}: Strong Box shall use Class O solid rocket motors (largest allow for amateur rockectry).
 > VERIFACTION: Test with [Tripoli Vegas Rocketry](https://www.tripolivegas.com/) 
 
-MECH-003[Power]{Blaze S}: Strong Box shall be a cube smaller then 35 cm x 35 cm x cm cm, which extrusion ony for solid rocket motors casings.
+MECH-003[Power]{Blaze S}: Strong Box shall be a cube smaller than 35 cm x 35 cm x 35 cm, with extrusions only for solid rocket motor casings.
 
-MECH-004[Power]{Blaze S}: Strong Box shall total wet mass (with all consumable rocket propu) shall be less then 75 kg, with a target dry mass of 27 kg.
-> VERIFACTION: Earth scale showing less then 735.75 Newtons (N) which is approximently TODO lbs.
+MECH-004[Power]{Blaze S}: Strong Box total wet mass (with all consumable rocket propellant) shall be less than 75 kg, with a target dry mass of 27 kg.
+> VERIFACTION: Earth scale showing less than 735.75 Newtons (N) which is approximately 165 lbs.
+
+Table 2 – Starting mass budget, using two Aerotech O6000W motors at [31.5 kg loaded and 22.0 kg propellant each](https://www.thrustcurve.org/) <br>
+|Item                                                        |Wet (kg) |Dry (kg) |
+|------------------------------------------------------------|---------|---------|
+|Two O6000W motors                                           |63.0     |19.0     |
+|Left for frame, electronics, cameras, CO2, plants and power |12.0     |8.0      |
+|Limit (wet) / target (dry)                                  |75.0     |27.0     |
 
 MECH-005[Process]{Blaze S}: Any ITAR or EAR-99 hardware shall be stored securely behind two digital locks.
 > VERIFACTION: Verify that no phyical keys are required (optional backup is ok) to unlock access to hardware.
 
 
-MECH-005[Process]{Blaze S}: Strong Box shall have not straight path into electronics enclosures and expoy coatings to keep dust from senetive areas (e.g. optics, electronics, and moving parts) 
+MECH-007[Process]{Blaze S}: Strong Box shall have not straight path into electronics enclosures and expoy coatings to keep dust from senetive areas (e.g. optics, electronics, and moving parts) 
+
+MECH-008[Strength]{Arjun S}: Strong Box shall stop over a distance of at least TODO mm during a 45 meters/sec impact, using the motor casings, other crush material and/or lunar soil.
+> VERIFACTION: Hand calculations and impact simulation, then the 333 ft drop test
+> NOTE: Average deceleration from 45 meters/sec is ~10300 g over 10 mm, ~1030 g over 100 mm, and ~344 g over 300 mm.
 
 <br><br>
 
@@ -209,7 +222,7 @@ REGU-001[Process]{Blaze S}: Strong Box shall be a product of Sol-X LLC sold via 
 REGU-002[Safety]{Blaze S}: Evidence of compliance may include reports, certifications, declarations, laboratory test records, safety analyses, or manufacturer documentation. **Resolved (fork, 2026-12-01):** see docs/process/REGU-002.md.
 > VERIFACTION: TODO
 
-REGU-002[Safety]{Blaze S}: Strong Box shall land no closer then TODO meters from any Apollo heritage site.
+REGU-003[Safety]{Blaze S}: Strong Box shall land no closer then TODO meters from any Apollo heritage site.
 > VERIFACTION: TODO
 
 <br><br>
